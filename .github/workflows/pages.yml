@@ -31,6 +31,8 @@ jobs:
           node-version: 24
           cache: npm
           cache-dependency-path: site/package-lock.json
+      # тест замка админки (владелец и СВЕРХ админ открывают, неверная пара – нет) – до сборки
+      - run: node --test scripts/*.test.mjs
       - run: npm ci --no-audit --no-fund && npm run build
         working-directory: site
       - run: python3 scripts/overlay.py
@@ -46,12 +48,15 @@ jobs:
           PUBLIC_BASE: /teyes-sibir-kod/starline
           PUBLIC_SITE_URL: https://tema-mail.github.io/teyes-sibir-kod/starline
           PUBLIC_NOINDEX: '1'
-      # весь личный кабинет /admin/ – за логином и паролем; без секретов шаг падает и открытая админка не публикуется
+      # весь личный кабинет /admin/ – за логином и паролем; без секретов шаг падает и открытая админка не публикуется;
+      # второй вход – СВЕРХ админ (SVERH_LOGIN, SVERH_PASS), без них – один вход владельца и предупреждение
       - name: Закрыть админку логином и паролем
         run: node scripts/lock-admin.mjs
         env:
           ADMIN_LOGIN: ${{ secrets.ADMIN_LOGIN }}
           ADMIN_PASS: ${{ secrets.ADMIN_PASS }}
+          SVERH_LOGIN: ${{ secrets.SVERH_LOGIN }}
+          SVERH_PASS: ${{ secrets.SVERH_PASS }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
