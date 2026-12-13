@@ -10,3 +10,8 @@ site/.astro/
 public/starline/
 public/admin/
 boevoy/
+
+# сверка перед переездом: сырьё большое, пересобирается scripts/pereezd_sverka.py
+data/pereezd-sverka/cache.jsonl
+data/pereezd-sverka/yandex_wm.json
+data/pereezd-sverka/sbor.log

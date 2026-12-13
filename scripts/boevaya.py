@@ -62,10 +62,17 @@ def page_path(f, base):
 
 def redirects():
     red = {}
+    # Правила пишутся без учёта регистра (~*): 301 для /multimedia_teyes/Toyota/yaris (на Tilda 404) перехватывал живую
+    # /multimedia_teyes/toyota/yaris (сверка 13.12.2026). Вариант адреса с другим регистром живой страницы не уводим –
+    # его ведёт на свою страницу второе правило карты (по регистру).
+    live = {low(page_path(f, OUT)) for f in OUT.rglob('index.html')}
     with open(KARTA, encoding='utf-8-sig') as fh:
         for r in csv.DictReader(fh, delimiter=';'):
+            a = r['Адрес Tilda']
+            if a != low(a) and low(a) in live:
+                continue
             if r['Действие'].startswith('301') and r['Адрес на коде / цель']:
-                red[low(r['Адрес Tilda'])] = r['Адрес на коде / цель']
+                red[low(a)] = r['Адрес на коде / цель']
     for k, v in JUNK.items():
         if v:
             red[low(k)] = v
@@ -225,6 +232,19 @@ def main():
             p = page_path(d, OUT)
             e = re.escape(p)
             fh.write(f'"~^(?!{e}/?$)(?i){e}/?$" "{p}";\n')
+        # Как Tilda: карточку находит по номеру товара, пост – по адресу поста, с любого старого пути
+        # (/catalog_kia/tproduct/<номер>-…, /work/<пост>, /multimedia_teyes/<марка>/<номер>-<старый адрес>).
+        # Сверка 13.12.2026: такие адреса в поиске Яндекса и Google, на Tilda 301, на коде были 404.
+        for uid, p in sorted(PID.items()):
+            fh.write(f'"~^(?!{re.escape(p)}/?$)/.*/tproduct/{uid}-" "{p}";\n')
+        for d in sorted(OUT.glob('work/*/*/index.html')):
+            p = page_path(d, OUT)
+            fh.write(f'"~^/work/{re.escape(d.parent.name)}/?$" "{p}";\n')
+        for d in sorted(OUT.glob('multimedia_teyes/*/*/index.html')):
+            m = re.match(r'([0-9a-z]{10})-', d.parent.name)
+            if m:
+                p = page_path(d, OUT)
+                fh.write(f'"~^(?!{re.escape(p)}/?$)/multimedia_teyes/[^/]+/{m.group(1)}-" "{p}";\n')
     # HTML – сжатым: index.html.gz, а index.html пустой (нужен try_files), отдаёт nginx gzip_static always + gunzip
     raw = gz = 0
     for f in OUT.rglob('*.html'):
