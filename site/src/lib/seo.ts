@@ -48,11 +48,24 @@ type Kind = 'head' | 'frame' | 'service' | 'accessory';
 /** Подписки и мелочь, которую не «ставят в боксе»: для них в тексте – подсказка по совместимости, без установки. */
 const NO_INSTALL = /hanna|система охраны|защитное стекло|карта памяти|маты .*калибровки/i;
 
+// Сверка перед переездом 13.12.2026: на Tilda title карточек начинались со «Штатная магнитола» (есть во фразах
+// поиска); базовая модель без машины («Teyes CC4 Pro») разбиралась как «CC4» + машина «Pro», память «6/128»
+// попадала в машину. Порядок слов – как на Tilda: «Штатная магнитола Teyes CC3L MG 3 II 2013-2021».
+const MODEL_ONLY = new RegExp(HEAD_UNIT.source.replace(' (.+)$', '\\s*$'), 'i');
+const MEMORY_PREFIX = /^(\d+\s*\/\s*\d+)\s+/;
+
 function parse(p: Product) {
+  if (p.section !== 'accessories' && MODEL_ONLY.test(p.title.replace(MEMORY_SUFFIX, '').trim())) {
+    const model = p.title.replace(/^Штатн(?:ая|ые) (?:магнитола|мультимедиа) /i, '').replace(MEMORY_SUFFIX, '').trim();
+    return { kind: 'head' as Kind, name: `Штатная магнитола ${model}`, model, car: '' };
+  }
   const m = p.section !== 'accessories' ? p.title.match(HEAD_UNIT) : null;
   if (m) {
-    const car = m[2].replace(MEMORY_SUFFIX, '').trim();
-    return { kind: 'head' as Kind, name: `Магнитола ${m[1]} на ${car}`, model: m[1], car };
+    let model = m[1];
+    let car = m[2].replace(MEMORY_SUFFIX, '').trim();
+    const mem = car.match(MEMORY_PREFIX);
+    if (mem) { model = `${model} ${mem[1].replace(/\s+/g, '')}`; car = car.replace(MEMORY_PREFIX, ''); }
+    return { kind: 'head' as Kind, name: `Штатная магнитола ${model} ${car}`, model, car };
   }
   if (p.model === 'Рамка' || /^переходная рамка/i.test(p.title)) {
     const car = p.title.replace(/^переходная рамка\s*/i, '').replace(/\s*\([\d,.]+"\)\s*$/, '').trim();
@@ -110,7 +123,13 @@ export function productSeo(p: Product) {
 
   const car = carKey(x.car);
   const brand = car.split(' ')[0] || '';
-  const keywords = (x.kind === 'head' ? [`магнитола ${x.model.toLowerCase()} ${car}`, `штатная магнитола ${car}`, `магнитола на ${car}`, `установка магнитолы ${brand} новосибирск`]
+  const mdl = x.model.toLowerCase();
+  // Варианты как в keywords карточек Tilda (тиайс, мультимедиа teyes для …) и фразы Вебмастера (сверка 13.12.2026)
+  const keywords = (x.kind === 'head' && !car ? [`штатная магнитола ${mdl}`, `штатная автомагнитола ${mdl}`, `купить ${mdl} в новосибирске`,
+      `${mdl} цена новосибирск`, `${mdl} характеристики`, `магнитола ${mdl.replace(/^teyes/, 'тиайс')}`, 'teyes sibir новосибирск купить']
+    : x.kind === 'head' ? [`магнитола ${mdl} ${car}`, `штатная магнитола ${car}`, `магнитола на ${car}`, `магнитола teyes для ${car}`,
+      `магнитола тиайс для ${car}`, `мультимедиа teyes для ${car}`, `штатная автомагнитола ${mdl}`, `купить магнитолу teyes ${car} в новосибирске`,
+      `установка магнитолы ${brand} новосибирск`]
     : x.kind === 'frame' ? [`рамка ${car}`, `переходная рамка ${car}`, `рамка для магнитолы ${car}`, 'рамка teyes новосибирск']
     : [p.title.toLowerCase().split(/[,(]/)[0].trim(), `${p.model.toLowerCase()} teyes`, `${p.model.toLowerCase()} teyes купить новосибирск`])
     .filter((k, i, a) => k.replace(/\s+/g, '') && a.indexOf(k) === i).join(', ');
