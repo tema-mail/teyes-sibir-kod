@@ -1,8 +1,8 @@
 #!/bin/zsh
 # Выкладка боевой сборки teyes-sibir.ru на VPS FirstVDS Москва (повторный запуск безопасен).
 # С 04.11.2026: Beget 45.12.72.227 лёг 02.11, сайт переехал на 168.113.179.49 (общий Caddy в контейнере caddy).
-#   ./deploy/install.sh            – выложить boevoy/ и проверочный адрес https://teyes.168.113.179.49.nip.io (noindex)
-#   DOMAIN=1 ./deploy/install.sh   – то же + блок teyes-sibir.ru и www в Caddy (в день переключения DNS)
+#   ./deploy/install.sh            – выложить boevoy/ + блоки teyes-sibir.ru и www (сайт в бою с 14.12.2026) и nip.io
+#   DOMAIN=0 ./deploy/install.sh   – только проверочный адрес (СНИМЕТ домен с сервера – не запускать, пока сайт в бою)
 # Сначала: cd site && PUBLIC_BASE=/ npm run build && cd .. && python3 scripts/boevaya.py
 set -euo pipefail
 HOST="root@168.113.179.49"
@@ -55,7 +55,7 @@ scp -q -i "$KEY" -o IdentitiesOnly=yes "$HERE/compose.yml" "$HERE/nginx.conf" "$
   echo "	header X-Robots-Tag \"noindex, nofollow\""
   echo "	reverse_proxy teyes-sibir-web:8080"
   echo "}"
-  if [ "${DOMAIN:-0}" = 1 ]; then
+  if [ "${DOMAIN:-1}" = 1 ]; then
     echo "teyes-sibir.ru {"
     echo "	tls {"
     echo "		issuer acme {"
@@ -103,7 +103,7 @@ scp -q -i "$KEY" -o IdentitiesOnly=yes "$HERE/compose.yml" "$HERE/nginx.conf" "$
   fi'
 # 4. Порт 80 держит nginx сервера (ispmanager): без своего блока http://teyes-sibir.ru уходит на сайт по умолчанию
 # (проверено 14.12.2026 – вёл на permanentbogatyryova.ru). Свой блок: http → https://teyes-sibir.ru, кодом 301.
-if [ "${DOMAIN:-0}" = 1 ]; then
+if [ "${DOMAIN:-1}" = 1 ]; then
   "${SSH[@]}" '
     set -e
     F=/etc/nginx/conf.d/teyes-sibir.conf
