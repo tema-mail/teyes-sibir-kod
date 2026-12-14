@@ -219,13 +219,18 @@ export function cleanUrl(href: string): string | null {
   return u.pathname + (q ? `?${q}` : '') + u.hash;
 }
 
-/** Убрать метку, когда Метрика засчитала визит (событие yacounter<ID>inited; модуль мог загрузиться и позже счётчика). */
+/** Убрать метку, когда Метрика засчитала визит: ждём window.yaCounter<ID> до 30 с. Событие yacounter<ID>inited
+ *  не годится – Метрика шлёт его только с triggerEvent в init, а у нас его нет (проверено живьём 14.12). */
 export function hideMarks() {
   const clean = cleanUrl(location.href);
   if (!clean) return;
-  const done = () => setTimeout(() => history.replaceState(history.state, '', clean), 1500);
-  if ((window as unknown as Record<string, unknown>)[`yaCounter${METRIKA_ID}`]) done();
-  else document.addEventListener(`yacounter${METRIKA_ID}inited`, done, { once: true });
+  let n = 0;
+  const tick = () => {
+    if ((window as unknown as Record<string, unknown>)[`yaCounter${METRIKA_ID}`]) {
+      setTimeout(() => history.replaceState(history.state, '', clean), 1500);
+    } else if (++n < 100) setTimeout(tick, 300);
+  };
+  tick();
 }
 
 if (typeof window !== 'undefined') { capture(); hookTildaForms(); hideMarks(); }
