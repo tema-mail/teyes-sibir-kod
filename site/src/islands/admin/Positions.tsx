@@ -12,6 +12,7 @@ const API = API_BASE + '/api/positions'; // в кабинете – тот же 
 type Engine = unknown; // поля google / yandex ответа (окна Search Console и архив Вебмастера) кабинет не читает – месяцы из months
 type Answer = { mentioned?: boolean; linked?: boolean; snippet?: string; sources?: string[]; error?: string };
 type Ai = { saved_at: string; date: string; models: string[]; cost_usd?: number; questions?: number; summary: Record<string, number>;
+  answered?: Record<string, number>; source?: string;
   rows: { question: string; answers: Record<string, Answer> }[] } | null;
 type Spot = { position: number | null; depth: number | null; url: string | null; at: string; prev: number | null; had_prev: boolean } | null;
 type NskRow = { query: string; demand: number | null; direction: string; yandex: Spot; google: Spot };
@@ -30,10 +31,10 @@ function AiView({ ai }: { ai: Ai }) {
   if (!ai) return <section class="ps-note">Прогона по нейросетям ещё не было.</section>;
   return (
     <>
-      <p class="ps-muted" style="margin:0">Прогон {ai.date}: вопросы, которые задаёт клиент, – называет ли нейросеть TEYES Sibir
+      <p class="ps-muted" style="margin:0">Прогон {ai.date}{ai.source ? ` (${ai.source})` : ''}: вопросы, которые задаёт клиент, – называет ли нейросеть TEYES Sibir
         (в любом написании, в том числе «Тиайс Сибирь») или сайт teyes-sibir.ru. Слово «Teyes» без «Сибирь» не считается: это марка
-        магнитол. Наведите на ячейку – кусок ответа и на какие сайты нейросеть ссылалась.{ai.cost_usd != null && ` Стоимость прогона – ${String(ai.cost_usd).replace('.', ',')} $.`}</p>
-      <section class="ps-kpis">{ai.models.map((m) => <div class="ps-kpi"><span class="ps-muted">{m}</span><b>{ai.summary[m] ?? 0} из {ai.rows.length}</b><span class="ps-d">ответов называют нас</span></div>)}</section>
+        магнитол. Считается по тексту ответа. «?» – этой нейросети в прогоне не задавали вопрос или она не ответила: это не «нет». Наведите на ячейку – кусок ответа и на какие сайты нейросеть ссылалась.{ai.cost_usd != null && ` Стоимость прогона – ${String(ai.cost_usd).replace('.', ',')} $.`}</p>
+      <section class="ps-kpis">{ai.models.map((m) => <div class="ps-kpi"><span class="ps-muted">{m}</span><b>{ai.summary[m] ?? 0} из {ai.answered?.[m] ?? ai.rows.length}</b><span class="ps-d">ответов называют нас</span></div>)}</section>
       <div class="ps-wrap">
         <table>
           <thead><tr><th class="l">Вопрос</th>{ai.models.map((m) => <th>{m}</th>)}</tr></thead>
