@@ -4,7 +4,8 @@
 // tema-mail.github.io. Весь текст из отчёта выводится через Preact (экранируется), без innerHTML.
 import { useEffect, useState } from 'preact/hooks';
 
-const API = 'https://admin.teyes-sibir.ru/api/metrika';
+import { API_BASE, IN_CABINET } from '../lib/cabinet';
+const API = API_BASE + '/api/metrika'; // в кабинете – тот же адрес, что у страницы (и на запасном адресе тоже)
 type R = any; // форма отчёта – seo_admin/providers/metrika_report.py (build, merge_previous)
 
 const PERIODS = [['week', 'Неделя'], ['month', 'Месяц'], ['quarter', 'Квартал'], ['year', 'Год']];
@@ -259,7 +260,7 @@ function Report({ d, busy, error, reload, exit }: { d: R; busy: boolean; error: 
         <div class="fresh">
           <span>Данные на {stamp(r.fetched_at)} · обновляются раз в день</span>
           <button type="button" class="btn btn--ghost" disabled={busy} onClick={reload}>Загрузить заново</button>
-          <button type="button" class="btn btn--ghost" onClick={exit}>Выйти</button>
+          {!IN_CABINET && <button type="button" class="btn btn--ghost" onClick={exit}>Выйти</button>}
         </div>
       </div>
       {error && <p class="err" role="alert">{error} Показаны данные, загруженные раньше.</p>}
@@ -391,7 +392,7 @@ export default function Metrika() {
     try {
       const a = JSON.parse(sessionStorage.getItem('tx_admin_auth') || 'null');
       if (a?.login && a?.pass) load('Basic ' + b64(`${a.login}:${a.pass}`));
-      else if (location.hostname === 'admin.teyes-sibir.ru') load('');
+      else if (IN_CABINET) load(''); // кабинет и его запасной адрес: вход уже пройден, второй пароль не спрашиваем
     } catch { /* нет входа – форма ниже */ }
   }, []);
 
@@ -402,12 +403,20 @@ export default function Metrika() {
           <h1>Метрика и каналы</h1>
           <p>Отчёт ещё не собран: админка собирает его раз в день, после 07:00 по Новосибирску.
             {data.last_try?.error ? ` Последняя попытка не удалась: ${data.last_try.error}.` : ''}</p>
-          <button type="button" class="btn btn--ghost" onClick={exit}>Выйти</button>
+          {!IN_CABINET && <button type="button" class="btn btn--ghost" onClick={exit}>Выйти</button>}
         </section>
       );
     }
-    return <Report d={data} busy={busy} error={error} reload={() => load(auth)} exit={exit} />;
+    return <Report d={data} busy={busy} error={error} reload={() => load(auth === 'кабинет' ? '' : auth)} exit={exit} />;
   }
+  // В кабинете второго пароля нет (решение Артёма 14.12.2026): вход уже пройден, раздел только грузит отчёт
+  if (IN_CABINET) return (
+    <section class="panel login">
+      <h1>Метрика и каналы</h1>
+      {error ? <p class="err" role="alert">{error}</p> : <p>Загружаю отчёт…</p>}
+      {error && <button type="button" class="btn" disabled={busy} onClick={() => load('')}>{busy ? 'Загружаю…' : 'Повторить'}</button>}
+    </section>
+  );
   return (
     <form class="panel login" onSubmit={(e) => { e.preventDefault(); if (login && pass) load('Basic ' + b64(`${login}:${pass}`)); }}>
       <h1>Метрика и каналы</h1>

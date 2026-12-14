@@ -4,7 +4,8 @@
 // seo_admin/leads.py) по логину и паролю кабинета; в репозитории сайта заявок нет.
 import { useEffect, useState } from 'preact/hooks';
 
-const API = 'https://admin.teyes-sibir.ru/api/leads';
+import { API_BASE } from '../../lib/cabinet';
+const API = API_BASE + '/api/leads'; // в кабинете – тот же адрес, что у страницы (и на запасном адресе тоже)
 type Stage = 'новая' | 'в работе' | 'выполнена' | 'отказ';
 type Item = { id: string; title: string; path: string; variant: string; addons: string[]; qty: number; price: number };
 type Lead = { id: number; created_at: string; form: string; name: string; phone: string; email: string; comment: string;
