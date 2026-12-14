@@ -165,6 +165,11 @@ def main():
         if rel and '..' not in rel.split('/'):
             (OUT / rel).unlink(missing_ok=True)
     shutil.copytree(DIST, OUT, dirs_exist_ok=True)
+    # модуль источника заявки по постоянному адресу: страницы Tilda грузят его из мега-меню (как scripts/overlay.py)
+    chunks = sorted((DIST / '_astro').glob('attribution.*.js'))
+    if len(chunks) != 1:
+        sys.exit(f'ожидался один модуль attribution в site/dist/_astro, найдено {len(chunks)}')
+    shutil.copyfile(chunks[0], OUT / 'assets' / 'lead-attribution.js')
     def drop(path):  # убрать только саму страницу: внутри папки могут жить другие (/work → /work/bmw/<работа>)
         if path in WHOLE:
             shutil.rmtree(OUT / path.lstrip('/'), ignore_errors=True)
@@ -205,7 +210,10 @@ def main():
             w = works_title(path, new)
             stat['works'] += w != new
             new = w
-            if not path.startswith(('/order', '/favorites', '/thankpage', '/cart')):
+            canon = re.search(r'<link rel="canonical" href="([^"]+)"', new)
+            own = not canon or canon.group(1).rstrip('/') == (SITE + path).rstrip('/')
+            # в карту – только канонические адреса (сверка 14.12: 74 дубля /store/catalog/<номер>-<марка> → /store/catalog/<марка>)
+            if own and not path.startswith(('/order', '/favorites', '/thankpage', '/cart')):
                 pages.append(path)
         if new != text:
             f.write_text(new, 'utf-8', errors='surrogateescape')
