@@ -131,3 +131,4 @@
   не запушен). Дальше Е2е: снимок latest_metrika → deploy-check → безопасность снаружи → pamyat-servera.sh firstvds-msk 600
   → deploy.sh deploy (с «да») → «Обновить» на живом → пуш сайта (git pull --rebase) → vps-browser 1440/375 оба адреса →
   admin-reference-check с EV → admin-acceptor → ИСТОРИЯ.md кабинета → страница с голосом.
+- 14.12.2026 – Переезд в новый чат: выжимка ~/.claude/vyzhimki/teyes-adminka-ev-e2e-2026-12-14.md; следующий шаг – Е2е (выкладка Метрики, сверка, приёмка).
