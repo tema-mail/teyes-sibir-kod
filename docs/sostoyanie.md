@@ -4,13 +4,15 @@
 
 ## Где что (12.12.2026)
 
-- Живой teyes-sibir.ru – всё ещё Tilda (заголовки x-tilda-server, ddos-guard).
+- С 14.12.2026 teyes-sibir.ru и www – сайт на коде на FirstVDS 168.113.179.49 (A-записи в reg.ru, TTL зоны 3600).
+  Откат – A-записи @ и www обратно на 176.57.64.208 (Tilda, проект там жив): `regru.py zamena teyes-sibir.ru @ 168.113.179.49 176.57.64.208`.
 - Копия для работы – https://tema-mail.github.io/teyes-sibir-kod/ (Pages, noindex, админка /admin/).
 - Боевая сборка – сервер FirstVDS 168.113.179.49 (`ssh firstvds-msk`), контейнер `teyes-sibir-web`,
   папка `/opt/teyes-sibir-site`, выкладка 20261104-220941 (04.11). Проверочный адрес
   https://teyes.168.113.179.49.nip.io – отвечает 200, noindex, 301 и 404 работают.
 - Старый проверочный адрес на Beget (teyes.45.12.72.227.nip.io) мёртв – Beget лёг 02.11.
-- Блок Caddy `# >>> teyes-sibir` есть только для nip.io; блока домена teyes-sibir.ru нет.
+- Блок Caddy `# >>> teyes-sibir` – домен, www (301) и nip.io; порт 80 – /etc/nginx/conf.d/teyes-sibir.conf (http → https).
+  `deploy/install.sh` ставит блок домена по умолчанию; `DOMAIN=0` снимет домен – не запускать.
 - DNS teyes-sibir.ru – reg.ru, аккаунт kirill1991.08@gmail.com (не artemiy.galimov, API к нему нет).
 
 ## Отставание боевой сборки
@@ -35,3 +37,10 @@
 - 13.12.2026 – Артём: «да» – вкладки «Описание» с Tilda вернуть на все карточки; вкладку «Доставка» не возвращать.
 - 14.12.2026 – вкладка «Описание» с Tilda на 1 542 карточках (tilda_opisanie.py → site/src/data/tilda-opisanie.json), проверено
   на копии 6/6; таблица – https://tema-mail.github.io/razbory/teyes-opisaniya-kartochek-4b2c4e3e/. Дальше – пересборка боевой версии.
+- 14.12.2026 – Артём: «давай посадим наш сайт на Астро на домен». Пересобрано (все правки 05.11–14.12), карта сайта
+  тремя файлами как у Tilda, модуль источника заявки, в карте только канонические адреса; проверки site-tech, site-shop,
+  site-forms – без блокеров. 12:50 НСК A-записи @ и www → 168.113.179.49, сертификаты Let's Encrypt выпущены, http и www – 301.
+  Ждёт: тестовая заявка («да» Артёма); Bing/IndexNow – повторить `novyy-sayt.sh teyes-sibir.ru --repo .` 15.12 (DNS-кэш).
+  Не блокеры, в работу по слову: форма /works/<марка> без галочки согласия (как на Tilda), у форм Astro нет цели Метрики,
+  копия заявок admin.teyes-sibir.ru смотрит на мёртвый Beget 45.12.72.227, нет окна cookie (как на Tilda), «нет в наличии»
+  без метки и аналогов, карты Яндекса грузятся сразу.
