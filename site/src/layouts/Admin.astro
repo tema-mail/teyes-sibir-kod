@@ -6,7 +6,8 @@ import { u, NOINDEX, ASSET } from '../lib/site';
 import { ALL_PRODUCTS } from '../lib/catalog';
 interface Props { title: string; active: 'pages' | 'products' | 'leads' | 'metrika' | 'positions' | 'recommendations' }
 const { title, active } = Astro.props;
-const site = new URL(u('/'), 'https://tema-mail.github.io').href;
+// сборка под корень (PUBLIC_BASE=/) – боевой сайт и кабинет admin.teyes-sibir.ru; иначе – копия на Pages
+const site = u('/') === '/' ? 'https://teyes-sibir.ru/' : new URL(u('/'), 'https://tema-mail.github.io').href;
 const tabs = [
   ['pages', '/admin/', 'Страницы сайта', ''],
   ['products', '/admin/products/', 'Товары', String(ALL_PRODUCTS.length)],
