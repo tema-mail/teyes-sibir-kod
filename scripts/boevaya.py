@@ -210,11 +210,19 @@ def main():
         if new != text:
             f.write_text(new, 'utf-8', errors='surrogateescape')
 
-    (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                     + ''.join(f'<url><loc>{html.escape(SITE + p)}</loc></url>\n' for p in pages)  # lastmod не ставим: одна дата сборки у всех – поисковик перестаёт ей верить
-                                     + '</urlset>\n', 'utf-8')
+    # Карта сайта – теми же тремя файлами, что у Tilda (их адреса знают Вебмастер и GSC): магазин, потоки, остальное.
+    def is_feed(p):
+        return bool(re.match(r'^/(blog/[^/]+|(work|multimedia_teyes)/[^/]+/[^/]+)$', p))
+    groups = {'sitemap-store.xml': [p for p in pages if p.startswith('/store/')],
+              'sitemap-feeds.xml': [p for p in pages if not p.startswith('/store/') and is_feed(p)]}
+    groups['sitemap.xml'] = [p for p in pages if not p.startswith('/store/') and not is_feed(p)]
+    for name, ps in groups.items():
+        (OUT / name).write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                + ''.join(f'<url><loc>{html.escape(SITE + p)}</loc></url>\n' for p in ps)  # lastmod не ставим: одна дата сборки у всех – поисковик перестаёт ей верить
+                                + '</urlset>\n', 'utf-8')
     (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /order\nDisallow: /favorites\nDisallow: /thankpage\n'
-                                    f'Disallow: /*?\nAllow: /*.css\nAllow: /*.js\n\nSitemap: {SITE}/sitemap.xml\n', 'utf-8')
+                                    'Disallow: /*?\nAllow: /*.css\nAllow: /*.js\n\n'
+                                    + ''.join(f'Sitemap: {SITE}/{n}\n' for n in ('sitemap.xml', 'sitemap-store.xml', 'sitemap-feeds.xml')), 'utf-8')
     (OUT / 'llms.txt').write_text(LLMS, 'utf-8')
     fail = PUB / 'fail/index.html'
     if fail.exists():  # своя страница 404 Tilda – тот же вид сайта
@@ -235,6 +243,8 @@ def main():
         # Как Tilda: карточку находит по номеру товара, пост – по адресу поста, с любого старого пути
         # (/catalog_kia/tproduct/<номер>-…, /work/<пост>, /multimedia_teyes/<марка>/<номер>-<старый адрес>).
         # Сверка 13.12.2026: такие адреса в поиске Яндекса и Google, на Tilda 301, на коде были 404.
+        # части карты Tilda (sitemap-store-partN, sitemap-feed-<номер>) знают Вебмастер и GSC – ведём на наши файлы
+        fh.write('"~^/sitemap-store-part\\d+\\.xml$" "/sitemap-store.xml";\n"~^/sitemap-feed-\\d+\\.xml$" "/sitemap-feeds.xml";\n')
         for uid, p in sorted(PID.items()):
             fh.write(f'"~^(?!{re.escape(p)}/?$)/.*/tproduct/{uid}-" "{p}";\n')
         for d in sorted(OUT.glob('work/*/*/index.html')):
