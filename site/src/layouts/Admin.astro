@@ -5,7 +5,7 @@ import '../styles/admin.css';
 import { u, NOINDEX, ASSET } from '../lib/site';
 import { ADMIN_ROOT, adminHref } from '../lib/cabinet';
 import { ALL_PRODUCTS } from '../lib/catalog';
-interface Props { title: string; active: 'pages' | 'products' | 'leads' | 'metrika' | 'positions' | 'recommendations' | 'visibility' }
+interface Props { title: string; active: 'pages' | 'products' | 'leads' | 'metrika' | 'positions' | 'recommendations' | 'visibility' | 'demand' }
 const { title, active } = Astro.props;
 // сборка под корень (PUBLIC_BASE=/) – боевой сайт и кабинет admin.teyes-sibir.ru; иначе – копия на Pages
 const site = u('/') === '/' ? 'https://teyes-sibir.ru/' : new URL(u('/'), 'https://tema-mail.github.io').href;
@@ -19,7 +19,8 @@ const tabs = [
 ];
 // «Видимость» – экран кабинета /visibility/ (Артём 14.12.2026: «сохрани эту страницу, на её примере сделаем раздел во всех
 // админках»); живёт на сервере кабинета, в копии на GitHub Pages его нет
-const extra = ADMIN_ROOT ? [['visibility', '/visibility/', 'Видимость', '']] : [];
+// «Спрос и сбор» – /demand/: там Артём подтверждает смету платного сбора (спрос и позиции в Новосибирске)
+const extra = ADMIN_ROOT ? [['visibility', '/visibility/', 'Видимость', ''], ['demand', '/demand/', 'Спрос и сбор', '']] : [];
 ---
 <!doctype html>
 <html lang="ru">
@@ -40,6 +41,9 @@ const extra = ADMIN_ROOT ? [['visibility', '/visibility/', 'Видимость',
       <span class="site">Сайт: <a href={site} target="_blank" rel="noopener">{site.replace(/^https?:\/\//, '')}</a></span>
       {/* выход из кабинета (вход – scripts/lock-admin.mjs, помнится до закрытия вкладки), как «Выйти» у EV */}
       {/* в кабинете вход – окном браузера (HTTP Basic): эта кнопка там ничего не делает, поэтому её нет до шага 9 плана (свой вход) */}
+      {/* одна шапка на весь кабинет: сервер вставляет этот же <nav> в «Заявки», «Метрику» и экраны SEO (seo_admin/shell.py),
+          поэтому скрипт – внутри nav: на телефоне строка вкладок прокручивается к активной */}
+      <script is:inline>(function(){var t=document.currentScript.parentNode.querySelector('.tab.on');if(t&&t.scrollIntoView)t.scrollIntoView({inline:'center',block:'nearest'})})()</script>
       {!ADMIN_ROOT && <button type="button" class="logout" onclick="try{sessionStorage.removeItem('tx_admin_auth');localStorage.removeItem('tx_admin_keep')}catch(e){};location.reload()">Выйти</button>}
     </nav>
     <main><slot /></main>

@@ -8,12 +8,14 @@ body.adm{margin:0;font:14px/1.45 Inter,system-ui,-apple-system,sans-serif;backgr
 .topnav{position:sticky;top:0;z-index:30;background:#005653;color:#fff;padding:0 20px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;min-height:52px;font-size:14px}
 .topnav .brand{display:flex;align-items:center;gap:9px;font-weight:600;letter-spacing:.06em;margin-right:8px}
 .topnav .brand img{width:26px;height:26px;border-radius:50%}
-.topnav a.tab{color:rgba(255,255,255,.7);text-decoration:none;padding:16px 0;border-bottom:2px solid transparent}
+.topnav a.tab{color:rgba(255,255,255,.7);text-decoration:none;padding:16px 0;border-bottom:2px solid transparent;font-weight:400;display:inline-block;min-height:0;border-radius:0;background:none;gap:0}
 .topnav a.tab:hover{color:#fff}
 .topnav a.tab.on{color:#fff;border-bottom-color:#8fe3d6;font-weight:600}
 .topnav .tab .n{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:10px;background:#8fe3d6;color:#005653;font-size:11px;font-weight:700}
 .topnav .site{margin-left:auto;color:rgba(255,255,255,.55);font-size:13px}
 .topnav .site a{color:#fff}
+/* телефон: вкладки одной строкой с прокруткой, а не четыре строки на полэкрана (Артём 14.12) */
+@media(max-width:900px){.topnav{flex-wrap:nowrap;overflow-x:auto;gap:18px;padding:0 14px;min-height:48px;scrollbar-width:none}.topnav::-webkit-scrollbar{display:none}.topnav .brand,.topnav a.tab{flex:none;white-space:nowrap}.topnav a.tab{padding:14px 0}.topnav .site{display:none}}
 .muted{color:#8a938f}
 .btn{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border:1px solid #d9dedc;border-radius:8px;background:#fff;color:#1e1e1e;font-size:13px;font-weight:500;text-decoration:none;white-space:nowrap}
 .btn:hover{border-color:#b9c0bd}
