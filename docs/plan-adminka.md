@@ -97,6 +97,34 @@ lupa_view.py (Поведение), positions_view.py + positions*.py, rekomendac
 
 Каждый шаг – ≤3 файла кода, тесты, коммит, выкладка, сверка `admin-reference-check` с экраном EV (вход в EV – у Артёма/СВЕРХ).
 
+### Е1 по шагам (14.12, после чтения кода EV 5688e0c)
+
+Кабинет – FastAPI с входом окном браузера (HTTP Basic, роль owner); EV – свой сервер с входом по cookie. Вход, сессия и
+форма входа EV не переносятся: страницы заявок встают под guard кабинета (тот же один вход, СВЕРХ – владелец).
+Адреса – от корня, как у EV без /admin: `/leads/?view=board|list|archive&q=`, `/leads/lead?id=N`, POST `/leads/stage`,
+`/leads/bulk`, `/leads/comment`, `/leads/archive`, `/leads/delete`, GET `/leads/export.csv`. Роутер – раньше mount статики,
+поэтому /leads/ отдаёт сервер, а не остров Leads.tsx.
+
+Данные TEYES вместо полей EV (схема leads кабинета не ломается, только добавляется):
+- новые колонки `archived_at`, `updated_at` (ALTER TABLE, если нет) и таблица `lead_comments` (схема EV);
+- этапы – свои 4 (`новая / в работе / выполнена / отказ`, CHECK в базе), ключ = значение в базе; «Записан» EV не вводим;
+- смена этапа, архив и возврат дописывают строку в `history` (как PATCH /api/leads), удаление навсегда – DELETE строки и комментариев;
+- карточка: Имя, Телефон, Почта, «Уже обращался» (EV same_phone); «Что хотел» – форма, страница заявки ссылкой на teyes-sibir.ru,
+  товары с вариантом, допами, количеством, ценой и категорией, итог, комментарий клиента; «Откуда пришёл» – source и строки
+  «Вход:» / «Метки:» из comment (так их пишет attribution.ts); визитов и времени на сайте у TEYES нет – строк нет (не выдумывать);
+  «Служебное» – создана, изменена, история этапов;
+- категория товара – из `admin/lead-categories.json` сборки сайта (slug раздела → название, id → раздел), как считал Leads.tsx.
+- CSRF: формы EV шлют x-www-form-urlencoded – для POST /leads/* разрешено при Origin из SEO_ADMIN_ORIGINS (без Origin – отказ);
+  остальной API по-прежнему только JSON.
+
+| Шаг | Репо | Файлы кода | Что | Проверка |
+|---|---|---|---|---|
+| Е1а | кабинет | `seo_admin/ev/leads_store.py` (+тест) | миграция колонок и lead_comments; fetch/archive_count/fetch_lead/set_stage/add_comment/archive/delete/apply_bulk/export_csv/same_phone – код EV на базе кабинета | pytest: архив не удаляет строку, этап из пачки возвращает из архива, нечисловые id отброшены, CSV с BOM и архивными |
+| Е1б | кабинет | `seo_admin/ev/leads_view.py`, `seo_admin/ev/lead_card.py` | PAGE_CSS EV (части заявок), _doc, _topbar с вкладками TEYES, _leads_tools, list_page, board_page + DND_JS, admin_bulk (CSS/JS/row/panel), archive_body, render карточки, _delete_block + ASK_JS | pytest рендера: экранирование имени, нет удаления в массовой панели |
+| Е1в | кабинет | `seo_admin/ev/leads_routes.py`, `api.py`, `auth.py` (+тест) | роутер (только owner), CSRF для форм, include до mount | pytest: агент 403, без пароля 401, чужой Origin 403, удаление только POST; полный pytest |
+| Е1г | сайт | `site/src/pages/admin/lead-categories.json.ts`; удалить `pages/admin/leads.astro`, `islands/admin/Leads.tsx` | категории товаров для кабинета; старый остров заявок убрать | сборка сайта, boy.yml зелёный |
+| Е1д | – | – | выкладка кабинета deploy.sh (pamyat-servera.sh firstvds-msk 600), проверка на обоих адресах | vps-browser 1440/375: доска, список, архив, карточка, окно удаления; СВЕРХ 200; admin-reference-check с EV |
+
 ## Блокеры
 
 - Шаг 1 – смена DNS (нужно «да» владельца на запись в зону).
