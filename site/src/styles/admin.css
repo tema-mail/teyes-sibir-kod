@@ -5,7 +5,7 @@ body.adm{margin:0;font:14px/1.45 Inter,system-ui,-apple-system,sans-serif;backgr
 .adm a{color:inherit}
 .adm button{font:inherit;cursor:pointer}
 .adm main{padding:18px 20px 60px;max-width:1500px;margin:0 auto}
-.topnav{position:sticky;top:0;z-index:30;background:#005653;color:#fff;padding:0 20px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;min-height:52px;font-size:14px}
+.topnav{position:sticky;top:0;z-index:30;background:#005653;color:#fff;padding:0 20px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;min-height:52px;font-size:14px;line-height:1.45;font-family:Inter,system-ui,-apple-system,sans-serif}
 .topnav .brand{display:flex;align-items:center;gap:9px;font-weight:600;letter-spacing:.06em;margin-right:8px}
 .topnav .brand img{width:26px;height:26px;border-radius:50%}
 .topnav a.tab{color:rgba(255,255,255,.7);text-decoration:none;padding:16px 0;border-bottom:2px solid transparent;font-weight:400;display:inline-block;min-height:0;border-radius:0;background:none;gap:0}
