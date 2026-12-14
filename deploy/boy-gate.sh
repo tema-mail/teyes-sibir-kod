@@ -3,7 +3,8 @@
 # Ключ Actions в /root/.ssh/authorized_keys стоит так (ставится один раз, см. docs/sostoyanie.md 14.12):
 #   restrict,command="/opt/teyes-sibir-site/boy-gate.sh" ssh-ed25519 AAAA… teyes-sibir-boy
 # Этим ключом можно только: (1) rsync В /opt/teyes-sibir-site/incoming (rrsync, только запись);
-# (2) команда release – новая выкладка из incoming жёсткими ссылками, переключение, проверка nginx, откат.
+# (2) команда release – новая выкладка из incoming жёсткими ссылками, переключение, проверка nginx, откат;
+#     следом – админка сайта для кабинета (incoming/admin-ui → admin-ui/<дата>, current – ссылка).
 # Никакой оболочки: CRM и магазины на этом же сервере ключу недоступны. Скрипт кладёт deploy/install.sh.
 set -euo pipefail
 BASE=/opt/teyes-sibir-site
@@ -49,4 +50,11 @@ else
   exit 1
 fi
 cd "$REL" && ls -1d 20* | sort | head -n -2 | xargs -r rm -rf   # две последние выкладки: текущая и откат
+# админка сайта для кабинета admin.teyes-sibir.ru (site/dist/admin + _astro): отдаёт её site_ui.py кабинета за его входом
+ADM=$BASE/admin-ui
+if [ -f "$IN/admin-ui/admin/index.html" ]; then
+  mkdir -p "$ADM" && cp -al "$IN/admin-ui" "$ADM/$STAMP"
+  ln -sfn "$STAMP" "$ADM/current.new" && mv -Tf "$ADM/current.new" "$ADM/current"
+  (cd "$ADM" && ls -1d 20* | sort | head -n -2 | xargs -r rm -rf)
+fi
 echo "выложено: $STAMP (прошлая $PREV), свободно $(df -Ph / | awk 'NR==2{print $4}')"

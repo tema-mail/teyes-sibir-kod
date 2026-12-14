@@ -57,6 +57,8 @@ jobs:
           # без -t: время файлов из checkout каждый раз новое, сравнение – по содержимому (-c)
           rsync -rlpc --delete --chmod=D755,F644 --stats $DRY -e "$SSH" boevoy/ "$HOST:site/" | tee rsync.log | tail -20
           rsync -rpc --chmod=F644 $DRY -e "$SSH" deploy/redirects.map "$HOST:map/redirects.map"
+          # админка сайта (не в бой, а в кабинет admin.teyes-sibir.ru за его входом – deploy/boy-gate.sh)
+          rsync -rlpc --delete --chmod=D755,F644 $DRY -e "$SSH" site/dist/admin site/dist/_astro "$HOST:admin-ui/"
           [ -n "$DRY" ] && { echo "изменится файлов: $(grep -c '^[<>c*]' rsync.log || true)"; grep '^[<>c*]' rsync.log | head -50; } || true
       - name: Переключить выкладку
         if: ${{ inputs.dry != true }}
