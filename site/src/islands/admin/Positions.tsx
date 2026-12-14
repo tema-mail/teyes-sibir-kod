@@ -111,7 +111,7 @@ function MonthTotal({ months }: { months: Month[] }) {
   const clicks = (w: Wm) => rows(w).reduce((s, r) => s + r.clicks, 0);
   const GOOGLE = [0, 225]; // у Google есть только «Все» и страна – Search Console городов и областей не отдаёт
   const missing = (name: string, w: Wm) => (w ? '' : name === 'Google' && !GOOGLE.includes(region!)
-    ? ' Google городов и областей не отдаёт – здесь только Яндекс.' : ` ${name}: замер за этот месяц ещё не загружен.`);
+    ? ' Google городов и областей не отдаёт – здесь только Яндекс.' : ` ${name}: замера за этот период ещё нет.`);
   const kpi: [string, [string, string]][] = [
     ['Запросов с показами', both(() => true)],
     ['Брендовые', both((r) => r.brand)],
@@ -123,10 +123,10 @@ function MonthTotal({ months }: { months: Month[] }) {
   return (
     <>
       {regions.length > 1 && <nav class="ps-seg" aria-label="Регион счётчика">{regions.map(([k, t]) => <a href="#" class={k === region ? 'on' : ''} onClick={(ev) => { ev.preventDefault(); setRegion(k); }}>{t}</a>)}</nav>}
-      <p class="ps-muted" style="margin:0"><b>Всего за месяц, Яндекс + Google{region != null && ` – ${regions.find(([k]) => k === region)?.[1]}`}.</b>
+      <p class="ps-muted" style="margin:0"><b>Всего за период, Яндекс + Google{region != null && ` – ${regions.find(([k]) => k === region)?.[1]}`}.</b>
         {y && ` Яндекс – Вебмастер ${dm(y.date_from)} – ${dm(y.date_to)}.`}{missing('Яндекс', y)}
         {g && ` Google – Search Console ${dm(g.date_from)} – ${dm(g.date_to)}.`}{missing('Google', g)}
-        {' '}Один запрос в двух поисковиках считается дважды. Редкие – меньше {RARE} показов за месяц.</p>
+        {' '}Один запрос в двух поисковиках считается дважды. Редкие – меньше {RARE} показов за период. Яндекс – «Мониторинг запросов» Вебмастера, он хранит последние 14 дней, поэтому Google взят за те же даты.</p>
       <section class="ps-kpis">{kpi.map(([t, [v, x]]) => <div class="ps-kpi"><span class="ps-muted">{t}</span><b>{v}</b><span class="ps-d">{x}</span></div>)}</section>
     </>
   );

@@ -41,7 +41,7 @@ export default function WmMonth({ views }: { views: View[] }) {
   const tabs = views.length > 1 && (
     <nav class="ps-seg" aria-label="Регион">{views.map((v) => <a href="#" class={v.key === view.key ? 'on' : ''} onClick={(ev) => { ev.preventDefault(); setKey(v.key); setOnly('all'); setDir(''); setLimit(PAGE); }}>{v.label}</a>)}</nav>
   );
-  if (!wm) return <>{tabs}<div class="ps-note">{view?.title}: замера за месяц ещё нет.</div></>;
+  if (!wm) return <>{tabs}<div class="ps-note">{view?.title}: замера ещё нет.</div></>;
   const prevRows = wm.rows.filter((r) => r.prev_position != null)
     .map((r) => ({ position: r.prev_position!, impressions: r.prev_impressions || 0, clicks: r.prev_clicks || 0, brand: r.brand })).concat(wm.gone);
   const was = wm.prev ? prevRows : null;
@@ -57,7 +57,7 @@ export default function WmMonth({ views }: { views: View[] }) {
   const kpi: [string, string, string][] = [
     ['Запросов с показами', num(wm.rows.length), d(wm.rows.length, was?.length)],
     ['Брендовые', num(brand.length), `${num(shows(brand))} показов · ${num(clicks(brand))} кликов`],
-    ['Редкие', num(rare.length), `меньше ${RARE} показов за месяц · ${num(shows(rare))} показов`],
+    ['Редкие', num(rare.length), `меньше ${RARE} показов за период · ${num(shows(rare))} показов`],
     ['Показов', num(shows(wm.rows)), d(shows(wm.rows), was ? shows(was) : undefined)],
     ['Кликов', num(clicks(wm.rows)), d(clicks(wm.rows), was ? clicks(was) : undefined) || 'переходов на сайт'],
     ['В топ-3', num(top(wm.rows, 3)), d(top(wm.rows, 3), was ? top(was, 3) : undefined)],
@@ -83,7 +83,7 @@ export default function WmMonth({ views }: { views: View[] }) {
       {tabs}
       <p class="ps-muted" style="margin:0"><b>{view.title} за {span(wm)}</b>
         {wm.prev ? ` – сравнение с ${span(wm.prev)}.` : ' – прошлого месяца для сравнения нет.'} Все запросы, по которым сайт показывался,
-        вместе с редкими. Брендовые – TEYES в любом написании и адрес на Сухарной. Средняя позиция за месяц по всем показам.</p>
+        вместе с редкими. Брендовые – TEYES в любом написании и адрес на Сухарной. Средняя позиция за период по всем показам.</p>
       <section class="ps-kpis">{kpi.map(([t, v, x]) => <div class="ps-kpi"><span class="ps-muted">{t}</span><b>{v}</b><span class="ps-d">{x}</span></div>)}</section>
       <div class="ps-row">
         {seg(kinds, kind, setKind, 'Тип запросов')}
