@@ -69,3 +69,9 @@ jobs:
           for u in / /store /sitemap.xml /robots.txt; do
             c=$(curl -s -o /dev/null -w '%{http_code}' "https://teyes-sibir.ru$u"); echo "$u $c"; [ "$c" = 200 ] || exit 1
           done
+          # Заявки: приёмник жив (пустая заявка без согласия – отказ 422, а не тишина или 5xx) и сайт шлёт заявки в него.
+          # Урок 14.12.2026: сайт ушёл в бой с формами на мёртвый адрес Tilda – заказы терялись, никто не заметил.
+          c=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'Content-Type: application/json' -d '{}' https://admin.teyes-sibir.ru/api/leads)
+          echo "приёмник заявок $c"; [ "$c" = 422 ] || exit 1
+          curl -s https://teyes-sibir.ru/assets/lead-attribution.js | grep -q 'admin.teyes-sibir.ru/api/leads' || { echo "модуль заявок не шлёт в свой приёмник"; exit 1; }
+          if grep -rlE 'forms\.tilda(api|cdn)\.com' site/src; then echo "в коде сайта снова адрес форм Tilda"; exit 1; fi

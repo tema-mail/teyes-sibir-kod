@@ -164,7 +164,7 @@ async function sendTilda(formNode: unknown, btnNode: unknown) {
     variant: (p.options || []).map((o) => [o.option, o.variant].filter(Boolean).join(': ')).join('; ').slice(0, 200), addons: [],
     qty: Math.min(99, Math.max(1, Number(p.quantity) || 1)), price: Math.round(Number(p.price) || 0) }));
   const total = Math.round(Number(cart?.prodamount || cart?.amount) || 0) || undefined;
-  const title = get('tildaspec-formname') || form.id || 'Форма';
+  const title = get('tildaspec-formname') || 'Заявка с сайта'; // у формы без названия – понятное слово, а не её номер
   const ok = await postLead({ form: (cart ? 'Заказ (корзина Tilda)' : title).slice(0, 60), name: (get('Name', 'Имя') || 'без имени').slice(0, 100),
     phone: get('Phone', 'Телефон'), email: get('Email'), consent: true, comment: extra.join('\n'), items, total });
   release();
