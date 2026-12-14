@@ -32,8 +32,14 @@
 | 1 | DNS admin.teyes-sibir.ru → 168.113.179.49 | зона reg.ru (`regru.py zamena`) | `/api/health` = 401; вход владельца и СВЕРХ – 200 |
 | 2а | karta.csv в репо | data/karta.csv (копия), scripts/boevaya.py, scripts/pereezd_sverka.py – путь KARTA | boevaya.py собирает то же (diff redirects.map пустой) |
 | 2б | Автовыкладка в бой | .github/workflows/boy.yml (новый; на push в main по site/**, public/**, scripts/boevaya.py; pages.yml не трогаем – свой путь), deploy/install.sh (режим без Caddy/nginx для Actions) | правка товара → ≤10 мин на teyes-sibir.ru; ключ – отдельный ed25519 только для выкладки: приватный – секрет BOY_SSH_KEY, копия – ~/.config/teyes-sibir/boy_ed25519; сборка в Actions (правило 07.12 – не на сервере) |
-| 3а | Вкладка «Товары»: список | web/src/pages/products.astro (новый), web/src/islands/ProductsAdmin.tsx, gh.ts (перенос из site/src/islands/admin) | admin-reference-check против Elite Rose |
-| 3б | Редактор товара, видео, порядок | web/src/islands/ProductEditor.tsx, media.ts (перенос), ProductsAdmin.tsx – порядок в разделе и во «Все товары» (↑ ↓, «Наверх», «Сохранить порядок» одним коммитом; эталон alex-krown e46b327, 7268d1c) | сохранение → коммит → бой; видео с прогрессом загрузки |
+| 3а | Кабинет отдаёт админку сайта: `/admin/` (Elite Rose: шапка, вкладки, Товары, Заявки, Позиции) из сборки сайта – вторым каталогом статики за тем же входом; чужой адрес (/img, /store, /assets) – 302 на teyes-sibir.ru | кабинет: backend/seo_admin/site_ui.py (новый), api.py, deploy/compose.yml (+ тест) | без входа 401; с входом /admin/products/ 200; /img/… → 302 на сайт |
+| 3б | Actions кладёт `site/dist/admin` + `_astro` в incoming/admin-ui, ворота публикуют их в /opt/teyes-sibir-site/admin-ui/<дата> (current – ссылка) | .github/workflows/boy.yml, deploy/boy-gate.sh | правка товара → админка и сайт обновились одним прогоном |
+| 3в | Статус «Сайт обновляется» в редакторе – по прогону boy.yml (бой), а не pages.yml; порядок товаров в разделе и во «Все товары» (↑ ↓, «Наверх», «Сохранить порядок» одним коммитом; эталон alex-krown e46b327, 7268d1c); admin-reference-check против Elite Rose | site/src/islands/admin/gh.ts, ProductsAdmin.tsx | сохранение → коммит → бой; видео с прогрессом |
+
+**Поправка 14.12 (новый чат), шаг 3.** Было: переписать «Товары» в репо кабинета (JSX). Стало: кабинет отдаёт уже готовую
+админку сайта (`site/src/pages/admin`, перенос Elite Rose; Товары с редактором и видео, Заявки и Позиции уже ходят
+в API admin.teyes-sibir.ru). Почему: тот же эталон без второй копии кода; один вход кабинета (HTTP Basic + СВЕРХ)
+закрывает и SEO-экраны, и админку сайта; сборка – в Actions вместе с боем (правило 07.12).
 | 4а | Страницы по сущностям, сворачиваемые разделы (EV GROUPS), группа «Блог» | web/src/pages/pages.astro (новый), backend/seo_admin/pages.py (новый) | acceptance п.5 |
 | 4б | Число страниц по сборке, «Цифры страницы» | scripts/schet-stranits.mjs (по образцу alex-krown), backend page_stats (перенос EV) | число = HTML сборки без admin |
 | 5 | Заявки – доска EV: этапы + «Архив» в списке статусов, галочки, массовая смена, восстановление пачкой, CSV, карточка с «Входом», товар и категория, окно подтверждения удаления | backend/seo_admin/leads.py, web/src/pages/leads.astro, web/src/islands/Leads.tsx | заявка с сайта → в доске (после «да» на тестовую) |
