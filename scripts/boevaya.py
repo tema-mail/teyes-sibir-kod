@@ -14,7 +14,7 @@
 - canonical есть у каждой страницы.
 HTML хранится сжатым (index.html.gz + пустой index.html для try_files): nginx gzip_static always + gunzip.
 """
-import csv, gzip, html, pathlib, re, shutil, sys, urllib.parse
+import csv, gzip, hashlib, html, pathlib, re, shutil, sys, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB, DIST, OUT = ROOT / 'public', ROOT / 'site/dist', ROOT / 'boevoy'
@@ -173,6 +173,9 @@ def main():
     if re.search(r'(?:^|[;}\s])import[\s{*("\'`]|from\s*["\'`]', chunks[0].read_text('utf-8')):
         sys.exit(f'{chunks[0].name} импортирует другие модули – страницы Tilda получат его без них; заявки форм Tilda не уйдут')
     shutil.copyfile(chunks[0], OUT / 'assets' / 'lead-attribution.js')
+    # /assets/ кэшируется на 30 дней, адреса постоянные: без метки сборки вернувшийся посетитель получит старый модуль заявок
+    # (14.12.2026: старый модуль слал формы Tilda в Tilda). Метка – в адресе мега-меню (в HTML) и модуля (в мега-меню).
+    ver = hashlib.sha256(chunks[0].read_bytes() + (OUT / 'assets/menu/megamenu.js').read_bytes()).hexdigest()[:10]
     def drop(path):  # убрать только саму страницу: внутри папки могут жить другие (/work → /work/bmw/<работа>)
         if path in WHOLE:
             shutil.rmtree(OUT / path.lstrip('/'), ignore_errors=True)
@@ -195,6 +198,11 @@ def main():
             continue
         text = f.read_text('utf-8', errors='surrogateescape')
         new = rebase(text, js=f.suffix == '.js')
+        if f.name == 'megamenu.js':
+            if "'../lead-attribution.js'" not in new:
+                sys.exit('megamenu.js: не найден адрес модуля заявок – метка сборки не поставлена')
+            new = new.replace("'../lead-attribution.js'", f"'../lead-attribution.js?v={ver}'")
+        new = new.replace('/assets/menu/megamenu.js"', f'/assets/menu/megamenu.js?v={ver}"')
         if f.name == 'index.html':
             path = page_path(f, OUT)
             new = ROBOTS.sub('', new)
