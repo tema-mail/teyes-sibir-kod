@@ -18,7 +18,7 @@ import csv, gzip, html, pathlib, re, shutil, sys, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB, DIST, OUT = ROOT / 'public', ROOT / 'site/dist', ROOT / 'boevoy'
-KARTA = pathlib.Path.home() / 'Sites/seo-razbory/teyes-sibir-migraciya-b384ad87/data/karta.csv'
+KARTA = ROOT / 'data/karta.csv'  # карта адресов Tilda → код (без колонок Метрики: репо публичный)
 MAP = ROOT / 'deploy/redirects.map'
 SITE = 'https://teyes-sibir.ru'
 TEXT = {'.html', '.js', '.css', '.json', '.xml', '.txt', '.webmanifest', '.svg'}
