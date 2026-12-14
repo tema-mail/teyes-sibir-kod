@@ -104,9 +104,11 @@ export async function commit(files: (headSha: string) => Promise<FileChange[]>, 
   throw new Error('Не удалось сохранить');
 }
 
-/** Статус сборки сайта, запущенной конкретным коммитом (пока её нет – null). */
+/** Статус выкладки в бой (teyes-sibir.ru, .github/workflows/boy.yml), запущенной конкретным коммитом (пока её нет – null).
+ *  С 14.12.2026 на коммит идут два прогона – копия Pages и бой; владелец ждёт живой сайт, поэтому смотрим бой. */
+export const BOY_WORKFLOW = 'boy.yml';
 export async function buildOf(sha: string): Promise<{ status: string; conclusion: string | null; url: string } | null> {
-  const r = await api<{ workflow_runs: { status: string; conclusion: string | null; html_url: string; head_sha: string }[] }>(`/actions/runs?branch=${BRANCH}&per_page=10`);
+  const r = await api<{ workflow_runs: { status: string; conclusion: string | null; html_url: string; head_sha: string }[] }>(`/actions/workflows/${BOY_WORKFLOW}/runs?head_sha=${sha}&per_page=5`);
   const run = r.workflow_runs.find((x) => x.head_sha === sha);
   return run ? { status: run.status, conclusion: run.conclusion, url: run.html_url } : null;
 }
