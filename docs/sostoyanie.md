@@ -52,3 +52,14 @@
   (teyes-seo-admin 153efcc). Проверено: Метрика 99532918 на сайте и пишет визиты; Вебмастер – подтверждён мета-тегом aabad32aba1b5e9c
   (тег на новом сайте есть), msvalidate Bing на месте; GSC – доменный ресурс, подтверждение TXT в зоне цело, 3 карты читаются без ошибок.
 - 14.12.2026 – переезд чата: выжимка ~/.claude/vyzhimki/teyes-adminka-2026-12-14.md, дальше шаг 2а плана админки.
+- 14.12.2026 (новый чат) – админка, шаги 2–3. 2а: карта адресов в репо `data/karta.csv` (без колонок Метрики – репо публичный),
+  301 из неё = прежним (1 394). 2б: автовыкладка в бой `.github/workflows/boy.yml` – на push в main (site/**, public/**,
+  scripts/boevaya.py, data/karta.csv) сборка в Actions → rsync в /opt/teyes-sibir-site/incoming → `release` (deploy/boy-gate.sh:
+  жёсткие ссылки, переключение, nginx -t, откат). Ключ BOY_SSH_KEY (копия ~/.config/teyes-sibir/boy_ed25519) на сервере
+  ограничен воротами: только запись в incoming (rrsync -wo) и release, оболочки нет – проверено. Первая выкладка из Actions
+  сверена: 6 006 страниц, кроме меток островов Astro (uid) отличий 0. Сухой прогон – `gh workflow run boy.yml -f dry=true`.
+  3а/3б: кабинет admin.teyes-sibir.ru отдаёт админку сайта (/admin/: Товары, Заявки, Метрика, Позиции) за своим входом –
+  Actions кладёт site/dist/admin + _astro в /opt/teyes-sibir-site/admin-ui (поправка плана: не переписывать на JSX).
+  Проверено curl: без входа 401 на всех путях, СВЕРХ и владелец 200, /img → 302 на сайт.
+  Артём видел на admin.teyes-sibir.ru 404 и «Не защищено» – это VPN мака (DNS 198.18.0.1 даёт 240.0.2.5 → сервер Google,
+  сертификат *.google.com); сервер отдаёт верный сертификат Let's Encrypt до 14.03.2027. Сказано переподключить VPN.
