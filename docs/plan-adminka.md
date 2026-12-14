@@ -125,6 +125,64 @@ lupa_view.py (Поведение), positions_view.py + positions*.py, rekomendac
 | Е1г | сайт | `site/src/pages/admin/lead-categories.json.ts`; удалить `pages/admin/leads.astro`, `islands/admin/Leads.tsx` | категории товаров для кабинета; старый остров заявок убрать | сборка сайта, boy.yml зелёный |
 | Е1д | – | – | выкладка кабинета deploy.sh (pamyat-servera.sh firstvds-msk 600), проверка на обоих адресах | vps-browser 1440/375: доска, список, архив, карточка, окно удаления; СВЕРХ 200; admin-reference-check с EV |
 
+### Е2 по шагам (14.12, после чтения кода EV 5688e0c и кабинета 64557e0)
+
+Что есть: сбор Метрики в кабинете уже портирован с EV (providers/metrika.py, providers/metrika_report.py, задание
+worker `sync source=metrika` раз в день, таблица metrika_reports), но с EV от 14.10. Экран – остров сайта Metrika.tsx.
+С тех пор EV добавил: «Целевые действия» = формы + звонки + мессенджеры (metrika_periods.ACTIONS), заявки из своей базы
+(leads_from_db, leads_live, forms_db, first_lead), разбор действий по страницам (action_pages), в «Сравнении» поиск –
+одна линия с заявками и периодом сравнения (metrika_report._search_series), страницы входа с заявками (_search_pages).
+
+**Способ:** экран – код EV metrika_view.py + metrika_view_ind.py в `seo_admin/ev/` (вид и порядок блоков не меняем);
+сбор – подтянуть providers кабинета к форме данных EV (функции EV на клиенте Metrika кабинета). Не переносим: свой
+счётчик EV (events, own_counter – у TEYES его нет, блок «Входы – наш счётчик» EV сам не рисуется без данных),
+Вебмастер ywm (у EV API не отвечает с 11.10, блок Яндекса стоит на фразах Метрики – так же и у нас; данные
+Вебмастера кабинета из search_stats – отдельно по слову).
+
+Подмена данных TEYES (правда для этого сайта):
+- счётчик 99532918, цели: формы 356775667, звонки 357093507, мессенджеры 357560733 (ACTIONS EV); «Цели × источники» –
+  пять целей TEYES, как сейчас (+ Яндекс Бизнес, покупка в корзине), порог источника – 10 визитов (EV);
+- **формы до 14.12 в базе нет** (уходили в Tilda): формы за период = цель Метрики «Отправка формы» до дня первой
+  заявки в базе + заявки из базы с этого дня (как EV own_counter.split: один день не считается дважды). В блоке
+  «Заявки с форм» строка: «С 14.12 – из базы кабинета, раньше – цель Метрики». Сравнение заявок – как EV
+  (leads_db_prev только если период сравнения после первой заявки);
+- источник заявки – колонка `source` (сайт уже пишет «Яндекс поиск», «Прямой заход»…), пусто – «Неизвестно»;
+- сайт ссылок – https://teyes-sibir.ru; мессенджеры Telegram и MAX у TEYES есть (site/src/lib/site.ts) – текст EV верен;
+- кнопки управления (Обновить, вкладки, периоды) – цветом шапки кабинета (`--ui`, правило 11.12), не жёлтым/зелёным EV;
+- «Обновить»: у EV сбор идёт в запросе; у нас – задание worker (POST ставит sync metrika без дублей, 303 назад,
+  пока задание в очереди – «Обновляем, цифры придут через несколько минут» вместо кнопки).
+- отчёт получает `"v": 2`; merge_previous не берёт блоки из отчёта другой версии; отчёт без v=2 экран показывает как
+  «Данные в старом виде – нажмите «Обновить»» (иначе старая форма cmp series уронит рисование).
+
+Блоки отчёта после Е2а–Е2б (то, что читает экран EV):
+- `periods[k]` (неделя/месяц/квартал/год): summary (с `actions`), channels (визиты + lead/phone_click/messenger_click),
+  series (starts/yandex/google/leads), pages, phrases, action_pages, heat, forms, leads_db, lead_goal_before, tz;
+- `modes[k]` (yoy/mom/qoq/wow): summary now/prev (с `actions`), channels (+ prev_visits), series (now/leads/prev –
+  EV _search_series), pages (entry с leads, lost, won – EV _search_pages), heat, action_pages, forms, leads_db,
+  leads_db_prev, lead_goal_before, tz;
+- верх: v=2, fetched_at, tz, counter, lag_days, first_lead, errors, gsc, gsc_periods, partial, stale; ywm_periods=None и
+  ywm_error «Вебмастер в этом разделе не подключён» (EV рисует блок Яндекса по фразам Метрики); last_error – из
+  таблицы metrika_reports (db.latest_metrika), его к отчёту добавляет роут.
+
+Имена: из EV берутся metrika.leads_from_db, metrika.leads_live, metrika_report.first_lead_date,
+metrika_periods.forms_db (по колонке source вместо referrer/utm); новые для TEYES – `forms_count` (цель до первой
+заявки + база с её дня) и `split` (как own_counter.split EV, день запуска = день первой заявки в базе).
+`ev/metrika_leads.py` зависит только от sqlite и таблицы leads (без импорта ev ↔ providers по кругу). Вызовы базы в
+build – в try: ошибка sqlite → блок None и строка в errors, сбор Метрики не падает.
+
+| Шаг | Репо | Файлы кода | Что | Проверка |
+|---|---|---|---|---|
+| Е2а | кабинет | `providers/metrika.py` (+тест) | ACTIONS EV; summary → `actions`; channels → по каждому действию + leads=сумма, порядок каналов EV; action_pages (EV _action_pages_metrika); heat – порог 10 | pytest на подставном fetch: цели суммируются по id, нейросети вычитаются из «Переходов», скрытые адреса в hidden; полный pytest; коммит |
+| Е2б | кабинет | `providers/metrika_report.py`, `seo_admin/ev/metrika_leads.py`, `worker.py` (+тест) | блоки periods и modes по списку выше; worker передаёт conn в build; `v: 2`; merge_previous не берёт блоки и не ставит stale, если у прошлого отчёта v ≠ 2; `wc -l` ≤ 800, иначе сравнение (cmp_*) – отдельным модулем | pytest: граница split (день первой заявки не дважды; период целиком до – только цель, целиком после – только база); leads_db_prev = None, если сравнение раньше первой заявки; сбой sqlite не роняет build; v=1 не подмешивается; change-reviewer; коммит |
+| Е2в | кабинет | `seo_admin/ev/metrika_view.py`, `seo_admin/ev/metrika_view_ind.py` | копии EV: адреса /metrika/, `--ui`, счётчик и сайт TEYES, заявки через metrika_leads, строка «С 14.12…», шапка `doc`/`topbar("metrika")` из ev/leads_view (TABS уже содержит metrika → /metrika/) | pytest рендера на отчёте, собранном build из подставного fetch (все ключи, которые читает экран): обе вкладки × все периоды и режимы без исключений; без ywm_* и без own; экранирование адресов и фраз; отчёт v≠2 → «нажмите Обновить»; пусто → «Данных пока нет»; коммит |
+| Е2г | кабинет | `seo_admin/ev/metrika_routes.py`, `api.py` (+тест) | GET /metrika/ (owner) – HTML из db.latest_metrika + last_error без обращения к Метрике; POST /metrika/refresh – CSRF как формы заявок, задание без дублей, 303; include_router рядом с leads_routes (до mount) | pytest: 401 без пароля, 403 агенту и чужому Origin, второй POST не ставит второе задание; полный pytest; change-reviewer; коммит |
+| Е2д | сайт | удалить `pages/admin/metrika.astro`, `islands/Metrika.tsx`, `styles/metrika.css` | старый остров (жил на /admin/metrika/; /admin/… уже 301 в корень → /metrika/ сервера); пункт меню Admin.astro остаётся до Е7 (ведёт через 301); строку про `/admin/metrika/` в CLAUDE.md сайта поправить | grep ссылок на удалённое; сборка; boy.yml зелёный; коммит |
+| Е2е | – | – | снимок последнего отчёта (latest_metrika → файл на сервере) для отката → deploy-check → pamyat-servera.sh firstvds-msk 600 → deploy.sh deploy (с «да») → «Обновить» на живом → vps-browser 1440/375 обе вкладки, все режимы, оба адреса; /metrika/ на боевом отчёте < 300 мс; СВЕРХ 200; запись в docs/ИСТОРИЯ.md кабинета и sostoyanie.md | admin-reference-check с EV /admin/metrika (обе вкладки); admin-acceptor PASS |
+
+Заметка к Е7: шапка и активные кнопки кабинета сейчас зелёные, как у EV (#005653), а правило 11.12 – «в цветах нашей
+админки и сайта, не донора» (сайт TEYES тёмный). В Е2 цвет кнопок берётся из одной переменной `--ui`, в Е7 его меняем
+вместе с шапкой.
+
 ## Блокеры
 
 - Шаг 1 – смена DNS (нужно «да» владельца на запись в зону).
