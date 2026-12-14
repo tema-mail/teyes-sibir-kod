@@ -372,13 +372,15 @@ export default function Metrika() {
   const load = async (header: string) => {
     setBusy(true); setError('');
     try {
-      const res = await fetch(API, { headers: { Authorization: header }, cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' });
+      // header пустой – кабинет admin.teyes-sibir.ru: браузер прикладывает его вход сам (same-origin)
+      const res = await fetch(API, header ? { headers: { Authorization: header }, cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer' }
+        : { cache: 'no-store', credentials: 'same-origin', referrerPolicy: 'no-referrer' });
       if (res.status === 401) { setError('Неверный логин или пароль админки.'); setAuth(''); setData(null); return; }
       if (!res.ok) {
         const j = await res.json().catch(() => null);
         setError(j?.error?.message || `Админка ответила ${res.status}.`); return;
       }
-      setData(await res.json()); setAuth(header); setPass('');
+      setData(await res.json()); setAuth(header || 'кабинет'); setPass('');
     } catch {
       setError('Админка не ответила. Проверьте интернет или откройте admin.teyes-sibir.ru.');
     } finally { setBusy(false); }
@@ -389,6 +391,7 @@ export default function Metrika() {
     try {
       const a = JSON.parse(sessionStorage.getItem('tx_admin_auth') || 'null');
       if (a?.login && a?.pass) load('Basic ' + b64(`${a.login}:${a.pass}`));
+      else if (location.hostname === 'admin.teyes-sibir.ru') load('');
     } catch { /* нет входа – форма ниже */ }
   }, []);
 

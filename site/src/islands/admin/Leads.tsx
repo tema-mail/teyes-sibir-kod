@@ -15,6 +15,9 @@ const rub = (n: number) => n.toLocaleString('ru-RU').replace(/ /g, ' ') + ' ₽'
 const dt = (s: string) => new Date(s).toLocaleString('ru-RU', { timeZone: 'Asia/Novosibirsk', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
 const b64 = (s: string) => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
 const auth = () => { try { const a = JSON.parse(sessionStorage.getItem('tx_admin_auth') || 'null'); return a ? 'Basic ' + b64(`${a.login}:${a.pass}`) : ''; } catch { return ''; } };
+// В кабинете admin.teyes-sibir.ru логина в sessionStorage нет (вход – окном браузера, HTTP Basic): тогда запрос идёт
+// с его входом (same-origin); на копии Pages – логином из замка lock-admin.mjs, как раньше
+const withAuth = (h: Record<string, string> = {}): RequestInit => { const a = auth(); return a ? { headers: { ...h, Authorization: a }, credentials: 'omit' } : { headers: h, credentials: 'same-origin' }; };
 
 export default function Leads({ sections, extra }: { sections: Record<string, string>; extra: Record<string, string> }) {
   // категория товара: марка из адреса (/store/catalog/<марка>/tproduct/…), у товаров без раздела Tilda – из данных
@@ -36,7 +39,7 @@ export default function Leads({ sections, extra }: { sections: Record<string, st
   const load = async () => {
     setErr('');
     try {
-      const r = await fetch(API, { headers: { Authorization: auth() }, cache: 'no-store', credentials: 'omit' });
+      const r = await fetch(API, { ...withAuth(), cache: 'no-store' });
       if (!r.ok) throw new Error(r.status === 401 ? 'сервер не принял логин и пароль кабинета' : `сервер ответил ${r.status}`);
       setList((await r.json()).leads);
     } catch (e: any) { setErr(`Заявки не загрузились: ${e.message}`); setList([]); }
@@ -47,7 +50,7 @@ export default function Leads({ sections, extra }: { sections: Record<string, st
     const prev = list;
     setList((list || []).map((x) => (x.id === id ? { ...x, stage } : x)));
     try {
-      const r = await fetch(`${API}/${id}`, { method: 'PATCH', headers: { Authorization: auth(), 'Content-Type': 'application/json' }, body: JSON.stringify({ stage }), credentials: 'omit' });
+      const r = await fetch(`${API}/${id}`, { method: 'PATCH', ...withAuth({ 'Content-Type': 'application/json' }), body: JSON.stringify({ stage }) });
       if (!r.ok) throw new Error(String(r.status));
       const saved: Lead = await r.json();
       setList((l) => (l || []).map((x) => (x.id === id ? saved : x)));

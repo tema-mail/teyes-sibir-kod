@@ -22,6 +22,9 @@ const ENG: Record<Eng, string> = { yandex: 'Яндекс', google: 'Google' };
 
 const b64 = (s: string) => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
 const auth = () => { try { const a = JSON.parse(sessionStorage.getItem('tx_admin_auth') || 'null'); return a ? 'Basic ' + b64(`${a.login}:${a.pass}`) : ''; } catch { return ''; } };
+// В кабинете admin.teyes-sibir.ru логина в sessionStorage нет (вход – окном браузера, HTTP Basic): тогда запрос идёт
+// с его входом (same-origin); на копии Pages – логином из замка lock-admin.mjs, как раньше
+const withAuth = (h: Record<string, string> = {}): RequestInit => { const a = auth(); return a ? { headers: { ...h, Authorization: a }, credentials: 'omit' } : { headers: h, credentials: 'same-origin' }; };
 function AiView({ ai }: { ai: Ai }) {
   if (!ai) return <section class="ps-note">Прогона по нейросетям ещё не было.</section>;
   return (
@@ -190,7 +193,7 @@ export default function Positions() {
   const [tab, setTab] = useState<'pos' | 'ai'>('pos');
   const [eng, setEng] = useState<Eng>('yandex');
   useEffect(() => {
-    fetch(API, { headers: { Authorization: auth() }, cache: 'no-store', credentials: 'omit' })
+    fetch(API, { ...withAuth(), cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status === 401 ? 'сервер не принял логин кабинета' : `сервер ответил ${r.status}`))))
       .then(setD, (e) => setErr(`Позиции не загрузились: ${e.message}`));
   }, []);
