@@ -2,7 +2,7 @@
 // получатели, что у попапа записи сайта). Открывается по ссылкам [data-lead] (в data-lead – товар) и по кнопке
 // «Записаться» мега-меню ([data-book]): на этих страницах нет попапа Tilda, без окна она вела бы на «Контакты».
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { sendForm, sendLead, phoneOk } from '../lib/forms';
+import { sendLead, phoneOk } from '../lib/forms';
 
 export default function Lead({ policyHref, phone }: { policyHref: string; phone: string }) {
   const [open, setOpen] = useState(false);
@@ -47,12 +47,8 @@ export default function Lead({ policyHref, phone }: { policyHref: string; phone:
     if (!name.trim() || !phoneOk(tel)) { setError('Нужны имя и номер телефона, например +7 999 123-45-67'); return; }
     if (!agree) { setError('Нужно согласие на обработку данных'); return; }
     setBusy(true);
-    const ok = await sendForm('Запись на установку', {
-      'Имя': name.trim(), 'Телефон': tel.trim(), 'Товар': about, 'Автомобиль и комментарий': car.trim(),
-      'Согласие': 'yes',
-    });
-    // копия в кабинет – и когда приёмник Tilda не ответил: заявка не теряется
-    await sendLead({ form: 'Запись на установку', name: name.trim(), phone: tel.trim(), comment: car.trim(),
+    // Заявка – в свой приёмник (база кабинета + бот заявок)
+    const ok = await sendLead({ form: 'Запись на установку', name: name.trim(), phone: tel.trim(), consent: agree, comment: car.trim(),
       items: about ? [{ id: '', title: about, path: location.pathname.replace(/^\/teyes-sibir-kod/, '').replace(/\/$/, ''), variant: '', addons: [], qty: 1, price: 0 }] : [] });
     setBusy(false);
     if (!ok) { setError(`Не получилось отправить. Позвоните нам: ${phone}`); return; }

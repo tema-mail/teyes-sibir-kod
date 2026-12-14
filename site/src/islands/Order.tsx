@@ -2,7 +2,7 @@
 // формой «Cart» (как живая корзина teyes-sibir.ru). Онлайн-оплату и «Долями» проводит только Tilda – здесь их нет.
 import { useEffect, useState } from 'preact/hooks';
 import { cart, cartTotal, clearCart, setQty, removeFromCart } from '../lib/store';
-import { sendForm, sendLead, phoneOk } from '../lib/forms';
+import { sendLead, phoneOk } from '../lib/forms';
 
 const rub = (n: number) => new Intl.NumberFormat('ru-RU').format(Math.round(n)) + ' ₽';
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, ''); // в корзине адрес товара – как на сайте, без подпапки копии
@@ -43,15 +43,9 @@ export default function Order({ storeHref, policyHref, phone }: { storeHref: str
     setBusy(true);
     const d = new Date(), pad = (n: number) => String(n).padStart(2, '0');
     const num = `${pad(d.getDate())}${pad(d.getMonth() + 1)}-${Math.floor(1000 + Math.random() * 9000)}`;
-    const lines = items.map((i) => [i.title, i.variant, i.addons.length ? '+ ' + i.addons.join(', ') : '']
-      .filter(Boolean).join('; ') + ` × ${i.qty} = ${rub(i.price * i.qty)}`).join('\n');
-    const ok = await sendForm('Cart', {
-      'Номер заказа': num, 'Имя': name.trim(), 'Телефон': tel.trim(), 'Email': email.trim(),
-      'Автомобиль и комментарий': car.trim(), 'Заказ': lines, 'Итого': rub(cartTotal.value),
-      'Согласие': 'yes',
-    });
-    // копия в кабинет – и когда приёмник Tilda не ответил: заявка не теряется
-    await sendLead({ form: 'Заказ', name: name.trim(), phone: tel.trim(), email: email.trim(), comment: car.trim(),
+    // Заказ – в свой приёмник (база кабинета + бот заявок); номер заказа – в комментарий, его видит менеджер в боте
+    const ok = await sendLead({ form: 'Заказ', name: name.trim(), phone: tel.trim(), consent: agree, email: email.trim(),
+      comment: [`Заказ № ${num}`, car.trim()].filter(Boolean).join('\n'),
       total: cartTotal.value, items: items.map((i) => ({ id: i.id, title: i.title, path: i.path, variant: i.variant, addons: i.addons, qty: i.qty, price: i.price })) });
     setBusy(false);
     if (!ok) { setErrors({ send: `Не получилось отправить заказ. Позвоните нам: ${phone}` }); return; }

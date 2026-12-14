@@ -169,6 +169,9 @@ def main():
     chunks = sorted((DIST / '_astro').glob('attribution.*.js'))
     if len(chunks) != 1:
         sys.exit(f'ожидался один модуль attribution в site/dist/_astro, найдено {len(chunks)}')
+    # модуль один файлом: в нём и отправка заявок форм Tilda (свой приёмник) – импорт соседнего чанка с /assets/ не найдётся
+    if re.search(r'(?:^|[;}\s])import[\s{*("\'`]|from\s*["\'`]', chunks[0].read_text('utf-8')):
+        sys.exit(f'{chunks[0].name} импортирует другие модули – страницы Tilda получат его без них; заявки форм Tilda не уйдут')
     shutil.copyfile(chunks[0], OUT / 'assets' / 'lead-attribution.js')
     def drop(path):  # убрать только саму страницу: внутри папки могут жить другие (/work → /work/bmw/<работа>)
         if path in WHOLE:

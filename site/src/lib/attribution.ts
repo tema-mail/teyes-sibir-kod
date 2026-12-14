@@ -93,4 +93,103 @@ export function sourceLine(): string {
   return [a.channel, `вход: ${a.landing}`, marks].filter(Boolean).join(' · ');
 }
 
-if (typeof window !== 'undefined') capture();
+// ---------- Свой приёмник заявок (стандарт site-lead «Заявки и данные», эталон kitaccess) ----------
+// Все заявки сайта – формы на коде и родные формы страниц-копий Tilda – уходят только сюда: кабинет admin.teyes-sibir.ru
+// сохраняет заявку в базе и шлёт в бот заявок @teyessibir_leads_bot. Tilda заявки не получает (14.12.2026).
+// Живёт в этом модуле, а не в forms.ts: страницы-копии Tilda грузят только его (/assets/lead-attribution.js), один файл.
+export const LEADS_API = 'https://admin.teyes-sibir.ru/api/leads';
+export type LeadItem = { id: string; title: string; path: string; variant: string; addons: string[]; qty: number; price: number };
+export type Lead = { form: string; name: string; phone: string; consent: boolean; email?: string; comment?: string; items?: LeadItem[]; total?: number };
+
+/** Заявка в приёмник. true – сервер сохранил. Согласие проверяет и сервер: без него заявку не примет. */
+export function postLead(lead: Lead): Promise<boolean> {
+  const { 'Источник': source, 'Страница заявки': _page, 'Страница входа': landing, ...marks } = leadFields();
+  const utm = Object.entries(marks).map(([k, v]) => `${k}=${v}`).join(' ');
+  // Источник – отдельным коротким значением (по нему фильтр кабинета), вход и метки – в комментарий заявки.
+  const comment = [lead.comment, `Вход: ${landing}`, utm && `Метки: ${utm}`].filter(Boolean).join('\n').slice(0, 2000);
+  try { // старые Safari и Chrome: нет AbortSignal.timeout – отправка без таймаута, а не исключение и зависшая кнопка
+    const signal = typeof AbortSignal !== 'undefined' && 'timeout' in AbortSignal ? AbortSignal.timeout(15000) : undefined;
+    return fetch(LEADS_API, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'omit', keepalive: true, signal,
+      body: JSON.stringify({ ...lead, comment, page: location.pathname, source }),
+    }).then((r) => r.ok, () => false);
+  } catch { return Promise.resolve(false); }
+}
+
+// ---------- Родные формы страниц-копий Tilda ----------
+// Проверку полей (обязательные, маска телефона, галочка) делает сам скрипт форм Tilda, затем зовёт tildaForm.send –
+// её и подменяем: заявка уходит в свой приёмник, «Спасибо» и переход на страницу благодарности – штатные (successEnd).
+type AnyEl = HTMLElement & { tildaSendingStatus?: string };
+type TildaForm = { send: (...a: unknown[]) => unknown; successEnd: (f: Element, url: string, cb: string) => void };
+type TCart = { products?: { uid?: string | number; name?: string; quantity?: number | string; deleted?: string; price?: number | string; options?: { option?: string; variant?: string }[] }[]; prodamount?: number | string; amount?: number | string };
+const node = (x: unknown) => ((x as { jquery?: string })?.jquery ? (x as AnyEl[])[0] : x) as AnyEl | null;
+const SERVICE = /^(formservices\[\]|tildaspec-|form-spec-comments$|paymentsystem$|tildadelivery|Checkbox$|Name$|Имя$|Phone$|Телефон$|Email$)/;
+const CONSENT = 'Согласен на обработку персональных данных по <a href="/politica/" target="_blank" rel="noopener">политике конфиденциальности</a>';
+
+/** У корзины Tilda галочки согласия нет – ставим пустую, без неё заявку не отправим (стандарт: пустая галочка). */
+function ensureConsent(form: HTMLFormElement): HTMLInputElement {
+  const have = form.querySelector<HTMLInputElement>('input[type="checkbox"][name="Checkbox"], input[data-lead-consent]');
+  if (have) return have;
+  const label = document.createElement('label');
+  label.className = 't-text t-text_xs';
+  label.style.cssText = 'display:flex;gap:8px;align-items:flex-start;margin:12px 0;cursor:pointer';
+  label.innerHTML = `<input type="checkbox" data-lead-consent style="margin-top:3px"><span>${CONSENT}</span>`;
+  (form.querySelector('.t-form__submit') || form.lastElementChild)?.before(label);
+  return label.querySelector('input') as HTMLInputElement;
+}
+
+function say(form: HTMLFormElement, text: string) {
+  let p = form.querySelector<HTMLElement>('[data-lead-error]');
+  if (!p) {
+    p = document.createElement('p');
+    p.setAttribute('data-lead-error', ''); p.setAttribute('role', 'alert');
+    p.className = 't-text t-text_xs'; p.style.cssText = 'color:#e5484d;margin:10px 0';
+    (form.querySelector('.t-form__submit') || form.lastElementChild)?.after(p);
+  }
+  p.textContent = text;
+}
+
+async function sendTilda(formNode: unknown, btnNode: unknown) {
+  const form = node(formNode) as unknown as HTMLFormElement | null, btn = node(btnNode);
+  if (!form) return;
+  const release = () => { if (btn) { btn.tildaSendingStatus = '0'; btn.classList.remove('t-btn_sending'); } };
+  const consent = ensureConsent(form);
+  if (!consent.checked) { release(); say(form, 'Нужно согласие на обработку персональных данных'); return; }
+  const data = new FormData(form), get = (...k: string[]) => k.map((x) => String(data.get(x) || '').trim()).find(Boolean) || '';
+  const extra: string[] = [];
+  data.forEach((v, k) => { if (typeof v === 'string' && v.trim() && !SERVICE.test(k)) extra.push(`${k}: ${v.trim()}`); });
+  const cart = form.closest('.t706') ? (window as unknown as { tcart?: TCart }).tcart : undefined;
+  // Tilda не убирает товар из tcart.products, а ставит deleted="yes"; бывают и пустые {} – их не берём, как и сама Tilda
+  const items = (cart?.products || []).filter((p) => p && p.name && p.deleted !== 'yes' && Number(p.quantity) > 0).slice(0, 50).map((p) => ({ id: String(p.uid || '').slice(0, 40), title: String(p.name || '').slice(0, 300), path: '',
+    variant: (p.options || []).map((o) => [o.option, o.variant].filter(Boolean).join(': ')).join('; ').slice(0, 200), addons: [],
+    qty: Math.min(99, Math.max(1, Number(p.quantity) || 1)), price: Math.round(Number(p.price) || 0) }));
+  const total = Math.round(Number(cart?.prodamount || cart?.amount) || 0) || undefined;
+  const title = get('tildaspec-formname') || form.id || 'Форма';
+  const ok = await postLead({ form: (cart ? 'Заказ (корзина Tilda)' : title).slice(0, 60), name: (get('Name', 'Имя') || 'без имени').slice(0, 100),
+    phone: get('Phone', 'Телефон'), email: get('Email'), consent: true, comment: extra.join('\n'), items, total });
+  release();
+  if (!ok) {
+    const tel = document.querySelector<HTMLAnchorElement>('a[href^="tel:"]')?.getAttribute('href')?.slice(4) || '';
+    say(form, `Не получилось отправить заявку. ${tel ? 'Позвоните нам: ' + tel : 'Попробуйте ещё раз или позвоните нам.'}`);
+    return;
+  }
+  form.querySelector('[data-lead-error]')?.remove();
+  const tf = (window as unknown as { tildaForm?: TildaForm }).tildaForm;
+  tf?.successEnd(form, form.getAttribute('data-success-url') || '', form.getAttribute('data-formsended-callback') || '');
+}
+
+/** Подменить отправку форм Tilda, когда её скрипт загрузится (он грузится лениво), и держать подмену 60 секунд. */
+export function hookTildaForms() {
+  let n = 0;
+  const tick = () => {
+    const tf = (window as unknown as { tildaForm?: TildaForm }).tildaForm;
+    if (tf && typeof tf.send === 'function' && tf.send !== sendTilda) {
+      tf.send = sendTilda;
+      document.querySelectorAll<HTMLFormElement>('form.js-form-proccess').forEach(ensureConsent);
+    }
+    if (++n < 300) setTimeout(tick, 200);
+  };
+  tick();
+}
+
+if (typeof window !== 'undefined') { capture(); hookTildaForms(); }
