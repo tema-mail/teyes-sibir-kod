@@ -123,7 +123,8 @@ type AnyEl = HTMLElement & { tildaSendingStatus?: string };
 type TildaForm = { send: (...a: unknown[]) => unknown; successEnd: (f: Element, url: string, cb: string) => void };
 type TCart = { products?: { uid?: string | number; name?: string; quantity?: number | string; deleted?: string; price?: number | string; options?: { option?: string; variant?: string }[] }[]; prodamount?: number | string; amount?: number | string };
 const node = (x: unknown) => ((x as { jquery?: string })?.jquery ? (x as AnyEl[])[0] : x) as AnyEl | null;
-const SERVICE = /^(formservices\[\]|tildaspec-|form-spec-comments$|paymentsystem$|tildadelivery|Checkbox$|Name$|Имя$|Phone$|Телефон$|Email$)/;
+// имя и телефон – в своих полях, а не в комментарии; у форм Tilda бывает и «name» строчными (заявка №9 14.12: «name: Андрей» в комментарии)
+const SERVICE = /^(formservices\[\]|tildaspec-|form-spec-comments$|paymentsystem$|tildadelivery|Checkbox$|Name$|Имя$|Phone$|Телефон$|Email$)/i;
 const CONSENT = 'Согласен на обработку персональных данных по <a href="/politica/" target="_blank" rel="noopener">политике конфиденциальности</a>';
 
 /** У корзины Tilda галочки согласия нет – ставим пустую, без неё заявку не отправим (стандарт: пустая галочка). */
@@ -165,8 +166,8 @@ async function sendTilda(formNode: unknown, btnNode: unknown) {
     qty: Math.min(99, Math.max(1, Number(p.quantity) || 1)), price: Math.round(Number(p.price) || 0) }));
   const total = Math.round(Number(cart?.prodamount || cart?.amount) || 0) || undefined;
   const title = get('tildaspec-formname') || 'Заявка с сайта'; // у формы без названия – понятное слово, а не её номер
-  const ok = await postLead({ form: (cart ? 'Заказ (корзина Tilda)' : title).slice(0, 60), name: (get('Name', 'Имя') || 'без имени').slice(0, 100),
-    phone: get('Phone', 'Телефон'), email: get('Email'), consent: true, comment: extra.join('\n'), items, total });
+  const ok = await postLead({ form: (cart ? 'Заказ (корзина Tilda)' : title).slice(0, 60), name: (get('Name', 'name', 'Имя', 'имя') || 'без имени').slice(0, 100),
+    phone: get('Phone', 'phone', 'Телефон', 'телефон'), email: get('Email', 'email'), consent: true, comment: extra.join('\n'), items, total });
   release();
   if (!ok) {
     const tel = document.querySelector<HTMLAnchorElement>('a[href^="tel:"]')?.getAttribute('href')?.slice(4) || '';
