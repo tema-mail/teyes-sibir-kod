@@ -46,6 +46,15 @@ JUNK = {
     '/multimedia_teyes/nissan/x-trail': '/multimedia_teyes/nissan/nissan_xtrail',  # две одинаковые страницы X-Trail
     '/work/infinity': '/works/infiniti', '/teyes_cc3_2k_honda_accordl': '/teyes_cc3_2k_honda_accord', '/portfolio': '/works',
 }
+# Скрытая UTM (правило 30.10.2026, Артём 14.12: «UTM на все источники, чтобы понимать, откуда приходят люди»): на чужой
+# площадке ставим чистый адрес /go/<площадка>/, он ведёт 301 на страницу с меткой. Подписи меток в заявках – attribution.ts
+# (UTM_LABELS), в «Метрике и каналах» кабинета – seo_admin/providers/metrika.py (UTM_CHANNELS): список держать одинаковым.
+GO = {
+    'yandex-karty': ('yandex_maps', 'maps'), '2gis': ('2gis', 'maps'), 'google-karty': ('google_maps', 'maps'),
+    'avito': ('avito', 'classified'), 'vk': ('vk', 'social'), 'telegram': ('telegram', 'social'),
+    'instagram': ('instagram', 'social'), 'dzen': ('dzen', 'social'), 'drive2': ('drive2', 'social'),
+    'youtube': ('youtube', 'social'),
+}
 WHOLE = {'/admin'}  # эти папки убираются целиком, у остальных мусорных адресов – только сама страница
 # разделы работ по маркам: /work/<марка> дублирует /works/<марка> (там трафик)
 WORKS_ALIAS = {'landrover': 'land_rover'}
@@ -76,6 +85,8 @@ def redirects():
     for k, v in JUNK.items():
         if v:
             red[low(k)] = v
+    for slug, (src, medium) in GO.items():
+        red[f'/go/{slug}'] = f'/?utm_source={src}&utm_medium={medium}&utm_campaign=profile'
     for d in sorted((OUT / 'work').glob('*/index.html')):
         brand = d.parent.name
         target = f'/works/{WORKS_ALIAS.get(brand, brand)}'

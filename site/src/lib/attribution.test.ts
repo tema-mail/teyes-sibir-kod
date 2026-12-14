@@ -20,7 +20,7 @@ test('реклама', () => {
   assert.equal(c('utm_source=yandex&utm_medium=cpc'), 'Яндекс реклама');
   assert.equal(c('gclid=abc'), 'Google реклама');
   assert.equal(c('utm_source=google&utm_medium=cpc'), 'Google реклама');
-  assert.equal(c('UTM_SOURCE=dzen'), 'Метка: dzen');
+  assert.equal(c('UTM_SOURCE=dzen'), 'Дзен');
 });
 
 test('поиск и карты без меток', () => {
@@ -94,5 +94,13 @@ test('сохранённый источник: прямой заход заме�
   assert.equal(go('').channel, 'Прямой заход');
   assert.equal(go('', 'https://www.google.com/').channel, 'Google поиск');
   assert.equal(go('', 'https://yandex.ru/').channel, 'Google поиск');
-  assert.equal(go('?utm_source=dzen').channel, 'Метка: dzen');
+  assert.equal(go('?utm_source=dzen').channel, 'Дзен');
+});
+
+test('метки площадок /go/ – понятной подписью', () => {
+  assert.equal(classify({ utm_source: 'yandex_maps', utm_medium: 'maps' }, '', 'teyes-sibir.ru'), 'Яндекс Карты');
+  assert.equal(classify({ utm_source: 'google_maps', utm_medium: 'maps' }, '', 'teyes-sibir.ru'), 'Google Карты');
+  assert.equal(classify({ utm_source: '2gis', utm_medium: 'maps' }, '', 'teyes-sibir.ru'), '2ГИС');
+  assert.equal(classify({ utm_source: 'avito', utm_medium: 'classified' }, '', 'teyes-sibir.ru'), 'Авито');
+  assert.equal(classify({ utm_source: 'vk', utm_medium: 'social' }, '', 'teyes-sibir.ru'), 'ВКонтакте');
 });

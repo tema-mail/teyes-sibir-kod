@@ -1320,6 +1320,16 @@
 "~*^/closers/tproduct/958894808122\-avtomobilnii\-dovodchik\-plastinnogo\-tipa/?$" "/store/closers";
 "~*^/closers/tproduct/966356438042\-avtomobilnii\-dovodchik\-plastinnogo\-tipa/?$" "/store/closers";
 "~*^/contactsold/?$" "/contacts";
+"~*^/go/2gis/?$" "/?utm_source=2gis&utm_medium=maps&utm_campaign=profile";
+"~*^/go/avito/?$" "/?utm_source=avito&utm_medium=classified&utm_campaign=profile";
+"~*^/go/drive2/?$" "/?utm_source=drive2&utm_medium=social&utm_campaign=profile";
+"~*^/go/dzen/?$" "/?utm_source=dzen&utm_medium=social&utm_campaign=profile";
+"~*^/go/google\-karty/?$" "/?utm_source=google_maps&utm_medium=maps&utm_campaign=profile";
+"~*^/go/instagram/?$" "/?utm_source=instagram&utm_medium=social&utm_campaign=profile";
+"~*^/go/telegram/?$" "/?utm_source=telegram&utm_medium=social&utm_campaign=profile";
+"~*^/go/vk/?$" "/?utm_source=vk&utm_medium=social&utm_campaign=profile";
+"~*^/go/yandex\-karty/?$" "/?utm_source=yandex_maps&utm_medium=maps&utm_campaign=profile";
+"~*^/go/youtube/?$" "/?utm_source=youtube&utm_medium=social&utm_campaign=profile";
 "~*^/heating_systems/?$" "/services/installation_of_heating_devices";
 "~*^/magnitola/?$" "/store/catalog";
 "~*^/magnitola/tproduct/209607957732\-teyes\-cc4/?$" "/store/catalog_teyes/tproduct/209607957732-teyes-cc4";

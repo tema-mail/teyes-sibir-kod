@@ -24,6 +24,12 @@ const SOCIAL_HOST = /(^|\.)(vk\.(com|ru)|ok\.ru|t\.me|telegram\.org|instagram\.c
 const PAID_MEDIUM = /^(cpc|ppc|cpm|cpa|cpv|paid|paid_?search|ads?|display|retargeting|remarketing|banner)$/;
 
 /** Источник простыми словами – по меткам, а без меток по сайту, с которого пришли. */
+/** Наши метки площадок (/go/<площадка>/ в scripts/boevaya.py, GO) – подписью, а не «Метка: vk». */
+export const UTM_LABELS: Record<string, string> = {
+  '2gis': '2ГИС', avito: 'Авито', vk: 'ВКонтакте', telegram: 'Telegram', instagram: 'Instagram', dzen: 'Дзен',
+  drive2: 'Drive2', youtube: 'YouTube',
+};
+
 export function classify(marks: Record<string, string>, referrer: string, host: string): string {
   const s = (marks.utm_source || '').toLowerCase();
   const medium = (marks.utm_medium || '').toLowerCase();
@@ -40,6 +46,7 @@ export function classify(marks: Record<string, string>, referrer: string, host: 
   if (google && organic) return 'Google поиск';
   if (yandex && paid) return 'Яндекс реклама';
   if (google && paid) return 'Google реклама';
+  if (UTM_LABELS[s]) return UTM_LABELS[s];
   if (s) return `Метка: ${s}`;
   if (medium && PAID_MEDIUM.test(medium)) return 'Реклама: источник не указан';
   const other = Object.values(marks)[0];
