@@ -101,4 +101,24 @@ scp -q -i "$KEY" -o IdentitiesOnly=yes "$HERE/compose.yml" "$HERE/nginx.conf" "$
   else
     echo "Caddy: проверка не прошла, файл не изменён" >&2; tail -5 /tmp/caddy-validate-teyes.log >&2; exit 1
   fi'
+# 4. Порт 80 держит nginx сервера (ispmanager): без своего блока http://teyes-sibir.ru уходит на сайт по умолчанию
+# (проверено 14.12.2026 – вёл на permanentbogatyryova.ru). Свой блок: http → https://teyes-sibir.ru, кодом 301.
+if [ "${DOMAIN:-0}" = 1 ]; then
+  "${SSH[@]}" '
+    set -e
+    F=/etc/nginx/conf.d/teyes-sibir.conf
+    [ -f "$F" ] && cp "$F" "$F.bak-$(date +%Y%m%d%H%M%S)"
+    cat > "$F" <<EOF
+# teyes-sibir.ru: http → https; блок ставит deploy/install.sh репозитория teyes-sibir-kod (DOMAIN=1)
+server {
+  listen 80;
+  listen [::]:80;
+  server_name teyes-sibir.ru www.teyes-sibir.ru;
+  location /.well-known/acme-challenge/ { return 404; }
+  location / { return 301 https://teyes-sibir.ru\$request_uri; }
+}
+EOF
+    if nginx -t 2>/tmp/nginx-teyes.log; then nginx -s reload; echo "nginx: http → https для teyes-sibir.ru"
+    else rm -f "$F"; nginx -t >/dev/null 2>&1 && nginx -s reload; echo "nginx: проверка не прошла, блок снят" >&2; tail -3 /tmp/nginx-teyes.log >&2; exit 1; fi'
+fi
 echo "готово: https://teyes.168.113.179.49.nip.io"
