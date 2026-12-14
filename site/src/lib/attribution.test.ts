@@ -1,7 +1,17 @@
 // Запуск: node --experimental-strip-types --test src/lib/attribution.test.ts
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { capture, classify, marksOf } from './attribution.ts';
+import { capture, classify, cleanUrl, marksOf } from './attribution.ts';
+
+test('чистый адрес: метка Instagram с /go/instagram/ убирается, чужие метки и реклама – нет', () => {
+  const S = 'https://teyes-sibir.ru';
+  assert.equal(cleanUrl(`${S}/?utm_source=instagram&utm_medium=social&utm_campaign=profile`), '/');
+  assert.equal(cleanUrl(`${S}/store?a=1&utm_source=Instagram&utm_medium=social&utm_campaign=profile#x`), '/store?a=1#x');
+  assert.equal(cleanUrl(`${S}/?utm_source=instagram&utm_medium=cpc&utm_campaign=promo`), null); // реклама в Instagram – не наша ссылка
+  assert.equal(cleanUrl(`${S}/?utm_source=vk&utm_medium=social&utm_campaign=profile`), null); // пока только Instagram
+  assert.equal(cleanUrl(`${S}/?yclid=1`), null);
+  assert.equal(cleanUrl('не адрес'), null);
+});
 
 const HOST = 'teyes-sibir.ru';
 const c = (query: string, ref = '') => classify(marksOf(new URLSearchParams(query)), ref, HOST);

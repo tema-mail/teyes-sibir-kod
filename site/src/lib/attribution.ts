@@ -200,4 +200,32 @@ export function hookTildaForms() {
   tick();
 }
 
-if (typeof window !== 'undefined') { capture(); hookTildaForms(); }
+// ---------- Чистый адрес после перехода с площадки ----------
+// Артём 14.12: «чтобы UTM осталась, но выглядела так https://teyes-sibir.ru/». Метка /go/<площадка>/ видна в адресе только
+// до того, как её записали capture() и Метрика; потом убираем её из адресной строки без перезагрузки. Не загрузилась
+// Метрика – метка остаётся: убрать раньше значит потерять источник визита. Пока только Instagram – Артём смотрит;
+// остальные площадки из GO (scripts/boevaya.py) – дописать в CLEAN_SOURCES.
+export const CLEAN_SOURCES = ['instagram'];
+const METRIKA_ID = '99532918';
+
+/** Адрес без меток для наших ссылок /go/<площадка>/ (utm_campaign=profile); null – адрес не трогаем. */
+export function cleanUrl(href: string): string | null {
+  let u: URL;
+  try { u = new URL(href); } catch { return null; }
+  const p = u.searchParams;
+  if (!CLEAN_SOURCES.includes((p.get('utm_source') || '').toLowerCase()) || p.get('utm_campaign') !== 'profile') return null;
+  [...p.keys()].filter((k) => k.toLowerCase().startsWith('utm_')).forEach((k) => p.delete(k));
+  const q = p.toString();
+  return u.pathname + (q ? `?${q}` : '') + u.hash;
+}
+
+/** Убрать метку, когда Метрика засчитала визит (событие yacounter<ID>inited; модуль мог загрузиться и позже счётчика). */
+export function hideMarks() {
+  const clean = cleanUrl(location.href);
+  if (!clean) return;
+  const done = () => setTimeout(() => history.replaceState(history.state, '', clean), 1500);
+  if ((window as unknown as Record<string, unknown>)[`yaCounter${METRIKA_ID}`]) done();
+  else document.addEventListener(`yacounter${METRIKA_ID}inited`, done, { once: true });
+}
+
+if (typeof window !== 'undefined') { capture(); hookTildaForms(); hideMarks(); }
