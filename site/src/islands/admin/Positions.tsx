@@ -7,7 +7,8 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import WmMonth, { RARE, type View, type Wm } from './WmMonth';
 import { cls, dm, inTop, num, pos } from './posUtil';
 
-const API = 'https://admin.teyes-sibir.ru/api/positions';
+import { API_BASE } from '../../lib/cabinet';
+const API = API_BASE + '/api/positions'; // в кабинете – тот же адрес, что у страницы (и на запасном адресе тоже)
 type Engine = unknown; // поля google / yandex ответа (окна Search Console и архив Вебмастера) кабинет не читает – месяцы из months
 type Answer = { mentioned?: boolean; linked?: boolean; snippet?: string; sources?: string[]; error?: string };
 type Ai = { saved_at: string; date: string; models: string[]; cost_usd?: number; questions?: number; summary: Record<string, number>;

@@ -3,8 +3,9 @@
 // Закрыта от поиска всегда (не только пока копия под noindex), ссылок на неё с сайта нет.
 import '../styles/admin.css';
 import { u, NOINDEX, ASSET } from '../lib/site';
+import { ADMIN_ROOT, adminHref } from '../lib/cabinet';
 import { ALL_PRODUCTS } from '../lib/catalog';
-interface Props { title: string; active: 'pages' | 'products' | 'leads' | 'metrika' | 'positions' | 'recommendations' }
+interface Props { title: string; active: 'pages' | 'products' | 'leads' | 'metrika' | 'positions' | 'recommendations' | 'visibility' }
 const { title, active } = Astro.props;
 // сборка под корень (PUBLIC_BASE=/) – боевой сайт и кабинет admin.teyes-sibir.ru; иначе – копия на Pages
 const site = u('/') === '/' ? 'https://teyes-sibir.ru/' : new URL(u('/'), 'https://tema-mail.github.io').href;
@@ -15,7 +16,10 @@ const tabs = [
   ['metrika', '/admin/metrika/', 'Метрика и каналы', ''],
   ['positions', '/admin/positions/', 'Позиции', ''],
   ['recommendations', '/admin/recommendations/', 'Рекомендации', ''],
-] as const;
+];
+// «Видимость» – экран кабинета /visibility/ (Артём 14.12.2026: «сохрани эту страницу, на её примере сделаем раздел во всех
+// админках»); живёт на сервере кабинета, в копии на GitHub Pages его нет
+const extra = ADMIN_ROOT ? [['visibility', '/visibility/', 'Видимость', '']] : [];
 ---
 <!doctype html>
 <html lang="ru">
@@ -30,11 +34,13 @@ const tabs = [
     <nav class="topnav" aria-label="Разделы админки">
       <span class="brand">TEYES SIBIR</span>
       {tabs.map(([key, href, label, n]) => (
-        <a class:list={['tab', { on: active === key }]} href={u(href)}>{label}{n && <span class="n">{n}</span>}</a>
+        <a class:list={['tab', { on: active === key }]} href={adminHref(href)}>{label}{n && <span class="n">{n}</span>}</a>
       ))}
+      {extra.map(([key, href, label]) => <a class:list={['tab', { on: active === key }]} href={href}>{label}</a>)}
       <span class="site">Сайт: <a href={site} target="_blank" rel="noopener">{site.replace(/^https?:\/\//, '')}</a></span>
       {/* выход из кабинета (вход – scripts/lock-admin.mjs, помнится до закрытия вкладки), как «Выйти» у EV */}
-      <button type="button" class="logout" onclick="try{sessionStorage.removeItem('tx_admin_auth');localStorage.removeItem('tx_admin_keep')}catch(e){};location.reload()">Выйти</button>
+      {/* в кабинете вход – окном браузера (HTTP Basic): эта кнопка там ничего не делает, поэтому её нет до шага 9 плана (свой вход) */}
+      {!ADMIN_ROOT && <button type="button" class="logout" onclick="try{sessionStorage.removeItem('tx_admin_auth');localStorage.removeItem('tx_admin_keep')}catch(e){};location.reload()">Выйти</button>}
     </nav>
     <main><slot /></main>
   </body>

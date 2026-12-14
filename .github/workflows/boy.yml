@@ -42,6 +42,7 @@ jobs:
         working-directory: site
         env:
           PUBLIC_BASE: /
+          PUBLIC_ADMIN_ROOT: 1   # кабинет admin.teyes-sibir.ru живёт в корне домена, не в /admin/ (Артём 14.12.2026)
       - run: python3 scripts/boevaya.py
       - name: Ключ выкладки
         run: |
