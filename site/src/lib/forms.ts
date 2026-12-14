@@ -4,7 +4,10 @@
 // успехом считается то, что запрос ушёл без сетевой ошибки. Живой заявкой не проверено (нужно «да» владельца).
 import { leadFields } from './attribution';
 
-export const FORM_ACTION = 'https://forms.tildacdn.com/procces/';
+// forms.tildaapi.com – как у родных форм Tilda на живом сайте. forms.tildacdn.com перестал отвечать (14.12.2026: 15 с тишины,
+// заказы висели на «Отправляем…» и не доходили) – не возвращать.
+export const FORM_ACTION = 'https://forms.tildaapi.com/procces/';
+const SEND_TIMEOUT_MS = 12000; // зависший приёмник не держит покупателя: ошибка с телефоном + копия в кабинет
 export const FORM_SERVICES = ['bc183f93007c8e91fb51bb54640dd4ac', '831db808dab445004d50692285e8f8b0'];
 export const TILDA = { projectId: '10257003', pageId: '65129687', formsKey: '6587a4c1f594936a29b6b24310257003' };
 
@@ -18,7 +21,7 @@ export async function sendForm(formName: string, fields: Record<string, string>)
   body.append('tildaspec-referer', location.href);
   for (const [k, v] of Object.entries({ ...fields, ...leadFields() })) if (v) body.append(k, v);
   try {
-    await fetch(FORM_ACTION, { method: 'POST', mode: 'no-cors', body });
+    await fetch(FORM_ACTION, { method: 'POST', mode: 'no-cors', body, signal: AbortSignal.timeout(SEND_TIMEOUT_MS) });
     return true;
   } catch {
     return false;

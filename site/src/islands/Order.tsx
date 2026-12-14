@@ -50,7 +50,8 @@ export default function Order({ storeHref, policyHref, phone }: { storeHref: str
       'Автомобиль и комментарий': car.trim(), 'Заказ': lines, 'Итого': rub(cartTotal.value),
       'Согласие': 'yes',
     });
-    if (ok) await sendLead({ form: 'Заказ', name: name.trim(), phone: tel.trim(), email: email.trim(), comment: car.trim(),
+    // копия в кабинет – и когда приёмник Tilda не ответил: заявка не теряется
+    await sendLead({ form: 'Заказ', name: name.trim(), phone: tel.trim(), email: email.trim(), comment: car.trim(),
       total: cartTotal.value, items: items.map((i) => ({ id: i.id, title: i.title, path: i.path, variant: i.variant, addons: i.addons, qty: i.qty, price: i.price })) });
     setBusy(false);
     if (!ok) { setErrors({ send: `Не получилось отправить заказ. Позвоните нам: ${phone}` }); return; }

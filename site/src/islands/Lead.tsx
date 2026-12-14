@@ -51,7 +51,8 @@ export default function Lead({ policyHref, phone }: { policyHref: string; phone:
       'Имя': name.trim(), 'Телефон': tel.trim(), 'Товар': about, 'Автомобиль и комментарий': car.trim(),
       'Согласие': 'yes',
     });
-    if (ok) await sendLead({ form: 'Запись на установку', name: name.trim(), phone: tel.trim(), comment: car.trim(),
+    // копия в кабинет – и когда приёмник Tilda не ответил: заявка не теряется
+    await sendLead({ form: 'Запись на установку', name: name.trim(), phone: tel.trim(), comment: car.trim(),
       items: about ? [{ id: '', title: about, path: location.pathname.replace(/^\/teyes-sibir-kod/, '').replace(/\/$/, ''), variant: '', addons: [], qty: 1, price: 0 }] : [] });
     setBusy(false);
     if (!ok) { setError(`Не получилось отправить. Позвоните нам: ${phone}`); return; }
