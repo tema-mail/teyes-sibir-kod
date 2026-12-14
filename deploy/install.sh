@@ -32,7 +32,9 @@ echo "новых данных ${NEED} МБ, свободно на сервере
 # rsync пишет изменённый файл во временный и переименовывает – общий с прошлой выкладкой файл не портится.
 [ -n "$PREV" ] && "${SSH[@]}" "cp -al /opt/teyes-sibir-site/releases/$PREV /opt/teyes-sibir-site/releases/$STAMP"
 rsync -azc --delete -e "ssh -i $KEY -o IdentitiesOnly=yes" "$SRC/" "$HOST:/opt/teyes-sibir-site/releases/$STAMP/"
-scp -q -i "$KEY" -o IdentitiesOnly=yes "$HERE/compose.yml" "$HERE/nginx.conf" "$HERE/redirects.map" "$HOST:/opt/teyes-sibir-site/"
+scp -q -i "$KEY" -o IdentitiesOnly=yes "$HERE/compose.yml" "$HERE/nginx.conf" "$HERE/redirects.map" "$HERE/boy-gate.sh" "$HOST:/opt/teyes-sibir-site/"
+# ворота ключа автовыкладки из Actions (.github/workflows/boy.yml): только rsync в incoming и release
+"${SSH[@]}" "chmod 755 /opt/teyes-sibir-site/boy-gate.sh && mkdir -p /opt/teyes-sibir-site/incoming/map"
 "${SSH[@]}" "set -e
   cd /opt/teyes-sibir-site/releases && chmod -R a+rX $STAMP && ln -sfn $STAMP current.new && mv -Tf current.new current
   ls -1d 20* | sort | head -n -2 | xargs -r rm -rf   # храним две последние выкладки (вторая – жёсткие ссылки, откат)

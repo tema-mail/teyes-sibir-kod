@@ -1,0 +1,52 @@
+#!/bin/bash
+# Ворота ключа автовыкладки teyes-sibir.ru (GitHub Actions .github/workflows/boy.yml → сервер FirstVDS).
+# Ключ Actions в /root/.ssh/authorized_keys стоит так (ставится один раз, см. docs/sostoyanie.md 14.12):
+#   restrict,command="/opt/teyes-sibir-site/boy-gate.sh" ssh-ed25519 AAAA… teyes-sibir-boy
+# Этим ключом можно только: (1) rsync В /opt/teyes-sibir-site/incoming (rrsync, только запись);
+# (2) команда release – новая выкладка из incoming жёсткими ссылками, переключение, проверка nginx, откат.
+# Никакой оболочки: CRM и магазины на этом же сервере ключу недоступны. Скрипт кладёт deploy/install.sh.
+set -euo pipefail
+BASE=/opt/teyes-sibir-site
+IN=$BASE/incoming
+REL=$BASE/releases
+
+case "${SSH_ORIGINAL_COMMAND:-}" in
+  "rsync --server"*)
+    exec /usr/bin/rrsync -wo -munge "$IN"
+    ;;
+  release) ;;
+  *)
+    echo "ворота teyes-sibir: разрешены только rsync в incoming и release" >&2
+    exit 1
+    ;;
+esac
+
+exec 9>"$BASE/.boy.lock"
+flock -n 9 || { echo "выкладка уже идёт" >&2; exit 1; }
+[ -f "$IN/site/sitemap.xml" ] && [ -f "$IN/site/index.html" ] || { echo "в incoming/site нет сборки – стоп" >&2; exit 1; }
+[ -s "$IN/map/redirects.map" ] || { echo "нет incoming/map/redirects.map – стоп" >&2; exit 1; }
+FREE=$(df -Pm / | awk 'NR==2{print $4}')
+(( FREE >= 1000 )) || { echo "на сервере меньше 1 ГБ свободно – стоп" >&2; exit 1; }
+
+STAMP=$(date +%Y%m%d-%H%M%S)
+PREV=$(readlink "$REL/current" || true)
+# жёсткие ссылки: место занимают только изменённые файлы; rsync пишет новый файл рядом и переименовывает,
+# поэтому следующая заливка в incoming прошлую выкладку не портит
+cp -al "$IN/site" "$REL/$STAMP"
+cp "$BASE/redirects.map" "$BASE/redirects.map.prev"
+cat "$IN/map/redirects.map" > "$BASE/redirects.map"   # файл смонтирован в контейнер: пишем в тот же inode
+ln -sfn "$STAMP" "$REL/current.new" && mv -Tf "$REL/current.new" "$REL/current"
+
+if docker exec teyes-sibir-web nginx -t >/tmp/boy-nginx.log 2>&1; then
+  docker exec teyes-sibir-web nginx -s reload
+else
+  cat "$BASE/redirects.map.prev" > "$BASE/redirects.map"
+  [ -n "$PREV" ] && ln -sfn "$PREV" "$REL/current.new" && mv -Tf "$REL/current.new" "$REL/current"
+  rm -rf "${REL:?}/$STAMP"
+  docker exec teyes-sibir-web nginx -s reload || true
+  echo "nginx -t не прошёл – возвращена прошлая выкладка $PREV" >&2
+  tail -3 /tmp/boy-nginx.log >&2
+  exit 1
+fi
+cd "$REL" && ls -1d 20* | sort | head -n -2 | xargs -r rm -rf   # две последние выкладки: текущая и откат
+echo "выложено: $STAMP (прошлая $PREV), свободно $(df -Ph / | awk 'NR==2{print $4}')"

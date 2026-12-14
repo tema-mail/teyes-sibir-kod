@@ -1,0 +1,69 @@
+name: Выкладка в бой (teyes-sibir.ru)
+
+# Сайт в бою на FirstVDS 168.113.179.49 с 14.12.2026. Правка товара в админке (коммит в site/src/data,
+# site/public/img/p) → сборка здесь (правило 07.12: не на сервере) → rsync в /opt/teyes-sibir-site/incoming
+# → команда release на сервере (deploy/boy-gate.sh: жёсткие ссылки, переключение, проверка nginx, откат).
+# Ключ BOY_SSH_KEY – отдельный, на сервере ограничен воротами: только rsync в incoming и release.
+# Копия на GitHub Pages выкладывается своим pages.yml – этот файл её не трогает.
+on:
+  push:
+    branches: [main]
+    paths: ["public/**", "site/**", "scripts/boevaya.py", "data/karta.csv", ".github/workflows/boy.yml"]
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Только показать, что изменится (без выкладки)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: boy
+  cancel-in-progress: false
+
+env:
+  HOST: root@168.113.179.49
+  KNOWN: "168.113.179.49 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPvGdnS9d0SarGRt6lu6wjBKeRRCUggbsQKxM8Q/djM8"
+
+jobs:
+  boy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci --no-audit --no-fund && npm run build
+        working-directory: site
+        env:
+          PUBLIC_BASE: /
+      - run: python3 scripts/boevaya.py
+      - name: Ключ выкладки
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$BOY_SSH_KEY" > ~/.ssh/boy && chmod 600 ~/.ssh/boy
+          printf '%s\n' "$KNOWN" >> ~/.ssh/known_hosts
+        env:
+          BOY_SSH_KEY: ${{ secrets.BOY_SSH_KEY }}
+      - name: Залить в incoming
+        run: |
+          SSH="ssh -i $HOME/.ssh/boy -o IdentitiesOnly=yes -o BatchMode=yes"
+          DRY=""; [ "${{ inputs.dry }}" = "true" ] && DRY="-n --itemize-changes"
+          # без -t: время файлов из checkout каждый раз новое, сравнение – по содержимому (-c)
+          rsync -rlpc --delete --chmod=D755,F644 --stats $DRY -e "$SSH" boevoy/ "$HOST:site/" | tee rsync.log | tail -20
+          rsync -rpc --chmod=F644 $DRY -e "$SSH" deploy/redirects.map "$HOST:map/redirects.map"
+          [ -n "$DRY" ] && { echo "изменится файлов: $(grep -c '^[<>c*]' rsync.log || true)"; grep '^[<>c*]' rsync.log | head -50; } || true
+      - name: Переключить выкладку
+        if: ${{ inputs.dry != true }}
+        run: ssh -i ~/.ssh/boy -o IdentitiesOnly=yes -o BatchMode=yes "$HOST" release
+      - name: Проверить живой сайт
+        if: ${{ inputs.dry != true }}
+        run: |
+          for u in / /store /sitemap.xml /robots.txt; do
+            c=$(curl -s -o /dev/null -w '%{http_code}' "https://teyes-sibir.ru$u"); echo "$u $c"; [ "$c" = 200 ] || exit 1
+          done
