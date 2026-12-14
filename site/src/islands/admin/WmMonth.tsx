@@ -4,7 +4,7 @@
 // подтяни их как редкие», «брендовые отдельно», «цифра, какая она действительно есть».
 // Данные Яндекса – POST /api/positions/webmaster (снимает мак из кабинета владельца: API Вебмастера из сети не отвечает).
 import { useMemo, useState } from 'preact/hooks';
-import { cls, dm, inTop, num, pos } from './posUtil';
+import { cls, dm, hit, inTop, num, pos, useSort } from './posUtil';
 
 type Row = { query: string; position: number; impressions: number; clicks: number; prev_position: number | null;
   prev_impressions: number | null; prev_clicks: number | null; direction: string; brand: boolean };
@@ -14,6 +14,7 @@ export type Wm = (Period & { engine: 'yandex' | 'google'; region: number; name: 
 export type View = { key: string; label: string; title: string; wm: Wm };
 type Only = 'all' | 'near' | 'top' | 'up' | 'down' | 'new' | 'gone';
 type Kind = 'all' | 'brand' | 'plain' | 'rare';
+type Gone = NonNullable<Wm>['gone'][number];
 
 /** Редкий запрос – меньше 5 показов за месяц (как «низкие показы» в дашборде августа). */
 export const RARE = 5;
@@ -35,11 +36,19 @@ export default function WmMonth({ views }: { views: View[] }) {
   const [kind, setKind] = useState<Kind>('all');
   const [dir, setDir] = useState('');
   const [limit, setLimit] = useState(PAGE);
+  const [q, setQ] = useState('');
+  const main = useSort<Row>({
+    query: { get: (r) => r.query, first: 'asc' }, impressions: { get: (r) => r.impressions }, clicks: { get: (r) => r.clicks },
+    position: { get: (r) => r.position, first: 'asc' }, prev: { get: (r) => r.prev_position, first: 'asc' },
+  });
+  const lost = useSort<Gone>({
+    query: { get: (r) => r.query, first: 'asc' }, impressions: { get: (r) => r.impressions }, position: { get: (r) => r.position, first: 'asc' },
+  });
   const view = views.find((v) => v.key === key) || views[0];
   const wm = view?.wm ?? null;
   const dirs = useMemo(() => (wm ? [...new Set(wm.rows.map((r) => r.direction))] : []), [wm]);
   const tabs = views.length > 1 && (
-    <nav class="ps-seg" aria-label="Регион">{views.map((v) => <a href="#" class={v.key === view.key ? 'on' : ''} onClick={(ev) => { ev.preventDefault(); setKey(v.key); setOnly('all'); setDir(''); setLimit(PAGE); }}>{v.label}</a>)}</nav>
+    <nav class="ps-seg" aria-label="Регион">{views.map((v) => <a href="#" class={v.key === view.key ? 'on' : ''} onClick={(ev) => { ev.preventDefault(); setKey(v.key); setOnly('all'); setDir(''); setQ(''); setLimit(PAGE); }}>{v.label}</a>)}</nav>
   );
   if (!wm) return <>{tabs}<div class="ps-note">{view?.title}: замера ещё нет.</div></>;
   const prevRows = wm.rows.filter((r) => r.prev_position != null)
@@ -69,9 +78,10 @@ export default function WmMonth({ views }: { views: View[] }) {
     return only === 'all' || (only === 'near' ? r.position >= 4 && r.position < 21 : only === 'top' ? inTop(r.position, 3)
       : only === 'up' ? s != null && s >= 1 : only === 'down' ? s != null && s <= -1 : only === 'new' ? r.prev_position == null : false);
   };
-  const rows = wm.rows.filter((r) => (!dir || r.direction === dir) && isKind(kind)(r) && keep(r));
-  if (only === 'up' || only === 'down') rows.sort((a, b) => Math.abs(shift(b)!) - Math.abs(shift(a)!));
-  const gone = wm.gone.filter(isKind(kind));
+  const found = wm.rows.filter((r) => (!dir || r.direction === dir) && isKind(kind)(r) && keep(r) && hit(r.query, q));
+  if (only === 'up' || only === 'down') found.sort((a, b) => Math.abs(shift(b)!) - Math.abs(shift(a)!));
+  const rows = main.apply(found); // выбранный столбец – поверх порядка фильтра
+  const gone = lost.apply(wm.gone.filter((r) => isKind(kind)(r) && hit(r.query, q)));
   const filters: [Only, string][] = [['all', 'Все'], ['near', 'Места 4–20 – подтянуть'], ['top', 'Топ-3 – держать'],
     ...(wm.prev ? [['up', 'Выросли'], ['down', 'Упали'], ['new', 'Новые'], ['gone', `Пропали (${num(gone.length)})`]] as [Only, string][] : [])];
   const kinds: [Kind, string][] = [['all', 'Все запросы'], ['brand', 'Брендовые'], ['plain', `Небрендовые от ${RARE} показов`], ['rare', 'Редкие']];
@@ -92,11 +102,13 @@ export default function WmMonth({ views }: { views: View[] }) {
           <a href="#" class={dir ? '' : 'on'} onClick={(ev) => { ev.preventDefault(); setDir(''); }}>Все направления</a>
           {dirs.map((x) => <a href="#" class={dir === x ? 'on' : ''} onClick={(ev) => { ev.preventDefault(); setDir(x); setLimit(PAGE); }}>{x}</a>)}
         </nav>}
+        <input class="ps-search" type="search" value={q} placeholder="Поиск по запросу" aria-label="Поиск по запросу"
+          onInput={(ev) => { setQ(ev.currentTarget.value); setLimit(PAGE); }} />
       </div>
       <div class="ps-wrap">
         {only === 'gone' ? (
           <table>
-            <thead><tr><th class="l">Запрос, по которому были показы в прошлом месяце, а в этом нет</th><th>Показов было</th><th>Место было</th></tr></thead>
+            <thead><tr>{lost.th('query', 'Запрос, по которому были показы в прошлом периоде, а в этом нет', 'l')}{lost.th('impressions', 'Показов было')}{lost.th('position', 'Место было')}</tr></thead>
             <tbody>
               {gone.slice(0, limit).map((r) => <tr class={!r.brand && r.impressions < RARE ? 'ps-rare' : ''}><td class="q l">{r.query}{r.brand && <span class="mark brand">бренд</span>}</td><td>{num(r.impressions)}</td><td class={`p ${cls(r.position)}`}>{pos(r.position)}</td></tr>)}
               {!gone.length && <tr><td colSpan={3} class="ps-muted">Нет запросов</td></tr>}
@@ -104,7 +116,7 @@ export default function WmMonth({ views }: { views: View[] }) {
           </table>
         ) : (
           <table>
-            <thead><tr><th class="l">Запрос</th><th>Показы</th><th>Клики</th><th>Ср. место</th>{wm.prev && <th>Было</th>}</tr></thead>
+            <thead><tr>{main.th('query', 'Запрос', 'l')}{main.th('impressions', 'Показы')}{main.th('clicks', 'Клики')}{main.th('position', 'Ср. место')}{wm.prev && main.th('prev', 'Было')}</tr></thead>
             <tbody>
               {rows.slice(0, limit).map((r) => {
                 const s = shift(r);

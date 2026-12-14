@@ -33,3 +33,12 @@
 .ps-note{background:#fffaf0;border:1px solid #f0d9a8;border-radius:10px;padding:12px 16px;font-size:13px;line-height:1.5}
 .ps-err{background:#fdecea;border:1px solid #f3c1bd;border-radius:10px;padding:12px 16px;font-size:13px}
 .ps .panel{margin:0}
+/* Сортировка по клику на заголовок и поиск по запросу (14.12) */
+.ps th .ps-sort{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;color:inherit;font:inherit}
+.ps th .ps-sort:hover{color:#005653}
+.ps th .ps-sort:focus-visible{outline:2px solid #005653;outline-offset:2px;border-radius:3px}
+.ps th .ps-sort.on{color:#005653;font-weight:600}
+.ps th .ps-arr{font-size:11px;opacity:.45}.ps th .ps-sort.on .ps-arr{opacity:1}
+.ps-search{margin-left:auto;min-width:220px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:16px;background:#fff}
+.ps-search:focus{outline:2px solid #005653;outline-offset:-1px;border-color:#005653}
+@media(max-width:700px){.ps-search{margin-left:0;width:100%;min-width:0}}

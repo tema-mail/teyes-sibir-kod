@@ -5,7 +5,7 @@
 // нейросети – последний прогон (scripts/llm_visibility.py).
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import WmMonth, { RARE, type View, type Wm } from './WmMonth';
-import { cls, dm, inTop, num, pos } from './posUtil';
+import { cls, dm, hit, inTop, num, pos, useSort, type Cols } from './posUtil';
 
 import { API_BASE } from '../../lib/cabinet';
 const API = API_BASE + '/api/positions'; // в кабинете – тот же адрес, что у страницы (и на запасном адресе тоже)
@@ -27,7 +27,13 @@ const auth = () => { try { const a = JSON.parse(sessionStorage.getItem('tx_admin
 // В кабинете admin.teyes-sibir.ru логина в sessionStorage нет (вход – окном браузера, HTTP Basic): тогда запрос идёт
 // с его входом (same-origin); на копии Pages – логином из замка lock-admin.mjs, как раньше
 const withAuth = (h: Record<string, string> = {}): RequestInit => { const a = auth(); return a ? { headers: { ...h, Authorization: a }, credentials: 'omit' } : { headers: h, credentials: 'same-origin' }; };
+type AiRow = NonNullable<Ai>['rows'][number];
+/** «да со ссылкой» выше «да», «?» (нет ответа) – в конце, это не «нет». */
+const said = (a?: Answer) => (!a || a.error ? null : a.mentioned ? (a.linked ? 2 : 1) : 0);
 function AiView({ ai }: { ai: Ai }) {
+  const cols: Cols<AiRow> = { question: { get: (r) => r.question, first: 'asc' } };
+  for (const m of ai?.models ?? []) cols[m] = { get: (r) => said(r.answers[m]) };
+  const sort = useSort<AiRow>(cols);
   if (!ai) return <section class="ps-note">Прогона по нейросетям ещё не было.</section>;
   return (
     <>
@@ -37,12 +43,13 @@ function AiView({ ai }: { ai: Ai }) {
       <section class="ps-kpis">{ai.models.map((m) => <div class="ps-kpi"><span class="ps-muted">{m}</span><b>{ai.summary[m] ?? 0} из {ai.answered?.[m] ?? ai.rows.length}</b><span class="ps-d">ответов называют нас</span></div>)}</section>
       <div class="ps-wrap">
         <table>
-          <thead><tr><th class="l">Вопрос</th>{ai.models.map((m) => <th>{m}</th>)}</tr></thead>
+          <thead><tr>{sort.th('question', 'Вопрос', 'l')}{ai.models.map((m) => sort.th(m, m))}</tr></thead>
           <tbody>
-            {ai.rows.map((r) => (
+            {sort.apply(ai.rows).map((r) => (
               <tr><td class="q l">{r.question}</td>
                 {ai.models.map((m) => {
-                  const a = r.answers[m] || {};
+                  const a = r.answers[m];
+                  if (!a) return <td class="p err" title="Этой нейросети вопрос не задавали">?</td>;
                   const tip = [a.snippet, a.sources?.length ? `Источники: ${a.sources.join(', ')}` : ''].filter(Boolean).join('\n\n');
                   return a.error ? <td class="p err" title={a.error}>?</td>
                     : a.mentioned ? <td class="p t10" title={tip}>да{a.linked ? ' · ссылка' : ''}</td>
@@ -135,8 +142,14 @@ function MonthTotal({ months }: { months: Month[] }) {
 function NskView({ n, e }: { n: Nsk; e: Eng }) {
   const [dir, setDir] = useState('');
   const [only, setOnly] = useState<'all' | 'top' | 'near' | 'none'>('all');
+  const [q, setQ] = useState('');
+  const sort = useSort<NskRow>({
+    query: { get: (r) => r.query, first: 'asc' }, demand: { get: (r) => r.demand },
+    position: { get: (r) => r[e]?.position, first: 'asc' }, prev: { get: (r) => r[e]?.prev, first: 'asc' },
+    now: { get: (r) => now(r, e) }, gain: { get: (r) => gain(r, e) },
+  });
   const dirs = useMemo(() => [...new Set(n.rows.map((r) => r.direction))], [n]);
-  const rows = n.rows.filter((r) => r[e] && (!dir || r.direction === dir)).filter((r) => {
+  const rows = n.rows.filter((r) => r[e] && (!dir || r.direction === dir) && hit(r.query, q)).filter((r) => {
     const p = r[e]!.position;
     return only === 'all' || (only === 'top' ? p != null && p <= 3 : only === 'near' ? p != null && p > 3 && p <= 20 : p == null);
   });
@@ -157,13 +170,16 @@ function NskView({ n, e }: { n: Nsk; e: Eng }) {
           <a href="#" class={dir ? '' : 'on'} onClick={(ev) => { ev.preventDefault(); setDir(''); }}>Все направления</a>
           {dirs.map((d) => <a href="#" class={dir === d ? 'on' : ''} onClick={(ev) => { ev.preventDefault(); setDir(d); }}>{d}</a>)}
         </nav>
+        <input class="ps-search" type="search" value={q} placeholder="Поиск по запросу" aria-label="Поиск по запросу"
+          onInput={(ev) => setQ(ev.currentTarget.value)} />
       </div>
       <p class="ps-muted" style="margin:0">{HINT[only]} В списке {num(rows.length)} запросов: сейчас дают ≈ <b>{num(sumNow)}</b> чел. в месяц, в топ-3 добавят ≈ <b>{num(sumGain)}</b>.</p>
       <div class="ps-wrap">
         <table>
-          <thead><tr><th class="l">Запрос · страница в выдаче</th><th>Спрос в НСК, мес.</th><th>{ENG[e]}, место</th><th>Было</th><th>Сейчас, чел./мес.</th><th>+ в топ-3</th></tr></thead>
+          <thead><tr>{sort.th('query', 'Запрос · страница в выдаче', 'l')}{sort.th('demand', 'Спрос в НСК, мес.')}{sort.th('position', `${ENG[e]}, место`)}
+            {sort.th('prev', 'Было')}{sort.th('now', 'Сейчас, чел./мес.')}{sort.th('gain', '+ в топ-3')}</tr></thead>
           <tbody>
-            {rows.map((r) => {
+            {sort.apply(rows).map((r) => {
               const s = r[e]!;
               const d = s.position != null && s.prev != null ? s.prev - s.position : null;
               return (
