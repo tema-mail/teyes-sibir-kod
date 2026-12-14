@@ -7,6 +7,8 @@ import ProductCard from '../islands/ProductCard';
 import Viewed from '../islands/Viewed';
 import ProductMeta from '../islands/ProductMeta';
 import { PERKS, DETAILS, COMPARE } from '../data/card-details';
+// Вкладки карточек Tilda (кроме «Доставка» и «Характеристики»): scripts/tilda_opisanie.py, решение Артёма 13.12.2026
+import TILDA_TABS from '../data/tilda-opisanie.json';
 import { PRODUCTS, videoList, img, similar, toCard, type Product } from '../lib/catalog';
 import { u, SITE, ASSET } from '../lib/site';
 import { productSeo, crumbs, ldScript } from '../lib/seo';
@@ -25,6 +27,9 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const text = esc(p.text.replace(/&(quot|nbsp|amp|lt|gt|apos|#39);/g, (_, k) => ENT[k]))
   .replace(/&lt;(\/?)(p|strong|h3|ul|li|br)\s*\/?&gt;/gi, (_, sl, tag) => `<${sl}${tag.toLowerCase()}>`).replace(/\n/g, '<br>');
 const details = DETAILS[p.id];
+const tabs = ((TILDA_TABS as Record<string, [string, string][]>)[p.id] || []);
+const tabDescr = tabs.filter(([t]) => t.toLowerCase() === 'описание').map(([, h]) => h);
+const tabOther = tabs.filter(([t]) => t.toLowerCase() !== 'описание');
 const productHref = (id: string) => { const x = PRODUCTS.find((y) => y.id === id); return x ? u(x.path + '/') : undefined; };
 const perkHref = (href: string) => (href === 'tg' ? SITE.telegram : u(href));
 const videos = videoList(p);
@@ -116,12 +121,19 @@ const mark = toCard(p).mark; // «Скидка» – по ценам (catalog.ts
         <dl class="specs">{p.characteristics.map((c) => (<><dt>{c.title}</dt><dd>{c.value}</dd></>))}</dl>
       </section>
     )}
-    {p.text && (
+    {(p.text || tabDescr.length > 0) && (
       <section class="product__block">
         <h2>Описание</h2>
-        <div class="product__text" set:html={text} />
+        {p.text && <div class="product__text" set:html={text} />}
+        {tabDescr.map((h) => <div class="product__text" set:html={h} />)}
       </section>
     )}
+    {tabOther.map(([t, h]) => (
+      <section class="product__block">
+        <h2>{t}</h2>
+        <div class="product__text" set:html={h} />
+      </section>
+    ))}
       </>
     )}
 
