@@ -10,7 +10,8 @@ import collections, html, json, re, sys
 from pathlib import Path
 
 dist = Path(sys.argv[1] if len(sys.argv) > 1 else 'site/dist')
-pages = [f for f in dist.rglob('index.html') if '/tproduct/' in str(f)]
+# карточки на ЧПУ (с 15.12.2026 без /tproduct/) – по разметке Product
+pages = [f for f in dist.rglob('index.html') if re.search(r'"@type":\s*"Product"', f.read_text(encoding='utf-8'))]
 bad = collections.Counter(); tl, dl = [], []; titles = collections.Counter(); descs = collections.Counter(); first = {}
 for f in pages:
     s = f.read_text(encoding='utf-8')

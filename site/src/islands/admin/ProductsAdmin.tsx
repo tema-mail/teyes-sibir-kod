@@ -5,16 +5,17 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Product } from '../../lib/catalog';
 import ProductEditor from './ProductEditor';
 import GhConnect from './GhConnect';
-import { PRODUCTS_PATH, IMG_DIR, VIDEO_DIR, buildOf, commit, humanError, getToken, readJson, productsText, slugify, type FileChange } from './gh';
+import { PRODUCTS_PATH, IMG_DIR, VIDEO_DIR, buildOf, commit, humanError, getToken, readJson, productsText, type FileChange } from './gh';
+import { productPath, sectionPrefix } from '../../lib/chpu';
 
 type Sec = { slug: string; name: string };
 const RAW = `https://raw.githubusercontent.com/tema-mail/teyes-sibir-kod/main/${PRODUCTS_PATH}`;
 type Status = { kind: 'idle' | 'saving' | 'building' | 'done' | 'error'; text: string; url?: string; sha?: string };
 const rub = (n: number) => new Intl.NumberFormat('ru-RU').format(Math.round(n)) + ' ₽';
 const minPrice = (p: Product) => (p.editions.length ? Math.min(...p.editions.map((e) => e.price || p.price)) : p.price);
-/** Адрес новой карточки – как у Tilda: /store/catalog/<марка>/tproduct/<id>-<имя>. */
-const pathFor = (section: string, id: string, title: string) =>
-  `${section === 'teyes' ? '/store/catalog_teyes' : section === 'catalog' ? '/store/catalog' : `/store/catalog/${section}`}/tproduct/${id}-${slugify(title)}`;
+/** Адрес новой карточки – ЧПУ (lib/chpu.ts): /store/catalog/<марка>/<имя по-английски>; занятый – с -2. */
+const pathFor = (section: string, title: string, items: Product[]) =>
+  productPath(sectionPrefix(section), title, new Set(items.map((p) => p.path)));
 
 export default function ProductsAdmin({ sections, base }: { sections: Sec[]; base: string }) {
   const [raw, setRaw] = useState<Product[] | null>(null);
@@ -126,7 +127,7 @@ export default function ProductsAdmin({ sections, base }: { sections: Sec[]; bas
     const isNew = !p.id;
     const id = isNew ? String(Date.now()) : p.id;
     const next: Product = { ...p, id, title: p.title.trim(), brand: brandOf(p.section),
-      path: p.path || pathFor(p.section, id, p.title) };
+      path: p.path || pathFor(p.section, p.title, raw ?? []) };
     setEdit(null); history.replaceState(null, '', location.pathname);
     await persist((list) => (list.some((x) => x.id === id) ? list.map((x) => (x.id === id ? next : x)) : [next, ...list]),
       `${isNew ? 'новый товар' : 'товар'} «${next.title}»`, [...up.photos.map((f) => ({ path: `${IMG_DIR}/${f.name}`, base64: f.base64 })),
