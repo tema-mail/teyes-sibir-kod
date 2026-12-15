@@ -11,6 +11,8 @@ const rub = (n: number) => new Intl.NumberFormat('ru-RU').format(Math.round(n)) 
 /** Страниц в ветке: сам узел с адресом и все потомки с адресом. */
 const count = (n: TreeNode): number => n.c.reduce((s, c) => s + (c.u ? 1 : 0) + count(c), 0);
 const products = (n: TreeNode): number => n.c.reduce((s, c) => s + (c.k === 'Карточка товара' ? 1 : 0) + products(c), 0);
+const hiddenProducts = (n: TreeNode): number => n.c.reduce((s, c) => s + (c.k === 'Карточка товара' && c.hidden ? 1 : 0) + hiddenProducts(c), 0);
+const num = (n: number) => new Intl.NumberFormat('ru-RU').format(n);
 
 function Row({ node, depth, p, kids }: { node: TreeNode; depth: number; p: Props; kids?: number }) {
   const pad = { paddingLeft: `${depth * 22}px` };
@@ -56,9 +58,15 @@ export default function PagesTree(p: Props) {
   if (err) return <div class="prow"><span></span><span class="muted">Дерево страниц собирается при выкладке сайта – здесь его нет (ответ {err}).</span></div>;
   if (!tree) return <div class="prow"><span></span><span class="muted">Загружаю страницы…</span></div>;
   const total = tree.reduce((s, t) => s + (t.u ? 1 : 0) + count(t), 0);
+  const prod = tree.reduce((s, t) => s + products(t), 0);
+  const hid = tree.reduce((s, t) => s + hiddenProducts(t), 0);
   return (
     <>
-      <div class="pgroup">Всего страниц <span>{total}</span></div>
+      {/* Артём 15.12: над Главной – сколько страниц (каталоги входят) и отдельно сколько товаров */}
+      <div class="ptotal">
+        <span>Страниц <b>{num(total - prod)}</b> <i>вместе с каталогами</i></span>
+        <span>Товаров <b>{num(prod)}</b>{hid > 0 && <i>из них скрыто {num(hid)}</i>}</span>
+      </div>
       {tree.map((t) => (t.u === '/' ? <div class="prow"><Row node={t} depth={0} p={p} /></div> : <Branch node={t} depth={0} p={p} />))}
     </>
   );
