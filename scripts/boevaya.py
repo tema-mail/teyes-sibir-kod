@@ -14,7 +14,7 @@
 - canonical есть у каждой страницы.
 HTML хранится сжатым (index.html.gz + пустой index.html для try_files): nginx gzip_static always + gunzip.
 """
-import csv, gzip, hashlib, html, pathlib, re, shutil, sys, urllib.parse
+import csv, gzip, hashlib, html, json, pathlib, re, shutil, sys, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB, DIST, OUT = ROOT / 'public', ROOT / 'site/dist', ROOT / 'boevoy'
@@ -92,6 +92,11 @@ def redirects():
         target = f'/works/{WORKS_ALIAS.get(brand, brand)}'
         if (OUT / target.lstrip('/') / 'index.html').exists():
             red[f'/work/{brand}'] = target
+    # цель – прежний адрес карточки (/…/tproduct/<номер>-…, до ЧПУ 15.12.2026): сразу на карточку, без второго 301
+    for k, v in red.items():
+        tp = re.search(r'/tproduct/(\d+)', v)
+        if tp and tp.group(1) in PID:
+            red[k] = PID[tp.group(1)]
     # цепочки 301→301 сворачиваем в один переход
     for k in list(red):
         seen, t = {k}, red[k]
@@ -116,7 +121,7 @@ ROBOTS = re.compile(r'<meta\s+name=["\'](?:robots|googlebot)["\'][^>]*>\s*', re.
 
 
 PID = {}  # номер товара Tilda → адрес карточки на коде (заполняет main)
-TPRODUCT = re.compile(r'^(/[\w-]+)?/tproduct/(\d+)')
+TPRODUCT = re.compile(r'^(?:/[\w-]+)*/tproduct/(\d+)')
 WORKS_OLD = re.compile(r'^/works[_/]\s*([^/?#]+)$')  # старые ссылки в текстах: /works_Lexus, /works/Mercedes-Benz
 
 
@@ -129,11 +134,12 @@ def fix_links(text, red):
         t = red.get(low(path))
         if not t and len(path) > 1 and re.match(r'^/[^?#]*/(?=$|[?#])', path) and not re.search(r'\.\w+/?$', path.split('?')[0]):
             t = re.sub(r'/(?=$|[?#])', '', path, count=1)
-        tp = TPRODUCT.match(path)
-        if not t and tp and not (OUT / path.split('?')[0].lstrip('/') / 'index.html').exists():
+        cand = t or path  # старые ссылки бывают со слэшем на конце: правило выше уже срезало его
+        tp = TPRODUCT.match(cand)
+        if tp and not (OUT / cand.split('?')[0].lstrip('/') / 'index.html').exists():
             # старые карточки до переезда магазина (/catalog_teyes/tproduct/…): та же карточка по номеру или магазин
-            t = PID.get(tp.group(2), '/store')
-            red[low(path)] = t
+            t = PID.get(tp.group(1), '/store')
+            red.setdefault(low(cand), t)
         wo = WORKS_OLD.match(urllib.parse.unquote(path))
         if not t and wo and not (OUT / path.lstrip('/') / 'index.html').exists():
             brand = re.sub(r'\s+', '_', wo.group(1).strip().lower()).replace('-benz', '')
@@ -194,10 +200,15 @@ def main():
             (OUT / path.lstrip('/') / 'index.html').unlink(missing_ok=True)
     for k in JUNK:
         drop(k)
-    for d in OUT.glob('store/**/tproduct/*/index.html'):
-        n = re.match(r'(\d+)', d.parent.name)
-        if n:
-            PID[n.group(1)] = '/' + d.parent.relative_to(OUT).as_posix()
+    # номер товара Tilda → адрес карточки: с 15.12.2026 карточки на ЧПУ (/store/catalog/<марка>/<имя>), номера в адресе
+    # нет – берём из данных товаров. Старые ссылки со страниц и адреса /…/tproduct/<номер>-… ведут на новую карточку.
+    for p in json.loads((ROOT / 'site/src/data/products.json').read_text(encoding='utf-8')):
+        if (OUT / p['path'].lstrip('/') / 'index.html').exists():
+            PID[p['id']] = p['path']
+    # удалённые дубли (15.12.2026, оставлен самый дешёвый): старый номер ведёт на оставшуюся карточку
+    for drop_id, keep_id in json.loads((ROOT / 'data/dubli.json').read_text(encoding='utf-8')).items():
+        if keep_id in PID:
+            PID[drop_id] = PID[keep_id]
     red = redirects()
     for k in red:  # страница-дубль, у которой есть 301, не выкладывается
         if k.startswith('/work/') and k.count('/') == 2:
