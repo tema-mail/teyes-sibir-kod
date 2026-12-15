@@ -1,6 +1,7 @@
 // Покупка на странице товара: вариант (память магнитолы – своя цена), доп. опции с доплатой, количество,
 // итог; «В корзину», «Оформить заказ», «Записаться на установку», избранное.
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { createPortal } from 'preact/compat';
 import type { Addon, Edition } from '../lib/catalog';
 import { addToCart, cart, isFav, lineKey, toggleFav, favs, sheet, useMounted } from '../lib/store';
 import PayBlock from './PayBlock';
@@ -46,6 +47,7 @@ export default function ProductBuy(p: Props) {
     Object.fromEntries(p.options.map((o) => [o.title, o.values[0]])));
   const [extra, setExtra] = useState<string[]>([]);
   const [qty, setQty] = useState(1);
+  const [more, setMore] = useState(false); // телефон: «Дополнительно» – первый пункт, остальные по кнопке
   favs.value; // подписка: сердечко перерисуется при изменении избранного
   const mounted = useMounted();
 
@@ -73,7 +75,7 @@ export default function ProductBuy(p: Props) {
   }, []);
 
   return (
-    <div class="buy" ref={box}>
+    <div class={PAY_BLOCK ? 'buy is-pay' : 'buy'} ref={box}>
       {PAY_BLOCK && (nocash || old) > base ? (
         // безналичная цена: своя (priceCard) или старая цена товара, если своей нет (у CC4 Pro 57 000 ₽)
         <PayBlock cash={unit} card={(nocash || old) + addonsSum} />
@@ -108,14 +110,20 @@ export default function ProductBuy(p: Props) {
       {p.addons.length > 0 && (
         <fieldset class="buy__group">
           <legend>Дополнительно</legend>
-          {p.addons.map((a) => (
-            <label class="buy__addon">
+          {p.addons.map((a, i) => (
+            <label class={`buy__addon${PAY_BLOCK && i > 0 && !more && !extra.includes(a.label) ? ' is-fold' : ''}`}>
               <input type="checkbox" checked={extra.includes(a.label)}
                 onChange={(e) => setExtra((e.target as HTMLInputElement).checked ? [...extra, a.label] : extra.filter((x) => x !== a.label))} />
               <span>{a.label}</span>
               {a.price > 0 && <em>+{rub(a.price)}</em>}
             </label>
           ))}
+          {PAY_BLOCK && p.addons.length > 1 && (
+            <button type="button" class="buy__more" aria-expanded={more} onClick={() => setMore(!more)}>
+              {more ? 'Свернуть' : `Ещё ${p.addons.length - 1} ${p.addons.length - 1 === 1 ? 'опция' : p.addons.length - 1 < 5 ? 'опции' : 'опций'}`}
+              <span aria-hidden="true">{more ? '▴' : '▾'}</span>
+            </button>
+          )}
         </fieldset>
       )}
       <div class="buy__row">
@@ -131,14 +139,21 @@ export default function ProductBuy(p: Props) {
         </button>
       </div>
       <div class="buy__row">
-        <a class="btn btn--ghost" href={p.orderHref} onClick={order}>Оформить заказ</a>
+        <a class="btn btn--ghost buy__order" href={p.orderHref} onClick={order}>Оформить заказ</a>
         <a class="btn btn--ghost" href={p.leadHref} data-lead={p.title}>Записаться на установку</a>
       </div>
+      {PAY_BLOCK && mounted && document.querySelector('.gallery') && createPortal(
+        // телефон: сердечко – на фото товара (на компьютере остаётся рядом с «В корзину»)
+        <button type="button" class={`buy__fav buy__fav--img${fav ? ' is-on' : ''}`} aria-pressed={fav}
+          aria-label={fav ? 'Убрать из избранного' : 'В избранное'} onClick={() => toggleFav(p.id)}>
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 5 6.5 5c2 0 3.3 1 4.1 2.2.1.1.3.1.4 0C11.8 6 13.1 5 15.1 5 18.6 5 20.7 8.4 19.2 11.8 17.1 16.4 12 21 12 21z" fill="currentColor" /></svg>
+        </button>, document.querySelector('.gallery')!)}
       <div class={`pbar${bar ? ' is-on' : ''}`} aria-hidden={!bar}>
         <img src={p.image} alt="" width="44" height="44" />
         <span class="pbar__title">{p.title}</span>
         <b>{rub(unit)}</b>
-        <button type="button" class="btn btn--accent" tabIndex={bar ? 0 : -1} onClick={() => { add(); sheet.value = 'cart'; }}>В корзину</button>
+        <button type="button" class="btn btn--accent pbar__cart" tabIndex={bar ? 0 : -1} onClick={() => { add(); sheet.value = 'cart'; }}>В корзину</button>
+        {PAY_BLOCK && <a class="btn btn--accent pbar__order" href={p.orderHref} tabIndex={bar ? 0 : -1} onClick={order}>Оформить заказ</a>}
       </div>
     </div>
   );
