@@ -1,5 +1,6 @@
 // Поле телефона форм на коде: флаг России и +7 стоят заранее, вводятся только 10 цифр (правила – lib/phone.ts).
-// value и onChange – цифры номера без +7.
+// value и onChange – цифры номера без +7. maxLength не ставим: вставка «+7 (913) 111-22-33» длиннее 15 знаков, браузер
+// обрезал бы её до маски и терял цифры (проверка 15.12) – лишнее срезает сама маска.
 import { phoneDigits, phoneView } from '../lib/phone';
 
 const Flag = () => (
@@ -12,7 +13,7 @@ export default function PhoneField({ value, onChange, invalid }: { value: string
   return (
     <span class="phone" aria-invalid={invalid ? 'true' : undefined}>
       <span class="phone__cc"><Flag />+7</span>
-      <input type="tel" inputmode="numeric" autocomplete="tel" placeholder="(999) 123-45-67" maxLength={15}
+      <input type="tel" inputmode="numeric" autocomplete="tel" placeholder="(999) 123-45-67"
         aria-label="Телефон, 10 цифр после +7" aria-invalid={invalid ? 'true' : undefined} value={phoneView(value)}
         onInput={(e) => {
           const el = e.target as HTMLInputElement;
