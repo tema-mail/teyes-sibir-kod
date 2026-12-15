@@ -8,7 +8,7 @@ name: Выкладка в бой (teyes-sibir.ru)
 on:
   push:
     branches: [main]
-    paths: ["public/**", "site/**", "scripts/boevaya.py", "data/karta.csv"]  # правка самого workflow сайт не меняет – запуск руками
+    paths: ["public/**", "site/**", "scripts/boevaya.py", "scripts/derevo_stranits.py", "data/karta.csv"]  # правка самого workflow сайт не меняет – запуск руками
   workflow_dispatch:
     inputs:
       dry:

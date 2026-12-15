@@ -16,8 +16,6 @@ HTML хранится сжатым (index.html.gz + пустой index.html дл
 """
 import csv, gzip, hashlib, html, json, pathlib, re, shutil, sys, urllib.parse
 
-import derevo_stranits
-
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB, DIST, OUT = ROOT / 'public', ROOT / 'site/dist', ROOT / 'boevoy'
 KARTA = ROOT / 'data/karta.csv'  # карта адресов Tilda → код (без колонок Метрики: репо публичный)
@@ -277,11 +275,17 @@ def main():
         (OUT / '404.html').write_text(re.sub(r'<head\b[^>]*>', lambda m: m.group(0) + '<meta name="robots" content="noindex" />', t, count=1), 'utf-8')
 
     # дерево страниц – только в кабинет (site/dist/admin уходит в admin-ui за входом), в боевую сборку не попадает
-    tree = derevo_stranits.write(DIST / 'admin' / 'stranitsy.json', heads,
-                                 json.loads((ROOT / 'site/src/data/products.json').read_text(encoding='utf-8')),
-                                 json.loads((ROOT / 'data/menu.json').read_text(encoding='utf-8')))
-    if tree['не разобрано']:
-        print(f'дерево страниц: не разобрано {len(tree["не разобрано"])} – {tree["не разобрано"][:10]}')
+    # сбой дерева не роняет выкладку сайта: кабинет покажет «дерево собирается», в журнале – причина
+    try:
+        import derevo_stranits
+        tree = derevo_stranits.write(DIST / 'admin' / 'stranitsy.json', heads,
+                                     json.loads((ROOT / 'site/src/data/products.json').read_text(encoding='utf-8')),
+                                     json.loads((ROOT / 'data/menu.json').read_text(encoding='utf-8')))
+        if tree['не разобрано']:
+            print(f'дерево страниц: не разобрано {len(tree["не разобрано"])} – {tree["не разобрано"][:10]}')
+    except Exception as e:  # noqa: BLE001 – любая ошибка дерева, сайт важнее
+        print(f'::warning::дерево страниц кабинета не собрано: {type(e).__name__}: {e}')
+        tree = {'узлов': 0, 'не разобрано': []}
 
     MAP.parent.mkdir(exist_ok=True)
     with open(MAP, 'w', encoding='utf-8') as fh:
