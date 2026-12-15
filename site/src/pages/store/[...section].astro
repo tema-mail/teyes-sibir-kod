@@ -43,7 +43,7 @@ const title = !section ? 'Магазин' : part ? part.title : slug ? sectionNa
 const cards = part ? byPart(part.uid).map(toCard) : slug ? bySection(slug).map(toCard) : [];
 const hrefs = Object.fromEntries(cards.map((c) => [c.id, u(c.path + '/')]));
 const h1 = !section ? 'Магазин TEYES SIBIR' : section.startsWith('catalog/') ? `Штатные магнитолы Teyes ${title}`
-  : slug === 'accessories' ? 'Аксессуары и рамки для магнитол Teyes' : title;
+  : slug === 'accessories' ? 'Аксессуары для магнитол Teyes' : title;
 // Служебная страница Tilda /store/catalog/<uid>-<марка> повторяет раздел марки – canonical на раздел (SEO, 10.11.2026)
 const twin = part && SECTIONS.find((x) => x.name.toLowerCase() === part.title.toLowerCase());
 const crumbList = [{ name: 'Главная', path: '/' }, ...(section ? [{ name: 'Магазин', path: '/store/' }] : []),

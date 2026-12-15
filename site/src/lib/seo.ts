@@ -188,8 +188,8 @@ export function sectionSeo(o: { h1: string; brand: string; cards: { title: strin
     ], DESCR_MAX);
   } else if (o.accessories) {
     title = fit([`${o.h1} – ${from}, Новосибирск`, `${o.h1} – ${from}`], TITLE_MAX);
-    description = fit([`${list(o.models.slice(0, 4).map((m) => m.toLowerCase()))} и переходные рамки для магнитол Teyes – ${from}. Подберём под машину и поставим в Новосибирске, ${ADDRESS}.`,
-      `Камеры, регистраторы и рамки для магнитол Teyes – ${from}. Подберём и поставим в Новосибирске, ${ADDRESS}.`], DESCR_MAX);
+    description = fit([`${list(o.models.slice(0, 4).map((m) => m.toLowerCase()))} для магнитол Teyes – ${from}. Подберём под машину и поставим в Новосибирске, ${ADDRESS}.`,
+      `Камеры, регистраторы и аксессуары для магнитол Teyes – ${from}. Подберём и поставим в Новосибирске, ${ADDRESS}.`], DESCR_MAX);
   } else {
     title = fit(n ? [`${o.h1} – ${from}, Новосибирск`, `${o.h1} – ${from}`, o.h1] : [`${o.h1} – установочный центр в Новосибирске`, o.h1], TITLE_MAX);
     description = o.lead && o.lead.length <= DESCR_MAX ? o.lead : fit(n
