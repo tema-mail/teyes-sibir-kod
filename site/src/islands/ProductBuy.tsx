@@ -6,8 +6,8 @@ import type { Addon, Edition } from '../lib/catalog';
 import { addToCart, cart, isFav, lineKey, toggleFav, favs, sheet, useMounted } from '../lib/store';
 import PayBlock from './PayBlock';
 
-/** Новый блок цены по способу оплаты (PayBlock) – пока только в сборке с PUBLIC_PAY_BLOCK=1, на боевом – старый вид. */
-const PAY_BLOCK = Boolean(import.meta.env.PUBLIC_PAY_BLOCK);
+/** Новый вид карточки (блок цены PayBlock, телефон – две кнопки) – на всех товарах с 15.12; PUBLIC_PAY_BLOCK=0 – старый вид. */
+const PAY_BLOCK = import.meta.env.PUBLIC_PAY_BLOCK !== '0';
 
 type Props = {
   id: string; title: string; path: string; image: string; price: number; priceOld: number; priceCard?: number;
@@ -76,9 +76,9 @@ export default function ProductBuy(p: Props) {
 
   return (
     <div class={PAY_BLOCK ? 'buy is-pay' : 'buy'} ref={box}>
-      {PAY_BLOCK && (nocash || old) > base ? (
-        // безналичная цена: своя (priceCard) или старая цена товара, если своей нет (у CC4 Pro 57 000 ₽)
-        <PayBlock cash={unit} card={(nocash || old) + addonsSum} />
+      {PAY_BLOCK ? (
+        // безналичная цена: своя (priceCard) или старая цена товара, если своей нет (у CC4 Pro 57 000 ₽); нет – 0
+        <PayBlock cash={unit} card={(nocash || old) > base ? (nocash || old) + addonsSum : 0} />
       ) : nocash > 0 ? (
         <div class="buy__prices">
           <div class="buy__cash">

@@ -1,12 +1,12 @@
 // Блок цены по способу оплаты (Артём 15.12, образец – скрин карточки BMW E46): одна крупная цена – наличными,
 // под чертой – «За безналичный расчёт» со значком СБП и «В рассрочку от … ₽/мес.» со значком Т-Банка.
-// Пока включается флагом сборки PUBLIC_PAY_BLOCK=1 (копия карточки на согласование), на боевом сайте – старый вид.
+// На всех товарах с 15.12 (Артём: «да, вводи на всех»); откат – сборка с PUBLIC_PAY_BLOCK=0.
 import { CashHint } from './ProductBuy';
 
-/** Рассрочка – за столько месяцев, платёж округляется вверх до 500 ₽ (57 000 ₽ → от 5 000 ₽/мес.). */
-export const INSTALLMENT_MONTHS = 12;
-export const INSTALLMENT_STEP = 500;
-export const monthly = (sum: number) => Math.ceil(sum / INSTALLMENT_MONTHS / INSTALLMENT_STEP) * INSTALLMENT_STEP;
+/** Рассрочка – одна сумма на всех товарах, калькулятор позже (Артём 15.12: «везде от 2500 рублей в месяц»). */
+export const INSTALLMENT_FROM = 2500;
+/** Дешевле этой цены строку рассрочки не показываем: платёж 2 500 ₽/мес. за кабель в 900 ₽ – бессмыслица. */
+export const INSTALLMENT_MIN_PRICE = 5000;
 
 const rub = (n: number) => new Intl.NumberFormat('ru-RU').format(Math.round(n)) + ' ₽';
 
@@ -32,15 +32,20 @@ const Tbank = () => (
   </svg>
 );
 
+/** card – безналичная цена; 0, если у товара её нет: тогда без строки безнала и без «со скидкой за наличный». */
 export default function PayBlock({ cash, card }: { cash: number; card: number }) {
+  const hasCard = card > cash;
+  const hasInstallment = cash >= INSTALLMENT_MIN_PRICE;
   return (
     <div class="pay">
-      <span class="pay__lead">Цена указана со скидкой за наличный расчёт <CashHint /></span>
+      {hasCard && <span class="pay__lead">Цена указана со скидкой за наличный расчёт <CashHint /></span>}
       <b class="pay__cash">{rub(cash)}</b>
-      <div class="pay__rows">
-        <div class="pay__row"><Sbp /><span>За безналичный расчёт:</span><b>{rub(card)}</b></div>
-        <div class="pay__row"><Tbank /><span>В рассрочку:</span><b>от {rub(monthly(card))} / мес.</b></div>
-      </div>
+      {(hasCard || hasInstallment) && (
+        <div class="pay__rows">
+          {hasCard && <div class="pay__row"><Sbp /><span>За безналичный расчёт:</span><b>{rub(card)}</b></div>}
+          {hasInstallment && <div class="pay__row"><Tbank /><span>В рассрочку:</span><b>от {rub(INSTALLMENT_FROM)} / мес.</b></div>}
+        </div>
+      )}
     </div>
   );
 }

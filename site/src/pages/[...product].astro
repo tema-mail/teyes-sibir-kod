@@ -39,9 +39,9 @@ const slides: { name: string; video: false | { file: string; poster: string; sou
 // title, description, первый абзац, keywords и разметка – src/lib/seo.ts (SAG, 10.11.2026)
 const seo = productSeo(p);
 const mark = toCard(p).mark; // «Скидка» – по ценам (catalog.ts onSale), иначе метка из админки
-// Новый вид карточки (PUBLIC_PAY_BLOCK=1, Артём 15.12: «грязновата история»): над ценой только название, без строки
+// Новый вид карточки (на всех товарах, PUBLIC_PAY_BLOCK=0 – старый; Артём 15.12: «грязновата история»): над ценой только название, без строки
 // «Модель магнитолы» (модель уже в заголовке) и без SEO-абзаца – он уходит в конец «Описания»
-const PAY = Boolean(import.meta.env.PUBLIC_PAY_BLOCK);
+const PAY = import.meta.env.PUBLIC_PAY_BLOCK !== '0';
 ---
 <Base title={seo.title} description={seo.description} keywords={seo.keywords} image={seo.image} ogType="product">
   <div class="wrap product">

@@ -161,6 +161,7 @@
 .pay__lead { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--tx-muted); white-space: nowrap; } /* «?» – в той же строке */
 .pay__lead .buy__hint button { margin-left: 0; vertical-align: 0; }
 .pay__cash { font-size: 40px; line-height: 1.1; font-family: var(--tx-display); font-weight: 700; padding-bottom: 14px; border-bottom: 1px solid var(--tx-line); }
+.pay__cash:last-child { padding-bottom: 0; border-bottom: 0; } /* товар без безнала и рассрочки – только цена */
 .pay__rows { display: grid; gap: 12px; padding-top: 4px; }
 .pay__row { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 12px; align-items: center; font-size: 17px; }
 .pay__row > span { color: var(--tx-muted); }
