@@ -141,7 +141,7 @@ def build(pages: dict[str, tuple[str, str]], products: list[dict], menu) -> list
         nm = name_of(*pages[u]) if u in pages else (p['title'] if p else u)
         if p:
             nd = node(p['title'], u, 'Карточка товара')
-            nd.update(id=p['id'], img=(p.get('images') or [''])[0], price=min_price(p), hidden=bool(p.get('hidden')) or u not in pages)
+            nd.update(id=p['id'], img=(p.get('images') or [''])[0], price=min_price(p), f=len(p.get('editions') or []) > 1, hidden=bool(p.get('hidden')) or u not in pages)
         else:
             nd = node(nm, u, 'Страница')
         if u.startswith('/blog'):
@@ -157,6 +157,7 @@ def build(pages: dict[str, tuple[str, str]], products: list[dict], menu) -> list
             hub = re.fullmatch(r'/(?:works|work|nashi-raboty)/([^/]+)', u)
             nd['k'] = 'Хаб' if hub and hub.group(1) in works_brands else 'Работа'
             if u in ('/work', '/nashi-raboty'):
+                nd['k'] = 'Хаб'
                 tops['Наши работы']['c'].append(nd)
                 continue
             works_brand(slug)['c'].append(nd)
@@ -183,7 +184,7 @@ def build(pages: dict[str, tuple[str, str]], products: list[dict], menu) -> list
         if hub:
             nd['u'], nd['k'] = hub['u'], 'Хаб'
             nd['c'].remove(hub)
-    tops['Наши работы']['c'].sort(key=lambda x: (x['n'] == 'Другие марки', x['n'].lower()))
+    tops['Наши работы']['c'].sort(key=lambda x: (bool(x['c']) or x['u'] is None, x['n'] == 'Другие марки', x['n'].lower()))
     return [tops[n] for n, _ in TOP]
 
 
