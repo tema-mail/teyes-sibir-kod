@@ -16,6 +16,8 @@ HTML хранится сжатым (index.html.gz + пустой index.html дл
 """
 import csv, gzip, hashlib, html, json, pathlib, re, shutil, sys, urllib.parse
 
+import derevo_stranits
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB, DIST, OUT = ROOT / 'public', ROOT / 'site/dist', ROOT / 'boevoy'
 KARTA = ROOT / 'data/karta.csv'  # карта адресов Tilda → код (без колонок Метрики: репо публичный)
@@ -215,6 +217,7 @@ def main():
             drop(k)
 
     pages, stat = [], {'metrika': 0, 'canonical': 0, 'links': 0, 'works': 0}
+    heads = {}  # адрес → (title, h1): дерево страниц для кабинета (derevo_stranits.py)
     for f in sorted(OUT.rglob('*')):
         if not f.is_file() or f.suffix not in TEXT:
             continue
@@ -248,6 +251,9 @@ def main():
             # в карту – только канонические адреса (сверка 14.12: 74 дубля /store/catalog/<номер>-<марка> → /store/catalog/<марка>)
             if own and not path.startswith(('/order', '/favorites', '/thankpage', '/cart')):
                 pages.append(path)
+                t, h = re.search(r'<title>(.*?)</title>', new, re.S), re.search(r'<h1[^>]*>(.*?)</h1>', new, re.S | re.I)
+                heads[path.rstrip('/') or '/'] = (html.unescape(re.sub(r'<[^>]+>', ' ', t.group(1))) if t else '',
+                                                  html.unescape(re.sub(r'<[^>]+>', ' ', h.group(1))) if h else '')
         if new != text:
             f.write_text(new, 'utf-8', errors='surrogateescape')
 
@@ -269,6 +275,13 @@ def main():
     if fail.exists():  # своя страница 404 Tilda – тот же вид сайта
         t = fix_links(rebase(ROBOTS.sub('', fail.read_text('utf-8'))), red)
         (OUT / '404.html').write_text(re.sub(r'<head\b[^>]*>', lambda m: m.group(0) + '<meta name="robots" content="noindex" />', t, count=1), 'utf-8')
+
+    # дерево страниц – только в кабинет (site/dist/admin уходит в admin-ui за входом), в боевую сборку не попадает
+    tree = derevo_stranits.write(DIST / 'admin' / 'stranitsy.json', heads,
+                                 json.loads((ROOT / 'site/src/data/products.json').read_text(encoding='utf-8')),
+                                 json.loads((ROOT / 'data/menu.json').read_text(encoding='utf-8')))
+    if tree['не разобрано']:
+        print(f'дерево страниц: не разобрано {len(tree["не разобрано"])} – {tree["не разобрано"][:10]}')
 
     MAP.parent.mkdir(exist_ok=True)
     with open(MAP, 'w', encoding='utf-8') as fh:
@@ -307,7 +320,8 @@ def main():
         f.write_bytes(b'')
     size = sum(f.stat().st_size for f in OUT.rglob('*') if f.is_file()) / 2**20
     print(f'страниц в sitemap {len(pages)}, 301 в карте {len(red)}, Метрика вставлена {stat["metrika"]}, canonical добавлен {stat["canonical"]},'
-          f' страниц с исправленными ссылками {stat["links"]}, разделов работ с новым title {stat["works"]}')
+          f' страниц с исправленными ссылками {stat["links"]}, разделов работ с новым title {stat["works"]},'
+          f' узлов в дереве кабинета {tree["узлов"]}')
     print(f'HTML {raw / 2**20:.0f} МБ → сжатым {gz / 2**20:.0f} МБ; вся боевая сборка {size:.0f} МБ')
 
 
