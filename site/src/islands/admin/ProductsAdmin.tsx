@@ -1,12 +1,14 @@
 // Раздел «Товары» админки (перенесён из админки Elite Rose, данные – магазин TEYES SIBIR): разделы-марки слева,
 // поиск, сортировка, массовые действия, редактор товара. С ключом GitHub изменения одним коммитом попадают
 // в site/src/data/products.json (+ фото в site/public/img/p), и сайт пересобирается сам. Без ключа – просмотр.
+import { Fragment } from 'preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Product } from '../../lib/catalog';
 import ProductEditor from './ProductEditor';
 import GhConnect from './GhConnect';
 import { PRODUCTS_PATH, IMG_DIR, VIDEO_DIR, buildOf, commit, humanError, getToken, readJson, productsText, type FileChange } from './gh';
 import { productPath, sectionPrefix } from '../../lib/chpu';
+import { slugsOf, type CatNode } from '../../lib/adminCatalogs';
 
 type Sec = { slug: string; name: string };
 const RAW = `https://raw.githubusercontent.com/tema-mail/teyes-sibir-kod/main/${PRODUCTS_PATH}`;
@@ -17,11 +19,24 @@ const minPrice = (p: Product) => (p.editions.length ? Math.min(...p.editions.map
 const pathFor = (section: string, title: string, items: Product[]) =>
   productPath(sectionPrefix(section), title, new Set(items.map((p) => p.path)));
 
-export default function ProductsAdmin({ sections, base }: { sections: Sec[]; base: string }) {
+export default function ProductsAdmin({ sections, tree, base }: { sections: Sec[]; tree: CatNode[]; base: string }) {
   const [raw, setRaw] = useState<Product[] | null>(null);
   const [connected, setConnected] = useState(false);
   const [showConnect, setShowConnect] = useState(false);
+  // sec – 'all', 'hidden' или ключ каталога слева (адрес на сайте); каталог показывает товары свои и вложенных
   const [sec, setSec] = useState('all');
+  const [open, setOpen] = useState<Set<string>>(new Set());
+  const nodes = useMemo(() => {
+    const m = new Map<string, { node: CatNode; slugs: Set<string> }>();
+    const walk = (n: CatNode) => { m.set(n.key, { node: n, slugs: new Set(slugsOf(n)) }); n.children?.forEach(walk); };
+    tree.forEach(walk);
+    return m;
+  }, [tree]);
+  const cur = nodes.get(sec);
+  const pick = (n: CatNode) => {
+    setSec(n.key);
+    if (n.children) { const o = new Set(open); sec === n.key && o.has(n.key) ? o.delete(n.key) : o.add(n.key); setOpen(o); }
+  };
   const [q, setQ] = useState('');
   const [sort, setSort] = useState('site');
   const [sel, setSel] = useState<Set<string>>(new Set());
@@ -83,13 +98,14 @@ export default function ProductsAdmin({ sections, base }: { sections: Sec[]; bas
   }, [raw]);
   const shown = useMemo(() => {
     const s = q.trim().toLowerCase();
-    let out = (raw || []).filter((p) => (sec === 'all' || (sec === 'hidden' ? p.hidden : p.section === sec))
+    let out = (raw || []).filter((p) => (sec === 'all' || (sec === 'hidden' ? p.hidden : !!cur?.slugs.has(p.section)))
       && (!s || p.title.toLowerCase().includes(s) || p.id.includes(s) || p.model.toLowerCase().includes(s)));
     if (sort === 'price-asc') out = [...out].sort((a, b) => minPrice(a) - minPrice(b));
     if (sort === 'price-desc') out = [...out].sort((a, b) => minPrice(b) - minPrice(a));
     if (sort === 'name') out = [...out].sort((a, b) => a.title.localeCompare(b.title, 'ru'));
     return out;
-  }, [raw, sec, q, sort]);
+  }, [raw, sec, q, sort, cur]);
+  const countOf = (key: string) => { let n = 0; nodes.get(key)?.slugs.forEach((s) => (n += counts.get(s) || 0)); return n; };
   const [limit, setLimit] = useState(100);
   useEffect(() => setLimit(100), [sec, q, sort]);
 
@@ -143,9 +159,24 @@ export default function ProductsAdmin({ sections, base }: { sections: Sec[]; bas
   const moveTo = (ids: string[], slug: string) =>
     persist((list) => list.map((x) => (ids.includes(x.id) ? { ...x, section: slug, brand: brandOf(slug) } : x)), `в раздел «${name(slug)}»: ${ids.length} шт.`);
 
+  // кнопка каталога слева; у ветки (Комплекты Teyes, Камеры Teyes) – стрелка, повторный клик сворачивает
+  const catButton = (n: CatNode, depth: number) => {
+    const c = raw ? countOf(n.key) : null;
+    return (
+      <Fragment key={n.key}>
+        <button class={`${sec === n.key ? 'on' : ''}${c === 0 ? ' is-empty' : ''}`} style={depth ? `padding-left:${10 + depth * 16}px` : ''}
+          onClick={() => pick(n)} aria-expanded={n.children ? open.has(n.key) : undefined}>
+          <b>{n.children && <i class={`pa__caret${open.has(n.key) ? ' is-open' : ''}`}>›</i>}{n.name}</b><span>{c ?? '…'}</span>
+        </button>
+        {n.children && open.has(n.key) && n.children.map((k) => catButton(k, depth + 1))}
+      </Fragment>
+    );
+  };
   const allOn = shown.length > 0 && shown.slice(0, limit).every((p) => sel.has(p.id));
   const toggle = (id: string) => { const s = new Set(sel); s.has(id) ? s.delete(id) : s.add(id); setSel(s); };
-  const blank = (): Product => ({ id: '', path: '', section: sec !== 'all' && sec !== 'hidden' ? sec : 'teyes', brand: '', title: '',
+  // новый товар – в открытый каталог, если у него есть раздел товаров; иначе (Комплекты, пустой каталог) – в Магнитолы Teyes
+  const blankSec = cur?.node.slug && sections.some((s) => s.slug === cur.node.slug) ? cur.node.slug : 'teyes';
+  const blank = (): Product => ({ id: '', path: '', section: blankSec, brand: '', title: '',
     descr: '', text: '', price: 0, priceOld: 0, mark: '', model: '', sort: 0, options: [], editions: [], addons: [],
     characteristics: [], images: [], parts: [] });
 
@@ -162,15 +193,13 @@ export default function ProductsAdmin({ sections, base }: { sections: Sec[]; bas
         <aside class="pa__side">
           <p class="pa__cap">Разделы</p>
           <button class={sec === 'all' ? 'on' : ''} onClick={() => setSec('all')}>Все товары<span>{raw?.length ?? '…'}</span></button>
-          {sections.map((s) => (
-            <button class={sec === s.slug ? 'on' : ''} onClick={() => setSec(s.slug)}>{s.name}<span>{counts.get(s.slug) || 0}</span></button>
-          ))}
+          {tree.map((n) => catButton(n, 0))}
           <button class={sec === 'hidden' ? 'on' : ''} onClick={() => setSec('hidden')}>Скрытые<span>{(raw || []).filter((p) => p.hidden).length}</span></button>
         </aside>
 
         <section class="pa__main">
           <div class="tools">
-            <h1>{sec === 'all' ? 'Все товары' : sec === 'hidden' ? 'Скрытые товары' : name(sec)} <span class="muted" style="font-size:15px;font-weight:400">{shown.length}</span></h1>
+            <h1>{sec === 'all' ? 'Все товары' : sec === 'hidden' ? 'Скрытые товары' : cur?.node.name ?? sec} <span class="muted" style="font-size:15px;font-weight:400">{shown.length}</span></h1>
             <input type="search" placeholder="Название, модель или номер" value={q} onInput={(e) => setQ((e.target as HTMLInputElement).value)} />
             <select value={sort} onChange={(e) => setSort((e.target as HTMLSelectElement).value)} aria-label="Сортировка">
               <option value="site">Как на сайте</option><option value="name">По названию</option>
@@ -210,7 +239,7 @@ export default function ProductsAdmin({ sections, base }: { sections: Sec[]; bas
                 </label>
               </div>
             ))}
-            {raw !== null && shown.length === 0 && <p class="muted" style="padding:28px;text-align:center">Ничего не найдено</p>}
+            {raw !== null && shown.length === 0 && <p class="muted" style="padding:28px;text-align:center">{cur && !q.trim() ? 'В этом каталоге пока нет товаров – страница каталога на сайте есть' : 'Ничего не найдено'}</p>}
             {shown.length > limit && <p style="padding:14px;text-align:center"><button class="btn" onClick={() => setLimit(limit + 200)}>Показать ещё ({shown.length - limit})</button></p>}
           </div>
         </section>

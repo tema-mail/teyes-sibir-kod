@@ -5,10 +5,14 @@ import Admin from '../../layouts/Admin.astro';
 import ProductsAdmin from '../../islands/admin/ProductsAdmin';
 import { SECTIONS, sectionName } from '../../lib/catalog';
 import { BASE } from '../../lib/site';
+import { catalogTree } from '../../lib/adminCatalogs';
+import menu from '../../../../data/menu.json';
 const sections = [...SECTIONS].map((s) => ({ slug: s.slug, name: sectionName(s.slug) }))
   .sort((a, b) => (a.slug === 'teyes' ? -2 : a.slug === 'catalog' ? -1 : 0) - (b.slug === 'teyes' ? -2 : b.slug === 'catalog' ? -1 : 0)
     || a.name.localeCompare(b.name, 'ru'));
+// слева – каталоги как на сайте, со вложенностью и пустыми; sections – разделы с товарами (редактор, «Перенести в раздел»)
+const tree = catalogTree(menu.menus.store.sections, SECTIONS);
 ---
 <Admin title="Товары" active="products">
-  <ProductsAdmin client:load sections={sections} base={BASE} />
+  <ProductsAdmin client:load sections={sections} tree={tree} base={BASE} />
 </Admin>

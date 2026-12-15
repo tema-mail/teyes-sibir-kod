@@ -55,6 +55,12 @@ details.pcat details.pcat[open]>summary{background:#fdfbf7}
 .pa__side button:hover{background:#f4f5f4}
 .pa__side button.on{background:#005653;color:#fff}
 .pa__side button.on span{color:#8fe3d6}
+.pa__side{max-height:calc(100vh - 90px);overflow:auto}
+.pa__side button b{font-weight:400;display:flex;align-items:center;gap:6px;min-width:0}
+.pa__caret{font-style:normal;display:inline-block;width:10px;color:#8a938f;transition:transform .15s}
+.pa__caret.is-open{transform:rotate(90deg)}
+.pa__side button.on .pa__caret{color:#fff}
+.pa__side button.is-empty:not(.on){color:#8a938f}
 .pa__bulk{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;margin-bottom:10px;background:#fffaf0;border:1px solid #f0d9a8;border-radius:10px}
 .pt{background:#fff;border:1px solid #e2e5e3;border-radius:10px;overflow:hidden}
 .pt__head,.pt__row{display:grid;grid-template-columns:28px 56px minmax(0,1.6fr) minmax(0,1.3fr) 130px 70px 60px;gap:14px;align-items:center;padding:10px 16px}
