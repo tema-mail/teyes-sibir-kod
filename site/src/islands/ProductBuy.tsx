@@ -13,6 +13,8 @@ type Props = {
   id: string; title: string; path: string; image: string; price: number; priceOld: number; priceCard?: number;
   options: { title: string; values: string[] }[]; editions: Edition[]; addons: Addon[];
   orderHref: string; leadHref: string;
+  /** Окно записи: заголовок и машина товара, если она есть в названии (тогда машину не спрашиваем). */
+  leadTitle: string; car: string;
 };
 const rub = (n: number) => new Intl.NumberFormat('ru-RU').format(Math.round(n)) + ' ₽';
 
@@ -140,7 +142,9 @@ export default function ProductBuy(p: Props) {
       </div>
       <div class="buy__row">
         <a class="btn btn--ghost buy__order" href={p.orderHref} onClick={order}>Оформить заказ</a>
-        <a class="btn btn--ghost" href={p.leadHref} data-lead={p.title}>Записаться на установку</a>
+        <a class="btn btn--ghost" href={p.leadHref} data-lead={p.title} data-lead-title={p.leadTitle} data-lead-car={p.car}
+          data-lead-form="Запись на установку (карточка)"
+          data-lead-item={JSON.stringify({ id: p.id, title: p.title, path: p.path, variant, addons: extra, qty, price: unit })}>Записаться на установку</a>
       </div>
       {PAY_BLOCK && mounted && document.querySelector('.gallery') && createPortal(
         // телефон: сердечко – на фото товара (на компьютере остаётся рядом с «В корзину»)

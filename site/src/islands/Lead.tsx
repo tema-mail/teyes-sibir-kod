@@ -1,14 +1,33 @@
-// «Записаться на установку» на страницах на коде: окно с именем, телефоном и машиной → приёмник Tilda (те же
-// получатели, что у попапа записи сайта). Открывается по ссылкам [data-lead] (в data-lead – товар) и по кнопке
-// «Записаться» мега-меню ([data-book]): на этих страницах нет попапа Tilda, без окна она вела бы на «Контакты».
+// «Записаться на установку» на страницах на коде: окно с именем, телефоном и машиной → свой приёмник заявок.
+// Открывается по ссылкам [data-lead] (в data-lead – товар или работа) и по кнопке «Записаться» мега-меню ([data-book]).
+// Окно – под страницу (Артём 15.12: «уникализировать под каждую страницу… лишней инфы не запрашивай, а подтягивай»):
+//   data-lead-title – заголовок, data-lead-button – кнопка, data-lead-form – название заявки в кабинете;
+//   data-lead-car – машина известна по странице: поле «Машина» не показываем, она уходит в заявку сама;
+//   data-lead-item – JSON позиции (вариант, опции, цена), как в корзине.
+// Кнопка без своего data-lead (шапка, меню) берёт то, что знает страница: первую кнопку записи с товаром или работой.
+// Имя и телефон после отправки помнятся на этом устройстве и подставляются в следующий раз.
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { sendLead } from '../lib/forms';
 import { phoneFull } from '../lib/phone';
 import PhoneField from './PhoneField';
+import type { LeadItem } from '../lib/forms';
+
+type Ctx = { about: string; title: string; button: string; form: string; car: string; item: LeadItem | null };
+const MEMO = 'tx-lead-contact'; // имя и телефон посетителя – только в его браузере
+
+/** Что окно знает о странице: из нажатой кнопки, а у кнопки без товара (шапка, меню) – из кнопки записи на странице. */
+function context(t: HTMLElement): Ctx {
+  const src = t.getAttribute('data-lead') ? t : document.querySelector<HTMLElement>('[data-lead]:not([data-lead=""])') || t;
+  const a = (el: HTMLElement, k: string) => el.getAttribute(k) || '';
+  let item: LeadItem | null = null;
+  try { item = a(src, 'data-lead-item') ? JSON.parse(a(src, 'data-lead-item')) : null; } catch { item = null; }
+  return { about: a(src, 'data-lead'), car: a(src, 'data-lead-car'), item, title: a(t, 'data-lead-title') || a(src, 'data-lead-title'),
+    button: a(t, 'data-lead-button'), form: a(t, 'data-lead-form') || a(src, 'data-lead-form') };
+}
 
 export default function Lead({ policyHref, phone }: { policyHref: string; phone: string }) {
   const [open, setOpen] = useState(false);
-  const [about, setAbout] = useState('');
+  const [ctx, setCtx] = useState<Ctx>({ about: '', title: '', button: '', form: '', car: '', item: null });
   const [name, setName] = useState('');
   const [tel, setTel] = useState(''); // 10 цифр после +7
   const [car, setCar] = useState('');
@@ -25,7 +44,11 @@ export default function Lead({ policyHref, phone }: { policyHref: string; phone:
       if (!t || e.defaultPrevented) return;
       e.preventDefault();
       opener.current = t;
-      setAbout(t.getAttribute('data-lead') || '');
+      setCtx(context(t));
+      try { // подставить имя и телефон с прошлой заявки, если поля ещё пустые
+        const m = JSON.parse(localStorage.getItem(MEMO) || '{}');
+        setName((v) => v || m.name || ''); setTel((v) => v || m.tel || '');
+      } catch { /* приватный режим – просто пустые поля */ }
       setDone(false); setError(''); setOpen(true);
     };
     document.addEventListener('click', onClick);
@@ -50,16 +73,24 @@ export default function Lead({ policyHref, phone }: { policyHref: string; phone:
     if (!agree) { setError('Нужно согласие на обработку данных'); return; }
     setBusy(true);
     // Заявка – в свой приёмник (база кабинета + бот заявок)
-    const ok = await sendLead({ form: 'Запись на установку', name: name.trim(), phone: phoneFull(tel), consent: agree, comment: car.trim(),
-      items: about ? [{ id: '', title: about, path: location.pathname.replace(/^\/teyes-sibir-kod/, '').replace(/\/$/, ''), variant: '', addons: [], qty: 1, price: 0 }] : [] });
+    const path = location.pathname.replace(/^\/teyes-sibir-kod/, '').replace(/\/$/, '');
+    const item = ctx.item || (ctx.about ? { id: '', title: ctx.about, path, variant: '', addons: [], qty: 1, price: 0 } : null);
+    const comment = [ctx.car && `Машина: ${ctx.car}`, car.trim()].filter(Boolean).join('\n');
+    const ok = await sendLead({ form: ctx.form || 'Запись на установку', name: name.trim(), phone: phoneFull(tel), consent: agree, comment,
+      items: item ? [item] : [], total: item?.price ? item.price * item.qty : undefined });
     setBusy(false);
     if (!ok) { setError(`Не получилось отправить. Позвоните нам: ${phone}`); return; }
+    try { localStorage.setItem(MEMO, JSON.stringify({ name: name.trim(), tel })); } catch { /* приватный режим */ }
     setDone(true);
   };
 
   if (!open) return null;
+  const rub = (n: number) => new Intl.NumberFormat('ru-RU').format(n) + ' ₽';
+  // строка под заголовком: что подтянули со страницы – машина, вариант, опции, цена
+  const about = [ctx.about, ctx.car && !ctx.about.includes(ctx.car) ? ctx.car : '', ctx.item?.variant, ...(ctx.item?.addons || []).map((x) => `+ ${x}`),
+    ctx.item?.price ? rub(ctx.item.price) : ''].filter(Boolean).join(' · ');
   return (
-    <div class="lead" role="dialog" aria-modal="true" aria-label="Запись на установку">
+    <div class="lead" role="dialog" aria-modal="true" aria-label={ctx.title || 'Запись на установку'}>
       <button type="button" class="drawer__shade" aria-label="Закрыть" onClick={close} />
       <div class="lead__box" ref={box}>
         <button type="button" class="drawer__close lead__x" aria-label="Закрыть" onClick={close}>×</button>
@@ -71,15 +102,15 @@ export default function Lead({ policyHref, phone }: { policyHref: string; phone:
           </div>
         ) : (
           <form class="lead__form" onSubmit={submit} noValidate>
-            <h2>Запись на установку</h2>
+            <h2>{ctx.title || 'Запись на установку'}</h2>
             {about && <p class="lead__about">{about}</p>}
             <label class="field"><span>Имя *</span><input type="text" autocomplete="name" value={name} onInput={(e) => setName((e.target as HTMLInputElement).value)} /></label>
             <label class="field"><span>Телефон *</span><PhoneField value={tel} onChange={setTel} /></label>
-            <label class="field"><span>Машина и комментарий</span><input type="text" placeholder="Марка, модель, год" value={car} onInput={(e) => setCar((e.target as HTMLInputElement).value)} /></label>
+            {ctx.car ? null : <label class="field"><span>Ваша машина</span><input type="text" placeholder="Марка, модель, год" value={car} onInput={(e) => setCar((e.target as HTMLInputElement).value)} /></label>}
             <label class="check"><input type="checkbox" checked={agree} onChange={(e) => setAgree((e.target as HTMLInputElement).checked)} />
               <span>Согласен на обработку персональных данных по <a href={policyHref}>политике конфиденциальности</a></span></label>
             {error && <em class="field__err" role="alert">{error}</em>}
-            <button type="submit" class="btn btn--accent" disabled={busy}>{busy ? 'Отправляем…' : 'Записаться'}</button>
+            <button type="submit" class="btn btn--accent" disabled={busy}>{busy ? 'Отправляем…' : ctx.button || 'Записаться'}</button>
           </form>
         )}
       </div>
