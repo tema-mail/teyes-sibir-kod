@@ -144,6 +144,12 @@
 .field span { color: var(--tx-muted); }
 .field input, .field textarea { width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid var(--tx-line); border-radius: 12px; font: inherit; font-size: 16px; color: var(--tx-ink); background: var(--tx-bg); }
 .field input[aria-invalid='true'] { border-color: var(--tx-sale); }
+.phone { display: flex; align-items: center; min-height: 48px; border: 1px solid var(--tx-line); border-radius: 12px; background: var(--tx-bg); }
+.phone:focus-within { border-color: var(--tx-ink); }
+.phone[aria-invalid='true'] { border-color: var(--tx-sale); }
+.field .phone__cc { display: flex; align-items: center; gap: 6px; padding-left: 14px; font-size: 16px; color: var(--tx-ink); white-space: nowrap; }
+.phone__flag { flex: none; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15); }
+.field .phone input { min-height: 46px; padding-left: 8px; border: 0; border-radius: 0 12px 12px 0; background: transparent; outline: none; }
 .field em, .field__err { font-style: normal; font-size: 13px; color: var(--tx-sale); }
 .check { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; font-size: 14px; cursor: pointer; }
 .check input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--tx-accent); }

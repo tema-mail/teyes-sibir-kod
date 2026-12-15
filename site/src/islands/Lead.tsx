@@ -2,13 +2,15 @@
 // получатели, что у попапа записи сайта). Открывается по ссылкам [data-lead] (в data-lead – товар) и по кнопке
 // «Записаться» мега-меню ([data-book]): на этих страницах нет попапа Tilda, без окна она вела бы на «Контакты».
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { sendLead, phoneOk } from '../lib/forms';
+import { sendLead } from '../lib/forms';
+import { phoneFull } from '../lib/phone';
+import PhoneField from './PhoneField';
 
 export default function Lead({ policyHref, phone }: { policyHref: string; phone: string }) {
   const [open, setOpen] = useState(false);
   const [about, setAbout] = useState('');
   const [name, setName] = useState('');
-  const [tel, setTel] = useState('');
+  const [tel, setTel] = useState(''); // 10 цифр после +7
   const [car, setCar] = useState('');
   const [agree, setAgree] = useState(false);
   const [error, setError] = useState('');
@@ -44,11 +46,11 @@ export default function Lead({ policyHref, phone }: { policyHref: string; phone:
 
   const submit = async (e: Event) => {
     e.preventDefault();
-    if (!name.trim() || !phoneOk(tel)) { setError('Нужны имя и номер телефона, например +7 999 123-45-67'); return; }
+    if (!name.trim() || !phoneFull(tel)) { setError('Нужны имя и номер телефона: 10 цифр после +7'); return; }
     if (!agree) { setError('Нужно согласие на обработку данных'); return; }
     setBusy(true);
     // Заявка – в свой приёмник (база кабинета + бот заявок)
-    const ok = await sendLead({ form: 'Запись на установку', name: name.trim(), phone: tel.trim(), consent: agree, comment: car.trim(),
+    const ok = await sendLead({ form: 'Запись на установку', name: name.trim(), phone: phoneFull(tel), consent: agree, comment: car.trim(),
       items: about ? [{ id: '', title: about, path: location.pathname.replace(/^\/teyes-sibir-kod/, '').replace(/\/$/, ''), variant: '', addons: [], qty: 1, price: 0 }] : [] });
     setBusy(false);
     if (!ok) { setError(`Не получилось отправить. Позвоните нам: ${phone}`); return; }
@@ -72,7 +74,7 @@ export default function Lead({ policyHref, phone }: { policyHref: string; phone:
             <h2>Запись на установку</h2>
             {about && <p class="lead__about">{about}</p>}
             <label class="field"><span>Имя *</span><input type="text" autocomplete="name" value={name} onInput={(e) => setName((e.target as HTMLInputElement).value)} /></label>
-            <label class="field"><span>Телефон *</span><input type="tel" inputmode="tel" autocomplete="tel" value={tel} onInput={(e) => setTel((e.target as HTMLInputElement).value)} /></label>
+            <label class="field"><span>Телефон *</span><PhoneField value={tel} onChange={setTel} /></label>
             <label class="field"><span>Машина и комментарий</span><input type="text" placeholder="Марка, модель, год" value={car} onInput={(e) => setCar((e.target as HTMLInputElement).value)} /></label>
             <label class="check"><input type="checkbox" checked={agree} onChange={(e) => setAgree((e.target as HTMLInputElement).checked)} />
               <span>Согласен на обработку персональных данных по <a href={policyHref}>политике конфиденциальности</a></span></label>
