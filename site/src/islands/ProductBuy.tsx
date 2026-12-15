@@ -3,6 +3,10 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Addon, Edition } from '../lib/catalog';
 import { addToCart, cart, isFav, lineKey, toggleFav, favs, sheet, useMounted } from '../lib/store';
+import PayBlock from './PayBlock';
+
+/** Новый блок цены по способу оплаты (PayBlock) – пока только в сборке с PUBLIC_PAY_BLOCK=1, на боевом – старый вид. */
+const PAY_BLOCK = Boolean(import.meta.env.PUBLIC_PAY_BLOCK);
 
 type Props = {
   id: string; title: string; path: string; image: string; price: number; priceOld: number; priceCard?: number;
@@ -70,7 +74,10 @@ export default function ProductBuy(p: Props) {
 
   return (
     <div class="buy" ref={box}>
-      {nocash > 0 ? (
+      {PAY_BLOCK && (nocash || old) > base ? (
+        // безналичная цена: своя (priceCard) или старая цена товара, если своей нет (у CC4 Pro 57 000 ₽)
+        <PayBlock cash={unit} card={(nocash || old) + addonsSum} />
+      ) : nocash > 0 ? (
         <div class="buy__prices">
           <div class="buy__cash">
             <b>{rub(unit)}</b>
