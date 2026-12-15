@@ -2,7 +2,11 @@
 // формой «Cart» (как живая корзина teyes-sibir.ru). Онлайн-оплату и «Долями» проводит только Tilda – здесь их нет.
 import { useEffect, useState } from 'preact/hooks';
 import { cart, cartTotal, clearCart, setQty, removeFromCart } from '../lib/store';
-import { sendLead, phoneOk } from '../lib/forms';
+import { sendLead } from '../lib/forms';
+import { phoneFull } from '../lib/phone';
+import PhoneField from './PhoneField';
+
+const MEMO = 'tx-lead-contact'; // имя и телефон с прошлой заявки – как в окне записи (Lead.tsx)
 
 const rub = (n: number) => new Intl.NumberFormat('ru-RU').format(Math.round(n)) + ' ₽';
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, ''); // в корзине адрес товара – как на сайте, без подпапки копии
@@ -10,14 +14,17 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, ''); // в корзине �
 export default function Order({ storeHref, policyHref, phone }: { storeHref: string; policyHref: string; phone: string }) {
   const [ready, setReady] = useState(false);
   const [name, setName] = useState('');
-  const [tel, setTel] = useState('');
+  const [tel, setTel] = useState(''); // 10 цифр после +7
   const [email, setEmail] = useState('');
   const [car, setCar] = useState('');
   const [agree, setAgree] = useState(false);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState('');
-  useEffect(() => setReady(true), []);
+  useEffect(() => {
+    setReady(true);
+    try { const m = JSON.parse(localStorage.getItem(MEMO) || '{}'); setName((v) => v || m.name || ''); setTel((v) => v || m.tel || ''); } catch { /* приватный режим */ }
+  }, []);
 
   if (!ready) return null;
   if (done) return (
@@ -36,7 +43,7 @@ export default function Order({ storeHref, policyHref, phone }: { storeHref: str
     e.preventDefault();
     const er: Record<string, string> = {};
     if (!name.trim()) er.name = 'Напишите, как к вам обращаться';
-    if (!phoneOk(tel)) er.tel = 'Нужен номер телефона, например +7 999 123-45-67';
+    if (!phoneFull(tel)) er.tel = 'Нужен номер телефона: 10 цифр после +7';
     if (!agree) er.agree = 'Нужно согласие на обработку данных';
     setErrors(er);
     if (Object.keys(er).length) return;
@@ -44,11 +51,12 @@ export default function Order({ storeHref, policyHref, phone }: { storeHref: str
     const d = new Date(), pad = (n: number) => String(n).padStart(2, '0');
     const num = `${pad(d.getDate())}${pad(d.getMonth() + 1)}-${Math.floor(1000 + Math.random() * 9000)}`;
     // Заказ – в свой приёмник (база кабинета + бот заявок); номер заказа – в комментарий, его видит менеджер в боте
-    const ok = await sendLead({ form: 'Заказ', name: name.trim(), phone: tel.trim(), consent: agree, email: email.trim(),
+    const ok = await sendLead({ form: 'Заказ', name: name.trim(), phone: phoneFull(tel), consent: agree, email: email.trim(),
       comment: [`Заказ № ${num}`, car.trim()].filter(Boolean).join('\n'),
       total: cartTotal.value, items: items.map((i) => ({ id: i.id, title: i.title, path: i.path, variant: i.variant, addons: i.addons, qty: i.qty, price: i.price })) });
     setBusy(false);
     if (!ok) { setErrors({ send: `Не получилось отправить заказ. Позвоните нам: ${phone}` }); return; }
+    try { localStorage.setItem(MEMO, JSON.stringify({ name: name.trim(), tel })); } catch { /* приватный режим */ }
     clearCart();
     setDone(num);
   };
@@ -87,7 +95,7 @@ export default function Order({ storeHref, policyHref, phone }: { storeHref: str
           {errors.name && <em>{errors.name}</em>}
         </label>
         <label class="field"><span>Телефон *</span>
-          <input type="tel" autocomplete="tel" inputmode="tel" value={tel} onInput={(e) => setTel((e.target as HTMLInputElement).value)} aria-invalid={!!errors.tel} />
+          <PhoneField value={tel} onChange={setTel} invalid={!!errors.tel} />
           {errors.tel && <em>{errors.tel}</em>}
         </label>
         <label class="field"><span>Email</span>

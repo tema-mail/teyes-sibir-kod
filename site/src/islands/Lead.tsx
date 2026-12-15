@@ -3,7 +3,8 @@
 // Окно – под страницу (Артём 15.12: «уникализировать под каждую страницу… лишней инфы не запрашивай, а подтягивай»):
 //   data-lead-title – заголовок, data-lead-button – кнопка, data-lead-form – название заявки в кабинете;
 //   data-lead-car – машина известна по странице: поле «Машина» не показываем, она уходит в заявку сама;
-//   data-lead-item – JSON позиции (вариант, опции, цена), как в корзине.
+//   data-lead-item – JSON позиции (вариант, опции, цена), как в корзине;
+//   data-lead-car-hint – машина, которую посетитель скорее всего имеет в виду (страница работы): подставляется в поле, можно поправить.
 // Кнопка без своего data-lead (шапка, меню) берёт то, что знает страница: первую кнопку записи с товаром или работой.
 // Имя и телефон после отправки помнятся на этом устройстве и подставляются в следующий раз.
 import { useEffect, useRef, useState } from 'preact/hooks';
@@ -12,7 +13,7 @@ import { phoneFull } from '../lib/phone';
 import PhoneField from './PhoneField';
 import type { LeadItem } from '../lib/forms';
 
-type Ctx = { about: string; title: string; button: string; form: string; car: string; item: LeadItem | null };
+type Ctx = { about: string; title: string; button: string; form: string; car: string; hint: string; item: LeadItem | null };
 const MEMO = 'tx-lead-contact'; // имя и телефон посетителя – только в его браузере
 
 /** Что окно знает о странице: из нажатой кнопки, а у кнопки без товара (шапка, меню) – из кнопки записи на странице. */
@@ -21,13 +22,13 @@ function context(t: HTMLElement): Ctx {
   const a = (el: HTMLElement, k: string) => el.getAttribute(k) || '';
   let item: LeadItem | null = null;
   try { item = a(src, 'data-lead-item') ? JSON.parse(a(src, 'data-lead-item')) : null; } catch { item = null; }
-  return { about: a(src, 'data-lead'), car: a(src, 'data-lead-car'), item, title: a(t, 'data-lead-title') || a(src, 'data-lead-title'),
+  return { about: a(src, 'data-lead'), car: a(src, 'data-lead-car'), hint: a(src, 'data-lead-car-hint'), item, title: a(t, 'data-lead-title') || a(src, 'data-lead-title'),
     button: a(t, 'data-lead-button'), form: a(t, 'data-lead-form') || a(src, 'data-lead-form') };
 }
 
 export default function Lead({ policyHref, phone }: { policyHref: string; phone: string }) {
   const [open, setOpen] = useState(false);
-  const [ctx, setCtx] = useState<Ctx>({ about: '', title: '', button: '', form: '', car: '', item: null });
+  const [ctx, setCtx] = useState<Ctx>({ about: '', title: '', button: '', form: '', car: '', hint: '', item: null });
   const [name, setName] = useState('');
   const [tel, setTel] = useState(''); // 10 цифр после +7
   const [car, setCar] = useState('');
@@ -44,7 +45,9 @@ export default function Lead({ policyHref, phone }: { policyHref: string; phone:
       if (!t || e.defaultPrevented) return;
       e.preventDefault();
       opener.current = t;
-      setCtx(context(t));
+      const c = context(t);
+      setCtx(c);
+      if (c.hint) setCar((v) => v || c.hint);
       try { // подставить имя и телефон с прошлой заявки, если поля ещё пустые
         const m = JSON.parse(localStorage.getItem(MEMO) || '{}');
         setName((v) => v || m.name || ''); setTel((v) => v || m.tel || '');

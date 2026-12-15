@@ -88,7 +88,8 @@ const shown = (p: Photo) => !(hero && p.src === hero.src) && !(w?.before && p.sr
               {w.product && <li><span>Поставили</span>{w.product.model}</li>}
             </ul>
             <div class="wk__cta">
-              <button class="btn btn--accent" type="button" data-lead={about}>Подобрать на мою машину</button>
+              <button class="btn btn--accent" type="button" data-lead={about} data-lead-car-hint={car} data-lead-title={`Подберём ${w.product ? w.product.model : 'комплект'} на вашу машину`}
+                data-lead-button="Подобрать" data-lead-form="Подбор по работе">Подобрать на мою машину</button>
               <a class="btn btn--ghost" href={SITE.tel}>Позвонить</a>
             </div>
           </div>
@@ -137,7 +138,8 @@ const shown = (p: Photo) => !(hero && p.src === hero.src) && !(w?.before && p.sr
             </div>
             <div class="wk__cta">
               {w.product.path && <a class="btn btn--accent" href={u(w.product.path + '/')}>Смотреть в магазине</a>}
-              <button class="btn btn--ghost" type="button" data-lead={about}>Рассчитать на мою машину</button>
+              <button class="btn btn--ghost" type="button" data-lead={about} data-lead-car-hint={car} data-lead-title={`Рассчитаем ${w.product.model} на вашу машину`}
+                data-lead-button="Рассчитать" data-lead-form="Расчёт по работе">Рассчитать на мою машину</button>
             </div>
           </section>
         )}
@@ -153,7 +155,8 @@ const shown = (p: Photo) => !(hero && p.src === hero.src) && !(w?.before && p.sr
           <h2>Хотите так же на свою машину?</h2>
           <p>Пришлите фото штатной панели и год машины – подберём комплект и скажем, что сохранится из штатного.</p>
           <div class="wk__cta">
-            <button class="btn btn--accent" type="button" data-lead={about}>Оставить заявку</button>
+            <button class="btn btn--accent" type="button" data-lead={about} data-lead-car-hint={car} data-lead-title="Сделаем так же на вашу машину"
+              data-lead-button="Оставить заявку" data-lead-form="Заявка по работе">Оставить заявку</button>
             <a class="btn btn--ghost" href={SITE.telegram} target="_blank" rel="noopener">Написать в Telegram</a>
           </div>
         </section>
