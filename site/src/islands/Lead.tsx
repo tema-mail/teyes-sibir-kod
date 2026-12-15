@@ -77,8 +77,12 @@ export default function Lead({ policyHref, phone }: { policyHref: string; phone:
     setBusy(true);
     // Заявка – в свой приёмник (база кабинета + бот заявок)
     const path = location.pathname.replace(/^\/teyes-sibir-kod/, '').replace(/\/$/, '');
-    const item = ctx.item || (ctx.about ? { id: '', title: ctx.about, path, variant: '', addons: [], qty: 1, price: 0 } : null);
-    const comment = [ctx.car && `Машина: ${ctx.car}`, car.trim()].filter(Boolean).join('\n');
+    // приёмник берёт не больше 99 штук
+    const item = ctx.item ? { ...ctx.item, qty: Math.min(Math.max(ctx.item.qty, 1), 99) }
+      : ctx.about ? { id: '', title: ctx.about, path, variant: '', addons: [], qty: 1, price: 0 } : null;
+    // машину со страницы работы подставили за посетителя: не поменял – менеджер видит, что это машина из примера
+    const mine = car.trim() && ctx.hint && car.trim() === ctx.hint ? `${car.trim()} (подставлена со страницы работы, клиент не менял)` : car.trim();
+    const comment = [ctx.car && `Машина: ${ctx.car}`, mine].filter(Boolean).join('\n');
     const ok = await sendLead({ form: ctx.form || 'Запись на установку', name: name.trim(), phone: phoneFull(tel), consent: agree, comment,
       items: item ? [item] : [], total: item?.price ? item.price * item.qty : undefined });
     setBusy(false);

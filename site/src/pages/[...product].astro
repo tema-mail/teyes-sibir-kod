@@ -3,6 +3,7 @@
 // и доп. опции (остров ProductBuy), характеристики, описание, похожие товары, разметка Product для поиска.
 import Base from '../layouts/Base.astro';
 import ProductBuy from '../islands/ProductBuy';
+import { carFromTitle, leadTitle as leadTitleOf } from '../lib/lead';
 import ProductCard from '../islands/ProductCard';
 import Viewed from '../islands/Viewed';
 import ProductMeta from '../islands/ProductMeta';
@@ -42,15 +43,9 @@ const mark = toCard(p).mark; // «Скидка» – по ценам (catalog.ts
 // Новый вид карточки (на всех товарах, PUBLIC_PAY_BLOCK=0 – старый; Артём 15.12: «грязновата история»): над ценой только название, без строки
 // «Модель магнитолы» (модель уже в заголовке) и без SEO-абзаца – он уходит в конец «Описания»
 const PAY = import.meta.env.PUBLIC_PAY_BLOCK !== '0';
-// Окно записи под карточку (Артём 15.12): машина – из названия с марки раздела («… Teyes CC3L Audi A3 2003 - 2013» → «Audi A3
-// 2003 - 2013»), её в окне не спрашиваем; марки в названии нет (53 товара) или товар без машины (Teyes, аксессуары) – спросим.
-const UNIVERSAL = ['teyes', 'catalog', 'accessories', 'camera'];
-const brandWord = (p.brand || '').split(' ')[0];
-const at = !UNIVERSAL.includes(p.section) && brandWord ? p.title.toLowerCase().indexOf(brandWord.toLowerCase()) : -1;
-const car = at >= 0 ? p.title.slice(at).trim() : '';
-const model = (p.model || '').replace(/К/g, 'K').trim();
-const leadTitle = car ? `Установка ${model ? `Teyes ${model}` : 'магнитолы'} на ${car.split(/\s+(?=\(?\d{4})/)[0].split(' ').slice(0, 3).join(' ')}`
-  : /^teyes/i.test(p.title) ? `Установка ${p.title}` : `Установка: ${p.title.charAt(0).toLowerCase()}${p.title.slice(1)}`;
+// Окно записи под карточку (Артём 15.12): машина из названия не спрашивается, заголовок – модель и машина (lib/lead.ts)
+const car = carFromTitle(p.title, p.brand || '', p.section);
+const leadTitle = leadTitleOf(p.title, p.model || '', car);
 ---
 <Base title={seo.title} description={seo.description} keywords={seo.keywords} image={seo.image} ogType="product">
   <div class="wrap product">
