@@ -158,14 +158,16 @@
 
 /* ---------- Цена по способу оплаты (PayBlock, 15.12): наличные крупно, безнал и рассрочка строками ---------- */
 .pay { position: relative; display: grid; gap: 10px; padding: 22px 24px; border-radius: var(--tx-r); background: var(--tx-surface); }
-.pay__lead { font-size: 14px; color: var(--tx-muted); }
+.pay__lead { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--tx-muted); white-space: nowrap; } /* «?» – в той же строке */
+.pay__lead .buy__hint button { margin-left: 0; vertical-align: 0; }
 .pay__cash { font-size: 40px; line-height: 1.1; font-family: var(--tx-display); font-weight: 700; padding-bottom: 14px; border-bottom: 1px solid var(--tx-line); }
 .pay__rows { display: grid; gap: 12px; padding-top: 4px; }
 .pay__row { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 12px; align-items: center; font-size: 17px; }
 .pay__row > span { color: var(--tx-muted); }
 .pay__row > b { font-weight: 600; white-space: nowrap; }
 .pay__ico { justify-self: center; display: block; }
-@media (max-width: 480px) { .pay { padding: 18px; } .pay__cash { font-size: 34px; } .pay__row { font-size: 15px; gap: 10px; } }
+@media (max-width: 374px) { .pay__lead { font-size: 11px !important; } } /* узкие Android 360 px: «?» остаётся в блоке */
+@media (max-width: 480px) { .pay { padding: 18px 16px; } .pay__lead { font-size: 12px; gap: 4px; } .pay__lead .buy__hint button { width: 20px; height: 20px; } .pay__cash { font-size: 34px; } .pay__row { font-size: 15px; gap: 10px; } }
 
 /* ---------- Телефон, новый вид карточки (PAY_BLOCK, 15.12): «Дополнительно» свёрнуто, две кнопки, сердечко на фото ---------- */
 .buy__more, .buy__fav--img, .pbar__order { display: none; }
