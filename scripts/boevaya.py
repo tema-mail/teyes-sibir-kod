@@ -268,7 +268,7 @@ def main():
     (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /order\nDisallow: /favorites\nDisallow: /thankpage\n'
                                     'Disallow: /*?\nAllow: /*.css\nAllow: /*.js\n\n'
                                     + ''.join(f'Sitemap: {SITE}/{n}\n' for n in ('sitemap.xml', 'sitemap-store.xml', 'sitemap-feeds.xml')), 'utf-8')
-    (OUT / 'llms.txt').write_text(LLMS, 'utf-8')
+    (OUT / 'llms.txt').write_text(LLMS + llms_signalizacii(heads), 'utf-8')
     fail = PUB / 'fail/index.html'
     if fail.exists():  # своя страница 404 Tilda – тот же вид сайта
         t = fix_links(rebase(ROBOTS.sub('', fail.read_text('utf-8'))), red)
@@ -327,6 +327,18 @@ def main():
           f' страниц с исправленными ссылками {stat["links"]}, разделов работ с новым title {stat["works"]},'
           f' узлов в дереве кабинета {tree["узлов"]}')
     print(f'HTML {raw / 2**20:.0f} МБ → сжатым {gz / 2**20:.0f} МБ; вся боевая сборка {size:.0f} МБ')
+
+
+def llms_signalizacii(heads):
+    """Раздел llms.txt про сигнализации по маркам и моделям – из собранных страниц, руками список не ведём."""
+    k = '/services/alarm_installation/'
+    ps = sorted(p for p in heads if p.startswith(k))
+    if not ps:
+        return ''
+    return ('\n## Сигнализации с автозапуском по маркам и моделям\n'
+            'Комплект от 15 000 ₽, установка с автозапуском от 12 000 ₽, вместе от 27 000 ₽. Срок 4–6 часов, гарантия на установку 12 месяцев. '
+            'На каждой странице – таблица: по каким годам и ключам StarLine и Pandora обходят иммобилайзер без ключа в салоне.\n'
+            + ''.join(f'- [{" ".join(heads[p][1].split())}]({SITE}{p})\n' for p in ps))
 
 
 LLMS = """# TEYES Sibir

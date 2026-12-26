@@ -373,7 +373,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Freed",
@@ -383,7 +383,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Freed",
@@ -393,7 +393,7 @@
     "zapusk": "Кнопка",
     "motor": "гибрид",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Freed",
@@ -1425,7 +1425,7 @@
     "zapusk": "Ключ",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Corolla Axio",
@@ -2120,7 +2120,7 @@
     "do": 2026,
     "zapusk": "Кнопка",
     "motor": "",
-    "starline": "нет",
+    "starline": "есть",
     "pandora": "нет"
    },
    {
@@ -2373,7 +2373,7 @@
     "do": 2009,
     "zapusk": "Ключ",
     "motor": "",
-    "starline": "не изучен",
+    "starline": "зависит от версии",
     "pandora": "есть"
    },
    {
@@ -2384,7 +2384,7 @@
     "zapusk": "Ключ",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Yaris",
@@ -2394,7 +2394,7 @@
     "zapusk": "Ключ",
     "motor": "",
     "starline": "не изучен",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Yaris",
@@ -2404,7 +2404,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Yaris",
@@ -2414,7 +2414,7 @@
     "zapusk": "Кнопка",
     "motor": "гибрид",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Yaris",
@@ -3034,7 +3034,7 @@
     "zapusk": "Кнопка",
     "motor": "гибрид",
     "starline": "нет",
-    "pandora": "есть"
+    "pandora": "нет"
    },
    {
     "model": "X-Trail",
@@ -3054,7 +3054,7 @@
     "zapusk": "Кнопка",
     "motor": "гибрид",
     "starline": "нет",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "X-Trail",
@@ -3064,7 +3064,7 @@
     "zapusk": "Кнопка",
     "motor": "гибрид",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    }
   ],
   "pandora": [
@@ -3801,7 +3801,7 @@
     "zapusk": "",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    }
   ],
   "pandora": [
@@ -3967,6 +3967,16 @@
  },
  "kia/rio": {
   "versii": [
+   {
+    "model": "Rio",
+    "prav": false,
+    "ot": 2005,
+    "do": 2011,
+    "zapusk": "Ключ",
+    "motor": "",
+    "starline": "есть",
+    "pandora": "нет в базе"
+   },
    {
     "model": "Rio",
     "prav": false,
@@ -4692,7 +4702,7 @@
     "zapusk": "",
     "motor": "",
     "starline": "нет",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "2",
@@ -4870,7 +4880,7 @@
     "do": 2026,
     "zapusk": "Кнопка",
     "motor": "подзаряжаемый гибрид",
-    "starline": "нет",
+    "starline": "есть",
     "pandora": "нет в базе"
    },
    {
@@ -4879,6 +4889,16 @@
     "ot": 2020,
     "do": 2026,
     "zapusk": "Кнопка",
+    "motor": "",
+    "starline": "есть",
+    "pandora": "нет в базе"
+   },
+   {
+    "model": "Tiggo 7 Plus",
+    "prav": false,
+    "ot": 2022,
+    "do": 2024,
+    "zapusk": "",
     "motor": "",
     "starline": "есть",
     "pandora": "нет в базе"
@@ -5266,6 +5286,16 @@
     "pandora": "есть"
    },
    {
+    "model": "Impreza",
+    "prav": true,
+    "ot": 2023,
+    "do": 2026,
+    "zapusk": "Кнопка",
+    "motor": "",
+    "starline": "есть",
+    "pandora": "нет в базе"
+   },
+   {
     "model": "Impreza WRX",
     "prav": true,
     "ot": 2014,
@@ -5502,7 +5532,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Legacy",
@@ -5532,7 +5562,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Outback",
@@ -6876,7 +6906,7 @@
     "zapusk": "",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Polo Sedan",
@@ -7075,6 +7105,16 @@
     "zapusk": "",
     "motor": "",
     "starline": "нет",
+    "pandora": "нет в базе"
+   },
+   {
+    "model": "Passat Pro",
+    "prav": false,
+    "ot": 2024,
+    "do": 2026,
+    "zapusk": "",
+    "motor": "",
+    "starline": "не изучен",
     "pandora": "нет в базе"
    }
   ],
@@ -7293,6 +7333,16 @@
    },
    {
     "model": "Q3",
+    "prav": true,
+    "ot": 2011,
+    "do": 2014,
+    "zapusk": "",
+    "motor": "",
+    "starline": "нет",
+    "pandora": "зависит от версии"
+   },
+   {
+    "model": "Q3",
     "prav": false,
     "ot": 2014,
     "do": 2018,
@@ -7382,17 +7432,17 @@
    {
     "model": "X5",
     "prav": false,
-    "ot": 2019,
+    "ot": 2018,
     "do": 2023,
     "zapusk": "Кнопка",
     "motor": "",
-    "starline": "нет",
-    "pandora": "есть"
+    "starline": "зависит от версии",
+    "pandora": "зависит от версии"
    },
    {
     "model": "X5",
     "prav": false,
-    "ot": 2019,
+    "ot": 2018,
     "do": 2023,
     "zapusk": "Кнопка",
     "motor": "гибрид",
@@ -7711,6 +7761,16 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "не изучен",
+    "pandora": "есть"
+   },
+   {
+    "model": "Monjaro (CN)",
+    "prav": false,
+    "ot": 2026,
+    "do": 2026,
+    "zapusk": "",
+    "motor": "подзаряжаемый гибрид",
+    "starline": "нет",
     "pandora": "нет в базе"
    },
    {
@@ -8529,8 +8589,8 @@
   ]
  },
  "toyota": {
-  "vsego_starline": 354,
-  "s_obhodom_starline": 322,
+  "vsego_starline": 359,
+  "s_obhodom_starline": 328,
   "vsego_pandora": 210,
   "s_obhodom_pandora": 178,
   "modeli": [
@@ -8550,7 +8610,7 @@
     "prav": true,
     "versiy": 7,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Avensis",
@@ -8575,7 +8635,7 @@
     "ot": 2006,
     "do": 2026,
     "prav": true,
-    "versiy": 19,
+    "versiy": 20,
     "starline": "есть",
     "pandora": "зависит от версии"
    },
@@ -8602,7 +8662,7 @@
     "ot": 2011,
     "do": 2026,
     "prav": true,
-    "versiy": 8,
+    "versiy": 9,
     "starline": "зависит от версии",
     "pandora": "зависит от версии"
    },
@@ -8630,7 +8690,7 @@
     "do": 2026,
     "prav": true,
     "versiy": 26,
-    "starline": "зависит от версии",
+    "starline": "есть",
     "pandora": "зависит от версии"
    },
    {
@@ -8674,7 +8734,7 @@
     "ot": 2009,
     "do": 2016,
     "prav": false,
-    "versiy": 2,
+    "versiy": 3,
     "starline": "зависит от версии",
     "pandora": "есть"
    },
@@ -8683,7 +8743,7 @@
     "ot": 2005,
     "do": 2026,
     "prav": true,
-    "versiy": 8,
+    "versiy": 9,
     "starline": "зависит от версии",
     "pandora": "зависит от версии"
    },
@@ -8730,7 +8790,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Harrier",
@@ -8928,7 +8988,7 @@
     "prav": true,
     "versiy": 4,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Prius α",
@@ -8955,7 +9015,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Rush",
@@ -8964,7 +9024,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Yaris Cross",
@@ -9098,7 +9158,7 @@
     "do": 2026,
     "prav": true,
     "versiy": 1,
-    "starline": "нет",
+    "starline": "есть",
     "pandora": "нет в базе"
    },
    {
@@ -9108,7 +9168,7 @@
     "prav": false,
     "versiy": 4,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "FJ Cruiser",
@@ -9298,12 +9358,21 @@
     "versiy": 1,
     "starline": "нет",
     "pandora": "нет в базе"
+   },
+   {
+    "model": "GR86",
+    "ot": 2021,
+    "do": 2026,
+    "prav": true,
+    "versiy": 1,
+    "starline": "нет",
+    "pandora": "нет в базе"
    }
   ]
  },
  "nissan": {
-  "vsego_starline": 144,
-  "s_obhodom_starline": 110,
+  "vsego_starline": 146,
+  "s_obhodom_starline": 111,
   "vsego_pandora": 96,
   "s_obhodom_pandora": 79,
   "modeli": [
@@ -9330,9 +9399,9 @@
     "ot": 2004,
     "do": 2021,
     "prav": false,
-    "versiy": 3,
+    "versiy": 4,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Note",
@@ -9422,7 +9491,7 @@
     "prav": true,
     "versiy": 15,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Latio",
@@ -9494,7 +9563,7 @@
     "prav": true,
     "versiy": 3,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Cube",
@@ -9539,7 +9608,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Atlas",
@@ -9548,7 +9617,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Presage",
@@ -9566,7 +9635,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "AD",
@@ -9765,12 +9834,21 @@
     "versiy": 1,
     "starline": "есть",
     "pandora": "нет"
+   },
+   {
+    "model": "Frontier Pro",
+    "ot": 2025,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "нет",
+    "pandora": "нет в базе"
    }
   ]
  },
  "honda": {
-  "vsego_starline": 139,
-  "s_obhodom_starline": 133,
+  "vsego_starline": 141,
+  "s_obhodom_starline": 135,
   "vsego_pandora": 89,
   "s_obhodom_pandora": 78,
   "modeli": [
@@ -9790,7 +9868,7 @@
     "prav": true,
     "versiy": 9,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Civic 4D",
@@ -9844,14 +9922,14 @@
     "prav": false,
     "versiy": 4,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Fit",
     "ot": 2007,
     "do": 2026,
     "prav": true,
-    "versiy": 8,
+    "versiy": 9,
     "starline": "есть",
     "pandora": "есть"
    },
@@ -9898,7 +9976,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Freed Spike",
@@ -9934,7 +10012,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Grace",
@@ -9997,7 +10075,7 @@
     "prav": true,
     "versiy": 4,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "N-ONE",
@@ -10051,7 +10129,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "N-Box",
@@ -10150,7 +10228,7 @@
     "prav": false,
     "versiy": 3,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Breeze",
@@ -10187,12 +10265,21 @@
     "versiy": 1,
     "starline": "нет",
     "pandora": "нет в базе"
+   },
+   {
+    "model": "Inspire",
+    "ot": 2003,
+    "do": 2005,
+    "prav": true,
+    "versiy": 1,
+    "starline": "есть",
+    "pandora": "есть"
    }
   ]
  },
  "lada": {
-  "vsego_starline": 33,
-  "s_obhodom_starline": 26,
+  "vsego_starline": 34,
+  "s_obhodom_starline": 27,
   "vsego_pandora": 31,
   "s_obhodom_pandora": 28,
   "modeli": [
@@ -10221,7 +10308,7 @@
     "prav": false,
     "versiy": 3,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Kalina II",
@@ -10303,12 +10390,21 @@
     "versiy": 1,
     "starline": "есть",
     "pandora": "нет в базе"
+   },
+   {
+    "model": "Azimut",
+    "ot": 2026,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "есть",
+    "pandora": "есть"
    }
   ]
  },
  "subaru": {
-  "vsego_starline": 94,
-  "s_obhodom_starline": 78,
+  "vsego_starline": 95,
+  "s_obhodom_starline": 79,
   "vsego_pandora": 42,
   "s_obhodom_pandora": 42,
   "modeli": [
@@ -10319,7 +10415,7 @@
     "prav": true,
     "versiy": 3,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Forester",
@@ -10328,7 +10424,7 @@
     "prav": true,
     "versiy": 21,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Legacy",
@@ -10337,7 +10433,7 @@
     "prav": false,
     "versiy": 6,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Outback",
@@ -10389,7 +10485,7 @@
     "ot": 2007,
     "do": 2026,
     "prav": true,
-    "versiy": 9,
+    "versiy": 10,
     "starline": "зависит от версии",
     "pandora": "есть"
    },
@@ -10468,7 +10564,7 @@
   ]
  },
  "mercedes": {
-  "vsego_starline": 78,
+  "vsego_starline": 80,
   "s_obhodom_starline": 2,
   "vsego_pandora": 65,
   "s_obhodom_pandora": 22,
@@ -10511,10 +10607,10 @@
    },
    {
     "model": "E-Class",
-    "ot": 2009,
+    "ot": 2003,
     "do": 2026,
     "prav": true,
-    "versiy": 8,
+    "versiy": 9,
     "starline": "нет",
     "pandora": "зависит от версии"
    },
@@ -10703,7 +10799,7 @@
     "ot": 2019,
     "do": 2023,
     "prav": true,
-    "versiy": 2,
+    "versiy": 3,
     "starline": "нет",
     "pandora": "нет"
    },
@@ -10762,7 +10858,7 @@
     "pandora": "нет в базе"
    },
    {
-    "model": "CLK-Class (W208)",
+    "model": "CLK-Class",
     "ot": 1999,
     "do": 2003,
     "prav": false,
@@ -10774,7 +10870,7 @@
  },
  "suzuki": {
   "vsego_starline": 39,
-  "s_obhodom_starline": 15,
+  "s_obhodom_starline": 16,
   "vsego_pandora": 38,
   "s_obhodom_pandora": 19,
   "modeli": [
@@ -10946,14 +11042,14 @@
     "do": 2026,
     "prav": false,
     "versiy": 1,
-    "starline": "нет",
+    "starline": "есть",
     "pandora": "нет в базе"
    }
   ]
  },
  "bmw": {
   "vsego_starline": 78,
-  "s_obhodom_starline": 19,
+  "s_obhodom_starline": 24,
   "vsego_pandora": 75,
   "s_obhodom_pandora": 19,
   "modeli": [
@@ -11167,8 +11263,8 @@
   ]
  },
  "kia": {
-  "vsego_starline": 199,
-  "s_obhodom_starline": 191,
+  "vsego_starline": 208,
+  "s_obhodom_starline": 201,
   "vsego_pandora": 77,
   "s_obhodom_pandora": 72,
   "modeli": [
@@ -11188,7 +11284,7 @@
     "prav": false,
     "versiy": 6,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Carnival",
@@ -11258,7 +11354,7 @@
     "ot": 2010,
     "do": 2020,
     "prav": false,
-    "versiy": 6,
+    "versiy": 9,
     "starline": "есть",
     "pandora": "есть"
    },
@@ -11282,12 +11378,12 @@
    },
    {
     "model": "Rio",
-    "ot": 2011,
+    "ot": 2005,
     "do": 2022,
     "prav": false,
-    "versiy": 18,
+    "versiy": 19,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Sorento",
@@ -11296,7 +11392,7 @@
     "prav": false,
     "versiy": 12,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Sorento Prime",
@@ -11330,7 +11426,7 @@
     "ot": 2010,
     "do": 2017,
     "prav": false,
-    "versiy": 3,
+    "versiy": 5,
     "starline": "есть",
     "pandora": "есть"
    },
@@ -11375,7 +11471,7 @@
     "ot": 2019,
     "do": 2026,
     "prav": false,
-    "versiy": 3,
+    "versiy": 5,
     "starline": "есть",
     "pandora": "есть"
    },
@@ -11475,7 +11571,7 @@
     "do": 2024,
     "prav": false,
     "versiy": 2,
-    "starline": "зависит от версии",
+    "starline": "есть",
     "pandora": "нет в базе"
    },
    {
@@ -11567,6 +11663,15 @@
     "versiy": 2,
     "starline": "есть",
     "pandora": "нет"
+   },
+   {
+    "model": "KX5",
+    "ot": 2019,
+    "do": 2022,
+    "prav": false,
+    "versiy": 1,
+    "starline": "есть",
+    "pandora": "нет в базе"
    }
   ]
  },
@@ -11700,7 +11805,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Trafic",
@@ -11727,7 +11832,7 @@
     "prav": false,
     "versiy": 4,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Duster (EU)",
@@ -11822,8 +11927,8 @@
   ]
  },
  "hyundai": {
-  "vsego_starline": 194,
-  "s_obhodom_starline": 177,
+  "vsego_starline": 195,
+  "s_obhodom_starline": 178,
   "vsego_pandora": 82,
   "s_obhodom_pandora": 69,
   "modeli": [
@@ -11834,7 +11939,7 @@
     "prav": false,
     "versiy": 5,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Avante",
@@ -11987,7 +12092,7 @@
     "prav": false,
     "versiy": 4,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "H-1",
@@ -12066,7 +12171,7 @@
     "ot": 2021,
     "do": 2026,
     "prav": false,
-    "versiy": 6,
+    "versiy": 7,
     "starline": "есть",
     "pandora": "есть"
    },
@@ -12208,8 +12313,8 @@
   ]
  },
  "volkswagen": {
-  "vsego_starline": 139,
-  "s_obhodom_starline": 55,
+  "vsego_starline": 141,
+  "s_obhodom_starline": 56,
   "vsego_pandora": 92,
   "s_obhodom_pandora": 36,
   "modeli": [
@@ -12319,7 +12424,7 @@
     "prav": false,
     "versiy": 3,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Phaeton",
@@ -12445,7 +12550,7 @@
     "prav": false,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "T-Cross",
@@ -12616,7 +12721,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "нет",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "Tayron L",
@@ -12671,11 +12776,29 @@
     "versiy": 1,
     "starline": "нет",
     "pandora": "нет в базе"
+   },
+   {
+    "model": "Passat Pro",
+    "ot": 2024,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "не изучен",
+    "pandora": "нет в базе"
+   },
+   {
+    "model": "Up!",
+    "ot": 2012,
+    "do": 2016,
+    "prav": true,
+    "versiy": 1,
+    "starline": "есть",
+    "pandora": "нет в базе"
    }
   ]
  },
  "mazda": {
-  "vsego_starline": 55,
+  "vsego_starline": 56,
   "s_obhodom_starline": 39,
   "vsego_pandora": 44,
   "s_obhodom_pandora": 28,
@@ -12714,14 +12837,14 @@
     "prav": false,
     "versiy": 4,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "CX-5",
     "ot": 2012,
     "do": 2026,
     "prav": true,
-    "versiy": 3,
+    "versiy": 2,
     "starline": "есть",
     "pandora": "есть"
    },
@@ -12786,7 +12909,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Biante",
@@ -12913,11 +13036,29 @@
     "versiy": 1,
     "starline": "нет",
     "pandora": "нет в базе"
+   },
+   {
+    "model": "EZ-60",
+    "ot": 2025,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "не изучен",
+    "pandora": "нет"
+   },
+   {
+    "model": "Flair Wagon",
+    "ot": 2017,
+    "do": 2023,
+    "prav": true,
+    "versiy": 1,
+    "starline": "есть",
+    "pandora": "нет в базе"
    }
   ]
  },
  "audi": {
-  "vsego_starline": 65,
+  "vsego_starline": 68,
   "s_obhodom_starline": 11,
   "vsego_pandora": 57,
   "s_obhodom_pandora": 5,
@@ -12998,9 +13139,9 @@
     "model": "Q3",
     "ot": 2011,
     "do": 2026,
-    "prav": false,
-    "versiy": 4,
-    "starline": "есть",
+    "prav": true,
+    "versiy": 5,
+    "starline": "зависит от версии",
     "pandora": "зависит от версии"
    },
    {
@@ -13071,7 +13212,7 @@
     "ot": 2018,
     "do": 2026,
     "prav": false,
-    "versiy": 1,
+    "versiy": 2,
     "starline": "нет",
     "pandora": "нет"
    },
@@ -13119,12 +13260,21 @@
     "versiy": 1,
     "starline": "нет",
     "pandora": "нет в базе"
+   },
+   {
+    "model": "Q2L E-Tron",
+    "ot": 2019,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "нет",
+    "pandora": "нет в базе"
    }
   ]
  },
  "ford": {
-  "vsego_starline": 111,
-  "s_obhodom_starline": 41,
+  "vsego_starline": 113,
+  "s_obhodom_starline": 42,
   "vsego_pandora": 83,
   "s_obhodom_pandora": 20,
   "modeli": [
@@ -13144,7 +13294,7 @@
     "prav": false,
     "versiy": 2,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Ecosport",
@@ -13207,7 +13357,7 @@
     "prav": false,
     "versiy": 3,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Galaxy",
@@ -13232,7 +13382,7 @@
     "ot": 2008,
     "do": 2026,
     "prav": false,
-    "versiy": 8,
+    "versiy": 9,
     "starline": "зависит от версии",
     "pandora": "зависит от версии"
    },
@@ -13286,7 +13436,7 @@
     "ot": 2006,
     "do": 2026,
     "prav": false,
-    "versiy": 2,
+    "versiy": 3,
     "starline": "нет",
     "pandora": "нет"
    },
@@ -13342,7 +13492,7 @@
     "prav": false,
     "versiy": 3,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Transit Connect",
@@ -13423,7 +13573,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "не изучен",
-    "pandora": "нет в базе"
+    "pandora": "нет"
    },
    {
     "model": "Transit (CN)",
@@ -13432,7 +13582,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "нет",
-    "pandora": "нет в базе"
+    "pandora": "нет"
    },
    {
     "model": "Maverick",
@@ -13548,7 +13698,7 @@
     "prav": false,
     "versiy": 6,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "IS",
@@ -13670,8 +13820,8 @@
   ]
  },
  "geely": {
-  "vsego_starline": 57,
-  "s_obhodom_starline": 24,
+  "vsego_starline": 61,
+  "s_obhodom_starline": 26,
   "vsego_pandora": 36,
   "s_obhodom_pandora": 21,
   "modeli": [
@@ -13804,9 +13954,9 @@
    {
     "model": "Binyue",
     "ot": 2018,
-    "do": 2021,
+    "do": 2026,
     "prav": false,
-    "versiy": 1,
+    "versiy": 2,
     "starline": "есть",
     "pandora": "нет в базе"
    },
@@ -13815,9 +13965,9 @@
     "ot": 2022,
     "do": 2026,
     "prav": false,
-    "versiy": 4,
+    "versiy": 5,
     "starline": "нет",
-    "pandora": "нет в базе"
+    "pandora": "есть"
    },
    {
     "model": "Jiaji",
@@ -13946,6 +14096,15 @@
     "pandora": "нет в базе"
    },
    {
+    "model": "Vision X3 Pro",
+    "ot": 2019,
+    "do": 2021,
+    "prav": false,
+    "versiy": 1,
+    "starline": "есть",
+    "pandora": "нет в базе"
+   },
+   {
     "model": "Vision X6 Pro",
     "ot": 2022,
     "do": 2026,
@@ -13971,12 +14130,21 @@
     "versiy": 1,
     "starline": "не изучен",
     "pandora": "нет в базе"
+   },
+   {
+    "model": "Galaxy M7",
+    "ot": 2026,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "нет",
+    "pandora": "нет в базе"
    }
   ]
  },
  "haval": {
-  "vsego_starline": 46,
-  "s_obhodom_starline": 40,
+  "vsego_starline": 49,
+  "s_obhodom_starline": 43,
   "vsego_pandora": 34,
   "s_obhodom_pandora": 20,
   "modeli": [
@@ -14030,7 +14198,7 @@
     "ot": 2019,
     "do": 2026,
     "prav": false,
-    "versiy": 6,
+    "versiy": 7,
     "starline": "есть",
     "pandora": "зависит от версии"
    },
@@ -14048,7 +14216,7 @@
     "ot": 2020,
     "do": 2026,
     "prav": false,
-    "versiy": 1,
+    "versiy": 2,
     "starline": "есть",
     "pandora": "зависит от версии"
    },
@@ -14093,7 +14261,7 @@
     "ot": 2024,
     "do": 2026,
     "prav": false,
-    "versiy": 2,
+    "versiy": 3,
     "starline": "есть",
     "pandora": "зависит от версии"
    },
@@ -14117,12 +14285,12 @@
    },
    {
     "model": "H6 (CN)",
-    "ot": 2022,
+    "ot": 2020,
     "do": 2026,
     "prav": false,
-    "versiy": 1,
+    "versiy": 2,
     "starline": "есть",
-    "pandora": "нет в базе"
+    "pandora": "есть"
    },
    {
     "model": "Shenshou",
@@ -14168,21 +14336,12 @@
     "versiy": 1,
     "starline": "есть",
     "pandora": "нет в базе"
-   },
-   {
-    "model": "H6 Classic (CN)",
-    "ot": 2020,
-    "do": 2021,
-    "prav": false,
-    "versiy": 1,
-    "starline": "есть",
-    "pandora": "нет в базе"
    }
   ]
  },
  "chery": {
-  "vsego_starline": 49,
-  "s_obhodom_starline": 35,
+  "vsego_starline": 52,
+  "s_obhodom_starline": 39,
   "vsego_pandora": 30,
   "s_obhodom_pandora": 19,
   "modeli": [
@@ -14218,9 +14377,9 @@
     "ot": 2017,
     "do": 2026,
     "prav": false,
-    "versiy": 2,
+    "versiy": 3,
     "starline": "зависит от версии",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Tiggo 3",
@@ -14237,7 +14396,7 @@
     "do": 2026,
     "prav": false,
     "versiy": 2,
-    "starline": "нет",
+    "starline": "зависит от версии",
     "pandora": "нет"
    },
    {
@@ -14263,7 +14422,7 @@
     "ot": 2020,
     "do": 2026,
     "prav": false,
-    "versiy": 2,
+    "versiy": 3,
     "starline": "есть",
     "pandora": "зависит от версии"
    },
@@ -14374,12 +14533,21 @@
     "versiy": 1,
     "starline": "есть",
     "pandora": "нет в базе"
+   },
+   {
+    "model": "Tiggo 7 Plus",
+    "ot": 2022,
+    "do": 2024,
+    "prav": false,
+    "versiy": 1,
+    "starline": "есть",
+    "pandora": "нет в базе"
    }
   ]
  },
  "tenet": {
-  "vsego_starline": 5,
-  "s_obhodom_starline": 5,
+  "vsego_starline": 6,
+  "s_obhodom_starline": 6,
   "vsego_pandora": 19,
   "s_obhodom_pandora": 15,
   "modeli": [
@@ -14406,7 +14574,7 @@
     "ot": 2025,
     "do": 2026,
     "prav": false,
-    "versiy": 1,
+    "versiy": 2,
     "starline": "есть",
     "pandora": "есть"
    },
@@ -14431,8 +14599,8 @@
   ]
  },
  "chevrolet": {
-  "vsego_starline": 65,
-  "s_obhodom_starline": 46,
+  "vsego_starline": 66,
+  "s_obhodom_starline": 47,
   "vsego_pandora": 54,
   "s_obhodom_pandora": 37,
   "modeli": [
@@ -14443,7 +14611,7 @@
     "prav": false,
     "versiy": 3,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Camaro",
@@ -14551,7 +14719,7 @@
     "prav": false,
     "versiy": 4,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Epica",
@@ -14648,7 +14816,7 @@
     "ot": 2016,
     "do": 2026,
     "prav": false,
-    "versiy": 1,
+    "versiy": 2,
     "starline": "есть",
     "pandora": "нет в базе"
    },
@@ -14775,7 +14943,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Enyaq iV",
@@ -14810,7 +14978,7 @@
     "prav": false,
     "versiy": 3,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Delica D:5",
@@ -15353,8 +15521,8 @@
   ]
  },
  "changan": {
-  "vsego_starline": 50,
-  "s_obhodom_starline": 34,
+  "vsego_starline": 56,
+  "s_obhodom_starline": 39,
   "vsego_pandora": 37,
   "s_obhodom_pandora": 25,
   "modeli": [
@@ -15455,7 +15623,7 @@
     "prav": false,
     "versiy": 4,
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "есть"
    },
    {
     "model": "CS95",
@@ -15473,14 +15641,14 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "EADOplus",
     "ot": 2019,
     "do": 2026,
     "prav": false,
-    "versiy": 1,
+    "versiy": 2,
     "starline": "есть",
     "pandora": "есть"
    },
@@ -15489,7 +15657,7 @@
     "ot": 2022,
     "do": 2026,
     "prav": false,
-    "versiy": 1,
+    "versiy": 2,
     "starline": "есть",
     "pandora": "нет"
    },
@@ -15498,7 +15666,7 @@
     "ot": 2019,
     "do": 2026,
     "prav": false,
-    "versiy": 3,
+    "versiy": 4,
     "starline": "есть",
     "pandora": "есть"
    },
@@ -15527,7 +15695,7 @@
     "prav": false,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "нет в базе"
+    "pandora": "нет"
    },
    {
     "model": "CS55Plus (CN)",
@@ -15552,7 +15720,7 @@
     "ot": 2024,
     "do": 2026,
     "prav": false,
-    "versiy": 2,
+    "versiy": 3,
     "starline": "есть",
     "pandora": "зависит от версии"
    },
@@ -15614,6 +15782,24 @@
     "model": "Qiyuan Nevo Q05",
     "ot": 2025,
     "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "нет",
+    "pandora": "нет в базе"
+   },
+   {
+    "model": "UNI-Z (CN)",
+    "ot": 2026,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "есть",
+    "pandora": "нет в базе"
+   },
+   {
+    "model": "CS75 (CN)",
+    "ot": 2018,
+    "do": 2021,
     "prav": false,
     "versiy": 1,
     "starline": "нет",
@@ -15741,7 +15927,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "4008",
@@ -15750,7 +15936,7 @@
     "prav": false,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "407",
@@ -15920,7 +16106,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "нет",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Sonica",
@@ -15979,8 +16165,8 @@
   ]
  },
  "tank": {
-  "vsego_starline": 11,
-  "s_obhodom_starline": 11,
+  "vsego_starline": 12,
+  "s_obhodom_starline": 12,
   "vsego_pandora": 8,
   "s_obhodom_pandora": 4,
   "modeli": [
@@ -16019,11 +16205,20 @@
     "versiy": 2,
     "starline": "есть",
     "pandora": "зависит от версии"
+   },
+   {
+    "model": "300 (CN)",
+    "ot": 2025,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "есть",
+    "pandora": "нет в базе"
    }
   ]
  },
  "belgee": {
-  "vsego_starline": 6,
+  "vsego_starline": 7,
   "s_obhodom_starline": 6,
   "vsego_pandora": 11,
   "s_obhodom_pandora": 7,
@@ -16063,6 +16258,15 @@
     "versiy": 1,
     "starline": "есть",
     "pandora": "зависит от версии"
+   },
+   {
+    "model": "X80",
+    "ot": 2025,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "нет",
+    "pandora": "нет в базе"
    }
   ]
  },
@@ -16093,8 +16297,8 @@
   ]
  },
  "jetour": {
-  "vsego_starline": 14,
-  "s_obhodom_starline": 13,
+  "vsego_starline": 15,
+  "s_obhodom_starline": 14,
   "vsego_pandora": 18,
   "s_obhodom_pandora": 13,
   "modeli": [
@@ -16196,12 +16400,21 @@
     "versiy": 1,
     "starline": "есть",
     "pandora": "нет в базе"
+   },
+   {
+    "model": "X90 Plus (CN)",
+    "ot": 2021,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "есть",
+    "pandora": "нет в базе"
    }
   ]
  },
  "volvo": {
   "vsego_starline": 46,
-  "s_obhodom_starline": 2,
+  "s_obhodom_starline": 7,
   "vsego_pandora": 28,
   "s_obhodom_pandora": 6,
   "modeli": [
@@ -16256,7 +16469,7 @@
     "do": 2019,
     "prav": false,
     "versiy": 2,
-    "starline": "не изучен",
+    "starline": "зависит от версии",
     "pandora": "нет в базе"
    },
    {
@@ -16283,7 +16496,7 @@
     "do": 2026,
     "prav": false,
     "versiy": 12,
-    "starline": "нет",
+    "starline": "зависит от версии",
     "pandora": "зависит от версии"
    },
    {
@@ -16292,7 +16505,7 @@
     "do": 2016,
     "prav": false,
     "versiy": 6,
-    "starline": "не изучен",
+    "starline": "зависит от версии",
     "pandora": "нет"
    },
    {
@@ -16310,7 +16523,7 @@
     "do": 2022,
     "prav": false,
     "versiy": 2,
-    "starline": "нет",
+    "starline": "зависит от версии",
     "pandora": "нет"
    },
    {
@@ -16408,7 +16621,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "C-Elysee",
@@ -16516,7 +16729,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "не изучен",
-    "pandora": "нет в базе"
+    "pandora": "нет"
    },
    {
     "model": "Jumper",
@@ -16753,8 +16966,8 @@
   ]
  },
  "gac": {
-  "vsego_starline": 26,
-  "s_obhodom_starline": 17,
+  "vsego_starline": 27,
+  "s_obhodom_starline": 18,
   "vsego_pandora": 12,
   "s_obhodom_pandora": 9,
   "modeli": [
@@ -16783,7 +16996,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Aion V",
@@ -16800,7 +17013,7 @@
     "do": 2026,
     "prav": false,
     "versiy": 2,
-    "starline": "зависит от версии",
+    "starline": "есть",
     "pandora": "нет в базе"
    },
    {
@@ -16919,12 +17132,21 @@
     "versiy": 1,
     "starline": "нет",
     "pandora": "нет в базе"
+   },
+   {
+    "model": "Trumpchi GS4",
+    "ot": 2026,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "нет",
+    "pandora": "нет в базе"
    }
   ]
  },
  "exeed": {
-  "vsego_starline": 14,
-  "s_obhodom_starline": 12,
+  "vsego_starline": 15,
+  "s_obhodom_starline": 13,
   "vsego_pandora": 11,
   "s_obhodom_pandora": 8,
   "modeli": [
@@ -16976,6 +17198,15 @@
    {
     "model": "LX (CN)",
     "ot": 2023,
+    "do": 2026,
+    "prav": false,
+    "versiy": 1,
+    "starline": "есть",
+    "pandora": "нет в базе"
+   },
+   {
+    "model": "MX",
+    "ot": 2026,
     "do": 2026,
     "prav": false,
     "versiy": 1,
@@ -17125,29 +17356,29 @@
   },
   {
    "marka": "BAIC",
-   "starline": 11,
+   "starline": 12,
    "starline_est": 10,
    "pandora": 7,
    "pandora_est": 6
   },
   {
    "marka": "BYD",
-   "starline": 20,
+   "starline": 21,
    "starline_est": 0,
    "pandora": 15,
    "pandora_est": 0
   },
   {
    "marka": "Changan",
-   "starline": 50,
-   "starline_est": 34,
+   "starline": 56,
+   "starline_est": 39,
    "pandora": 37,
    "pandora_est": 25
   },
   {
    "marka": "Chery",
-   "starline": 49,
-   "starline_est": 35,
+   "starline": 52,
+   "starline_est": 39,
    "pandora": 30,
    "pandora_est": 19
   },
@@ -17174,8 +17405,8 @@
   },
   {
    "marka": "Exeed",
-   "starline": 14,
-   "starline_est": 12,
+   "starline": 15,
+   "starline_est": 13,
    "pandora": 11,
    "pandora_est": 8
   },
@@ -17188,8 +17419,8 @@
   },
   {
    "marka": "GAC",
-   "starline": 26,
-   "starline_est": 17,
+   "starline": 27,
+   "starline_est": 18,
    "pandora": 12,
    "pandora_est": 9
   },
@@ -17202,15 +17433,15 @@
   },
   {
    "marka": "Geely",
-   "starline": 57,
-   "starline_est": 24,
+   "starline": 61,
+   "starline_est": 26,
    "pandora": 36,
    "pandora_est": 21
   },
   {
    "marka": "HAVAL",
-   "starline": 46,
-   "starline_est": 40,
+   "starline": 49,
+   "starline_est": 43,
    "pandora": 34,
    "pandora_est": 20
   },
@@ -17230,15 +17461,15 @@
   },
   {
    "marka": "Jaecoo",
-   "starline": 3,
-   "starline_est": 3,
+   "starline": 4,
+   "starline_est": 4,
    "pandora": 6,
    "pandora_est": 4
   },
   {
    "marka": "Jetour",
-   "starline": 14,
-   "starline_est": 13,
+   "starline": 15,
+   "starline_est": 14,
    "pandora": 18,
    "pandora_est": 13
   },
@@ -17258,7 +17489,7 @@
   },
   {
    "marka": "LiXiang",
-   "starline": 3,
+   "starline": 4,
    "starline_est": 0,
    "pandora": 4,
    "pandora_est": 0
@@ -17272,7 +17503,7 @@
   },
   {
    "marka": "Lynk&Co",
-   "starline": 9,
+   "starline": 10,
    "starline_est": 1,
    "pandora": 6,
    "pandora_est": 3
@@ -17293,22 +17524,22 @@
   },
   {
    "marka": "Soueast",
-   "starline": 8,
-   "starline_est": 8,
+   "starline": 9,
+   "starline_est": 9,
    "pandora": 10,
    "pandora_est": 10
   },
   {
    "marka": "Tank",
-   "starline": 11,
-   "starline_est": 11,
+   "starline": 12,
+   "starline_est": 12,
    "pandora": 8,
    "pandora_est": 4
   },
   {
    "marka": "Tenet",
-   "starline": 5,
-   "starline_est": 5,
+   "starline": 6,
+   "starline_est": 6,
    "pandora": 19,
    "pandora_est": 15
   },

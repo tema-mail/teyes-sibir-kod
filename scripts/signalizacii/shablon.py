@@ -3,7 +3,8 @@
 Страницы не про одну марку сигнализаций (Артём 26.12.2026): StarLine и Pandora рядом, S97 – совет.
 Картинка с ценами – та, что нарисовал Артём, без изменений.
 """
-import html, json, re
+import html, re, sys
+import aeo
 
 B = '/teyes-sibir-kod'          # так пишут адреса все страницы public/; boevaya.py снимает приставку
 SITE = 'https://teyes-sibir.ru'
@@ -139,7 +140,21 @@ def _t(head, trs, chto, n=10):
             f'<div class="sg-t tsb-card"><table>{h}<tbody>{"".join(trs[n:])}</tbody></table></div></details>')
 
 
-def komplekty(zag, vstup, pan=True):
+SOVET = ('Советуем начать с S97', 'Заводите и ставите на охрану с телефона с любого расстояния. Вместо брелока – метка: машина узнаёт хозяина сама. Нужно видеть машину на карте – берите S97 GPS, нужен ещё и брелок с экраном – E97 GSM GPS.')
+# где обхода у StarLine нет, S97 советуем как охрану, а не как автозапуск
+SOVET_PANDORA = ('Для автозапуска – Pandora, для охраны – S97', 'У StarLine на эти машины обхода почти нет, поэтому прогрев без ключа в салоне смотрим у Pandora. Если важнее охрана с телефона и метка вместо брелока, берите S97, а чтобы видеть машину на карте – S97 GPS.')
+SOVET_OHRANA = ('Для охраны советуем S97', 'Обхода без ключа на эти машины нет ни у StarLine, ни у Pandora, и автозапуск решаем по фото ключа. Охрана от этого не зависит: S97 управляется с телефона и узнаёт хозяина по метке, S97 GPS показывает машину на карте.')
+
+
+def sovet(st):
+    """st – список пар (StarLine, Pandora) по строкам таблицы страницы."""
+    da = lambda i: sum(x[i] in ('есть', 'зависит от версии') for x in st)
+    if da(0) * 5 >= len(st):
+        return SOVET
+    return SOVET_PANDORA if da(1) else SOVET_OHRANA
+
+
+def komplekty(zag, vstup, pan=True, sov=SOVET):
     """Картинка с ценами + чем отличаются комплекты + Pandora."""
     th = ''.join(f'<th scope="col"{" class=sg-best" if i == 1 else ""}>{k}</th>' for i, (k, _) in enumerate(KITS))
     da = f'<span class="sg-sr">есть</span>{OK}'
@@ -150,7 +165,7 @@ def komplekty(zag, vstup, pan=True):
     alt = 'Четыре комплекта сигнализации с автозапуском и цены: StarLine E97 LoRa ECO 18 150 ₽, S97 GSM 20 650 ₽, S97 GPS 25 450 ₽, E97 GSM GPS 30 400 ₽'
     return f'''<section class="tsb-sec" id="sg-komplekty" aria-labelledby="sg-k-h"><h2 class="tsb-title" id="sg-k-h">{tip(zag)}</h2><p class="tsb-intro">{tip(vstup)}</p>
 <div class="sg-pick"><button class="sg-poster" type="button" data-sg-open aria-label="Увеличить картинку с ценами"><img src="{IMG}" width="1080" height="1350" loading="lazy" decoding="async" alt="{alt}"></button>
-<div><div class="sg-adv"><h3>Советуем начать с{NB}S97</h3><p>{tip("Заводите и ставите на охрану с телефона с любого расстояния. Вместо брелока – метка: машина узнаёт хозяина сама. Нужно видеть машину на карте – берите S97 GPS, нужен ещё и брелок с экраном – E97 GSM GPS.")}</p></div>
+<div><div class="sg-adv"><h3>{tip(sov[0])}</h3><p>{tip(sov[1])}</p></div>
 <div class="sg-cmp" tabindex="0" role="region" aria-label="Чем отличаются комплекты StarLine"><table><thead><tr><th scope="col"><span class="sg-sr">Что умеет</span></th>{th}</tr></thead><tbody>{tr}</tbody></table></div>
 {blok}</div></div></section>'''
 
@@ -167,38 +182,27 @@ def faq(qs):
             + ''.join(f'<details name="tsb-faq"><summary>{tip(x["q"])}</summary><p>{tip(x["a"])}</p></details>' for x in qs) + '</div></section>')
 
 
-def shema(put, imya, kroshki, qs):
-    org = {"@type": "AutoRepair", "@id": SITE + "/#org", "name": "Teyes Sibir", "url": SITE + "/", "telephone": "+7 995 437-92-66",
-           "address": {"@type": "PostalAddress", "streetAddress": "ул. Сухарная, 35 к13, пом. 110", "addressLocality": "Новосибирск", "postalCode": "630001", "addressCountry": "RU"},
-           "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "11:00", "closes": "19:00"}]}
-    of = lambda n, c: {"@type": "Offer", "name": n, "priceSpecification": {"@type": "PriceSpecification", "minPrice": c, "priceCurrency": "RUB"}}
-    usl = {"@type": "Service", "@id": SITE + put + "#service", "name": imya, "serviceType": "Установка сигнализации с автозапуском", "provider": {"@id": SITE + "/#org"},
-           "areaServed": {"@type": "City", "name": "Новосибирск"}, "url": SITE + put, "offers": [of("Установка сигнализации с автозапуском", CENA_USTANOVKI), of("Сигнализация с автозапуском, комплект", CENA_SIGN)]}
-    kr = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + (u or put)} for i, (n, u) in enumerate(kroshki)]}
-    f = {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": x["q"], "acceptedAnswer": {"@type": "Answer", "text": x["a"]}} for x in qs]}
-    return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [org, usl, kr, f]}, ensure_ascii=False).replace('</', '<\\/') + '</script>'
-
-
 DLG = f'''<dialog class="sg-dlg" aria-label="Комплекты и цены"><button type="button" aria-label="Закрыть">×</button><img data-src="{IMG.replace('.webp', '-2x.webp')}" width="1728" height="2160" alt="Комплекты сигнализаций с автозапуском и цены крупно"></dialog>
 <script>(function(){{var d=document.querySelector('.sg-dlg'),i=d.querySelector('img');document.querySelectorAll('[data-sg-open]').forEach(function(b){{b.addEventListener('click',function(){{if(!i.src)i.src=i.dataset.src;d.showModal()}})}});d.addEventListener('click',function(ev){{if(ev.target===d||ev.target.tagName==='BUTTON')d.close()}})}})()</script>'''
 
 
 def stranitsa(css, p):
-    """p: put, h1, lead, kroshki, vstavki (html между ценами и комплектами), kompl_zag, kompl_vstup, vazhno_zag, vazhno, faq, chips, imya, zapis"""
+    """p: put, h1, lead, kroshki, kaps_zag, obhod (пары для справки), vstavki (html между ценами и комплектами), kompl_zag, kompl_vstup, vazhno_zag, vazhno, faq, chips, imya, zapis"""
     kr = ''.join(f'<li><a href="{B}{u.rstrip("/")}/">{e(n)}</a></li>' if u else f'<li aria-current="page">{e(n)}</li>' for n, u in p['kroshki'])
     imp = ''.join(f'<article class="tsb-card"><h3>{tip(x["h"])}</h3><p>{tip(x["p"])}</p></article>' for x in p['vazhno'])
     chips = ''.join(f'<li><a href="{B}{u.rstrip("/")}/">{e(n)}</a></li>' for n, u in p['chips'])
-    return f'''<div class="tsb" data-tsb-ver="signalizacii"><style>{css}{CSS}</style>
+    return f'''<div class="tsb" data-tsb-ver="signalizacii"><style>{css}{CSS}{aeo.CSS}</style>
 <section class="tsb-hero" aria-labelledby="tsb-h1"><img class="tsb-hero__bg" src="{B}/assets/tild3064-3638-4363-b134-393339663166/Group_1171274913.webp" width="1680" height="699" fetchpriority="high" decoding="async" alt="Мастер подключает сигнализацию с автозапуском к проводке автомобиля"><div class="tsb-hero__tint"></div>
 <div class="tsb-wrap tsb-hero__content"><nav aria-label="Хлебные крошки"><ol class="tsb-crumbs">{kr}</ol></nav><h1 id="tsb-h1">{tip(p["h1"])}</h1><p class="tsb-hero__lead">{tip(p["lead"])}</p>
 <div class="tsb-actions"><a class="tsb-btn" href="{FORMA}">Рассчитать на мою машину</a><a class="tsb-btn tsb-btn--light" href="{TG}" target="_blank" rel="noopener">Спросить в Telegram</a></div></div></section>
-<div class="tsb-wrap"><section class="tsb-sec" id="tsb-price" aria-labelledby="sg-c-h"><h2 class="tsb-title" id="sg-c-h">{tip(p["ceny_zag"])}</h2>{ceny()}<p class="tsb-note">{tip("Цены «от»: итог зависит от года, ключа и комплекта. Сумму называем до приезда, по модели и фото ключа.")}</p></section>
+<div class="tsb-wrap">{aeo.kapsula(sys.modules[__name__], p["kaps_zag"], aeo.fakty_kapsuly(sys.modules[__name__], p["obhod"]))}
+<section class="tsb-sec" id="tsb-price" aria-labelledby="sg-c-h"><h2 class="tsb-title" id="sg-c-h">{tip(p["ceny_zag"])}</h2>{ceny()}<p class="tsb-note">{tip("Цены «от»: итог зависит от года, ключа и комплекта. Сумму называем до приезда, по модели и фото ключа.")}</p></section>
 {p["vstavki"]}
-{komplekty(p["kompl_zag"], p["kompl_vstup"])}
+{komplekty(p["kompl_zag"], p["kompl_vstup"], p.get("pan", True), p.get("sovet", SOVET))}
 <section class="tsb-sec" aria-labelledby="sg-v-h"><h2 class="tsb-title" id="sg-v-h">{tip(p["vazhno_zag"])}</h2><div class="sg-imp">{imp}</div></section></div>
 <section class="tsb-band tsb-sec" aria-labelledby="tsb-incl-h"><div class="tsb-wrap tsb-band__in"><div><h2 id="tsb-incl-h">Что входит в{NB}установку</h2><ul class="tsb-checks"><li>Демонтаж старой сигнализации</li><li>Скрытый монтаж центрального блока</li><li>Датчики из комплекта и сирена</li><li>Замки дверей и блокировка двигателя</li><li>Настройка автозапуска и приложения</li><li>Показываем, как управлять прогревом</li></ul></div><img class="tsb-band__media" src="{B}/assets/tild3638-3964-4866-a638-373536333338/hidden_mount_dash.webp" width="1140" height="766" loading="lazy" decoding="async" alt="Блок сигнализации спрятан в нише над рулевой колонкой"></div></section>
 <div class="tsb-wrap">{faq(p["faq"])}
 <section class="tsb-sec" id="tsb-cta" aria-labelledby="tsb-cta-h"><div class="tsb-contact tsb-card"><h2 id="tsb-cta-h">{tip(p["zapis"])}</h2><p class="tsb-contact__lead">{tip("Пришлите год, фото ключа с двух сторон и напишите, где машина ночует. Ответим, какой комплект подойдёт, сколько он стоит с установкой и когда можно приехать.")}</p>
 <dl class="tsb-dl"><div><dt>Адрес</dt><dd>Новосибирск, ул. Сухарная 35, корпус 13, 1{NB}этаж, помещение 110</dd></div><div><dt>Время работы</dt><dd>пн–пт с{NB}11:00 до{NB}19:00, сб–вс выходной</dd></div><div><dt>Оплата</dt><dd>Долями от{NB}Т-Банка, карта, Яндекс Пэй и{NB}Сплит, наличные</dd></div></dl>
 <div class="tsb-actions"><a class="tsb-btn" href="{FORMA}">Записаться на установку</a><a class="tsb-btn tsb-btn--line" href="{TEL}">+7 (995) 437-92-66</a></div></div><ul class="tsb-chips" aria-label="Ещё по теме">{chips}</ul></section></div>
-{DLG}{shema(p["put"], p["imya"], p["kroshki"], p["faq"])}</div>'''
+{DLG}</div>'''
