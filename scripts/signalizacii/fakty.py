@@ -54,24 +54,44 @@ def svodka(st):
     return 'зависит от версии' if 'есть' in s else 'нет'
 
 
-def pandora(cars, ot, do):
+GIB = re.compile(r'hybrid|phev|hev\b|e-power|гибрид|plug-in|\bev\b|electr', re.I)
+KNOP = re.compile(r'start.?/? ?-?stop|start/stop|button|push|smart', re.I)
+KLYUCH = re.compile(r'\bkey\b', re.I)
+
+
+def ta_versiya(c, z, mo):
+    """Запись Pandora про ту же машину? Гибрид не отвечает за бензин, версия с кнопкой – за версию с ключом."""
+    v = f"{c['versiya'] or ''} {c['model']}"
+    if not mo and GIB.search(v) and not re.search(r'cvt,|gasoline', v, re.I) or mo and re.search(r'\bpetrol|gasoline|diesel', v, re.I):
+        return False
+    knop, kl = bool(KNOP.search(v)), bool(KLYUCH.search(re.sub(r'keyless|smart.?key|without (a )?key', '', v, flags=re.I)))
+    return not (z == 'Ключ' and knop and not kl or z in ('Кнопка', 'Смарт-ключ') and kl and not knop)
+
+
+def pandora(cars, ot, do, z='', mo=''):
     """Поколение подходит, если общие годы – не меньше половины короткого из двух периодов."""
     def ok(c):
         x, y = min(c['years']), max(c['years'])
         o = min(y, do) - max(x, ot)
         return o >= 0 and o >= min(y - x, do - ot) / 2
-    return svodka(c['obhod'] for c in cars if c['years'] and ok(c))
+    vse = [c for c in cars if c['years'] and ok(c)]
+    te = [c for c in vse if ta_versiya(c, z, mo)] if z is not None else vse
+    if vse and not te:  # есть записи только про другую версию этой машины
+        return 'нет' if svodka(c['obhod'] for c in vse) == 'нет' else 'зависит от версии'
+    return svodka(c['obhod'] for c in te)
 
 
 KIR = str.maketrans('асеорхмтк', 'aceopxmtk')
 PSEVDO = {'патриот': 'patriot', 'niva 4x4': '4x4 niva', 'xray': 'x-ray', 'ex35': 'ex25', 'fx': 'fx35', 'g25 g35 g37': 'g25', 'g35 g37': 'g25', 'jx35': 'jx',
-          'm35 m35x m45': 'm45', 'm25': 'q70', 'm37x': 'q70', 'e-class coupe': 'e', 'gle coupe': 'gle', 'b9 tribeca': 'tribeca'}
+          'm35 m35x m45': 'm45', 'm25': 'q70', 'm37x': 'q70', 'e-class coupe': 'e', 'gle coupe': 'gle', 'tribeca': 'b9 tribeca', 'm-class': 'ml', 'lancer evo': 'lancer evolution'}
 
 
 def imya_re(m):
     """Имя модели → шаблон, который узнаёт её в другой записи: «Серия 5» = «5-series», «C-Class» = «C IV», «CS35Plus» = «CS35 Plus»."""
     m = re.sub(r'\s+', ' ', m.lower().replace("'", '')).strip()
-    m = PSEVDO.get(m, m)
+    if not m:
+        return ''
+    m = PSEVDO.get(m, re.sub(r'(?<=[a-z\d])plus$', ' plus', m))
     m = re.sub(r'^серия (\d)', r'\1-series', m)
     m = re.sub(r'-class\b.*', '', m).translate(KIR)
     ch = [re.escape(x) for x in re.findall(r'\d+|[a-zа-яё]+|[^\sa-zа-яё\d-]', m)]
@@ -83,12 +103,16 @@ def podhodit(m, t):
     return any(re.match(imya_re(m), x.strip()) for x in [t] + t.split('/'))
 
 
+# «Civic 4D» – тот же Civic, а Fit Shuttle – уже не Fit
+KUZOV = re.compile(r'\b(\dD|sedan|hatchback|wagon|coupe|liftback|cc|sw|max|b4|wrx|sti|allroad|cross country|gt|tourer|variant|tepee|multispace|рестайлинг)\b|\+| \d{3}$', re.I)
+
+
 def svoi(cars, imya, imena, ostalnye=True):
     """Записи Pandora именно этой модели: Corolla Axio не смешиваем с Corolla, а Polo Sedan ищем в Polo."""
-    dom = lambda t: max((m for m in imena if podhodit(m, t)), key=len, default=None)
+    dom = lambda t: imya_re(max((m for m in imena if podhodit(m, t)), key=len, default='')) or None
     d = [(c, dom(c['model'])) for c in cars]
-    for m in [imya] + sorted((x for x in imena if x != imya and podhodit(x, imya)), key=len, reverse=True) + [None] * ostalnye:
-        hit = [c for c, x in d if x == m]
+    for m in [imya] + sorted((x for x in imena if x != imya and podhodit(x, imya) and KUZOV.search(imya)), key=len, reverse=True) + [None] * ostalnye:
+        hit = [c for c, x in d if x == (m and imya_re(m))]
         if hit:
             return hit
     return []
@@ -99,7 +123,7 @@ def versii(sl, pn):
     for c in sorted(sl, key=lambda c: (c['model'], c['ot'], c['prav'], c['kompl'])):
         g.setdefault((c['model'], c['prav'], c['ot'], c['do'], zapusk(c['kompl']), motor(c['kompl'])), []).append(c['obhod'])
     im = {k[0] for k in g}
-    return [dict(model=m, prav=p, ot=a, do=b, zapusk=z, motor=mo, starline=svodka(o), pandora=pandora(svoi(pn, m, im), a, b))
+    return [dict(model=m, prav=p, ot=a, do=b, zapusk=z, motor=mo, starline=svodka(o), pandora=pandora(svoi(pn, m, im), a, b, z, mo))
             for (m, p, a, b, z, mo), o in g.items()]
 
 
@@ -120,7 +144,7 @@ for x in stranitsy.marki():
                           modeli=[dict(model=m, ot=min(c['ot'] for c in cs), do=max(c['do'] for c in cs), prav=any(c['prav'] for c in cs),
                                        versiy=len(cs), starline=svodka(c['obhod'] for c in cs),
                                        pandora='нет в базе' if '(CN)' in m else pandora(svoi(pn, m, set(by), False),
-                                                       min(c['ot'] for c in cs), max(c['do'] for c in cs))) for m, cs in by.items()])
+                                                       min(c['ot'] for c in cs), max(c['do'] for c in cs), None)) for m, cs in by.items()])
 KITAY = {'Aito': 'aito', 'Avatr': 'avatr', 'BAIC': 'baic', 'BYD': 'byd', 'Changan': 'changan', 'Chery': 'chery', 'Deepal': 'deepal', 'Dongfeng': 'dongfeng', 'Evolute': 'evolute',
          'Exeed': 'exeed', 'FAW': 'faw', 'GAC': 'gac', 'GWM': 'great wall', 'Geely': 'geely', 'HAVAL': 'haval', 'Hongqi': 'hongqi', 'JAC': 'jac', 'Jaecoo': 'jaecoo', 'Jetour': 'jetour',
          'Jetta': 'jetta', 'Kaiyi': 'kaiyi', 'LiXiang': 'lixiang', 'Livan': 'livan', 'Lynk&Co': 'lynk', 'MG': 'mg', 'Omoda': 'omoda', 'Soueast': 'soueast', 'Tank': 'tank', 'Tenet': 'tenet',

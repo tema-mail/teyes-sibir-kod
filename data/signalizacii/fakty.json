@@ -302,7 +302,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Fit",
@@ -312,7 +312,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Fit",
@@ -413,7 +413,7 @@
     "zapusk": "",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "нет в базе"
    }
   ],
   "pandora": [
@@ -500,7 +500,7 @@
     "zapusk": "Кнопка",
     "motor": "гибрид",
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "есть"
    },
    {
     "model": "Stepwgn",
@@ -739,7 +739,7 @@
     "zapusk": "Ключ",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Civic",
@@ -870,7 +870,7 @@
     "zapusk": "Ключ",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Shuttle",
@@ -880,7 +880,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Shuttle",
@@ -1435,7 +1435,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Corolla Fielder",
@@ -2051,7 +2051,7 @@
     "zapusk": "Кнопка",
     "motor": "гибрид",
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "есть"
    },
    {
     "model": "RAV4",
@@ -2151,7 +2151,7 @@
     "zapusk": "Кнопка",
     "motor": "подзаряжаемый гибрид",
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    }
   ],
   "pandora": [
@@ -2533,7 +2533,7 @@
     "zapusk": "Кнопка",
     "motor": "гибрид",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    },
    {
     "model": "Harrier",
@@ -3243,7 +3243,7 @@
     "zapusk": "",
     "motor": "",
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    },
    {
     "model": "Qashqai+2",
@@ -3482,7 +3482,7 @@
     "zapusk": "Ключ",
     "motor": "",
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    }
   ],
   "pandora": [
@@ -3650,7 +3650,7 @@
     "zapusk": "Смарт-ключ",
     "motor": "",
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "зависит от версии"
    }
   ],
   "pandora": [
@@ -4213,7 +4213,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    }
   ],
   "pandora": [
@@ -6207,7 +6207,7 @@
     "zapusk": "Ключ",
     "motor": "",
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    },
    {
     "model": "Duster (EU)",
@@ -6217,7 +6217,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    }
   ],
   "pandora": [
@@ -7387,7 +7387,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "нет",
-    "pandora": "зависит от версии"
+    "pandora": "есть"
    },
    {
     "model": "X5",
@@ -7691,7 +7691,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "нет",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    },
    {
     "model": "Monjaro (CN)",
@@ -7701,7 +7701,7 @@
     "zapusk": "Кнопка",
     "motor": "подзаряжаемый гибрид",
     "starline": "не изучен",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    },
    {
     "model": "Monjaro (CN)",
@@ -7711,7 +7711,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "не изучен",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    },
    {
     "model": "Monjaro (CN)",
@@ -7721,7 +7721,7 @@
     "zapusk": "Кнопка",
     "motor": "",
     "starline": "не изучен",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    }
   ],
   "pandora": [
@@ -8937,7 +8937,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "нет в базе"
    },
    {
     "model": "Hiace",
@@ -8991,7 +8991,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "нет в базе"
    },
    {
     "model": "4Runner",
@@ -9036,7 +9036,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    },
    {
     "model": "ProAce Verso",
@@ -9180,7 +9180,7 @@
     "prav": true,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "нет в базе"
    },
    {
     "model": "Crown Kluger",
@@ -9279,7 +9279,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    },
    {
     "model": "Urban Cruiser",
@@ -9719,7 +9719,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    },
    {
     "model": "DAYZ Roox",
@@ -9907,7 +9907,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "нет в базе"
    },
    {
     "model": "Stepwgn",
@@ -9961,7 +9961,7 @@
     "prav": true,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "нет в базе"
    },
    {
     "model": "Crossroad",
@@ -10355,7 +10355,7 @@
     "prav": false,
     "versiy": 2,
     "starline": "зависит от версии",
-    "pandora": "нет в базе"
+    "pandora": "есть"
    },
    {
     "model": "Impreza WRX",
@@ -10552,7 +10552,7 @@
     "prav": false,
     "versiy": 2,
     "starline": "не изучен",
-    "pandora": "нет в базе"
+    "pandora": "зависит от версии"
    },
    {
     "model": "SLK-Class",
@@ -11162,7 +11162,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "нет",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    }
   ]
  },
@@ -11691,7 +11691,7 @@
     "prav": false,
     "versiy": 2,
     "starline": "нет",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "Dokker",
@@ -11736,7 +11736,7 @@
     "prav": false,
     "versiy": 4,
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    },
    {
     "model": "Arkana",
@@ -12418,7 +12418,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "нет",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    },
    {
     "model": "Sharan",
@@ -12634,7 +12634,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "нет",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "Sagitar",
@@ -12652,7 +12652,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "нет",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "Atlas",
@@ -13109,7 +13109,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "нет",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "Q2L",
@@ -13118,7 +13118,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "нет",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    }
   ]
  },
@@ -13198,7 +13198,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "не изучен",
-    "pandora": "есть"
+    "pandora": "нет в базе"
    },
    {
     "model": "Fusion",
@@ -13351,7 +13351,7 @@
     "prav": false,
     "versiy": 2,
     "starline": "нет",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "Lobo",
@@ -13369,7 +13369,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "нет",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "Bronco",
@@ -13405,7 +13405,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "нет",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "Taurus",
@@ -13907,7 +13907,7 @@
     "prav": false,
     "versiy": 2,
     "starline": "нет",
-    "pandora": "есть"
+    "pandora": "нет в базе"
    },
    {
     "model": "Binyue L",
@@ -14373,7 +14373,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    }
   ]
  },
@@ -14596,7 +14596,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "нет в базе"
    },
    {
     "model": "Equinox",
@@ -14846,7 +14846,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "не изучен",
-    "pandora": "есть"
+    "pandora": "нет в базе"
    },
    {
     "model": "Outlander",
@@ -14891,7 +14891,7 @@
     "prav": true,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "есть"
+    "pandora": "нет в базе"
    },
    {
     "model": "Mirage",
@@ -15160,7 +15160,7 @@
     "prav": false,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    }
   ]
  },
@@ -15195,7 +15195,7 @@
     "prav": false,
     "versiy": 2,
     "starline": "есть",
-    "pandora": "нет в базе"
+    "pandora": "есть"
    },
    {
     "model": "G25 G35 G37",
@@ -15213,7 +15213,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "не изучен",
-    "pandora": "нет в базе"
+    "pandora": "есть"
    },
    {
     "model": "JX35",
@@ -15428,7 +15428,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "нет",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "UNI-V",
@@ -15482,7 +15482,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "нет в базе"
+    "pandora": "есть"
    },
    {
     "model": "HUNTERplus",
@@ -15491,7 +15491,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "нет в базе"
+    "pandora": "нет"
    },
    {
     "model": "CS75Plus",
@@ -16338,7 +16338,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "не изучен",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "V90",
@@ -16471,7 +16471,7 @@
     "prav": false,
     "versiy": 4,
     "starline": "зависит от версии",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "C5",
@@ -16534,7 +16534,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "не изучен",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "Berlingo Multispace",
@@ -16570,7 +16570,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "зависит от версии"
+    "pandora": "нет в базе"
    },
    {
     "model": "C3 Aircross",
@@ -16633,7 +16633,7 @@
     "prav": false,
     "versiy": 1,
     "starline": "есть",
-    "pandora": "нет"
+    "pandora": "нет в базе"
    },
    {
     "model": "Jumpy Multispace",
