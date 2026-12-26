@@ -1,0 +1,130 @@
+﻿волна;тип;адрес;главный_запрос;спрос_НСК_мес;факты_из_статьи;версий_в_базе_StarLine
+1;общая (есть, усилить);/services/starline;сигнализация старлайн;8372;starline-s96-e96-s97;
+1;общая (есть, усилить);/services/alarm_installation;установка сигнализации;3366;;
+1;общая (новая);/services/alarm_installation/pandora;сигнализация пандора;3157;pandora-or-starline;
+1;общая (новая);/services/alarm_installation/autostart;сигнализация с автозапуском;2507;alarm-autostart-price;
+1;марка;/services/alarm_installation/toyota;сигнализация Toyota;1359;autostart-toyota;354
+1;марка;/services/alarm_installation/nissan;сигнализация Nissan;1093;nissan-immobilizer-autostart;144
+1;марка;/services/alarm_installation/honda;сигнализация Honda;975;autostart-honda;140
+1;марка;/services/alarm_installation/lada;сигнализация Lada;851;;33
+1;марка;/services/alarm_installation/subaru;сигнализация Subaru;362;;94
+1;марка;/services/alarm_installation/mercedes;сигнализация Mercedes;348;autostart-mercedes;81
+1;марка;/services/alarm_installation/suzuki;сигнализация Suzuki;339;;39
+1;марка;/services/alarm_installation/bmw;сигнализация BMW;321;autostart-bmw;83
+1;марка;/services/alarm_installation/kia;сигнализация Kia;307;;199
+1;марка;/services/alarm_installation/renault;сигнализация Renault;297;;74
+1;марка;/services/alarm_installation/hyundai;сигнализация Hyundai;293;;195
+1;марка;/services/alarm_installation/volkswagen;сигнализация Volkswagen;288;;139
+1;марка;/services/alarm_installation/mazda;сигнализация Mazda;270;;55
+1;марка;/services/alarm_installation/audi;сигнализация Audi;224;;65
+1;марка;/services/alarm_installation/ford;сигнализация Ford;221;;111
+1;марка;/services/alarm_installation/lexus;сигнализация Lexus;188;;84
+1;марка;/services/alarm_installation/geely;сигнализация Geely;185;alarm-geely;57
+1;марка;/services/alarm_installation/haval;сигнализация Haval;185;;46
+1;марка;/services/alarm_installation/chery;сигнализация Chery;168;alarm-chery-tiggo;49
+1;марка;/services/alarm_installation/tenet;сигнализация Tenet;135;alarm-tenet;5
+1;модель;/services/alarm_installation/lada/vesta;сигнализация lada vesta;421;alarm-lada-vesta;5
+1;модель;/services/alarm_installation/lada/granta;сигнализация lada granta;285;alarm-lada-granta;7
+1;модель;/services/alarm_installation/honda/fit;сигнализация honda fit;274;alarm-honda-fit;10
+1;модель;/services/alarm_installation/toyota/corolla;сигнализация toyota corolla;258;alarm-toyota-corolla;37
+1;модель;/services/alarm_installation/honda/freed;сигнализация honda freed;213;alarm-honda-freed;6
+1;модель;/services/alarm_installation/nissan/x-trail;сигнализация nissan x-trail;180;alarm-nissan-x-trail;15
+1;модель;/services/alarm_installation/ford/focus;сигнализация ford focus;175;alarm-ford-focus;17
+1;модель;/services/alarm_installation/kia/rio;сигнализация kia rio;163;alarm-kia-rio;18
+1;модель;/services/alarm_installation/mazda/3-axela;сигнализация mazda 3-axela;152;alarm-mazda-3;10
+1;модель;/services/alarm_installation/chery/tiggo-7-pro;сигнализация chery tiggo-7-pro;139;alarm-chery-tiggo;42
+1;модель;/services/alarm_installation/nissan/almera;сигнализация nissan almera;129;alarm-nissan-almera;2
+1;модель;/services/alarm_installation/toyota/tank-roomy;сигнализация toyota tank-roomy;121;alarm-toyota-tank-roomy;3
+1;модель;/services/alarm_installation/chery/tiggo-4;сигнализация chery tiggo-4;114;alarm-chery-tiggo;42
+1;модель;/services/alarm_installation/subaru/forester;сигнализация subaru forester;111;alarm-subaru-forester;21
+1;модель;/services/alarm_installation/honda/stepwgn;сигнализация honda stepwgn;99;alarm-honda-stepwgn;10
+1;модель;/services/alarm_installation/toyota/camry;сигнализация toyota camry;96;alarm-toyota-camry;19
+1;модель;/services/alarm_installation/nissan/qashqai;сигнализация nissan qashqai;96;alarm-nissan-qashqai;11
+1;модель;/services/alarm_installation/nissan/note;сигнализация nissan note;94;alarm-nissan-note;8
+1;модель;/services/alarm_installation/suzuki/grand-vitara;сигнализация suzuki grand-vitara;90;alarm-suzuki-grand-vitara;5
+1;модель;/services/alarm_installation/renault/logan;сигнализация renault logan;84;alarm-renault-logan;3
+1;модель;/services/alarm_installation/honda/accord;сигнализация honda accord;78;alarm-honda-accord;14
+1;модель;/services/alarm_installation/subaru/impreza-xv;сигнализация subaru impreza-xv;71;alarm-subaru-impreza;27
+1;модель;/services/alarm_installation/toyota/wish;сигнализация toyota wish;68;alarm-toyota-wish;3
+1;модель;/services/alarm_installation/honda/civic;сигнализация honda civic;68;alarm-honda-civic;12
+1;модель;/services/alarm_installation/volkswagen/polo;сигнализация volkswagen polo;67;alarm-volkswagen-polo;11
+1;модель;/services/alarm_installation/haval/jolion;сигнализация haval jolion;66;alarm-haval-jolion;1
+1;модель;/services/alarm_installation/hyundai/solaris;сигнализация hyundai solaris;61;alarm-hyundai-solaris;19
+1;модель;/services/alarm_installation/audi/q5;сигнализация audi q5;59;autostart-audi-q5;5
+1;модель;/services/alarm_installation/honda/shuttle;сигнализация honda shuttle;55;alarm-honda-shuttle;4
+1;модель;/services/alarm_installation/honda/vezel;сигнализация honda vezel;55;alarm-honda-vezel;9
+1;модель;/services/alarm_installation/geely/monjaro;сигнализация geely monjaro;53;alarm-geely;6
+1;модель;/services/alarm_installation/lexus/rx;сигнализация lexus rx;50;alarm-lexus-rx;16
+1;модель;/services/alarm_installation/suzuki/solio;сигнализация suzuki solio;46;alarm-suzuki-solio;2
+1;модель;/services/alarm_installation/tenet/t7;сигнализация tenet t7;40;alarm-tenet;1
+1;модель;/services/alarm_installation/geely/coolray;сигнализация geely coolray;34;alarm-geely;6
+1;модель;/services/alarm_installation/tenet/t4;сигнализация tenet t4;29;alarm-tenet;2
+1;модель;/services/alarm_installation/geely/atlas;сигнализация geely atlas;27;alarm-geely;5
+2;марка;/services/alarm_installation/chevrolet;сигнализация Chevrolet;326;;65
+2;марка;/services/alarm_installation/skoda;сигнализация Skoda;136;;37
+2;марка;/services/alarm_installation/mitsubishi;сигнализация Mitsubishi;119;;53
+2;марка;/services/alarm_installation/opel;сигнализация Opel;118;;47
+2;марка;/services/alarm_installation/infiniti;сигнализация Infiniti;102;;38
+2;марка;/services/alarm_installation/changan;сигнализация Changan;90;;50
+2;марка;/services/alarm_installation/solaris;сигнализация Solaris;90;;9
+2;марка;/services/alarm_installation/peugeot;сигнализация Peugeot;89;;63
+2;марка;/services/alarm_installation/daihatsu;сигнализация Daihatsu;81;;14
+2;марка;/services/alarm_installation/tank;сигнализация TANK;68;;11
+2;марка;/services/alarm_installation/belgee;сигнализация Belgee;52;;6
+2;марка;/services/alarm_installation/datsun;сигнализация Datsun;49;;2
+2;марка;/services/alarm_installation/jetour;сигнализация Jetour;44;;14
+2;марка;/services/alarm_installation/volvo;сигнализация Volvo;41;;47
+2;марка;/services/alarm_installation/uaz;сигнализация УАЗ;41;;5
+2;марка;/services/alarm_installation/citroen;сигнализация Citroen;39;;54
+2;марка;/services/alarm_installation/omoda;сигнализация Omoda;38;;9
+2;марка;/services/alarm_installation/moskvich;сигнализация Москвич;33;;7
+2;марка;/services/alarm_installation/gac;сигнализация GAC;26;;26
+2;марка;/services/alarm_installation/exeed;сигнализация Exeed;24;;14
+2;марка;/services/alarm_installation/jetta;сигнализация Jetta;24;;4
+2;марка;/services/alarm_installation/porsche;сигнализация Porsche;22;;22
+2;марка;/services/alarm_installation/chinese-cars;сигнализация на китайские авто;не снят;;
+2;модель;/services/alarm_installation/toyota/raize;сигнализация toyota raize;95;;3
+2;модель;/services/alarm_installation/opel/astra;сигнализация opel astra;75;;9
+2;модель;/services/alarm_installation/toyota/rav4;сигнализация toyota rav4;71;;27
+2;модель;/services/alarm_installation/bmw/x5;сигнализация bmw x5;69;;7
+2;модель;/services/alarm_installation/skoda/octavia;сигнализация skoda octavia;67;;9
+2;модель;/services/alarm_installation/honda/cr-v;сигнализация honda cr-v;60;;21
+2;модель;/services/alarm_installation/volkswagen/passat;сигнализация volkswagen passat;59;;14
+2;модель;/services/alarm_installation/chevrolet/niva;сигнализация chevrolet niva;57;;1
+2;модель;/services/alarm_installation/nissan/tiida;сигнализация nissan tiida;54;;10
+2;модель;/services/alarm_installation/renault/scenic;сигнализация renault scenic;53;;3
+2;модель;/services/alarm_installation/hyundai/tucson;сигнализация hyundai tucson;51;;16
+2;модель;/services/alarm_installation/mazda/6-atenza;сигнализация mazda 6-atenza;49;;6
+2;модель;/services/alarm_installation/nissan/teana;сигнализация nissan teana;48;;7
+2;модель;/services/alarm_installation/toyota/passo;сигнализация toyota passo;47;;4
+2;модель;/services/alarm_installation/toyota/vitz-yaris;сигнализация toyota vitz-yaris;47;;21
+2;модель;/services/alarm_installation/nissan/primera;сигнализация nissan primera;44;;1
+2;модель;/services/alarm_installation/mazda/cx-5;сигнализация mazda cx-5;41;;23
+2;модель;/services/alarm_installation/suzuki/jimny;сигнализация suzuki jimny;41;;2
+2;модель;/services/alarm_installation/toyota/harrier-venza;сигнализация toyota harrier-venza;40;;16
+2;модель;/services/alarm_installation/chevrolet/lacetti;сигнализация chevrolet lacetti;40;;4
+2;модель;/services/alarm_installation/renault/duster;сигнализация renault duster;39;;8
+2;модель;/services/alarm_installation/nissan/ad-wingroad;сигнализация nissan ad-wingroad;38;;2
+2;модель;/services/alarm_installation/toyota/avensis;сигнализация toyota avensis;33;;3
+2;модель;/services/alarm_installation/chevrolet/aveo;сигнализация chevrolet aveo;33;;3
+2;модель;/services/alarm_installation/subaru/legacy-outback;сигнализация subaru legacy-outback;32;;25
+2;модель;/services/alarm_installation/honda/n-wgn;сигнализация honda n-wgn;31;;2
+2;модель;/services/alarm_installation/mazda/demio;сигнализация mazda demio;31;;2
+2;модель;/services/alarm_installation/honda/odyssey;сигнализация honda odyssey;30;;4
+2;модель;/services/alarm_installation/subaru/levorg;сигнализация subaru levorg;30;;4
+2;модель;/services/alarm_installation/toyota/sienta;сигнализация toyota sienta;29;;5
+2;модель;/services/alarm_installation/renault/sandero;сигнализация renault sandero;29;;3
+2;модель;/services/alarm_installation/kia/sportage;сигнализация kia sportage;28;;15
+2;модель;/services/alarm_installation/toyota/allion-premio;сигнализация toyota allion-premio;27;;7
+2;модель;/services/alarm_installation/suzuki/sx4;сигнализация suzuki sx4;27;;6
+2;модель;/services/alarm_installation/kia/ceed;сигнализация kia ceed;25;;17
+2;модель;/services/alarm_installation/volkswagen/touareg;сигнализация volkswagen touareg;25;;5
+2;модель;/services/alarm_installation/nissan/juke;сигнализация nissan juke;24;;6
+2;модель;/services/alarm_installation/omoda/c5;сигнализация omoda c5;24;;3
+2;модель;/services/alarm_installation/peugeot/308;сигнализация peugeot 308;24;;8
+2;модель;/services/alarm_installation/lada/largus;сигнализация lada largus;22;;7
+2;модель;/services/alarm_installation/nissan/murano;сигнализация nissan murano;21;;5
+2;модель;/services/alarm_installation/hyundai/creta;сигнализация hyundai creta;21;;7
+2;модель;/services/alarm_installation/haval/dargo;сигнализация haval dargo;20;;3
+2;модель;/services/alarm_installation/renault/arkana;сигнализация renault arkana;20;;6
+2;модель;/services/alarm_installation/audi/q3;сигнализация audi q3;20;;4
