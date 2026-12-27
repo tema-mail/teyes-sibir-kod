@@ -163,3 +163,6 @@
   карта сайта в Яндекс не ушла (504 от API), в Google – 403, ключу нужен доступ «Полный». Таблица ссылок:
   https://tema-mail.github.io/razbory/teyes-signalizacii-ssylki-7c1e42ab/. Ждём Артёма: доступ в GSC, старые цены «от 1500 р» и «за 24 часа»
   на /services/alarm_installation, «чаще всего S96 V2» на /services/starline.
+- 27.12.2026 – Артём о ссылках: город донора не смотрим, линкбилдинг – только позиции, ранг и видимость в нейросетях; трафик с площадок – отдельная
+  задача. План: январь – automend.ru и lada-largus.com (1 389 ₽ по базе от 08.11), февраль – кандидат gazavtomir.ru; газеты, avtosreda, autoezda и a-souz
+  убраны. Таблица – https://tema-mail.github.io/razbory/teyes-ploshchadki-istoriya-ba179d43/. Ждём Артёма: «да» на январь, до него ничего не покупаем.
