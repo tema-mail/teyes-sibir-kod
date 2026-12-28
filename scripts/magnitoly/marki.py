@@ -77,7 +77,7 @@ class Marka(M.Model):
             S0 = m.T.STR['']
             f = getattr(s.T, 'FOTO_MODELI', {}).get(m.T.SLUG, (S0['geroy'], S0.get('geroy_alt')))
             alt[f[0]] = f[1] or f'Магнитола Teyes в салоне {m.im(m.T.IM)}'
-            ks.append((m.T.K + '/', f[0], m.im(m.T.IM), s.kratko(m), gody(m.T.KUZOVA), (kratko.get(m.T.SLUG, bolshaya(s.kuzova_strokoj(m, False))) + '. ' if len(m.T.KUZOVA) > 1 else '') + (f'Готовых комплектов: {len(m.ts)}' if m.ts else 'Рамку подбираем по фото'), m.mini('')))
+            ks.append((m.T.K + '/', f[0], m.im(m.T.IM), s.kratko(m), gody(m.T.KUZOVA), (kratko.get(m.T.SLUG, bolshaya(s.kuzova_strokoj(m, False))) + '. ' if len(m.T.KUZOVA) > 1 or m.T.SLUG in kratko else '') + (f'Готовых комплектов: {len(m.ts)}' if m.ts else 'Рамку подбираем по фото'), m.mini('')))
         t = V.kuzova(ks, alt, 4 if len(ks) in (7, 8) else None)
         if ost := [m for m in s.modeli if m not in kart]:
             t += '<h3 class="tm-n">Остальные модели</h3>' + V.tablica(['Модель', 'Кузова и годы', 'Готовые комплекты', 'Цена с рамкой'], [
