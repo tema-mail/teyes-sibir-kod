@@ -110,10 +110,13 @@ def pochemu(im):
                'Teyes Sibir – магазин и установочный центр в одном здании. Магнитолы Teyes ставим каждый рабочий день.')
 
 
-def dopy(imya, sign, foto):
+def dopy(imya, sign, foto, slug=''):
+    """Подпись кадра говорит, что на нём: модель называем, только если снята она сама."""
+    chto = {'Камера заднего вида': 'Картинка с камеры заднего вида на экране Teyes', 'Камеры 360°': 'Обзор 360° вокруг машины на экране Teyes', 'Сигнализация с автозапуском': 'Комплект StarLine S97 GPS: метка, антенна и телефон с приложением', 'Видеорегистратор': 'Салон с экраном Teyes, на который выводят видеорегистратор'}
+    alt = lambda n, f: f'{n} на {imya}' if slug and f.startswith(slug + '-') else chto[n]
     ks = (('/services/camera360', foto['kamera'], 'Камера заднего вида', 'Включили заднюю передачу – видите, что сзади', 'установка', 4500), ('/services/camera360', foto['360'], 'Камеры 360°', 'Вид на машину сверху, четыре камеры по кругу', 'установка с калибровкой', 25000),
           (sign, 'd-signalizaciya', 'Сигнализация с автозапуском', 'StarLine или Pandora, запуск с брелока или телефона', 'комплект с установкой', 27000), ('/services/dashcam', 'd-registrator', 'Видеорегистратор', 'Провод спрятан, запись на экране Teyes', 'установка', 2000))
-    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}</h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="760" height="475" loading="lazy" decoding="async" alt="{n} – установка на {e(imya)}"><p>{tip(t)}</p><span class="tm-pr"><small>{m}</small>от{NB}{S.rub(c)}</span></a>' for u, f, n, t, m, c in ks)
+    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}</h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="760" height="475" loading="lazy" decoding="async" alt="{e(alt(n, f))}"><p>{tip(t)}</p><span class="tm-pr"><small>{m}</small>от{NB}{S.rub(c)}</span></a>' for u, f, n, t, m, c in ks)
     return sec('mg-dopy', f'Что ещё поставить на {imya}', f'<div class="tm-k tm-k--4 tm-k--m">{li}</div>', 'Панель уже разобрана, поэтому камеру и регистратор удобно поставить вместе с магнитолой. Сигнализации тоже ставим мы.')
 
 

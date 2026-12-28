@@ -95,7 +95,7 @@ def tablica(ts, T):
         n = f'Teyes {t["l"]}' + (' 12,3″' if t['sh'] and t['l'] != 'LUX ONE' else '')
         return (f'<tr><th scope="row"><a href="{B}{t["put"]}">{n}</a></th><td data-l="Для {T.IM}">{e(t["v"])}</td>'
                 f'<td data-l="Память">{t["pam"] or "в карточке"}</td><td class="c" data-l="Цена"><b>{cena(t)}</b>{f"<small>+ рамка {rub(RAMKA)}</small>" if t.get("bez_ramki") else ""}</td></tr>')
-    return V.tablica(['Комплект', ('Для какого ' if T.ROD == 'm' else 'Для какой ') + T.IM, 'Память', 'Цена'], [tr(t) for t in ts], n=6)
+    return V.tablica(['Комплект', ('Для какого ' if T.ROD == 'm' else 'Для какой ') + getattr(T, 'IMR', T.IM), 'Память', 'Цена'], [tr(t) for t in ts], n=6)
 
 
 STILI = '<!--TM-STILI-->'   # общие стили: в бою – один файл на все страницы, в образце – внутри страницы
@@ -204,7 +204,7 @@ class Model:
         p, ts, ku = s.podstavit(s.T.STR[k], k), s.po(k), s.kuz.get(k)
         p['put'] = s.T.K + (f'/{k}' if k else '')
         imya, IM, polno = s.im(ku['imya'] if k else s.T.IM), s.T.IM, s.im(s.T.IM)
-        p['vash'] = (s.r('вашу ', 'ваш ') + IM, s.r('вашей ', 'вашего ') + IM)
+        p['vash'] = (s.r('вашу ', 'ваш ') + IM, s.r('вашей ', 'вашего ') + getattr(s.T, 'IMR', IM))
         p['imya'] = f'Установка магнитолы Teyes на {imya}'
         p['kroshki'] = [('Главная', '/'), ('Установка Teyes', '/services/installation_teyes'), (polno, s.T.K if k else None)] + ([(ku['imya'], None)] if k else [])
         mn, usil = s.mini(k), s.usil(k)
@@ -214,7 +214,7 @@ class Model:
               ('Где и когда', f'{aeo.BREND}, {aeo.ADRES}; пн–пт с 11:00 до 19:00; +7 (995) 437-92-66')]
         im = ku['imya'] if k else IM
         st = [(f'от{NB}{rub(mn + USTANOVKA)}', f'Магнитола на {im} вместе с установкой'), (f'от{NB}{rub(mn)}', 'Магнитола Teyes с рамкой'), (f'от{NB}{rub(USTANOVKA)}', 'Установка магнитолы')]
-        cta1 = V.cta('Не нужно гадать, какая Teyes вам подойдёт', f'Оставьте заявку: менеджер объяснит разницу между моделями именно для {s.r("вашей", "вашего")} {IM} и под ваши задачи.', 'Оставить заявку')
+        cta1 = V.cta('Не нужно гадать, какая Teyes вам подойдёт', f'Оставьте заявку: менеджер объяснит разницу между моделями именно для {s.r("вашей", "вашего")} {getattr(s.T, "IMR", IM)} и под ваши задачи.', 'Оставить заявку')
         cta2 = V.cta('Узнайте точную стоимость под ваше авто', 'Скажите год и комплектацию. Посчитаем магнитолу, рамку и установку одной суммой.', 'Узнать точную стоимость')
         nt = f'<p class="tm-n">{tip(f"Камеры, {f'адаптер под {usil}' if usil else 'адаптеры'} и сложную проводку считаем отдельно. Сумму называем до приезда, по фото панели.")}</p>'
         zr = BL.zamena(imya, s.T.ZAMENA[k]) + BL.rusifikaciya(imya, s.T.RUS[k]) + BL.diler(s.r('вашу ', 'ваш ') + IM)
@@ -238,7 +238,7 @@ class Model:
                 V.sec('mg-raboty', f'Сделали {BL.RABOT}: посмотрите работы на ' + (p.get('raboty_na') or (IM if p.get('raboty_obshchie') or not k else im)), V.raboty(p['raboty']) + BL.raboty_niz(s.T.MARKA, s.works), 'Живые фото из нашего цеха. В каждой работе – что стояло, что поставили и как подключили.'), cta2,
                 BL.otzyvy(p['put'], s.boy), BL.pochemu(IM),
                 V.sec('mg-vazhno', p['vazhno_zag'], V.dva(p['vazhno'])), V.ustanovka(*getattr(s.T, 'USTANOVKA', ('c55-kamera', 'Проверка камеры заднего вида на экране Teyes в Toyota Camry'))),
-                BL.dopy(im, s.sign, getattr(s.T, 'DOPY', {'kamera': 'c55-kamera', '360': 'c55-360-posle'}))]
+                BL.dopy(im, s.sign, getattr(s.T, 'DOPY', {'kamera': 'c55-kamera', '360': 'c55-360-posle'}), s.T.SLUG)]
         niz = [V.sec('mg-drugie', f'Другой кузов {IM}', s.vybor_kuzova(k)) if k else '', V.faq(p['faq']), V.sec('mg-korotko', f'Магнитола Teyes на {imya}: коротко', V.korotko(fk) + V.ssylki(chips))]
         blok = lambda x, st: f'<div class="tm" data-tm="magnitoly"{st}><div class="tm-w">{"".join(x)}</div></div>'
         return p, STILI + blok(verh, '') + '<!--FORMA-->' + blok(niz, ' style="padding-top:0"')
