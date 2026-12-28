@@ -144,10 +144,10 @@ def korotko(pary):
     return '<dl class="tm-dl tm-c">' + ''.join(f'<div><dt>{tip(a)}</dt><dd>{tip(b[:1].upper() + b[1:])}</dd></div>' for a, b in pary) + '</dl>'
 
 
-def kuzova(ks):
-    """ks: ссылка, фото, машина с маркой, имя, годы, коротко, цена – карточка как в блоке «Услуги установочного центра»."""
-    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}<small>{g}</small></h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="720" height="450" loading="lazy" decoding="async" alt="{"Экраны Teyes в шоуруме" if f == "s-shourum" else f"Магнитола Teyes на {a}"}"><p>{tip(k)}</p><span class="tm-pr">от{NB}{rub(c)}</span></a>' for u, f, a, n, g, k, c in ks)
-    return f'<div class="tm-k tm-k--m tm-k--{len(ks)}">{li}</div>'
+def kuzova(ks, alt={}, kl=None):
+    """ks: ссылка, фото, машина с маркой, имя, годы, коротко, цена – карточка как в блоке «Услуги установочного центра». alt – подписи кадров, на которых не магнитола; kl – сетка, если не по числу карточек."""
+    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}<small>{g}</small></h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="720" height="450" loading="lazy" decoding="async" alt="{alt.get(f) or ("Экраны Teyes в шоуруме" if f == "s-shourum" else f"Магнитола Teyes на {a}")}"><p>{tip(k)}</p><span class="tm-pr">от{NB}{rub(c)}</span></a>' for u, f, a, n, g, k, c in ks)
+    return f'<div class="tm-k tm-k--m tm-k--{kl or len(ks)}">{li}</div>'
 
 
 def linejki(ls, im):
