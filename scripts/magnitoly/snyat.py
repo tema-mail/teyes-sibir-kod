@@ -32,8 +32,19 @@ def kartochka(u):
     raise SystemExit(f'нет цены: {u}')   # пропуск комплекта молча = неверное «от» на странице
 
 
+LINEJKI = {'CC2': 'teyes-cc2', 'CC3 2K': 'teyes-cc3-2k', 'CC4L': 'teyes-cc4l', 'CC4 Pro': 'teyes-cc4-pro', 'CC4 12,3': 'teyes-cc4-12-3'}
+
+
+def linejki():
+    """Цены самих магнитол без рамки – для машин, на которые в магазине нет готового комплекта."""
+    t = {n: kartochka(f'{SITE}/store/catalog_teyes/{u}') for n, u in LINEJKI.items()}
+    assert all(x['est'] for x in t.values()), 'линейки нет в наличии – цену «от» на неё не ставим'
+    return t
+
+
 if __name__ == '__main__':
     marka, model = sys.argv[1:3]
+    (R / 'data/magnitoly/linejki.json').write_text(json.dumps(dict(snyato=str(datetime.date.today()), linejki=linejki()), ensure_ascii=False, indent=1), 'utf-8')
     us = [u for u in re.findall(r'<loc>([^<]+)', curl(SITE + '/sitemap-store.xml')) if re.search(rf'/store/catalog/{marka}/[^/]*{model}', u)]
     with ThreadPoolExecutor(6) as p:
         t = list(p.map(kartochka, us))

@@ -1,0 +1,60 @@
+{
+ "snyato": "2026-12-28",
+ "linejki": {
+  "CC2": {
+   "put": "/store/catalog_teyes/teyes-cc2",
+   "imya": "Teyes CC2",
+   "cena": 16900,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e49d0b006d1249e3.webp"
+   ]
+  },
+  "CC3 2K": {
+   "put": "/store/catalog_teyes/teyes-cc3-2k",
+   "imya": "Teyes CC3 2K",
+   "cena": 30000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d7bf0446021bafd6.webp"
+   ]
+  },
+  "CC4L": {
+   "put": "/store/catalog_teyes/teyes-cc4l",
+   "imya": "Teyes CC4L",
+   "cena": 23000,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/685ff6f21ca95168.webp"
+   ]
+  },
+  "CC4 Pro": {
+   "put": "/store/catalog_teyes/teyes-cc4-pro",
+   "imya": "Teyes CC4 Pro",
+   "cena": 52900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1a490c345b946ef5.webp"
+   ]
+  },
+  "CC4 12,3": {
+   "put": "/store/catalog_teyes/teyes-cc4-12-3",
+   "imya": "Teyes CC4 12'3",
+   "cena": 37500,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ca8ff13faea112dc.webp"
+   ]
+  }
+ }
+}
