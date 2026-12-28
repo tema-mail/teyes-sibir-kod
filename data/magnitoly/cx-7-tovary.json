@@ -1,0 +1,89 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-mazda-cx7-cx-7-cx-7-2009-2012",
+   "imya": "Штатная магнитола Teyes CC3L Mazda CX7 CX-7 CX 7 2009 - 2012",
+   "cena": 31800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2535dbf99eca434a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-mazda-cx7-cx-7-cx-7-er-2009-2012-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mazda CX7 CX-7 CX 7 ER 2009 - 2012 - 12+256Gb",
+   "cena": 71720,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/17c39c8fce745c05.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-mazda-cx7-cx-7-cx-7-er-2009-2012-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mazda CX7 CX-7 CX 7 ER 2009 - 2012 - 8+128Gb",
+   "cena": 58290,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/17c39c8fce745c05.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4l-mazda-cx7-cx-7-cx-7-er-2009-2012-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Mazda CX7 CX-7 CX 7 ER 2009 - 2012 - 6+64Gb",
+   "cena": 31650,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8a7e998f87b91d23.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4l-mazda-cx7-cx-7-cx-7-er-2009-2012-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Mazda CX7 CX-7 CX 7 ER 2009 - 2012 - 4+64Gb",
+   "cena": 27640,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8a7e998f87b91d23.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-mazda-cx7-cx-7-cx-7-er-2009-2012-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Mazda CX7 CX-7 CX 7 ER 2009 - 2012 - 8+128Gb",
+   "cena": 54030,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/37177bc0fed9571b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-mazda-cx7-cx-7-cx-7-er-2009-2012-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Mazda CX7 CX-7 CX 7 ER 2009 - 2012 - 6+64Gb",
+   "cena": 48580,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/37177bc0fed9571b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

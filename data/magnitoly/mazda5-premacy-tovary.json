@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-mazda-5-2005-2010",
+   "imya": "Штатная магнитола Teyes CC3L Mazda 5 2005 - 2010",
+   "cena": 28600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bd57e3fbeb3c5d41.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-mazda-5-2010-2015",
+   "imya": "Штатная магнитола Teyes CC3L Mazda 5 2010 - 2015",
+   "cena": 30200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/631c7470b2d51364.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/mazda/teyes-lux-one-mazda-6-atenza-3-gj-2012-2015",
+   "imya": "Штатная магнитола Teyes LUX ONE Mazda 6 Atenza 3 GJ 2012 - 2015",
+   "cena": 43300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/76a53fadf322976d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-lux-one-mazda-6-atenza-gg-2002-2008",
+   "imya": "Штатная магнитола Teyes LUX ONE Mazda 6 Atenza GG 2002 - 2008",
+   "cena": 44100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2f2d90188ca33a38.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-lux-one-mazda-6-atenza-3-gj-gl-2015-2018",
+   "imya": "Штатная магнитола Teyes LUX ONE Mazda 6 Atenza 3 GJ GL 2015 - 2018",
+   "cena": 42900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d7ac437f37163b48.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-a-mazda-6-atenza-3-gj-2012-2015",
+   "imya": "Штатная магнитола Teyes CC3L A Mazda 6 Atenza 3 GJ 2012 - 2015",
+   "cena": 26700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c475aaaaaec0e50e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-b-mazda-6-atenza-3-gj-2012-2015",
+   "imya": "Штатная магнитола Teyes CC3L B Mazda 6 Atenza 3 GJ 2012 - 2015",
+   "cena": 27500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/77255686edfd0807.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-mazda-6-i-gh-2002-2007",
+   "imya": "Штатная магнитола Teyes CC3L Mazda 6 I GH 2002 - 2007",
+   "cena": 30300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d66b598e919a824b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-mazda-6-ii-gh-2007-2012",
+   "imya": "Штатная магнитола Teyes CC3L Mazda 6 II GH 2007 - 2012",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9677ad68edbb3f77.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-mazda-6-iii-gj-gl-2018-2021",
+   "imya": "Штатная магнитола Teyes CC3L Mazda 6 III GJ GL 2018 - 2021",
+   "cena": 26950,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5bccdbd8330be00b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-6-2002-2008",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda 6 (2002-2008)",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7610730513f888be.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-6-gj-2012-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda 6 GJ (2012-2015) Тип-A",
+   "cena": 48850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1dab27326323ae01.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-6-gj-2012-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda 6 GJ (2012-2015) Тип-B",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1dab27326323ae01.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-6-gj-gl-2015-2018-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda 6 GJ GL (2015-2018) Тип-A",
+   "cena": 49650,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ef7108f541a5dbdb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-6-gj-gl-2015-2018-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda 6 GJ GL (2015-2018) Тип-B",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ef7108f541a5dbdb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-6-2002-2008",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda 6 (2002-2008)",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/72301f781cf2ed65.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-6-gj-2012-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda 6 GJ (2012-2015) Тип-A",
+   "cena": 69700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c335c986acf33701.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-6-gj-2012-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda 6 GJ (2012-2015) Тип-B",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c335c986acf33701.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-6-gj-gl-2015-2018-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda 6 GJ GL (2015-2018) Тип-A",
+   "cena": 70500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bcdc8c6204542e2b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-6-gj-gl-2015-2018-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda 6 GJ GL (2015-2018) Тип-B",
+   "cena": 74800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bcdc8c6204542e2b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-mazda-6-2-gh-2007-2012-8-128gb-2-gen",
+   "imya": "Штатная магнитола Teyes CC4 Mazda 6 2 GH 2007-2012 - 8+128Gb 2 поколение",
+   "cena": 53610,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2429ba106993e7a7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4l-mazda-6-2-gh-2007-2012-6-64gb-1-gen",
+   "imya": "Штатная магнитола Teyes CC4L Mazda 6 2 GH 2007-2012 - 6+64Gb 1 поколение",
+   "cena": 31230,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/af79f29900dd560c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-mazda-6-2-gh-2007-2012-12-256gb-2-gen",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mazda 6 2 GH 2007-2012 - 12+256Gb 2 поколение",
+   "cena": 71310,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/949901cacce24abd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-mazda-6-atenza-3-gj-2012-2015-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Mazda 6 Atenza 3 GJ 2012 - 2015 - 8+128Gb",
+   "cena": 54390,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/323e58137a61f520.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-mazda-6-2-gh-2007-2012-6-64gb-2-gen",
+   "imya": "Штатная магнитола Teyes CC4 Mazda 6 2 GH 2007-2012 - 6+64Gb 2 поколение",
+   "cena": 48170,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2429ba106993e7a7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-mazda-6-2-gh-2007-2012-12-256gb-1-gen",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mazda 6 2 GH 2007-2012 - 12+256Gb 1 поколение",
+   "cena": 71310,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/949901cacce24abd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4l-mazda-6-2-gh-2007-2012-4-64gb-2-gen",
+   "imya": "Штатная магнитола Teyes CC4L Mazda 6 2 GH 2007-2012 - 4+64Gb 2 поколение",
+   "cena": 27230,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/af79f29900dd560c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-mazda-6-2-gh-2007-2012-8-128gb-2-gen",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mazda 6 2 GH 2007-2012 - 8+128Gb 2 поколение",
+   "cena": 57880,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/949901cacce24abd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-mazda-6-2-gh-2007-2012-8-128gb-1-gen",
+   "imya": "Штатная магнитола Teyes CC4 Mazda 6 2 GH 2007-2012 - 8+128Gb 1 поколение",
+   "cena": 53610,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2429ba106993e7a7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-mazda-6-atenza-3-gj-2012-2015-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mazda 6 Atenza 3 GJ 2012 - 2015 - 8+128Gb",
+   "cena": 58650,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f857e62d591881fd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-mazda-6-atenza-3-gj-2012-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Mazda 6 Atenza 3 GJ 2012 - 2015 - 6+64Gb",
+   "cena": 48940,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/323e58137a61f520.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4l-mazda-6-atenza-3-gj-2012-2015-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Mazda 6 Atenza 3 GJ 2012 - 2015 - 4+64Gb",
+   "cena": 28000,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/47fa3f930cdab96b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-mazda-6-atenza-3-gj-2012-2015-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mazda 6 Atenza 3 GJ 2012 - 2015 - 12+256Gb",
+   "cena": 72080,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f857e62d591881fd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4l-mazda-6-2-gh-2007-2012-4-64gb-1-gen",
+   "imya": "Штатная магнитола Teyes CC4L Mazda 6 2 GH 2007-2012 - 4+64Gb 1 поколение",
+   "cena": 27230,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/af79f29900dd560c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-mazda-6-2-gh-2007-2012-8-128gb-1-gen",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mazda 6 2 GH 2007-2012 - 8+128Gb 1 поколение",
+   "cena": 57880,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/949901cacce24abd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4l-mazda-6-atenza-3-gj-2012-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Mazda 6 Atenza 3 GJ 2012 - 2015 - 6+64Gb",
+   "cena": 32010,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/47fa3f930cdab96b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4l-mazda-6-2-gh-2007-2012-6-64gb-2-gen",
+   "imya": "Штатная магнитола Teyes CC4L Mazda 6 2 GH 2007-2012 - 6+64Gb 2 поколение",
+   "cena": 31230,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/af79f29900dd560c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-mazda-6-2-gh-2007-2012-6-64gb-1-gen",
+   "imya": "Штатная магнитола Teyes CC4 Mazda 6 2 GH 2007-2012 - 6+64Gb 1 поколение",
+   "cena": 48170,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2429ba106993e7a7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-atenza-2002-2008-rhd",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda Atenza (2002-2008) Правый руль",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7610730513f888be.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-atenza-3-2012-2015-type-a-rhd",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda Atenza 3 (2012-2015) Тип-A Правый руль",
+   "cena": 48850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1dab27326323ae01.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-atenza-3-2012-2015-type-b-rhd",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda Atenza 3 (2012-2015) Тип-B Правый руль",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1dab27326323ae01.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-atenza-3-2015-2018-type-a-rhd",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda Atenza 3 (2015-2018) Тип-A Правый руль",
+   "cena": 49650,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ef7108f541a5dbdb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-atenza-3-2015-2018-type-b-rhd",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda Atenza 3 (2015-2018) Тип-B Правый руль",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ef7108f541a5dbdb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-atenza-2002-2008-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda Atenza (2002-2008) Правый руль",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/72301f781cf2ed65.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-atenza-3-2012-2015-type-a-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda Atenza 3 (2012-2015) Тип-A Правый руль",
+   "cena": 69700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c335c986acf33701.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-atenza-3-2012-2015-type-b-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda Atenza 3 (2012-2015) Тип-B Правый руль",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c335c986acf33701.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-atenza-3-2015-2018-type-a-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda Atenza 3 (2015-2018) Тип-A Правый руль",
+   "cena": 70500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bcdc8c6204542e2b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-atenza-3-2015-2018-type-b-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda Atenza 3 (2015-2018) Тип-B Правый руль",
+   "cena": 74800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bcdc8c6204542e2b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

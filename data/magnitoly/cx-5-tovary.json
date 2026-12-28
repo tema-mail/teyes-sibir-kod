@@ -1,0 +1,253 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/mazda/teyes-lux-one-mazda-cx5-2012-2015",
+   "imya": "Штатная магнитола Teyes LUX ONE Mazda CX5 2012 - 2015",
+   "cena": 42900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/871c503354499786.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-mazda-cx-5-2-kf-2017-2023",
+   "imya": "Штатная магнитола Teyes CC3L Mazda CX-5 2 KF 2017 - 2023",
+   "cena": 29800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/60cb7ac483cba110.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-a-mazda-cx5-cx-5-cx-5-2012-2015",
+   "imya": "Штатная магнитола Teyes CC3L A Mazda CX5 CX-5 CX 5 2012 - 2015",
+   "cena": 28200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1233d67edf83e5e5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-b-mazda-cx5-cx-5-cx-5-2012-2015",
+   "imya": "Штатная магнитола Teyes CC3L B Mazda CX5 CX-5 CX 5 2012 - 2015",
+   "cena": 30000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f4a8cfc3de812159.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc3l-c-mazda-cx5-cx-5-cx-5-2012-2015",
+   "imya": "Штатная магнитола Teyes CC3L C Mazda CX5 CX-5 CX 5 2012 - 2015",
+   "cena": 30000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5114a14bf7dfe9d8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-cx-5-2012-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda CX-5 (2012-2015) Тип-A",
+   "cena": 49850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d0989ee3cf4d0167.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-cx-5-2012-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda CX-5 (2012-2015) Тип-B",
+   "cena": 50250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d0989ee3cf4d0167.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-cx-5-2012-2015-type-c",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda CX-5 (2012-2015) Тип-C",
+   "cena": 50050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d0989ee3cf4d0167.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-cx-5-2020-2025-market-usa-china",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda CX-5 (2020-2025) (рынок США/Китай)",
+   "cena": 63250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/16a2a8df19f27edd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-cx-5-2012-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda CX-5 (2012-2015) Тип-A",
+   "cena": 70700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/44e650cd03d7c95d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-cx-5-2012-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda CX-5 (2012-2015) Тип-B",
+   "cena": 71100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/44e650cd03d7c95d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-cx-5-2012-2015-type-c",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda CX-5 (2012-2015) Тип-C",
+   "cena": 70900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/44e650cd03d7c95d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-cx-5-2020-2025-market-usa-china",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda CX-5 (2020-2025) (рынок США/Китай)",
+   "cena": 84100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f5cd4c1bf45e343a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-cx-5-2-kf-2017-2023-usa-and-europe",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda CX-5 2 KF (2017-2023) (США и Европа)",
+   "cena": 52050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-12-3-mazda-cx-5-2-kf-2017-2023-usa-and-europe",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mazda CX-5 2 KF (2017-2023) (США и Европа)",
+   "cena": 72900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-mazda-cx5-cx-5-cx-5-2012-2015-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Mazda CX5 CX-5 CX 5 2012 - 2015 - 8+128Gb",
+   "cena": 53590,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b267ec9f2dfba709.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-mazda-cx5-cx-5-cx-5-2012-2015-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mazda CX5 CX-5 CX 5 2012 - 2015 - 12+256Gb",
+   "cena": 71280,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e43e07e584541982.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-mazda-cx5-cx-5-cx-5-2012-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Mazda CX5 CX-5 CX 5 2012 - 2015 - 6+64Gb",
+   "cena": 48140,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b267ec9f2dfba709.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4-pro-mazda-cx5-cx-5-cx-5-2012-2015-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mazda CX5 CX-5 CX 5 2012 - 2015 - 8+128Gb",
+   "cena": 57850,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e43e07e584541982.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4l-mazda-cx5-cx-5-cx-5-2012-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Mazda CX5 CX-5 CX 5 2012 - 2015 - 6+64Gb",
+   "cena": 31210,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/82a0c61677ff430e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mazda/teyes-cc4l-mazda-cx5-cx-5-cx-5-2012-2015-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Mazda CX5 CX-5 CX 5 2012 - 2015 - 4+64Gb",
+   "cena": 27200,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/82a0c61677ff430e.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

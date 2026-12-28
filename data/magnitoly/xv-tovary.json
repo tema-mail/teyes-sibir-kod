@@ -1,0 +1,309 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-12-3-subaru-xv-2017-2023",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Subaru XV (2017-2023)",
+   "cena": 55950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-12-3-subaru-xv-2017-2023-rhd",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Subaru XV (2017-2023) Правый руль",
+   "cena": 56650,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-12-3-subaru-xv-2017-2023",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Subaru XV (2017-2023)",
+   "cena": 76800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-12-3-subaru-xv-2017-2023-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Subaru XV (2017-2023) Правый руль",
+   "cena": 77500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3-2k-subaru-xv-2011-2015-type-a-13",
+   "imya": "Штатная магнитола Teyes CC3 2K Subaru XV (2011-2015) Тип-A (13\")",
+   "cena": 40900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e22db7f18815c3e6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3-2k-subaru-xv-2011-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC3 2K Subaru XV (2011-2015) Тип-A",
+   "cena": 38900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/21d91d6df4fe3cdc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3-2k-subaru-xv-2011-2015-type-b-13",
+   "imya": "Штатная магнитола Teyes CC3 2K Subaru XV (2011-2015) Тип-B (13\")",
+   "cena": 42330,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e22db7f18815c3e6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3-2k-subaru-xv-2011-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC3 2K Subaru XV (2011-2015) Тип-B",
+   "cena": 40490,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/21d91d6df4fe3cdc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3-2k-subaru-xv-2011-2015-type-a-11",
+   "imya": "Штатная магнитола Teyes CC3 2K Subaru XV (2011-2015) Тип-A (11\")",
+   "cena": 40270,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/305401bf301d5d4f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3-2k-subaru-xv-2011-2015-type-b-11",
+   "imya": "Штатная магнитола Teyes CC3 2K Subaru XV (2011-2015) Тип-B (11\")",
+   "cena": 42070,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/305401bf301d5d4f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3-2k-subaru-xv-2011-2015-type-a-13-with-buttons",
+   "imya": "Штатная магнитола Teyes CC3 2K Subaru XV (2011-2015) Тип-A (13\" с кнопками)",
+   "cena": 54900,
+   "ot": false,
+   "est": true,
+   "pam": "6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3bfb9100771bc33b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3-2k-subaru-xv-2011-2015-type-b-13-with-buttons",
+   "imya": "Штатная магнитола Teyes CC3 2K Subaru XV (2011-2015) Тип-B (13\" с кнопками)",
+   "cena": 56330,
+   "ot": false,
+   "est": true,
+   "pam": "6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3bfb9100771bc33b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3l-subaru-xv-2011-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC3L Subaru XV (2011-2015) Тип-A",
+   "cena": 25100,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0d6d56cb133dc9ee.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3l-subaru-xv-2011-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC3L Subaru XV (2011-2015) Тип-B",
+   "cena": 25600,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0d6d56cb133dc9ee.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-subaru-xv-2011-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Subaru XV (2011-2015) Тип-A",
+   "cena": 48900,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b709fc85307806dd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-subaru-xv-2011-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Subaru XV (2011-2015) Тип-B",
+   "cena": 49400,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b709fc85307806dd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-subaru-xv-2011-2015-type-a-11",
+   "imya": "Штатная магнитола Teyes CC4 Pro Subaru XV (2011-2015) Тип-A (11\")",
+   "cena": 71800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e56ac368aab4769c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-subaru-xv-2011-2015-type-a-13",
+   "imya": "Штатная магнитола Teyes CC4 Pro Subaru XV (2011-2015) Тип-A (13\")",
+   "cena": 71700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b9721c772409d95d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-subaru-xv-2011-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro Subaru XV (2011-2015) Тип-A",
+   "cena": 64800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a109488cef5a4aa5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-subaru-xv-2011-2015-type-b-11",
+   "imya": "Штатная магнитола Teyes CC4 Pro Subaru XV (2011-2015) Тип-B (11\")",
+   "cena": 72300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e56ac368aab4769c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-subaru-xv-2011-2015-type-b-13",
+   "imya": "Штатная магнитола Teyes CC4 Pro Subaru XV (2011-2015) Тип-B (13\")",
+   "cena": 72200,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b9721c772409d95d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-subaru-xv-2011-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro Subaru XV (2011-2015) Тип-B",
+   "cena": 65300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a109488cef5a4aa5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4l-subaru-xv-2011-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4L Subaru XV (2011-2015) Тип-A",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b11c1e10998c8afc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4l-subaru-xv-2011-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4L Subaru XV (2011-2015) Тип-B",
+   "cena": 30000,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b11c1e10998c8afc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4l-with-dts-subaru-xv-2011-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Subaru XV (2011-2015) Тип-A",
+   "cena": 35200,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b11c1e10998c8afc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4l-with-dts-subaru-xv-2011-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Subaru XV (2011-2015) Тип-B",
+   "cena": 35700,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b11c1e10998c8afc.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
