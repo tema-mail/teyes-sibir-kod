@@ -18,6 +18,16 @@ STATI = {   # модель → статьи: (адрес, новый загол�
         ('/multimedia_teyes/toyota/toyota_camry', 'Мультимедиа Toyota Camry по поколениям: что проверить и что сохранится',
          'Разбор мультимедиа Toyota Camry: чем отличаются панели разных поколений, что проверить до покупки и какие штатные функции можно сохранить.'),
         ('/multimedia_teyes/toyota/camry',)],   # 28.12.2026: 1-е место в Новосибирске по «установка магнитолы камри новосибирск»
+    # остальные – только ссылка: заголовок статьи меняем, когда коммерческая страница выйдет в поиск (Артём 28.12.2026)
+    **{k: [(f'/multimedia_teyes/{x}',) for x in v.split()] for k, v in {
+        'toyota/corolla': 'toyota/corolla toyota/corolla-axio toyota/corolla-fielder toyota/corolla-multimedia',
+        'honda/fit': 'honda/hondafit', 'honda/freed': 'honda/freed', 'honda/stepwgn': 'honda/honda_stepwgn', 'honda/accord': 'honda/accord',
+        'mitsubishi/outlander': 'mitsubishi/outlander', 'mitsubishi/pajero': 'mitsubishi/pajero',
+        'hyundai/solaris': 'hyundai/solaris hyundai/accent', 'subaru/forester': 'subaru/forester', 'volkswagen/polo': 'volkswagen/polo',
+        'toyota/rav4': 'toyota/rav4 toyota/toyota_rav4', 'mazda/3-axela': 'mazda/axela', 'kia/rio': 'kia/rio',
+        'toyota/prado': 'toyota/land-cruiser-prado toyota/prado-120 toyota/na5ldkvvf1-zamena-magnitoli-i-rusifikatsiya-toyota',
+        'lexus/rx': 'lexus/rx lexus/rx-300', 'toyota/premio': 'toyota/premio toyota/allion',
+        'nissan/x-trail': 'nissan/x-trail nissan/nissan_xtrail', 'nissan/qashqai': 'nissan/qashqai'}.items()},
 }
 
 
