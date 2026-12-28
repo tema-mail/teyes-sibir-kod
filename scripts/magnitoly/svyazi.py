@@ -37,7 +37,7 @@ def h1(f):
 
 
 def mashina(f):
-    return re.sub(r'^Магнитола Teyes на | с установкой.*$', '', h1(f))
+    return re.sub(r'^Магнитола Teyes на | с установкой.*$| в Новосибирске$', '', h1(f))
 
 
 def modeli():
@@ -52,13 +52,16 @@ def vstavit(s, metka, blok, pered):
     return s.replace(pered, f'<!--{metka}-->{blok}<!--/{metka}-->{pered}')
 
 
+KOROTKO = {'toyota/rav4/40': '4 поколение', 'toyota/premio/240': 'T240', 'lexus/rx/300': '1997–2009', 'lexus/rx/350': '2008–2015', 'volkswagen/polo/5': '5', 'mazda/3-axela/bk': 'BK'}   # где заголовок страницы не сокращается сам
+
+
 def hab():
     f = PUB / KOREN.strip('/') / 'index.html'
     po, n = {}, 0
     for k, im, ku in modeli():
         marka, model = im.split(' ', 1)
         kor = lambda x: x.replace(marka + ' ', '').replace(model + ' ', '')   # «Toyota Corolla 120» → «120»
-        po.setdefault(marka, []).append(f'<li><a href="{S.B}{KOREN}/{k}/">{e(im)}</a>' + ''.join(f'<a href="{S.B}{u}/" aria-label="{e(x)}">{e(kor(x))}</a>' for x, u in ku) + '</li>')
+        po.setdefault(marka, []).append(f'<li><a href="{S.B}{KOREN}/{k}/">{e(im)}</a>' + ''.join(f'<a href="{S.B}{u}/" aria-label="{e(x)}">{e(KOROTKO.get(u[len(KOREN) + 1:]) or kor(x))}</a>' for x, u in ku) + '</li>')
         n += 1 + len(ku)
     karty = ''.join(f'<li class="tm-c"><h3>{e(m)}</h3><ul class="tm-hb">{"".join(x)}</ul></li>' for m, x in sorted(po.items(), key=lambda x: (-len(x[1]), x[0])))
     telo = V.sec('teyes-po-modelyam', 'Магнитола Teyes на вашу машину', f'<ul class="tm-2 tm-2--3">{karty}</ul>', 'Выберите модель или сразу свой кузов: внутри цены с установкой, готовые комплекты и фото работ.')
