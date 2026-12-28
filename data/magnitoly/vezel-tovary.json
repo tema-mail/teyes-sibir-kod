@@ -1,0 +1,93 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-hr-v-rv-rz-2021",
+   "imya": "Штатная магнитола Teyes CC3L Honda HR-V RV RZ 2021",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c68297a9d2c39fac.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-vezel-hr-v-2015-2017",
+   "imya": "Штатная магнитола Teyes CC3L Honda Vezel HR - V 2015 - 2017",
+   "cena": 42350,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/43be4c3a89ff8503.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-vezel-1-2013-2021-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda Vezel 1 (2013-2021) Тип-A",
+   "cena": 50050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-vezel-1-2013-2021-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda Vezel 1 (2013-2021) Тип-B",
+   "cena": 51950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-vezel-1-2013-2021-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda Vezel 1 (2013-2021) Тип-A",
+   "cena": 70900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-vezel-1-2013-2021-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda Vezel 1 (2013-2021) Тип-B",
+   "cena": 72800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-hr-v-gh-1998-2006",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda HR-V GH 1998 - 2006",
+   "cena": 62890,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3e203b71ef382c01.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-hr-v-rv-rz-2021",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda HR-V RV RZ 2021",
+   "cena": 57420,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1fc6a5d05bea2753.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

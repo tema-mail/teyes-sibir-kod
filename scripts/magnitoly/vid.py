@@ -174,7 +174,7 @@ def raboty(rs):
     def odna(r):
         ff = ''.join(f'<figure><img src="{B}{FOTO}{f}.webp" width="1280" height="960" loading="lazy" decoding="async" alt="{e(a)}"><figcaption>{c}</figcaption></figure>' for f, a, c in r['foto'])
         return f'<a class="tm-rb tm-c" href="{B}{r["put"]}"><div class="tm-ff">{ff}</div><div><h3>{tip(r["h"])}</h3><p>{tip(r["p"])}</p><b>Подробнее →</b></div></a>'
-    return f'<div class="tm-k tm-k--{5 if len(rs) == 5 else min(len(rs), 3)}">{"".join(map(odna, rs))}</div>'
+    return f'<div class="tm-k tm-k--{ {4: 2, 5: 5}.get(len(rs), min(len(rs), 3)) }">{"".join(map(odna, rs))}</div>'
 
 
 def ustanovka(foto, alt):

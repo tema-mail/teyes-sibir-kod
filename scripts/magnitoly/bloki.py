@@ -1,14 +1,15 @@
 """Продающие блоки страниц магнитол (Артём 28.12.2026): замена штатной, русификация, официальный дилер, отзывы, почему у нас, что ещё поставить.
 
-Общие для всех марок: машину подставляет sobrat.py, тексты под кузов – teksty_<модель>.py, отзывы – data/magnitoly/otzyvy.json.
+Общие для всех марок: машину подставляет sobrat.py, тексты под кузов – teksty_<модель>.py, отзывы – otzyvy.py из общей базы data/otzyvy.json.
 """
-import html, json, pathlib
+import html, pathlib
+import otzyvy as OZ
 import shablon as S
 from vid import FOTO, STRELKA, CENA, sec
 
 B, NB, e, tip = S.B, S.NB, html.escape, S.tip
 R = pathlib.Path(__file__).resolve().parents[2]
-OTZ = json.loads((R / 'data/magnitoly/otzyvy.json').read_text('utf-8'))
+OTZ = OZ.BAZA
 RABOT = 'больше 1000 машин'   # Артём 28.12.2026; база заездов 09.2024–07.2026 – 1026
 MES = 'января февраля марта апреля мая июня июля августа сентября октября ноября декабря'.split()
 VSEGO_OTZ = sum(x['otzyvov'] for x in OTZ['ploshchadki'])
@@ -42,7 +43,7 @@ CSS = """
 .tm-k--m .tm-kz{display:grid;grid-template-columns:104px 1fr;gap:0 14px;padding:12px;align-items:center}.tm-k--m .tm-kz img{grid-area:1/1/4/2;width:104px;height:104px;aspect-ratio:1;margin:0}.tm-k--m .tm-kz>div{grid-area:1/2}.tm-k--m .tm-kz .tm-a{display:none}.tm-k--m .tm-kz p{grid-area:2/2;font-size:15px;line-height:1.4}.tm-k--m .tm-kz .tm-pr{grid-area:3/2;padding-top:4px;font-size:20px}.tm-k--m .tm-pr small{margin:0;font:400 14px/1.3 TildaSans,Arial,sans-serif;letter-spacing:0;white-space:normal}.tm-k--m h3{font-size:17px}.tm-k--m{gap:10px}}
 @media (min-width:640px){.tm-pc{grid-template-columns:1fr 1fr;gap:22px 40px}.tm-ph{grid-template-columns:repeat(4,1fr)}.tm-ot{grid-template-columns:repeat(2,1fr)}.tm-sf{grid-template-columns:210px 1fr;align-items:center;padding:30px}.tm-sf>button{width:100%}}
 @media (min-width:960px){.tm-fk{grid-template-columns:1fr 1fr;max-width:480px}.tm-sp{grid-template-columns:1fr 1fr}.tm-sp>.tm-ff,.tm-sp>img{max-height:none}.tm-sp>div:last-child{padding:44px 40px}.tm-sp--r>:first-child{order:2}
-.tm-ot{grid-template-columns:repeat(6,1fr);gap:18px}.tm-ot>li{grid-column:span 2}.tm-ot>li:nth-child(-n+2){grid-column:span 3}.tm-ot>li:nth-child(-n+2) img{aspect-ratio:2/1}
+.tm-ot{grid-template-columns:repeat(6,1fr);gap:18px}.tm-ot>li{grid-column:span 2}.tm-ot>li:nth-child(-n+2){grid-column:span 3}.tm-ot>li:nth-child(-n+2) img{aspect-ratio:2/1}.tm-ot>li:not(:has(img)) q{font-size:19px;line-height:1.6}
 .tm-sf{grid-template-columns:270px 1fr;gap:50px;padding:44px 50px}.tm-pc{grid-template-columns:repeat(3,1fr)}}
 """
 
@@ -87,20 +88,17 @@ def diler(im):
             f'<dialog class="tm-dg" aria-label="Сертификат Teyes" onclick="if(event.target===this)this.close()"><button type="button" aria-label="Закрыть" onclick="this.parentNode.close()">×</button><img src="{s}" width="1000" height="1423" loading="lazy" decoding="async" alt="{alt}"></dialog></section>')
 
 
-def vybrat(marka, model, n=5):
-    """Модель → марка → общие; у всех есть фото."""
-    por = lambda o: 0 if (o['marka'], o['model']) == (marka, model) else 1 if o['marka'] == marka else 2
-    return sorted(OTZ['otzyvy'], key=por)[:n]
-
-
-def otzyvy(marka, model):
+def otzyvy(put):
+    """Отзывы этой страницы: раздача в otzyvy.py, на каждой странице свой набор."""
     def data(d):
         g, m, c = d.split('-')
         return f'{int(c)} {MES[int(m) - 1]} {g}'
-    g = OTZ['ploshchadki'][0]
-    li = ''.join(f'<li class="tm-c"><img src="{B}{FOTO}{o["foto"]}.webp" width="800" height="600" loading="lazy" decoding="async" alt="Фото из отзыва: {e(o["avto"])}"><div><h3>{o["avto"]}</h3><q>{tip(o["tekst"])}</q><small>{e(o["imya"])}, {data(o["data"])}, {g["imya"]}</small></div></li>' for o in vybrat(marka, model))
+
+    def kart(o):
+        foto = f'<img src="{B}{FOTO}{o["kadr"]}.webp" width="800" height="600" loading="lazy" decoding="async" alt="Фото из отзыва: {e(o["avto"])}">' if o['kadr'] else ''
+        return f'<li class="tm-c">{foto}<div><h3>{e(o["avto"])}</h3><q>{tip(e(o["citata"], quote=False))}</q><small>{e(o["imya"])}, {data(o["data"])}, {o["ploshchadka"]}</small></div></li>'
     oc = ''.join(f'<a href="{p["url"]}" target="_blank" rel="noopener"><b>{p["ocenka"]}</b><span>{p["imya"]}<br>{p["otzyvov"]} отзыв{"а" if p["otzyvov"] % 10 in (2, 3, 4) and p["otzyvov"] % 100 // 10 != 1 else "ов"}</span></a>' for p in OTZ['ploshchadki'])
-    return sec('mg-otzyvy', f'Больше 200 отзывов о Teyes Sibir', f'<div class="tm-oc">{oc}</div><ul class="tm-ot">{li}</ul>', 'Фото и тексты – от самих владельцев, из 2ГИС.')
+    return sec('mg-otzyvy', 'Больше 200 отзывов о Teyes Sibir', f'<div class="tm-oc">{oc}</div><ul class="tm-ot">{"".join(map(kart, OZ.dlya(put)))}</ul>', 'Фото и тексты – от самих владельцев, из 2ГИС и Яндекс Карт.')
 
 
 def pochemu(im):

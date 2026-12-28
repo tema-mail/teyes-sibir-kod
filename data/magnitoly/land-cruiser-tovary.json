@@ -1,0 +1,365 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-land-cruiser-100-1998-2003-f1",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Land Cruiser 100 (1998-2003) F1",
+   "cena": 39070,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/099b725d420820b1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-f1-toyota-land-cruiser-lc-100-1998-2003",
+   "imya": "Штатная магнитола Teyes CC3L F1 Toyota Land Cruiser LC 100 1998 - 2003",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/72f79ca395b18ffb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-land-cruiser-10-j100-100-1998-2007",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Land Cruiser 10 J100 100 1998 - 2007",
+   "cena": 29000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f509aded24f020c9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-land-cruiser-100-1998-2003-f1",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Land Cruiser 100 (1998-2003) F1",
+   "cena": 25200,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/44503de9f5016f39.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-land-cruiser-200-2007-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Land Cruiser 200 (2007-2015) Тип-A",
+   "cena": 55550,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/890b35a1f03d5d75.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-land-cruiser-200-2007-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Land Cruiser 200 (2007-2015) Тип-B",
+   "cena": 54630,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/890b35a1f03d5d75.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-land-cruiser-200-2007-2015-type-c",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Land Cruiser 200 (2007-2015) Тип-C",
+   "cena": 54750,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/890b35a1f03d5d75.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-land-cruiser-200-2007-2015-type-d",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Land Cruiser 200 (2007-2015) Тип-D",
+   "cena": 50950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/890b35a1f03d5d75.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-land-cruiser-j300-300-2021-2023-f1",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Land Cruiser J300 300 (2021-2023) F1",
+   "cena": 51790,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9a07af96b199d9b9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-land-cruiser-200-2007-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Land Cruiser 200 (2007-2015) Тип-A",
+   "cena": 76530,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/518d679cd75f533d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-land-cruiser-200-2007-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Land Cruiser 200 (2007-2015) Тип-B",
+   "cena": 75600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/518d679cd75f533d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-land-cruiser-200-2007-2015-type-c",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Land Cruiser 200 (2007-2015) Тип-C",
+   "cena": 75600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/518d679cd75f533d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-land-cruiser-200-2007-2015-type-d",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Land Cruiser 200 (2007-2015) Тип-D",
+   "cena": 71800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/518d679cd75f533d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-land-cruiser-j300-300-2021-2023-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Land Cruiser J300 300 (2021-2023) F1",
+   "cena": 72640,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8918be51a9affd55.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-land-cruiser-11-200-f1-2007-2015",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Land Cruiser 11 200 [F1] 2007-2015",
+   "cena": 57060,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2348559907395ea8.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-land-cruiser-11-200-f2-2007-2015",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Land Cruiser 11 200 [F2] 2007-2015",
+   "cena": 60370,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/76774ae2fb18df91.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-land-cruiser-lc-100-for-lexus-lx470-j100-2-ii-2002-2007",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Land Cruiser LC 100 For Lexus LX470 J100 2 II 2002 - 2007",
+   "cena": 56620,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f4e03e118d27092b.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-6-64gb-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 6+64Gb тип A",
+   "cena": 50440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bce5783977e5ac7d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-6-64gb-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 6+64Gb тип B",
+   "cena": 48480,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bce5783977e5ac7d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-6-64gb-type-c",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 6+64Gb тип C",
+   "cena": 50640,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bce5783977e5ac7d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-8-128gb-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 8+128Gb тип A",
+   "cena": 55880,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bce5783977e5ac7d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-8-128gb-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 8+128Gb тип B",
+   "cena": 54010,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bce5783977e5ac7d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-8-128gb-type-c",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 8+128Gb тип C",
+   "cena": 56170,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bce5783977e5ac7d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-4-64gb-type-a",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 4+64Gb тип A",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/32a74f24b38464d8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-4-64gb-type-b",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 4+64Gb тип B",
+   "cena": 27780,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/32a74f24b38464d8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-4-64gb-type-c",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 4+64Gb тип C",
+   "cena": 29940,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/32a74f24b38464d8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-6-64gb-type-a",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 6+64Gb тип A",
+   "cena": 33010,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/32a74f24b38464d8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-6-64gb-type-b",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 6+64Gb тип B",
+   "cena": 30740,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/32a74f24b38464d8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-6-64gb-type-c",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 6+64Gb тип C",
+   "cena": 32900,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/32a74f24b38464d8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-lux-one-toyota-land-cruiser-11-200-2007-2015",
+   "imya": "Штатная магнитола Teyes LUX ONE Toyota Land Cruiser 11 200 2007 - 2015",
+   "cena": 52500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0ab7de3350717b65.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

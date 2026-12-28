@@ -1,0 +1,380 @@
+{
+ "/services/installation_teyes/honda/accord/7": [
+  "314195628",
+  "164638265",
+  "113742837",
+  "108009196",
+  "217944624"
+ ],
+ "/services/installation_teyes/honda/accord/8": [
+  "299858282",
+  "221642114",
+  "62603476",
+  "202798864",
+  "147361885"
+ ],
+ "/services/installation_teyes/honda/accord": [
+  "269788078",
+  "91039900",
+  "302486352",
+  "294182221",
+  "183462927"
+ ],
+ "/services/installation_teyes/toyota/camry/30": [
+  "295174214",
+  "91308049",
+  "111343685",
+  "ya-2026-03-27-11",
+  "153397126"
+ ],
+ "/services/installation_teyes/toyota/camry/40": [
+  "212015004",
+  "188011211",
+  "91081700",
+  "81780434",
+  "92137143"
+ ],
+ "/services/installation_teyes/toyota/camry/50": [
+  "212277381",
+  "235005593",
+  "162210386",
+  "259508308",
+  "270816703"
+ ],
+ "/services/installation_teyes/toyota/camry/70": [
+  "212277381",
+  "167715106",
+  "171485843",
+  "228789361",
+  "264523280"
+ ],
+ "/services/installation_teyes/toyota/camry": [
+  "212015004",
+  "212277381",
+  "135941090",
+  "135347930",
+  "231148416"
+ ],
+ "/services/installation_teyes/toyota/corolla/120": [
+  "167715106",
+  "295174214",
+  "171485843",
+  "91081700",
+  "135941090"
+ ],
+ "/services/installation_teyes/toyota/corolla/150": [
+  "91308049",
+  "188011211",
+  "162210386",
+  "235005593",
+  "270816703"
+ ],
+ "/services/installation_teyes/toyota/corolla": [
+  "167715106",
+  "91308049",
+  "111343685",
+  "81780434",
+  "264523280"
+ ],
+ "/services/installation_teyes/honda/fit/2": [
+  "221642114",
+  "164638265",
+  "269788078",
+  "113742837",
+  "217944624"
+ ],
+ "/services/installation_teyes/honda/fit": [
+  "299858282",
+  "314195628",
+  "91039900",
+  "217944624",
+  "202798864"
+ ],
+ "/services/installation_teyes/ford/focus/2": [
+  "143687419",
+  "294182221",
+  "62603476",
+  "92137143",
+  "166294873"
+ ],
+ "/services/installation_teyes/ford/focus": [
+  "302486352",
+  "259508308",
+  "228789361",
+  "108009196",
+  "135347930"
+ ],
+ "/services/installation_teyes/subaru/forester": [
+  "233211671",
+  "211252090",
+  "142223224",
+  "118640989",
+  "143687419"
+ ],
+ "/services/installation_teyes/honda/freed": [
+  "314195628",
+  "164638265",
+  "299858282",
+  "183462927",
+  "147361885"
+ ],
+ "/services/installation_teyes/lada/granta/fl": [
+  "62603476",
+  "302486352",
+  "320167160",
+  "ya-2026-10-03-0",
+  "270756229"
+ ],
+ "/services/installation_teyes/lada/granta": [
+  "259508308",
+  "143687419",
+  "312173159",
+  "303568252",
+  "270806523"
+ ],
+ "/services/installation_teyes/toyota/land-cruiser/100": [
+  "111343685",
+  "295174214",
+  "135941090",
+  "81780434",
+  "231148416"
+ ],
+ "/services/installation_teyes/toyota/land-cruiser/200": [
+  "188011211",
+  "91081700",
+  "162210386",
+  "153397126",
+  "264523280"
+ ],
+ "/services/installation_teyes/toyota/land-cruiser": [
+  "235005593",
+  "171485843",
+  "212015004",
+  "212277381",
+  "ya-2026-03-27-11"
+ ],
+ "/services/installation_teyes/mazda/3-axela/bk": [
+  "171888437",
+  "135347930",
+  "266271281",
+  "186221641",
+  "255876575"
+ ],
+ "/services/installation_teyes/mazda/3-axela": [
+  "294182221",
+  "92137143",
+  "297220298",
+  "259015034",
+  "ya-2025-12-28-5"
+ ],
+ "/services/installation_teyes/mitsubishi/outlander/1": [
+  "ya-2026-10-25-1",
+  "228789361",
+  "ya-2026-08-19-7",
+  "233132065",
+  "ya-2025-01-22-17"
+ ],
+ "/services/installation_teyes/mitsubishi/outlander/3": [
+  "268424843",
+  "302486352",
+  "242270448",
+  "201240760",
+  "91192608"
+ ],
+ "/services/installation_teyes/mitsubishi/outlander": [
+  "218205636",
+  "294182221",
+  "238362118",
+  "236394300",
+  "230365318"
+ ],
+ "/services/installation_teyes/mitsubishi/pajero/2": [
+  "268424843",
+  "218205636",
+  "212341609",
+  "ya-2025-06-10-24",
+  "189509476"
+ ],
+ "/services/installation_teyes/mitsubishi/pajero/4": [
+  "ya-2026-10-25-1",
+  "143687419",
+  "228798428",
+  "ya-2025-08-16-2",
+  "260386250"
+ ],
+ "/services/installation_teyes/mitsubishi/pajero": [
+  "268424843",
+  "135347930",
+  "220370670",
+  "203962329",
+  "157828203"
+ ],
+ "/services/installation_teyes/volkswagen/polo/5": [
+  "192284288",
+  "228789361",
+  "ya-2026-03-03-8",
+  "153648892",
+  "140516033"
+ ],
+ "/services/installation_teyes/volkswagen/polo": [
+  "108009196",
+  "92137143",
+  "264900574",
+  "166126763",
+  "117710998"
+ ],
+ "/services/installation_teyes/toyota/prado/120": [
+  "235005593",
+  "111343685",
+  "167715106",
+  "264523280",
+  "153397126"
+ ],
+ "/services/installation_teyes/toyota/prado/150": [
+  "295174214",
+  "188011211",
+  "135941090",
+  "231148416",
+  "153397126"
+ ],
+ "/services/installation_teyes/toyota/prado": [
+  "111343685",
+  "235005593",
+  "212015004",
+  "91308049",
+  "91081700"
+ ],
+ "/services/installation_teyes/toyota/premio/240": [
+  "171485843",
+  "81780434",
+  "295174214",
+  "91308049",
+  "ya-2026-03-27-11"
+ ],
+ "/services/installation_teyes/toyota/premio": [
+  "162210386",
+  "212277381",
+  "135941090",
+  "270816703",
+  "231148416"
+ ],
+ "/services/installation_teyes/nissan/qashqai/j10": [
+  "296795355",
+  "183610775",
+  "110144457",
+  "155099848",
+  "190059217"
+ ],
+ "/services/installation_teyes/nissan/qashqai": [
+  "236065087",
+  "ya-2025-01-20-19",
+  "248593376",
+  "178134665",
+  "ya-2025-04-21-18"
+ ],
+ "/services/installation_teyes/toyota/rav4/40": [
+  "188011211",
+  "167715106",
+  "81780434",
+  "270816703",
+  "ya-2026-03-27-11"
+ ],
+ "/services/installation_teyes/toyota/rav4": [
+  "171485843",
+  "188011211",
+  "212015004",
+  "91081700",
+  "162210386"
+ ],
+ "/services/installation_teyes/kia/rio/3": [
+  "62603476",
+  "259508308",
+  "158565279",
+  "167983088",
+  "187431617"
+ ],
+ "/services/installation_teyes/kia/rio/4": [
+  "155409192",
+  "302486352",
+  "143919155",
+  "171033945",
+  "137674403"
+ ],
+ "/services/installation_teyes/kia/rio": [
+  "155409192",
+  "108009196",
+  "158565279",
+  "ya-2025-02-13-16",
+  "169509140"
+ ],
+ "/services/installation_teyes/lexus/rx/300": [
+  "294182221",
+  "259508308",
+  "175611992",
+  "136791724",
+  "120856454"
+ ],
+ "/services/installation_teyes/lexus/rx/350": [
+  "62603476",
+  "143687419",
+  "162203373",
+  "133429510",
+  "90923128"
+ ],
+ "/services/installation_teyes/lexus/rx": [
+  "135347930",
+  "302486352",
+  "ya-2025-04-04-25",
+  "143506110",
+  "142384926"
+ ],
+ "/services/installation_teyes/hyundai/solaris/1": [
+  "253415560",
+  "108009196",
+  "201996218",
+  "133476853",
+  "132383122"
+ ],
+ "/services/installation_teyes/hyundai/solaris/2": [
+  "224891878",
+  "92137143",
+  "155745465",
+  "ya-2024-07-18-20",
+  "270806523"
+ ],
+ "/services/installation_teyes/hyundai/solaris": [
+  "178925149",
+  "62603476",
+  "140752425",
+  "143500893",
+  "ya-2026-08-19-7"
+ ],
+ "/services/installation_teyes/honda/stepwgn": [
+  "269788078",
+  "221642114",
+  "91039900",
+  "113742837",
+  "164638265"
+ ],
+ "/services/installation_teyes/honda/vezel": [
+  "314195628",
+  "299858282",
+  "221642114",
+  "269788078",
+  "91039900"
+ ],
+ "/services/installation_teyes/nissan/x-trail/t31": [
+  "ya-2025-01-20-19",
+  "296795355",
+  "236065087",
+  "248593376",
+  "255876575"
+ ],
+ "/services/installation_teyes/nissan/x-trail": [
+  "183610775",
+  "ya-2025-01-20-19",
+  "110144457",
+  "248593376",
+  "320167160"
+ ]
+}

@@ -198,7 +198,7 @@ class Model:
         chips = [(f'Все магнитолы для {s.T.MARKA}', f'/store/catalog/{s.T.MS}')] + [x for x in [getattr(s.T, 'STATYA', None)] if x] + [(f'Сигнализация на {IM}', s.sign), ('Все наши работы', '/works')] + (s.sosedi if not k else [])
         verh = [V.hero(p, p['geroy'], f'Магнитола Teyes в салоне {imya}', BL.fakty(mn + USTANOVKA)), V.sec('mg-cena', 'Сколько стоит с установкой', V.tri(st) + nt), sred,
                 V.sec('mg-raboty', f'Сделали {BL.RABOT}: посмотрите работы на ' + (p.get('raboty_na') or (IM if p.get('raboty_obshchie') or not k else im)), V.raboty(p['raboty']) + BL.raboty_niz(s.T.MARKA, s.works), 'Живые фото из нашего цеха. В каждой работе – что стояло, что поставили и как подключили.'), cta2,
-                BL.otzyvy(s.T.MARKA, getattr(s.T, 'OTZYV_MODEL', IM)), BL.pochemu(IM),
+                BL.otzyvy(p['put']), BL.pochemu(IM),
                 V.sec('mg-vazhno', p['vazhno_zag'], V.dva(p['vazhno'])), V.ustanovka(*getattr(s.T, 'USTANOVKA', ('c55-kamera', 'Проверка камеры заднего вида на экране Teyes в Toyota Camry'))),
                 BL.dopy(im, s.sign, getattr(s.T, 'DOPY', {'kamera': 'c55-kamera', '360': 'c55-360-posle'}))]
         niz = [V.sec('mg-drugie', f'Другой кузов {IM}', s.vybor_kuzova(k)) if k else '', V.faq(p['faq']), V.sec('mg-korotko', f'Магнитола Teyes на {imya}: коротко', V.korotko(fk) + V.ssylki(chips))]

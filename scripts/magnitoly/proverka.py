@@ -23,6 +23,8 @@ for f in sorted((papka / model).rglob('index.html')):
     for b in ('mg-zamena', 'mg-rus', 'mg-diler', 'mg-raboty', 'mg-otzyvy', 'mg-pochemu', 'mg-dopy'):
         if t.count(f'id="{b}"') != 1:
             err.append(f'{n}: нет блока {b}')
+    if len(re.findall(r'<q>', t)) != 5 or 'Фото из отзыва' not in t:
+        err.append(f'{n}: отзывов не пять или без фото')
     k = t.count('href="#popup:tmcena"')
     if not 3 <= k <= 5 or s.count('data-tooltip-hook="#popup:tmcena"') != 1 or s.count('data-tooltip-hook="#popup:tmskidka"') != 1:
         err.append(f'{n}: призывов {k} (надо 3–5) или нет окна заявки')

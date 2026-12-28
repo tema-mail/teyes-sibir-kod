@@ -26,6 +26,7 @@ STATI = {   # модель → статьи: (адрес, новый загол�
         'hyundai/solaris': 'hyundai/solaris hyundai/accent', 'subaru/forester': 'subaru/forester', 'volkswagen/polo': 'volkswagen/polo',
         'toyota/rav4': 'toyota/rav4 toyota/toyota_rav4', 'mazda/3-axela': 'mazda/axela', 'kia/rio': 'kia/rio',
         'toyota/prado': 'toyota/land-cruiser-prado toyota/prado-120 toyota/na5ldkvvf1-zamena-magnitoli-i-rusifikatsiya-toyota',
+        'toyota/land-cruiser': 'toyota/toyota_land_cruiser_200 toyota/land-cruiser-100', 'honda/vezel': 'honda/honda_vezel honda/vezel',
         'lexus/rx': 'lexus/rx lexus/rx-300', 'toyota/premio': 'toyota/premio toyota/allion',
         'nissan/x-trail': 'nissan/x-trail nissan/nissan_xtrail', 'nissan/qashqai': 'nissan/qashqai'}.items()},
 }
