@@ -72,7 +72,7 @@ def karty():
 
 
 def stranitsy(nachalo):
-    x = urllib.request.urlopen(KARTY[0], timeout=60, context=CTX).read().decode()
+    x = ''.join(urllib.request.urlopen(k, timeout=60, context=CTX).read().decode() for k in KARTY)   # работы и статьи лежат в sitemap-feeds.xml
     ps = [p for p in re.findall(r'<loc>([^<]+)</loc>', x) if p[len(SITE):].startswith(nachalo)]
     ok, net = 0, []
     for p in ps:
