@@ -3,7 +3,7 @@ K = '/services/installation_teyes/ford'
 MARKA, MS, SLUG, IM, RU, ROD = 'Ford', 'ford', 'ford', 'Ford', 'Форд', 'm'
 POPULYARNYE = ['focus', 'explorer', 'mondeo']
 USTANOVKA = ('explorer-zerkalo', 'Камера обзора под зеркалом белого Ford Explorer 5')
-DOPY = {'kamera': 'focus-explorer-kamera', '360': 'focus-explorer'}
+DOPY = {'kamera': 'focus-explorer-kamera', '360': 'focus-explorer', 'alt': {'focus-explorer-kamera': 'Камера заднего вида под эмблемой Ford Explorer'}}
 
 STR = {'': dict(
     title='Установка магнитолы на Форд: Focus, Mondeo, Explorer', h1='Установка магнитолы Teyes на Ford в Новосибирске', geroy='explorer-salon',
@@ -30,9 +30,9 @@ STR = {'': dict(
 )}
 RABOTY = [
     dict(iz='explorer:0', h='Explorer 5: четыре камеры и доводчики', p='Поставили CC3 2K, круговой обзор и доводчики на двери. Камеры пишут видео.', foto=[0]),
-    dict(iz='focus:0', h='Focus 3 с CC3L', p='Дефлекторы, аварийка и круглый блок кнопок на прежних местах, новый здесь только экран.'),
+    dict(iz='focus:0', h='Focus 3 с CC3L', p='Экран встал между дефлекторами. Аварийка и круглый блок кнопок – под ним, на привычном месте.'),
 ]
 ZAMENA = {'': dict(foto=[('explorer-sony-do', 'Заводской экран и блок Sony в Ford Explorer 5', 'До'), ('explorer-sony-posle', 'Новая панель с Teyes в Ford Explorer 5', 'После')],
-                   p='На Explorer с музыкой Sony поменялись экран и блок под ним, большая ручка громкости осталась на том же месте. На Focus и Mondeo работы меньше: снимаем магнитолу, ставим рамку с экраном, подключаем кнопки руля.')}
-RUS = {'': dict(foto=[('explorer-shirok', 'Русские подписи на широком Teyes CC4 в Ford Explorer 5', '')],
-                p='Форды российской сборки часто уже с русским меню, им Teyes нужен ради карт и музыки. А Explorer и Mondeo из Америки показывают мили и английские надписи. Прошивать их не нужно: на новом экране всё по-русски.')}
+                   p='На Explorer с музыкой Sony поменялись экран и блок под ним, на новой панели такая же большая ручка и кнопки климата. На Focus и Mondeo объём работы зависит от поколения: где-то хватает рамки, а первому Focus нужна новая консоль.')}
+RUS = {'': dict(foto=[('focus-2-karta', 'Навигация и подписи на русском на экране Teyes в Ford Focus 2', '')],
+                p='Focus, купленный в России, часто уже с русским меню, ему Teyes нужен ради карт и музыки. А Explorer и Mondeo из Америки говорят по-английски, Explorer ещё и считает в милях. Прошивать их не нужно: на новом экране всё по-русски.')}
