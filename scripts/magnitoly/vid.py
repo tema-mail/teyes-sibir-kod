@@ -146,7 +146,7 @@ def korotko(pary):
 
 def kuzova(ks):
     """ks: ссылка, фото, машина с маркой, имя, годы, коротко, цена – карточка как в блоке «Услуги установочного центра»."""
-    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}<small>{g}</small></h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="720" height="450" loading="lazy" decoding="async" alt="Магнитола Teyes на {a}"><p>{tip(k)}</p><span class="tm-pr">от{NB}{rub(c)}</span></a>' for u, f, a, n, g, k, c in ks)
+    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}<small>{g}</small></h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="720" height="450" loading="lazy" decoding="async" alt="{"Экраны Teyes в шоуруме" if f == "s-shourum" else f"Магнитола Teyes на {a}"}"><p>{tip(k)}</p><span class="tm-pr">от{NB}{rub(c)}</span></a>' for u, f, a, n, g, k, c in ks)
     return f'<div class="tm-k tm-k--m tm-k--{len(ks)}">{li}</div>'
 
 

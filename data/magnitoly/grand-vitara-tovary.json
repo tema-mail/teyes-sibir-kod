@@ -1,0 +1,109 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-grand-vitara-3-2005-2015",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki Grand Vitara 3 2005-2015",
+   "cena": 27200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1284a92457b3ef12.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-12-3-suzuki-grand-vitara-3-2005-2015-with-steering-buttons",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Suzuki Grand Vitara 3 (2005-2015) (авто с кнопками на руле)",
+   "cena": 56650,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-pro-12-3-suzuki-grand-vitara-3-2005-2015-with-steering-buttons",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Suzuki Grand Vitara 3 (2005-2015) (авто с кнопками на руле)",
+   "cena": 77500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-suzuki-grand-vitara-3-1-din-2005-2015-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Suzuki Grand Vitara 3 1 Din 2005-2015 - 8+128Gb",
+   "cena": 53050,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0689e35465875742.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-suzuki-grand-vitara-3-1-din-2005-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Suzuki Grand Vitara 3 1 Din 2005-2015 - 6+64Gb",
+   "cena": 47610,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0689e35465875742.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-pro-suzuki-grand-vitara-3-1-din-2005-2015-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Suzuki Grand Vitara 3 1 Din 2005-2015 - 8+128Gb",
+   "cena": 57320,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cc8a1b3ca453fc9c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-suzuki-grand-vitara-3-1-din-2005-2015-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Suzuki Grand Vitara 3 1 Din 2005-2015 - 4+64Gb",
+   "cena": 26670,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a64e4aa5a1abf966.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-suzuki-grand-vitara-3-1-din-2005-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Suzuki Grand Vitara 3 1 Din 2005-2015 - 6+64Gb",
+   "cena": 30670,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a64e4aa5a1abf966.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-pro-suzuki-grand-vitara-3-1-din-2005-2015-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Suzuki Grand Vitara 3 1 Din 2005-2015 - 12+256Gb",
+   "cena": 70750,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cc8a1b3ca453fc9c.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

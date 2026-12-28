@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-jimny-3-2005-2019",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki Jimny 3 2005 - 2019",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cabebe2cef34ad6d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-jimny-2018-2020",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki Jimny 2018-2020",
+   "cena": 27600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/250d338ca693816f.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

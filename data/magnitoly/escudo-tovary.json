@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-vitara-4-2014-2019",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki Vitara 4 2014-2019",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6ac42df2b4176897.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-vitara-brezza-2016-2019",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki Vitara Brezza 2016-2019",
+   "cena": 30950,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/05a536ce6bd4de02.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

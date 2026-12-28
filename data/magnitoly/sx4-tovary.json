@@ -1,0 +1,101 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-sx4-2-2012-2016",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki SX4 2 2012-2016",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2971baabd9042e44.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-sx4-2006-2014",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki SX4 2006-2014",
+   "cena": 28000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/345d77ddc6578734.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-suzuki-sx4-1-2006-2014-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Suzuki SX4 1 2006-2014 - 6+64Gb",
+   "cena": 47690,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cefeea9c2b05c345.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-suzuki-sx4-1-2006-2014-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Suzuki SX4 1 2006-2014 - 8+128Gb",
+   "cena": 53130,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cefeea9c2b05c345.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-suzuki-sx4-1-2006-2014-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Suzuki SX4 1 2006-2014 - 6+64Gb",
+   "cena": 30750,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6eb5dd8a7a2046c9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-pro-suzuki-sx4-1-2006-2014-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Suzuki SX4 1 2006-2014 - 12+256Gb",
+   "cena": 70830,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7957eb41148904f4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-pro-suzuki-sx4-1-2006-2014-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Suzuki SX4 1 2006-2014 - 8+128Gb",
+   "cena": 57400,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7957eb41148904f4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-suzuki-sx4-1-2006-2014-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Suzuki SX4 1 2006-2014 - 4+64Gb",
+   "cena": 26750,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6eb5dd8a7a2046c9.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

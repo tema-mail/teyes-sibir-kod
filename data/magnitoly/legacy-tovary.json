@@ -1,0 +1,145 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/subaru/teyes-cc3l-subaru-outback-3-legacy-4-2003-2009",
+   "imya": "Штатная магнитола Teyes CC3L Subaru Outback 3 Legacy 4 2003 - 2009",
+   "cena": 30700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/38bc5522c2d6c74c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3l-l-subaru-outback-4-legacy-5-2009-2014",
+   "imya": "Штатная магнитола Teyes CC3L L Subaru Outback 4 Legacy 5 2009-2014",
+   "cena": 25900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d7fb4ef33308d7b2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3l-r-subaru-outback-4-legacy-5-2009-2014",
+   "imya": "Штатная магнитола Teyes CC3L R Subaru Outback 4 Legacy 5 2009-2014",
+   "cena": 29700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9ddd68f5403bbb59.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc3l-subaru-legacy-6-2014-2017",
+   "imya": "Штатная магнитола Teyes CC3L Subaru Legacy 6 2014 - 2017",
+   "cena": 30000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1a7a8c594ee950f1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-12-3-subaru-legacy-5-2009-2014-rhd",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Subaru Legacy 5 (2009-2014) Правый руль",
+   "cena": 55850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-12-3-subaru-legacy-5-2009-2014-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Subaru Legacy 5 (2009-2014) Правый руль",
+   "cena": 76700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-subaru-outback-3-legacy-4-2003-2009-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Subaru Outback 3 Legacy 4 2003-2009 - 12+256Gb",
+   "cena": 71080,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4368e9476624a889.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-subaru-outback-3-legacy-4-2003-2009-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Subaru Outback 3 Legacy 4 2003-2009 - 8+128Gb",
+   "cena": 57650,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4368e9476624a889.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-subaru-outback-3-legacy-4-2003-2009-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Subaru Outback 3 Legacy 4 2003-2009 - 6+64Gb",
+   "cena": 47940,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cdcc7c0531b328f6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-subaru-outback-3-legacy-4-2003-2009-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Subaru Outback 3 Legacy 4 2003-2009 - 8+128Gb",
+   "cena": 53390,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cdcc7c0531b328f6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4l-subaru-outback-3-legacy-4-2003-2009-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Subaru Outback 3 Legacy 4 2003-2009 - 6+64Gb",
+   "cena": 31010,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9579f8cb51086eae.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4l-subaru-outback-3-legacy-4-2003-2009-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Subaru Outback 3 Legacy 4 2003-2009 - 4+64Gb",
+   "cena": 27000,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9579f8cb51086eae.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

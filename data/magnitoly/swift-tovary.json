@@ -1,0 +1,61 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-swift-3-2003-2010",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki Swift 3 2003-2010",
+   "cena": 28000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5f0fa636bf68bf0c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-swift-4-2011-2017",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki Swift 4 2011-2017",
+   "cena": 27500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2f139fe7acf4f664.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-swift-5-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki Swift 5 2016 - 2020",
+   "cena": 27600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1c3e2baa77d6897d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-12-3-suzuki-swift-3-2003-2010",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Suzuki Swift 3 (2003-2010)",
+   "cena": 54750,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-pro-12-3-suzuki-swift-3-2003-2010",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Suzuki Swift 3 (2003-2010)",
+   "cena": 75600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  }
+ ]
+}

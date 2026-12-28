@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-subaru-forester-4-sj-2016-2018-levorg-vm-2014-2020-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Subaru Forester 4 SJ 2016-2018 Levorg VM 2014-2020 - 6+64Gb",
+   "cena": 49180,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/11f87b1a0ac43ba2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4l-subaru-forester-4-sj-2016-2018-levorg-vm-2014-2020-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Subaru Forester 4 SJ 2016-2018 Levorg VM 2014-2020 - 4+64Gb",
+   "cena": 28240,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b1ee2327aadbeb61.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-subaru-forester-4-sj-2016-2018-levorg-vm-2014-2020-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Subaru Forester 4 SJ 2016-2018 Levorg VM 2014-2020 - 8+128Gb",
+   "cena": 58890,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7ce207b706b64d3a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4l-subaru-forester-4-sj-2016-2018-levorg-vm-2014-2020-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Subaru Forester 4 SJ 2016-2018 Levorg VM 2014-2020 - 6+64Gb",
+   "cena": 32240,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b1ee2327aadbeb61.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-pro-subaru-forester-4-sj-2016-2018-levorg-vm-2014-2020-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Subaru Forester 4 SJ 2016-2018 Levorg VM 2014-2020 - 12+256Gb",
+   "cena": 72320,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7ce207b706b64d3a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/subaru/teyes-cc4-subaru-forester-4-sj-2016-2018-levorg-vm-2014-2020-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Subaru Forester 4 SJ 2016-2018 Levorg VM 2014-2020 - 8+128Gb",
+   "cena": 54620,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/11f87b1a0ac43ba2.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
