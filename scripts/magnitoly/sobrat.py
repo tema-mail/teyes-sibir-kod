@@ -275,6 +275,7 @@ def ne_rvat(telo):
 
 def karkas(src):
     """Из страницы «Установка Teyes»: всё до первого экрана, форма подбора магнитолы, карта и подвал."""
+    src = V.alt_formy(src)
     i = lambda r: src.index(f'<div id="{r}"')
     return src[:i('rec783390094')], src[i('rec780934750'):i('rec797375892')], src[i('rec782673558'):], src[i('rec786300000'):src.index('<div id="rec', i('rec786300000') + 9)]
 

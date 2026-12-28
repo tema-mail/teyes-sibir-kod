@@ -60,7 +60,7 @@ def hab():
     f = PUB / KOREN.strip('/') / 'index.html'
     po, n = {}, 0
     for k, im, ku in modeli():
-        marka, model = im.split(' ', 1)
+        marka, model = im.replace('Land Rover', 'Land\xa0Rover').split(' ', 1)
         kor = lambda x: x.replace(marka + ' ', '').replace(model + ' ', '')   # «Toyota Corolla 120» → «120»
         po.setdefault(marka, []).append(f'<li><a href="{S.B}{KOREN}/{k}/">{e(im)}</a>' + ''.join(f'<a href="{S.B}{u}/" aria-label="{e(x)}">{e(KOROTKO.get(u[len(KOREN) + 1:]) or kor(x))}</a>' for x, u in ku) + '</li>')
         n += 1 + len(ku)
@@ -72,7 +72,7 @@ def hab():
     karty = ''.join(karta(m, x) for m, x in sorted(po.items(), key=lambda x: (-len(x[1]), x[0])))
     telo = V.sec('teyes-po-modelyam', 'Магнитола Teyes на вашу машину', f'<ul class="tm-hs">{karty}</ul>', 'Выберите модель или сразу свой кузов: внутри цены с установкой, готовые комплекты и фото работ.')
     CSS = '.tm-hs{margin-top:28px;columns:280px 3;column-gap:14px}.tm-hs>li{break-inside:avoid;margin-bottom:14px;padding:20px 24px}.tm-he summary{display:inline-flex;align-items:center;min-height:44px;color:#10eab0;cursor:pointer}.tm-he[open] summary{color:#aeb4c2}.tm-hb{margin-top:10px}.tm-hb li{display:flex;flex-wrap:wrap;gap:0 14px}.tm-hb a{display:inline-flex;align-items:center;min-height:44px;color:#aeb4c2}.tm-hb a:first-child{color:#fff;font-weight:600}.tm-hb a:hover{text-decoration:underline}'
-    f.write_text(vstavit(f.read_text('utf-8'), 'tm-hab', f'<style>{V.CSS}{CSS}</style><div class="tm"><div class="tm-w">{telo}</div></div>', '<div id="rec781131008"'), 'utf-8')
+    f.write_text(vstavit(V.alt_formy(f.read_text('utf-8')), 'tm-hab', f'<style>{V.CSS}{CSS}</style><div class="tm"><div class="tm-w">{telo}</div></div>', '<div id="rec781131008"'), 'utf-8')
     return n
 
 

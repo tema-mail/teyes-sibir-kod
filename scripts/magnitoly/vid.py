@@ -193,3 +193,10 @@ def faq(qs):
 
 def ssylki(ch):
     return '<ul class="tm-ch" aria-label="Ещё по теме">' + ''.join(f'<li><a href="{B}{u}/">{n}</a></li>' for n, u in ch) + '</ul>'
+
+
+def alt_formy(s):
+    """Картинки формы подбора пришли из Tilda с пустым alt – подписываем по тому, что на них."""
+    for f, a in {'Group_793_1': 'Кусачки для работы с проводкой магнитолы', 'Group_792_2': 'Магнитола Teyes с главным экраном', 'Group_784': 'Зачищенные провода для подключения магнитолы'}.items():
+        s = re.sub(rf"(<img\b[^>]*{f}\.[^>]*?\balt=)(''|\"\")", lambda m: f'{m[1]}"{a}"', s)
+    return s

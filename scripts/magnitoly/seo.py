@@ -40,7 +40,7 @@ def odna(f, papka):
     d['voprosov'] = len(vopr)
     if len(vopr) < 6 or any(not 30 <= len(x['acceptedAnswer']['text']) <= 600 for x in vopr):
         err.append(f'вопросов {len(vopr)} или ответ не по размеру')
-    if ': коротко</h2>' not in t.replace('\xa0', ' '):
+    if not re.search(r': коротко(</bdi>)?</h2>', t.replace('\xa0', ' ')):
         err.append('нет блока «коротко»')
     if len(re.findall(r'<h2', t)) < 10:
         err.append('мало подзаголовков')
