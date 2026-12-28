@@ -1,0 +1,1349 @@
+{
+ "snyato": "2026-12-28",
+ "region": "Новосибирск",
+ "zapros": "магнитола <имя>, русское плюс латинское",
+ "marki": [
+  {
+   "marka": "Toyota",
+   "spros": 3069
+  },
+  {
+   "marka": "Honda",
+   "spros": 2417
+  },
+  {
+   "marka": "Nissan",
+   "spros": 1183
+  },
+  {
+   "marka": "Mazda",
+   "spros": 725
+  },
+  {
+   "marka": "Lexus",
+   "spros": 498
+  },
+  {
+   "marka": "Kia",
+   "spros": 460
+  },
+  {
+   "marka": "Hyundai",
+   "spros": 442
+  },
+  {
+   "marka": "Lada",
+   "spros": 428
+  },
+  {
+   "marka": "Mitsubishi",
+   "spros": 394
+  },
+  {
+   "marka": "Subaru",
+   "spros": 383
+  },
+  {
+   "marka": "Ford",
+   "spros": 332
+  },
+  {
+   "marka": "Suzuki",
+   "spros": 278
+  },
+  {
+   "marka": "Renault",
+   "spros": 270
+  },
+  {
+   "marka": "Volkswagen",
+   "spros": 265
+  },
+  {
+   "marka": "BMW",
+   "spros": 246
+  },
+  {
+   "marka": "Mercedes",
+   "spros": 235
+  },
+  {
+   "marka": "GAZ",
+   "spros": 205
+  },
+  {
+   "marka": "Opel",
+   "spros": 158
+  },
+  {
+   "marka": "Chevrolet",
+   "spros": 153
+  },
+  {
+   "marka": "Skoda",
+   "spros": 125
+  },
+  {
+   "marka": "UAZ",
+   "spros": 122
+  },
+  {
+   "marka": "Daihatsu",
+   "spros": 115
+  },
+  {
+   "marka": "Infiniti",
+   "spros": 100
+  },
+  {
+   "marka": "Haval",
+   "spros": 84
+  },
+  {
+   "marka": "Peugeot",
+   "spros": 82
+  },
+  {
+   "marka": "Chery",
+   "spros": 69
+  },
+  {
+   "marka": "Lifan",
+   "spros": 69
+  },
+  {
+   "marka": "Geely",
+   "spros": 61
+  },
+  {
+   "marka": "Volvo",
+   "spros": 55
+  },
+  {
+   "marka": "Audi",
+   "spros": 50
+  },
+  {
+   "marka": "Changan",
+   "spros": 50
+  },
+  {
+   "marka": "Porsche",
+   "spros": 30
+  },
+  {
+   "marka": "Jeep",
+   "spros": 30
+  },
+  {
+   "marka": "Land Rover",
+   "spros": 24
+  },
+  {
+   "marka": "Citroen",
+   "spros": 21
+  },
+  {
+   "marka": "Daewoo",
+   "spros": 20
+  },
+  {
+   "marka": "SsangYong",
+   "spros": 7
+  },
+  {
+   "marka": "Fiat",
+   "spros": 7
+  },
+  {
+   "marka": "Great Wall",
+   "spros": 4
+  }
+ ],
+ "modeli": [
+  {
+   "marka": "Honda",
+   "model": "Shuttle",
+   "spros": 269,
+   "komplektov": 2,
+   "rabot": 2,
+   "ochered": "1"
+  },
+  {
+   "marka": "GAZ",
+   "model": "Газель",
+   "spros": 203,
+   "komplektov": 24,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Note",
+   "spros": 159,
+   "komplektov": 6,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Subaru",
+   "model": "Legacy",
+   "spros": 146,
+   "komplektov": 12,
+   "rabot": 4,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Harrier",
+   "spros": 134,
+   "komplektov": 23,
+   "rabot": 7,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Wish",
+   "spros": 132,
+   "komplektov": 7,
+   "rabot": 4,
+   "ochered": "1"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Tiida",
+   "spros": 127,
+   "komplektov": 6,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Mazda",
+   "model": "Demio",
+   "spros": 123,
+   "komplektov": 11,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Honda",
+   "model": "CR-V",
+   "spros": 122,
+   "komplektov": 48,
+   "rabot": 7,
+   "ochered": "1"
+  },
+  {
+   "marka": "UAZ",
+   "model": "Patriot",
+   "spros": 122,
+   "komplektov": 23,
+   "rabot": 2,
+   "ochered": "1"
+  },
+  {
+   "marka": "Kia",
+   "model": "Sportage",
+   "spros": 119,
+   "komplektov": 38,
+   "rabot": 4,
+   "ochered": "1"
+  },
+  {
+   "marka": "Honda",
+   "model": "Odyssey",
+   "spros": 113,
+   "komplektov": 17,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Volkswagen",
+   "model": "Tiguan",
+   "spros": 112,
+   "komplektov": 18,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Prius",
+   "spros": 111,
+   "komplektov": 8,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Honda",
+   "model": "Civic",
+   "spros": 111,
+   "komplektov": 29,
+   "rabot": 2,
+   "ochered": "1"
+  },
+  {
+   "marka": "Lada",
+   "model": "Vesta",
+   "spros": 111,
+   "komplektov": 14,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Lada",
+   "model": "Largus",
+   "spros": 109,
+   "komplektov": 22,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Lada",
+   "model": "Priora",
+   "spros": 107,
+   "komplektov": 19,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Subaru",
+   "model": "Impreza",
+   "spros": 105,
+   "komplektov": 15,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Avensis",
+   "spros": 104,
+   "komplektov": 13,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Suzuki",
+   "model": "Grand Vitara",
+   "spros": 103,
+   "komplektov": 11,
+   "rabot": 2,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Vitz",
+   "spros": 102,
+   "komplektov": 13,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Renault",
+   "model": "Duster",
+   "spros": 86,
+   "komplektov": 44,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Juke",
+   "spros": 85,
+   "komplektov": 6,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Teana",
+   "spros": 82,
+   "komplektov": 12,
+   "rabot": 2,
+   "ochered": "1"
+  },
+  {
+   "marka": "Mitsubishi",
+   "model": "Lancer",
+   "spros": 82,
+   "komplektov": 15,
+   "rabot": 2,
+   "ochered": "1"
+  },
+  {
+   "marka": "Opel",
+   "model": "Astra",
+   "spros": 81,
+   "komplektov": 22,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Subaru",
+   "model": "Outback",
+   "spros": 80,
+   "komplektov": 12,
+   "rabot": 2,
+   "ochered": "1"
+  },
+  {
+   "marka": "Volkswagen",
+   "model": "Golf",
+   "spros": 77,
+   "komplektov": 14,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Raize",
+   "spros": 76,
+   "komplektov": 12,
+   "rabot": 5,
+   "ochered": "1"
+  },
+  {
+   "marka": "Mazda",
+   "model": "6",
+   "spros": 74,
+   "komplektov": 46,
+   "rabot": 2,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Mark II",
+   "spros": 72,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Highlander",
+   "spros": 71,
+   "komplektov": 15,
+   "rabot": 10,
+   "ochered": "1"
+  },
+  {
+   "marka": "Hyundai",
+   "model": "ix35",
+   "spros": 68,
+   "komplektov": 7,
+   "rabot": 6,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Caldina",
+   "spros": 67,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Yaris",
+   "spros": 65,
+   "komplektov": 13,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Allion",
+   "spros": 65,
+   "komplektov": 8,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Subaru",
+   "model": "Levorg",
+   "spros": 65,
+   "komplektov": 6,
+   "rabot": 3,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Ipsum",
+   "spros": 64,
+   "komplektov": 12,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Honda",
+   "model": "Stream",
+   "spros": 62,
+   "komplektov": 4,
+   "rabot": 1,
+   "ochered": "1"
+  },
+  {
+   "marka": "Hyundai",
+   "model": "Tucson",
+   "spros": 61,
+   "komplektov": 31,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Volkswagen",
+   "model": "Touareg",
+   "spros": 61,
+   "komplektov": 29,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Murano",
+   "spros": 60,
+   "komplektov": 2,
+   "rabot": 4,
+   "ochered": "1"
+  },
+  {
+   "marka": "Chery",
+   "model": "Tiggo",
+   "spros": 60,
+   "komplektov": 20,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Skoda",
+   "model": "Octavia",
+   "spros": 59,
+   "komplektov": 23,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Spacio",
+   "spros": 56,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Primera",
+   "spros": 55,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Hyundai",
+   "model": "Elantra",
+   "spros": 55,
+   "komplektov": 31,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Vista",
+   "spros": 54,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Kia",
+   "model": "Ceed",
+   "spros": 54,
+   "komplektov": 10,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Opa",
+   "spros": 53,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Volkswagen",
+   "model": "Passat",
+   "spros": 53,
+   "komplektov": 16,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Renault",
+   "model": "Logan",
+   "spros": 53,
+   "komplektov": 26,
+   "rabot": 4,
+   "ochered": "1"
+  },
+  {
+   "marka": "Lada",
+   "model": "Niva",
+   "spros": 52,
+   "komplektov": 2,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Chevrolet",
+   "model": "Cruze",
+   "spros": 51,
+   "komplektov": 17,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Almera",
+   "spros": 50,
+   "komplektov": 13,
+   "rabot": 0,
+   "ochered": "1"
+  },
+  {
+   "marka": "Honda",
+   "model": "Spike",
+   "spros": 49,
+   "komplektov": 0,
+   "rabot": 2,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Serena",
+   "spros": 48,
+   "komplektov": 18,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Terrano",
+   "spros": 48,
+   "komplektov": 8,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Skoda",
+   "model": "Rapid",
+   "spros": 48,
+   "komplektov": 3,
+   "rabot": 2,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Roomy",
+   "spros": 47,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Noah",
+   "spros": 45,
+   "komplektov": 31,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Subaru",
+   "model": "Tribeca",
+   "spros": 45,
+   "komplektov": 1,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Ford",
+   "model": "Mondeo",
+   "spros": 45,
+   "komplektov": 9,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Porte",
+   "spros": 44,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "BMW",
+   "model": "5 серии",
+   "spros": 44,
+   "komplektov": 18,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Sunny",
+   "spros": 43,
+   "komplektov": 5,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Hyundai",
+   "model": "Santa Fe",
+   "spros": 43,
+   "komplektov": 21,
+   "rabot": 2,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Passo",
+   "spros": 41,
+   "komplektov": 12,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Subaru",
+   "model": "XV",
+   "spros": 41,
+   "komplektov": 26,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Sienta",
+   "spros": 40,
+   "komplektov": 29,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Wingroad",
+   "spros": 39,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Suzuki",
+   "model": "Jimny",
+   "spros": 39,
+   "komplektov": 2,
+   "rabot": 2,
+   "ochered": "2"
+  },
+  {
+   "marka": "Renault",
+   "model": "Sandero",
+   "spros": 39,
+   "komplektov": 24,
+   "rabot": 2,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Carina",
+   "spros": 38,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Bluebird Sylphy",
+   "spros": 38,
+   "komplektov": 2,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Suzuki",
+   "model": "Swift",
+   "spros": 38,
+   "komplektov": 5,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Alphard",
+   "spros": 37,
+   "komplektov": 8,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Kia",
+   "model": "Sorento",
+   "spros": 35,
+   "komplektov": 33,
+   "rabot": 1,
+   "ochered": "2"
+  },
+  {
+   "marka": "Honda",
+   "model": "Avancier",
+   "spros": 34,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Hyundai",
+   "model": "Creta",
+   "spros": 33,
+   "komplektov": 10,
+   "rabot": 1,
+   "ochered": "2"
+  },
+  {
+   "marka": "Suzuki",
+   "model": "SX4",
+   "spros": 32,
+   "komplektov": 8,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Renault",
+   "model": "Kaptur",
+   "spros": 32,
+   "komplektov": 16,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Leaf",
+   "spros": 31,
+   "komplektov": 1,
+   "rabot": 2,
+   "ochered": "2"
+  },
+  {
+   "marka": "Lexus",
+   "model": "GX",
+   "spros": 30,
+   "komplektov": 13,
+   "rabot": 2,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Tank",
+   "spros": 29,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Mitsubishi",
+   "model": "ASX",
+   "spros": 29,
+   "komplektov": 12,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Honda",
+   "model": "N-Box",
+   "spros": 27,
+   "komplektov": 2,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Mazda",
+   "model": "Premacy",
+   "spros": 27,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net-komplekta"
+  },
+  {
+   "marka": "Renault",
+   "model": "Megane",
+   "spros": 27,
+   "komplektov": 16,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Probox",
+   "spros": 26,
+   "komplektov": 12,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Hyundai",
+   "model": "Sonata",
+   "spros": 26,
+   "komplektov": 23,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Mercedes",
+   "model": "ML / W164",
+   "spros": 26,
+   "komplektov": 1,
+   "rabot": 3,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Voxy",
+   "spros": 25,
+   "komplektov": 1,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "C-HR",
+   "spros": 25,
+   "komplektov": 5,
+   "rabot": 3,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Hilux",
+   "spros": 23,
+   "komplektov": 18,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Kia",
+   "model": "Cerato",
+   "spros": 22,
+   "komplektov": 33,
+   "rabot": 2,
+   "ochered": "2"
+  },
+  {
+   "marka": "Kia",
+   "model": "Soul",
+   "spros": 22,
+   "komplektov": 4,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Crown",
+   "spros": 21,
+   "komplektov": 5,
+   "rabot": 2,
+   "ochered": "2"
+  },
+  {
+   "marka": "Mitsubishi",
+   "model": "L200",
+   "spros": 21,
+   "komplektov": 12,
+   "rabot": 1,
+   "ochered": "2"
+  },
+  {
+   "marka": "Lada",
+   "model": "Kalina",
+   "spros": 21,
+   "komplektov": 2,
+   "rabot": 0,
+   "ochered": "2"
+  },
+  {
+   "marka": "Mercedes",
+   "model": "E / W211",
+   "spros": 21,
+   "komplektov": 14,
+   "rabot": 2,
+   "ochered": "2"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Aqua",
+   "spros": 18,
+   "komplektov": 2,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Ist",
+   "spros": 18,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Mazda",
+   "model": "CX-5",
+   "spros": 18,
+   "komplektov": 21,
+   "rabot": 3,
+   "ochered": "2"
+  },
+  {
+   "marka": "Mitsubishi",
+   "model": "Pajero Sport",
+   "spros": 18,
+   "komplektov": 15,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Kia",
+   "model": "Optima",
+   "spros": 18,
+   "komplektov": 13,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Lexus",
+   "model": "LX",
+   "spros": 18,
+   "komplektov": 21,
+   "rabot": 1,
+   "ochered": "net"
+  },
+  {
+   "marka": "Chevrolet",
+   "model": "Captiva",
+   "spros": 18,
+   "komplektov": 10,
+   "rabot": 2,
+   "ochered": "net"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Pathfinder",
+   "spros": 17,
+   "komplektov": 2,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Honda",
+   "model": "Insight",
+   "spros": 16,
+   "komplektov": 3,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Ford",
+   "model": "Kuga",
+   "spros": 16,
+   "komplektov": 12,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Mitsubishi",
+   "model": "Delica",
+   "spros": 15,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Volkswagen",
+   "model": "Jetta",
+   "spros": 15,
+   "komplektov": 15,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Chevrolet",
+   "model": "Niva",
+   "spros": 15,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Mazda",
+   "model": "Familia",
+   "spros": 14,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Chevrolet",
+   "model": "Aveo",
+   "spros": 14,
+   "komplektov": 13,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Auris",
+   "spros": 12,
+   "komplektov": 5,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Mazda",
+   "model": "MPV",
+   "spros": 11,
+   "komplektov": 1,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Hyundai",
+   "model": "Starex",
+   "spros": 11,
+   "komplektov": 4,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Patrol",
+   "spros": 10,
+   "komplektov": 10,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Mazda",
+   "model": "CX-7",
+   "spros": 10,
+   "komplektov": 7,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Mitsubishi",
+   "model": "Eclipse Cross",
+   "spros": 10,
+   "komplektov": 2,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Skoda",
+   "model": "Fabia",
+   "spros": 9,
+   "komplektov": 11,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "BMW",
+   "model": "X5",
+   "spros": 9,
+   "komplektov": 12,
+   "rabot": 4,
+   "ochered": "2"
+  },
+  {
+   "marka": "BMW",
+   "model": "3 серии",
+   "spros": 8,
+   "komplektov": 11,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Cube",
+   "spros": 7,
+   "komplektov": 1,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Hyundai",
+   "model": "Getz",
+   "spros": 6,
+   "komplektov": 6,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Lexus",
+   "model": "IS",
+   "spros": 6,
+   "komplektov": 6,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Opel",
+   "model": "Zafira",
+   "spros": 6,
+   "komplektov": 8,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Hyundai",
+   "model": "Accent",
+   "spros": 5,
+   "komplektov": 4,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Lexus",
+   "model": "GS",
+   "spros": 5,
+   "komplektov": 4,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Skoda",
+   "model": "Yeti",
+   "spros": 5,
+   "komplektov": 8,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Volkswagen",
+   "model": "Transporter",
+   "spros": 5,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Lexus",
+   "model": "NX",
+   "spros": 4,
+   "komplektov": 2,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Opel",
+   "model": "Insignia",
+   "spros": 3,
+   "komplektov": 6,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Ford",
+   "model": "Explorer",
+   "spros": 3,
+   "komplektov": 6,
+   "rabot": 2,
+   "ochered": "net"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Venza",
+   "spros": 2,
+   "komplektov": 7,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Lada",
+   "model": "X-Ray",
+   "spros": 2,
+   "komplektov": 7,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Mark X",
+   "spros": 1,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Estima",
+   "spros": 1,
+   "komplektov": 0,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Kia",
+   "model": "Picanto",
+   "spros": 1,
+   "komplektov": 4,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Fortuner",
+   "spros": 0,
+   "komplektov": 9,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Toyota",
+   "model": "Tundra",
+   "spros": 0,
+   "komplektov": 6,
+   "rabot": 6,
+   "ochered": "2"
+  },
+  {
+   "marka": "Honda",
+   "model": "Grace",
+   "spros": 0,
+   "komplektov": 3,
+   "rabot": 1,
+   "ochered": "net"
+  },
+  {
+   "marka": "Nissan",
+   "model": "Navara",
+   "spros": 0,
+   "komplektov": 3,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Lexus",
+   "model": "ES",
+   "spros": 0,
+   "komplektov": 16,
+   "rabot": 0,
+   "ochered": "net"
+  },
+  {
+   "marka": "Skoda",
+   "model": "Superb",
+   "spros": 0,
+   "komplektov": 9,
+   "rabot": 3,
+   "ochered": "2"
+  }
+ ]
+}
