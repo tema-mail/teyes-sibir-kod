@@ -258,6 +258,12 @@ class Model:
         return '<script type="application/ld+json">' + json.dumps(baza, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
 
+def ne_rvat(telo):
+    """CX-5, CR-V, X-Trail не рвём на строке: оборачиваем, а не меняем дефис – поиск должен видеть обычное имя модели."""
+    w = lambda t: re.sub(r'(?<![\w-])[A-Z][A-Za-z]{0,2}-[A-Za-z\d]{1,5}(?![\w-])', lambda m: f'<span class="tm-nr">{m[0]}</span>', t)
+    return ''.join(x if x.startswith('<') else w(x) for x in re.split(r'(<script.*?</script>|<style.*?</style>|<[^>]+>)', telo, flags=re.S))
+
+
 def karkas(src):
     """Из страницы «Установка Teyes»: всё до первого экрана, форма подбора магнитолы, карта и подвал."""
     i = lambda r: src.index(f'<div id="{r}"')
@@ -343,7 +349,7 @@ if __name__ == '__main__':
         for k in M.T.STR:
             p, telo = M.stranica(k)
             telo = re.sub(r'\b(CC3|CC4|' + '|'.join(map(re.escape, {M.T.IM.split()[-1], M.T.RU.split()[-1]})) + r') (\d{1,3}|Pro|2K|[A-ZА-Я]{1,2}\d*)\b', lambda m: m[1] + NB + m[2], telo)   # номер кузова не отрываем от модели
-            s = list_(*chasti, telo, M.shema(p, k, telo), p)
+            s = list_(*chasti, ne_rvat(telo), M.shema(p, k, telo), p)
             s = s.replace(STILI, '').replace('</head>', st + '</head>', 1)
             f = R / 'public' / p['put'].strip('/') / 'index.html' if boy else out / model / k / 'index.html'
             f.parent.mkdir(parents=True, exist_ok=True)

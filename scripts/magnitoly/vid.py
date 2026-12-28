@@ -66,6 +66,7 @@ background:linear-gradient(#0e0e0e,#0e0e0e) padding-box,linear-gradient(90deg,#4
 .tm details.tm-m[open]>summary{display:none}.tm summary::-webkit-details-marker{display:none}.tm details.tm-m .tm-t{margin-top:14px}
 .tm-2{display:grid;gap:14px;margin-top:28px}.tm-2>li{padding:24px}.tm-2 p{margin-top:10px;color:var(--t)}
 .tm-rb{display:flex;flex-direction:column;overflow:hidden}
+.tm-nr{white-space:nowrap}
 .tm-ff{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:2px;aspect-ratio:3/2;min-height:0;overflow:hidden}
 .tm-ff figure{position:relative;min-height:0}.tm-ff img{width:100%;height:100%;object-fit:cover}
 .tm-ff figcaption{position:absolute;left:10px;bottom:10px;padding:3px 12px;border-radius:20px;background:rgba(2,5,12,.78);font-size:14px}
