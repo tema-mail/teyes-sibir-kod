@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-corolla-axio-2-fielder-3-2012-2021",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Corolla Axio 2 Fielder 3 2012-2021",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/56af7f45e6ba6afa.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-corolla-axio-2-fielder-3-e160-2012-2021",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Corolla Axio 2 Fielder 3 E160 2012-2021",
+   "cena": 55150,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d7ed1b9f285711f1.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-corolla-axio-2-fielder-3-e160-2012-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Corolla Axio 2 Fielder 3 E160 2012-2021 - 6+64Gb",
+   "cena": 47640,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/58d3dbc0e735ec94.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-corolla-axio-2-fielder-3-e160-2012-2021-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Corolla Axio 2 Fielder 3 E160 2012-2021 - 4+64Gb",
+   "cena": 26700,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9c915aaff3c7c9fd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-corolla-axio-2-fielder-3-e160-2012-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Corolla Axio 2 Fielder 3 E160 2012-2021 - 6+64Gb",
+   "cena": 30710,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9c915aaff3c7c9fd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-corolla-axio-2-fielder-3-e160-2012-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Corolla Axio 2 Fielder 3 E160 2012-2021 - 8+128Gb",
+   "cena": 53090,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/58d3dbc0e735ec94.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

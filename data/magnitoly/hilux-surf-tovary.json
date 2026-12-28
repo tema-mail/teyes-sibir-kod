@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-4runner-5-2009-2020",
+   "imya": "Штатная магнитола Teyes CC3L Toyota 4Runner 5 2009 - 2020",
+   "cena": 31500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b044514507966f59.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-4runner-5-n280-2009-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota 4Runner 5 N280 2009 - 2020",
+   "cena": 62100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/217f4aa982b95917.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-4runner-5-n280-2009-2024",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota 4Runner 5 N280 (2009-2024)",
+   "cena": 53580,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d834a2f921cf5adb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-4runner-5-n280-2009-2024",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota 4Runner 5 N280 (2009-2024)",
+   "cena": 74550,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a77afcfa0756d675.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

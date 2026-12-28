@@ -5,7 +5,7 @@
 2. В статье модели – ссылка на страницу с ценами и заголовок, который не спорит с ней за «замену» и «русификацию» (Артём 28.12.2026).
 Список моделей – из public/: что собрано, на то и ссылаемся.
 """
-import html, pathlib, re, sys
+import html, importlib, pathlib, re, sys
 
 R = pathlib.Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(R / 'scripts/signalizacii'), str(R / 'scripts/magnitoly')]
@@ -64,9 +64,14 @@ def hab():
         kor = lambda x: x.replace(marka + ' ', '').replace(model + ' ', '')   # «Toyota Corolla 120» → «120»
         po.setdefault(marka, []).append(f'<li><a href="{S.B}{KOREN}/{k}/">{e(im)}</a>' + ''.join(f'<a href="{S.B}{u}/" aria-label="{e(x)}">{e(KOROTKO.get(u[len(KOREN) + 1:]) or kor(x))}</a>' for x, u in ku) + '</li>')
         n += 1 + len(ku)
-    karty = ''.join(f'<li class="tm-c"><h3>{e(m)}</h3><ul class="tm-hb">{"".join(x)}</ul></li>' for m, x in sorted(po.items(), key=lambda x: (-len(x[1]), x[0])))
-    telo = V.sec('teyes-po-modelyam', 'Магнитола Teyes на вашу машину', f'<ul class="tm-2 tm-2--3">{karty}</ul>', 'Выберите модель или сразу свой кузов: внутри цены с установкой, готовые комплекты и фото работ.')
-    CSS = '.tm-hb{margin-top:10px}.tm-hb li{display:flex;flex-wrap:wrap;gap:0 14px}.tm-hb a{display:inline-flex;align-items:center;min-height:44px;color:#aeb4c2}.tm-hb a:first-child{color:#fff;font-weight:600}.tm-hb a:hover{text-decoration:underline}'
+    def karta(m, xs):   # длинный список марки сворачиваем: ссылки в разметке остаются все
+        xs = sorted(xs, key=lambda x: -x.count('<a '))
+        ul = lambda y: f'<ul class="tm-hb">{"".join(y)}</ul>'
+        esche = f'<details class="tm-he"><summary>Ещё {len(xs) - 8}</summary>{ul(xs[8:])}</details>' if len(xs) > 9 else ''
+        return f'<li class="tm-c"><h3>{e(m)}</h3>{ul(xs[:8] if esche else xs)}{esche}</li>'
+    karty = ''.join(karta(m, x) for m, x in sorted(po.items(), key=lambda x: (-len(x[1]), x[0])))
+    telo = V.sec('teyes-po-modelyam', 'Магнитола Teyes на вашу машину', f'<ul class="tm-hs">{karty}</ul>', 'Выберите модель или сразу свой кузов: внутри цены с установкой, готовые комплекты и фото работ.')
+    CSS = '.tm-hs{margin-top:28px;columns:280px 3;column-gap:14px}.tm-hs>li{break-inside:avoid;margin-bottom:14px;padding:20px 24px}.tm-he summary{display:inline-flex;align-items:center;min-height:44px;color:#10eab0;cursor:pointer}.tm-he[open] summary{color:#aeb4c2}.tm-hb{margin-top:10px}.tm-hb li{display:flex;flex-wrap:wrap;gap:0 14px}.tm-hb a{display:inline-flex;align-items:center;min-height:44px;color:#aeb4c2}.tm-hb a:first-child{color:#fff;font-weight:600}.tm-hb a:hover{text-decoration:underline}'
     f.write_text(vstavit(f.read_text('utf-8'), 'tm-hab', f'<style>{V.CSS}{CSS}</style><div class="tm"><div class="tm-w">{telo}</div></div>', '<div id="rec781131008"'), 'utf-8')
     return n
 
@@ -86,8 +91,16 @@ def statya(k, put, zag=None, desc=None):
 
 if __name__ == '__main__':
     est, n = {k for k, *_ in modeli()}, 0
+    for f in (R / 'scripts/magnitoly').glob('teksty_*.py'):   # статья модели из её текстов, если список выше про неё молчит
+        T = importlib.import_module(f.stem)
+        k = T.K[len(KOREN) + 1:]
+        if k not in STATI and hasattr(T, 'STATYA'):
+            STATI[k] = [(T.STATYA[1],)]
     for k in sorted(est & set(STATI)):
         for x in STATI[k]:
+            if 'class="tsa-byline"' not in (PUB / x[0].strip('/') / 'index.html').read_text('utf-8'):   # страница другого вида: места под ссылку нет
+                print('без ссылки', x[0])
+                continue
             statya(k, *x)
             n += 1
     print('ссылок в разделе услуги', hab(), '| статей связано', n, '| моделей без статьи', sorted(est - set(STATI)))

@@ -117,6 +117,7 @@ def rebase(text, js=False):
 
 
 ZAKRYTO = '<!--rabota-zakryta-->'  # метка ставится и снимается в scripts/raboty/sborka.py
+KADRY = {}
 RABOTY = set()  # адреса работ нового вида, вышедших в поиск (заполняет main)
 A_HREF = re.compile(r'(<a\b[^>]*?\bhref=)(["\'])(.*?)\2', re.S)
 ROBOTS = re.compile(r'<meta\s+name=["\'](?:robots|googlebot)["\'][^>]*>\s*', re.I)
@@ -254,6 +255,8 @@ def main():
             # в карту – только канонические адреса (сверка 14.12: 74 дубля /store/catalog/<номер>-<марка> → /store/catalog/<марка>)
             if own and not path.startswith(('/order', '/favorites', '/thankpage', '/cart')):
                 pages.append(path)
+                if 'data-tm="magnitoly"' in new:   # кадры наших работ – в карту сайта, для поиска по картинкам
+                    KADRY[path] = list(dict.fromkeys(re.findall(r'<img src="/?(assets/magnitoly/(?!s-|o-|d-)[\w-]+\.webp)"', new)))
                 if 'data-tm="rabota"' in new:
                     RABOTY.add(path)
                 t, h = re.search(r'<title>(.*?)</title>', new, re.S), re.search(r'<h1[^>]*>(.*?)</h1>', new, re.S | re.I)
@@ -269,8 +272,8 @@ def main():
               'sitemap-feeds.xml': [p for p in pages if not p.startswith('/store/') and is_feed(p)]}
     groups['sitemap.xml'] = [p for p in pages if not p.startswith('/store/') and not is_feed(p)]
     for name, ps in groups.items():
-        (OUT / name).write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                + ''.join(f'<url><loc>{html.escape(SITE + p)}</loc></url>\n' for p in ps)  # lastmod не ставим: одна дата сборки у всех – поисковик перестаёт ей верить
+        (OUT / name).write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
+                                + ''.join(f'<url><loc>{html.escape(SITE + p)}</loc>' + ''.join(f'<image:image><image:loc>{SITE}/{i}</image:loc></image:image>' for i in KADRY.get(p, [])) + '</url>\n' for p in ps)  # lastmod не ставим: одна дата сборки у всех – поисковик перестаёт ей верить
                                 + '</urlset>\n', 'utf-8')
     (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /order\nDisallow: /favorites\nDisallow: /thankpage\n'
                                     'Disallow: /*?\nAllow: /*.css\nAllow: /*.js\n\n'

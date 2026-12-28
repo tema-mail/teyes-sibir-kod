@@ -1,0 +1,85 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-venza-2008-2016",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Venza 2008-2016",
+   "cena": 56420,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2b335d9c6c1764cd.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-venza-2008-2016-for-no-jbl",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Venza (2008-2016) (для авто без JBL)",
+   "cena": 54250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-venza-2008-2016-for-no-jbl",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Venza (2008-2016) (для авто без JBL)",
+   "cena": 75100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-venza-2008-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Venza 2008-2016 - 6+64Gb",
+   "cena": 47640,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7b3fc6829fb2f8c6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-venza-2008-2016-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Venza 2008-2016 - 4+64Gb",
+   "cena": 26700,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/262d310a5bc2a243.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-venza-2008-2016-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Venza 2008-2016 - 8+128Gb",
+   "cena": 53100,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7b3fc6829fb2f8c6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-venza-2008-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Venza 2008-2016 - 6+64Gb",
+   "cena": 30710,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/262d310a5bc2a243.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

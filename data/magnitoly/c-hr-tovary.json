@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-c-hr-chr-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3L Toyota C-HR CHR 2016 - 2020",
+   "cena": 29700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d150ba15c2947025.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-l-f1-toyota-c-hr-chr-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3L L F1 Toyota C-HR CHR 2016 - 2020",
+   "cena": 30000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e9706dacfdcc3f2d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-l-f2-toyota-c-hr-chr-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3L L F2 Toyota C-HR CHR 2016 - 2020",
+   "cena": 31400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b4c1cef62d6b81dd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-c-hr-chr-2016-2020-right-hand-drive",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota C-HR CHR 2016 - 2020 Right hand drive",
+   "cena": 56290,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ad2f389ed5e87758.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-c-hr-chr-2016-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota C-HR CHR 2016-2020",
+   "cena": 56190,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1879c3bd8a3400c8.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

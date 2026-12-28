@@ -1,0 +1,145 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-raize-2019-2026-f1-rhd",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Raize (2019-2026) F1 Правый руль",
+   "cena": 41800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-raize-2019-2026-f2-rhd",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Raize (2019-2026) F2 Правый руль",
+   "cena": 40250,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/aa1b4381be404049.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-raize-2019-2026-f1-rhd",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Raize (2019-2026) F1 Правый руль",
+   "cena": 31700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-raize-2019-2026-f2-rhd",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Raize (2019-2026) F2 Правый руль",
+   "cena": 30000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6d4b12e571dffd61.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-raize-2019-2026-f1-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Raize (2019-2026) F1 Правый руль",
+   "cena": 54890,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/930ed631d8e91dd9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-raize-2019-2026-f2-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Raize (2019-2026) F2 Правый руль",
+   "cena": 54890,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/16220f5d2ef08f7d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-raize-2019-2026-f1-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Raize (2019-2026) F1 Правый руль",
+   "cena": 69520,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/05bd20fc84c9e603.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-raize-2019-2026-f2-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Raize (2019-2026) F2 Правый руль",
+   "cena": 69520,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bfc15597f99df034.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-raize-2019-2026-f1-rhd",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Raize (2019-2026) F1 Правый руль",
+   "cena": 31700,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/788161a4643c63ab.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-raize-2019-2026-f2-rhd",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Raize (2019-2026) F2 Правый руль",
+   "cena": 41300,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1c4f4848cc8b4a2c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-raize-2019-2026-f1-rhd",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Raize (2019-2026) F1 Правый руль",
+   "cena": 38400,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/788161a4643c63ab.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-raize-2019-2026-f2-rhd",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Raize (2019-2026) F2 Правый руль",
+   "cena": 49100,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1c4f4848cc8b4a2c.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

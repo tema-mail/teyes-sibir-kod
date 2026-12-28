@@ -229,7 +229,7 @@ class Model:
         ceny = ', '.join(f'{imya_l(l)} – от {rub(s.ot(l, k)[0])}' for l in LIN if l != 'CC2')
         p['faq'] = p['faq'] + [dict(q=f'Какие модели Teyes есть на {im} и сколько они стоят?', a=f'Вместе с рамкой: {ceny}. Установка – от {rub(USTANOVKA)}. Разницу между ними покажем на включённых экранах в шоуруме.'), dict(q='Teyes Sibir – официальный дилер Teyes в Новосибирске?', a='Да. У нас сертификат авторизованного партнёра Teyes: продаём магнитолы, устанавливаем и обслуживаем по гарантии. Сертификат есть на этой странице, оригинал покажем в магазине.'), dict(q=f'Где в Новосибирске поставить магнитолу на {imya.replace(polno, s.T.RU)}?', a=f'В {aeo.BREND}, на улице Сухарной, 35, корпус 13. Магнитола Teyes с рамкой на эту машину стоит от {rub(mn)}, вместе с установкой – от {rub(mn + USTANOVKA)}. Пришлите год и фото панели, назовём точную сумму до приезда.')]
         chips = [(f'Все магнитолы для {s.T.MARKA}', s.magazin)] + [x for x in [getattr(s.T, 'STATYA', None)] if x] + [(f'Сигнализация на {IM}', s.sign), ('Все наши работы', '/works')] + (s.sosedi if not k else [])
-        verh = [V.hero(p, p['geroy'], f'Магнитола Teyes в салоне {imya}', BL.fakty(mn + USTANOVKA)), V.sec('mg-cena', 'Сколько стоит с установкой', V.tri(st) + nt), sred,
+        verh = [V.hero(p, p['geroy'], p.get('geroy_alt', f'Магнитола Teyes в салоне {imya}'), BL.fakty(mn + USTANOVKA)), V.sec('mg-cena', 'Сколько стоит с установкой', V.tri(st) + nt), sred,
                 V.sec('mg-raboty', f'Сделали {BL.RABOT}: посмотрите работы на ' + (p.get('raboty_na') or (IM if p.get('raboty_obshchie') or not k else im)), V.raboty(p['raboty']) + BL.raboty_niz(s.T.MARKA, s.works), 'Живые фото из нашего цеха. В каждой работе – что стояло, что поставили и как подключили.'), cta2,
                 BL.otzyvy(p['put'], s.boy), BL.pochemu(IM),
                 V.sec('mg-vazhno', p['vazhno_zag'], V.dva(p['vazhno'])), V.ustanovka(*getattr(s.T, 'USTANOVKA', ('c55-kamera', 'Проверка камеры заднего вида на экране Teyes в Toyota Camry'))),
@@ -323,24 +323,25 @@ def chernovik(s, k, K, shr):
 
 
 if __name__ == '__main__':
-    model, rezhim = sys.argv[1:3]
+    modeli, rezhim = sys.argv[1].split(','), sys.argv[2]   # несколько моделей сразу – через запятую
     boy = rezhim == '--boy'
-    M = Model(model, boy)
     out = None if boy else pathlib.Path(sys.argv[3]).expanduser()
     src = (R / 'public/services/installation_teyes/index.html').read_text('utf-8') if boy else subprocess.run(['curl', '-sfL', SITE + '/services/installation_teyes/'], capture_output=True, text=True, check=True).stdout
     chasti = karkas(src)
     kuda = R / 'public' / FOTO.strip('/') if boy else out / 'foto'
     kuda.mkdir(parents=True, exist_ok=True)
-    for f in (M.dir / 'kartinki').glob('*.webp'):
+    for f in (R / 'data/magnitoly/kartinki').glob('*.webp'):
         shutil.copy(f, kuda)
     shr = '' if boy else shrifty(kuda)
     st = stili(boy)
-    for k in M.T.STR:
-        p, telo = M.stranica(k)
-        telo = re.sub(r'\b(CC3|CC4|' + '|'.join(map(re.escape, {M.T.IM.split()[-1], M.T.RU.split()[-1]})) + r') (\d{1,3}|Pro|2K|[A-ZА-Я]{1,2}\d*)\b', lambda m: m[1] + NB + m[2], telo)   # номер кузова не отрываем от модели
-        s = list_(*chasti, telo, M.shema(p, k, telo), p)
-        s = s.replace(STILI, '').replace('</head>', st + '</head>', 1)
-        f = R / 'public' / p['put'].strip('/') / 'index.html' if boy else out / model / k / 'index.html'
-        f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(s if boy else chernovik(s, k, M.T.K, shr), 'utf-8')
-        print(p['put'], len(M.po(k)), 'комплектов, title', len(p['title']), 'desc', len(p['desc']))
+    for model in modeli:
+        M = Model(model, boy)
+        for k in M.T.STR:
+            p, telo = M.stranica(k)
+            telo = re.sub(r'\b(CC3|CC4|' + '|'.join(map(re.escape, {M.T.IM.split()[-1], M.T.RU.split()[-1]})) + r') (\d{1,3}|Pro|2K|[A-ZА-Я]{1,2}\d*)\b', lambda m: m[1] + NB + m[2], telo)   # номер кузова не отрываем от модели
+            s = list_(*chasti, telo, M.shema(p, k, telo), p)
+            s = s.replace(STILI, '').replace('</head>', st + '</head>', 1)
+            f = R / 'public' / p['put'].strip('/') / 'index.html' if boy else out / model / k / 'index.html'
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(s if boy else chernovik(s, k, M.T.K, shr), 'utf-8')
+            print(p['put'], len(M.po(k)), 'комплектов, title', len(p['title']), 'desc', len(p['desc']))
