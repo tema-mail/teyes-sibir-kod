@@ -1,0 +1,613 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-a-toyota-camry-7-2011-2014",
+   "imya": "Штатная магнитола Teyes CC3L A Toyota Camry 7 2011-2014",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/db36d18acfa3ee03.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-a-toyota-camry-7-2014-2017",
+   "imya": "Штатная магнитола Teyes CC3L A Toyota Camry 7 2014-2017",
+   "cena": 29900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c9ef9bf3763ed586.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-b-toyota-camry-7-2011-2014",
+   "imya": "Штатная магнитола Teyes CC3L B Toyota Camry 7 2011-2014",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/01110f3d2c3e5f66.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-b-toyota-camry-7-2014-2017",
+   "imya": "Штатная магнитола Teyes CC3L B Toyota Camry 7 2014-2017",
+   "cena": 26700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9629a37a256187f7.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-f1-toyota-camry-6-2006-2011",
+   "imya": "Штатная магнитола Teyes CC3L F1 Toyota Camry 6 2006-2011",
+   "cena": 28000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/210a6469f9851eb0.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-f2-toyota-camry-6-2006-2011",
+   "imya": "Штатная магнитола Teyes CC3L F2 Toyota Camry 6 2006-2011",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2435b26f03d2e42e.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-camry-7-xv-50-55-us-edition-2012-2014",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Camry 7 XV 50 55 US EDITION 2012 - 2014",
+   "cena": 29600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d397f6a17cf4ad1c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-camry-7-xv-50-55-us-edition-2014-2017",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Camry 7 XV 50 55 US EDITION 2014 - 2017",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e36bcc8ed96db5c1.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-camry-8-2017-2020",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Camry 8 2017-2020",
+   "cena": 24900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ce5244d7729fbb6c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-camry-8-xv-70-2017-2021",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Camry 8 XV 70 2017 - 2021",
+   "cena": 32300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/579a55ea25aff9ba.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-camry-8-xv70-2020-2023",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Camry 8 XV70 2020 - 2023",
+   "cena": 24800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/28ccb5320751b7cb.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-camry-10-xv80-2024-2026",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Camry 10 XV80 (2024-2026)",
+   "cena": 51040,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2341981d5068e408.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-camry-5-xv-30-2001-2006-grey-with-steering-buttons",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Camry 5 XV 30 (2001-2006) (серая, с кнопками на руле)",
+   "cena": 52450,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": []
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-camry-55-2014-2017",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Camry 55 (2014-2017)",
+   "cena": 54650,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": []
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-camry-6-xv-40-50-2006-2011-f1",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Camry 6 XV 40 50 (2006-2011) F1",
+   "cena": 53550,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8df14928b1e062e7.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-camry-6-xv-40-50-2006-2011-f2",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Camry 6 XV 40 50 (2006-2011) F2",
+   "cena": 53550,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8df14928b1e062e7.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-camry-8-xv70-2020-2023",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Camry 8 XV70 (2020-2023)",
+   "cena": 49730,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/38d0be560a55bc3c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-camry-xv55-xv50-2012-2017-f1",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Camry XV55 XV50 (2012-2017) F1",
+   "cena": 55500,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/10992956382ac949.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-camry-xv55-xv50-2012-2017-f2",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Camry XV55 XV50 (2012-2017) F2",
+   "cena": 55500,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c218eac8cbe7b9e0.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-camry-10-xv80-2024-2026",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Camry 10 XV80 (2024-2026)",
+   "cena": 71890,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/881e06ebbee97102.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-camry-5-xv-30-2001-2006-grey-with-steering-buttons",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Camry 5 XV 30 (2001-2006) (серая, с кнопками на руле)",
+   "cena": 73300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": []
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-camry-55-2014-2017",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Camry 55 (2014-2017)",
+   "cena": 75500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": []
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-camry-6-xv-40-50-2006-2011-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Camry 6 XV 40 50 (2006-2011) F1",
+   "cena": 74400,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c4ebd3237d25c1f3.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-camry-6-xv-40-50-2006-2011-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Camry 6 XV 40 50 (2006-2011) F2",
+   "cena": 74400,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c4ebd3237d25c1f3.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-camry-8-xv70-2020-2023",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Camry 8 XV70 (2020-2023)",
+   "cena": 70580,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3babd6846e032ff2.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-camry-xv55-xv50-2012-2017-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Camry XV55 XV50 (2012-2017) F1",
+   "cena": 76800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ba1f2fa91d8f5a4e.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-camry-xv55-xv50-2012-2017-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Camry XV55 XV50 (2012-2017) F2",
+   "cena": 76800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ab6512090e400b2c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-camry-7-xv-50-55-2011-2014",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Camry 7 XV 50 55 2011-2014",
+   "cena": 58500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7d8bef93f6da0332.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-camry-7-xv-50-55-2012-2014-us-edition",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Camry 7 XV 50 55 2012 - 2014 US EDITION",
+   "cena": 57070,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7590c8ad0a00078e.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-camry-7-xv-50-55-2014-2017",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Camry 7 XV 50 55 2014-2017",
+   "cena": 58510,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2cdbef4d4d52bef1.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-camry-8-xv-70-left-hand-drive-2017-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Camry 8 XV 70 [Left hand drive] 2017-2020",
+   "cena": 57070,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a425905f5733a826.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-6-xv-40-50-f1-f2-2006-2011-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 6 XV 40 50 F1 F2 2006-2011 - 6+64Gb F1",
+   "cena": 47460,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b96aaa79aba4e1bf.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-6-xv-40-50-f1-f2-2006-2011-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 6 XV 40 50 F1 F2 2006-2011 - 6+64Gb F2",
+   "cena": 47240,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b96aaa79aba4e1bf.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-6-xv-40-50-f1-f2-2006-2011-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 6 XV 40 50 F1 F2 2006-2011 - 8+128Gb F1",
+   "cena": 52900,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b96aaa79aba4e1bf.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-6-xv-40-50-f1-f2-2006-2011-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 6 XV 40 50 F1 F2 2006-2011 - 8+128Gb F2",
+   "cena": 52770,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b96aaa79aba4e1bf.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-7-2011-2014-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 7 2011-2014 - 6+64Gb",
+   "cena": 48090,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8c3f71b6f2d7d908.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-7-2011-2014-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 7 2011-2014 - 8+128Gb",
+   "cena": 53620,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8c3f71b6f2d7d908.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-7-2014-2017-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 7 2014-2017 - 6+64Gb",
+   "cena": 48140,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b87902d454de11c3.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-7-2014-2017-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 7 2014-2017 - 8+128Gb",
+   "cena": 53670,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b87902d454de11c3.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-8-2017-2020-6-64gb-lhd",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 8 2017-2020 - 6+64Gb левый руль",
+   "cena": 48670,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1ee1fbbc6a783dc7.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-8-2017-2020-6-64gb-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 8 2017-2020 - 6+64Gb правый руль",
+   "cena": 48740,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1ee1fbbc6a783dc7.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-8-2017-2020-8-128gb-lhd",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 8 2017-2020 - 8+128Gb левый руль",
+   "cena": 54200,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1ee1fbbc6a783dc7.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-8-2017-2020-8-128gb-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Camry 8 2017-2020 - 8+128Gb правый руль",
+   "cena": 54270,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1ee1fbbc6a783dc7.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-6-xv-40-50-f1-f2-2006-2011-4-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 6 XV 40 50 F1 F2 2006-2011 - 4+64Gb F1",
+   "cena": 26520,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6669db7cb383d6ea.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-6-xv-40-50-f1-f2-2006-2011-4-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 6 XV 40 50 F1 F2 2006-2011 - 4+64Gb F2",
+   "cena": 26540,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6669db7cb383d6ea.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-6-xv-40-50-f1-f2-2006-2011-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 6 XV 40 50 F1 F2 2006-2011 - 6+64Gb F1",
+   "cena": 30520,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6669db7cb383d6ea.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-6-xv-40-50-f1-f2-2006-2011-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 6 XV 40 50 F1 F2 2006-2011 - 6+64Gb F2",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6669db7cb383d6ea.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-7-2011-2014-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 7 2011-2014 - 4+64Gb",
+   "cena": 27390,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5ede098768c39b62.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-7-2011-2014-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 7 2011-2014 - 6+64Gb",
+   "cena": 30350,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5ede098768c39b62.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-7-2014-2017-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 7 2014-2017 - 4+64Gb",
+   "cena": 27440,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fb47398f24763b82.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-7-2014-2017-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 7 2014-2017 - 6+64Gb",
+   "cena": 30400,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fb47398f24763b82.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-8-2017-2020-4-64gb-lhd",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 8 2017-2020 - 4+64Gb левый руль",
+   "cena": 27970,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/24de90da7273c3d2.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-8-2017-2020-4-64gb-rhd",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 8 2017-2020 - 4+64Gb правый руль",
+   "cena": 28040,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/24de90da7273c3d2.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-8-2017-2020-6-64gb-lhd",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 8 2017-2020 - 6+64Gb левый руль",
+   "cena": 30930,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/24de90da7273c3d2.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-camry-8-2017-2020-6-64gb-rhd",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Camry 8 2017-2020 - 6+64Gb правый руль",
+   "cena": 31000,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/24de90da7273c3d2.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-lux-one-toyota-camry-8-xv70-2020-2023",
+   "imya": "Штатная магнитола Teyes LUX ONE Toyota Camry 8 XV70 2020 - 2023",
+   "cena": 43200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/81de3d49cd03fe48.webp"
+   ]
+  }
+ ]
+}

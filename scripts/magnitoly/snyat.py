@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Снимок комплектов модели из карточек магазина: python3 scripts/magnitoly/snyat.py toyota camry → data/magnitoly/<модель>-tovary.json"""
+import datetime, html, json, pathlib, re, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
+
+R = pathlib.Path(__file__).resolve().parents[2]
+SITE = 'https://teyes-sibir.ru'
+
+
+def curl(u):
+    return subprocess.run(['curl', '-sfL', '-m', '30', u], capture_output=True, text=True, errors='ignore').stdout
+
+
+def pamyat(s):
+    """Варианты памяти из выбора в карточке: «Память 6+64Gb 8+128Gb» → 6/64 или 8/128 ГБ."""
+    t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(script|style).*?</\1>', '', s, flags=re.S))))
+    m = re.search(r'(?:Память|Модель) ((?:\d+\+\d+ ?Gb ?)+)', t)
+    return ' или '.join(sorted(re.findall(r'\d+\+\d+', m[1]), key=lambda x: int(x.split('+')[0]))).replace('+', '/') + ' ГБ' if m else ''
+
+
+def kartochka(u):
+    s = curl(u)
+    for j in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
+        d = json.loads(j)
+        for x in d.get('@graph', [d]):
+            if x.get('@type') == 'Product':
+                o = x['offers'][0] if isinstance(x['offers'], list) else x['offers']
+                cena = o.get('price') or o.get('lowPrice')
+                img = x.get('image') or []
+                return dict(put=u.replace(SITE, ''), imya=x['name'], cena=int(float(cena)), ot=bool(o.get('highPrice')),
+                            est='InStock' in o.get('availability', ''), pam=pamyat(s), foto=(img if isinstance(img, list) else [img])[:1])
+    raise SystemExit(f'нет цены: {u}')   # пропуск комплекта молча = неверное «от» на странице
+
+
+if __name__ == '__main__':
+    marka, model = sys.argv[1:3]
+    us = [u for u in re.findall(r'<loc>([^<]+)', curl(SITE + '/sitemap-store.xml')) if re.search(rf'/store/catalog/{marka}/[^/]*{model}', u)]
+    with ThreadPoolExecutor(6) as p:
+        t = list(p.map(kartochka, us))
+    assert t, 'комплектов не найдено'
+    f = R / f'data/magnitoly/{model}-tovary.json'
+    f.write_text(json.dumps(dict(snyato=str(datetime.date.today()), tovary=t), ensure_ascii=False, indent=1), 'utf-8')
+    print(len(t), 'комплектов →', f.relative_to(R))
