@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-mobilio-2-2013-2020",
+   "imya": "Штатная магнитола Teyes CC3L Honda Mobilio 2 2013 - 2020",
+   "cena": 26900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8504eb2d5286e10a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-mobilio-2-amaze-2013-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Mobilio 2 Amaze 2013-2020",
+   "cena": 63660,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/aa50adef31cc8935.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

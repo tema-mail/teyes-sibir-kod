@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-inspire-4-2003-2007",
+   "imya": "Штатная магнитола Teyes CC3L Honda Inspire 4 2003 - 2007",
+   "cena": 46800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f92450f391700886.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-inspire-4-2003-2007-for-acura-tsx-2003-2008",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda inspire 4 2003 - 2007 For Acura TSX 2003 - 2008",
+   "cena": 85390,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8729aba5c6185cca.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-lux-one-nissan-altima-teana-2018-2023",
+   "imya": "Штатная магнитола Teyes LUX ONE Nissan Altima Teana 2018 - 2023",
+   "cena": 43800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/56c5236f7001bb77.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-f2-nissan-teana-j31-2003-2008",
+   "imya": "Штатная магнитола Teyes CC3L F2 Nissan Teana J31 2003 - 2008",
+   "cena": 32600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8c409e02aac0bfe5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-teana-j31-2003-2008",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Teana J31 2003 - 2008",
+   "cena": 30400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/890f39a69009886a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-a-nissan-teana-j32-2008-2013",
+   "imya": "Штатная магнитола Teyes CC3L A Nissan Teana J32 2008 - 2013",
+   "cena": 30400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/838ae1a2f7e8edb7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-b-nissan-teana-j32-2008-2013",
+   "imya": "Штатная магнитола Teyes CC3L B Nissan Teana J32 2008 - 2013",
+   "cena": 31600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d797e3666f27c1f1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-a-nissan-teana-j33-3-2013-2015",
+   "imya": "Штатная магнитола Teyes CC3L A Nissan Teana J33 3 2013 - 2015",
+   "cena": 27500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/86e00f166543cf14.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-b-nissan-teana-j33-3-2013-2015",
+   "imya": "Штатная магнитола Teyes CC3L B Nissan Teana J33 3 2013 - 2015",
+   "cena": 28200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/86e00f166543cf14.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-c-nissan-teana-j33-3-2013-2015",
+   "imya": "Штатная магнитола Teyes CC3L C Nissan Teana J33 3 2013 - 2015",
+   "cena": 29900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3a77f069b843d2d6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-12-3-nissan-teana-2018-2023",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Nissan Teana (2018-2023)",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/affa12b8278a20e6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-12-3-nissan-teana-2018-2023",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Nissan Teana (2018-2023)",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ff7e4fd10d4e7e7b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-12-3-nissan-teana-j32-2008-2013",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Nissan Teana J32 (2008-2013)",
+   "cena": 55950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-12-3-nissan-teana-j32-2008-2013",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Nissan Teana J32 (2008-2013)",
+   "cena": 76800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  }
+ ]
+}

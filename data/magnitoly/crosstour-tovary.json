@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-lux-one-honda-crosstour-1-tf-2009-2015",
+   "imya": "Штатная магнитола Teyes LUX ONE Honda Crosstour 1 TF 2009 - 2015",
+   "cena": 44200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/41c6d7358bead257.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-crosstour-1-2009-2015",
+   "imya": "Штатная магнитола Teyes CC3L Honda Crosstour 1 2009-2015",
+   "cena": 28400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/964aca84ed709844.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-crosstour-2009-2015",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Crosstour 2009–2015",
+   "cena": 56540,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c16b17383400bb05.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-crosstour-1-tf-2009-2015",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda Crosstour 1 TF (2009-2015)",
+   "cena": 49130,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fc697574413fde19.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-crosstour-1-tf-2009-2015",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda Crosstour 1 TF (2009-2015)",
+   "cena": 69980,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d8883669c19b240b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

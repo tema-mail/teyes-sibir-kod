@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-n-wgn-2013-2019",
+   "imya": "Штатная магнитола Teyes CC3L Honda N-WGN 2013 -2019",
+   "cena": 28200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/95fb6f3626e92feb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-n-wgn-2013-2019",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda N-WGN 2013-2019",
+   "cena": 63120,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/470109cc3c6ef610.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

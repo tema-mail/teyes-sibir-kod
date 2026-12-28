@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-juke-2010-2014",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Juke 2010-2014",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d2058b4baf687b3d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-nissan-juke-2010-2014",
+   "imya": "Штатная магнитола Teyes CC4 Pro Nissan Juke 2010-2014",
+   "cena": 56770,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3bf37182681a468b.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4l-nissan-juke-2010-2014-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Nissan Juke 2010-2014 - 6+64Gb",
+   "cena": 31710,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4651c8df5cd695ef.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4l-nissan-juke-2010-2014-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Nissan Juke 2010-2014 - 4+64Gb",
+   "cena": 27700,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4651c8df5cd695ef.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-nissan-juke-2010-2014-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Nissan Juke 2010-2014 - 8+128Gb",
+   "cena": 54090,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4c8354bbb6087907.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-nissan-juke-2010-2014-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Nissan Juke 2010-2014 - 6+64Gb",
+   "cena": 48640,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4c8354bbb6087907.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
