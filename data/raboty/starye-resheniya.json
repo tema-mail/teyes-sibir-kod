@@ -1,0 +1,269 @@
+{
+ "krome": [],
+ "nomera": {
+  "3-series-f30-1": [
+   1
+  ],
+  "haval-h3-2": [
+   0
+  ],
+  "haval-h3-3": [
+   0
+  ],
+  "haval-h3-6": [
+   0
+  ],
+  "honda-accord-8-2": [
+   0
+  ],
+  "lincoln-navigator-1": [
+   0
+  ],
+  "mitsubishi-outlander-2": [
+   0
+  ],
+  "teyes-cc3-2k-nissan-x-trail-case-146-novosibirsk-2": [
+   0
+  ],
+  "ustanovka-doosnaschenie-avtomobilya-bmw-x3-novosibirsk-3": [
+   0
+  ],
+  "ustanovka-gwm-split-prilozheniy-haval-h3-novosibirsk-2": [
+   0
+  ],
+  "ustanovka-gwm-split-prilozheniy-haval-h3-novosibirsk-3": [
+   0
+  ],
+  "ustanovka-gwm-split-prilozheniy-haval-h3-novosibirsk-6": [
+   0
+  ],
+  "ustanovka-teyes-cc3-2k-mazda-3-novosibirsk-3": [
+   0
+  ],
+  "ustanovka-teyes-cc3-2k-mitsubishi-pajero-novosibirsk-3": [
+   0
+  ],
+  "ustanovka-teyes-cc3-2k-nissan-x-trail-novosibirsk-2": [
+   0,
+   1
+  ],
+  "ustanovka-teyes-cc3-2k-skoda-rapid-novosibirsk-2": [
+   0
+  ],
+  "ustanovka-teyes-cc3-2k-suzuki-jimny-novosibirsk-4": [
+   0
+  ],
+  "ustanovka-teyes-cc3-2k-suzuki-jimny-novosibirsk-6": [
+   0
+  ],
+  "ustanovka-teyes-cc3-ford-focus-novosibirsk-2": [
+   0
+  ],
+  "ustanovka-teyes-cc3l-nissan-qashqai-novosibirsk-2": [
+   0
+  ],
+  "ustanovka-teyes-cc4-pro-rusifikaciya-honda-cr-v-novosibirsk-4": [
+   0
+  ],
+  "ustanovka-teyes-lux-one-bmw-x3-novosibirsk-6": [
+   0
+  ],
+  "ustanovka-ustanovka-signalizacii-honda-xr-v-novosibirsk-2": [
+   0
+  ],
+  "ustanovka-teyes-cc4-pro-rusifikaciya-honda-cr-v-novosibirsk-3": [
+   0
+  ]
+ },
+ "ramki": {
+  "honda-accord-8-4": [
+   [
+    0,
+    690,
+    830,
+    560,
+    850,
+    904,
+    0,
+    904
+   ]
+  ],
+  "mitsubishi-outlander-4": [
+   [
+    0,
+    690,
+    900,
+    870,
+    900,
+    1200,
+    0,
+    1200
+   ]
+  ],
+  "ustanovka-teyes-cc3-2k-kamery-360-toyota-land-cruiser-200-novosibirsk-2": [
+   [
+    620,
+    690,
+    1200,
+    590,
+    1200,
+    900,
+    620,
+    900
+   ]
+  ],
+  "ustanovka-teyes-cc3-2k-skoda-rapid-novosibirsk-7": [
+   [
+    0,
+    440,
+    640,
+    455,
+    590,
+    900,
+    0,
+    900
+   ]
+  ],
+  "ustanovka-teyes-cc3-2k-skoda-rapid-novosibirsk-9": [
+   [
+    15,
+    0,
+    400,
+    0,
+    60,
+    115,
+    15,
+    115
+   ]
+  ],
+  "ustanovka-teyes-cc3-2k-toyota-wish-novosibirsk-3": [
+   [
+    0,
+    1000,
+    260,
+    1200,
+    130,
+    1200,
+    0,
+    1200
+   ]
+  ],
+  "mercedes-benz-w212-6": [
+   [
+    235,
+    335,
+    910,
+    335,
+    910,
+    372,
+    235,
+    402
+   ]
+  ],
+  "iz0k7rx901-ustanovka-teyes-cc3-2k-na-toyota-surf-3": [
+   [
+    610,
+    480,
+    1200,
+    480,
+    1200,
+    904,
+    610,
+    904
+   ]
+  ],
+  "teyes-cc3-2k-360-toyota-land-cruiser-prado-150-2015-3": [
+   [
+    250,
+    1200,
+    675,
+    830,
+    675,
+    1200,
+    675,
+    1200
+   ]
+  ],
+  "teyes-cc3-2k-360-toyota-land-cruiser-prado-150-2015-4": [
+   [
+    0,
+    700,
+    904,
+    690,
+    904,
+    1130,
+    0,
+    1150
+   ]
+  ],
+  "ustanovka-android-avtomagnitoly-lexus-rx300-novosibirsk-3": [
+   [
+    100,
+    570,
+    690,
+    600,
+    800,
+    1200,
+    60,
+    1200
+   ]
+  ],
+  "ustanovka-ustanovka-signalizacii-kia-selto-novosibirsk-1": [
+   [
+    70,
+    1080,
+    620,
+    1130,
+    620,
+    1200,
+    80,
+    1200
+   ]
+  ],
+  "ustanovka-teyes-cc3l-honda-vezel-novosibirsk-2": [
+   [
+    1105,
+    560,
+    1200,
+    560,
+    1200,
+    780,
+    1130,
+    780
+   ]
+  ],
+  "ustanovka-teyes-cc4-pro-mercedes-benz-w166-novosibirsk-7": [
+   [
+    860,
+    820,
+    1095,
+    720,
+    1110,
+    900,
+    860,
+    900
+   ]
+  ]
+ },
+ "vruchnuyu": {
+  "/assets/article-suzuki-grand-vitara-before-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/70_Suzuki Grand Vitara,/photo_2026-07-19 00.15.49.jpeg",
+  "/assets/article-suzuki-grand-vitara-cc3-2k-after-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/70_Suzuki Grand Vitara,/photo_2026-07-19 00.15.54.jpeg",
+  "/assets/article-suzuki-grand-vitara-360-screen-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/70_Suzuki Grand Vitara,/photo_2026-07-19 00.15.52.jpeg",
+  "/assets/article-suzuki-grand-vitara-front-camera-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/70_Suzuki Grand Vitara,/photo_2026-07-19 00.15.57.jpeg",
+  "/assets/article-suzuki-grand-vitara-side-camera-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/70_Suzuki Grand Vitara,/photo_2026-07-19 00.15.58.jpeg",
+  "/assets/article-suzuki-grand-vitara-rear-camera-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/70_Suzuki Grand Vitara,/photo_2026-07-19 00.16.00.jpeg",
+  "/assets/article-audi-a5-before-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/36_Audi A5/photo_2026-07-18 23.32.54.jpeg",
+  "/assets/article-audi-a5-lux-one-after-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/36_Audi A5/photo_2026-07-18 23.32.56.jpeg",
+  "/assets/article-audi-a5-bluetooth-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/36_Audi A5/photo_2026-07-18 23.32.59.jpeg",
+  "/assets/article-toyota-harrier-xu80-before-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/56_Harrier 4 XU80 2022/до.jpeg",
+  "/assets/article-toyota-harrier-xu80-lux-one-after-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/56_Harrier 4 XU80 2022/photo_2026-07-19 00.03.48.jpeg",
+  "/assets/article-opel-mokka-cc3-2k-after-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/69_Opel Mokka/photo_2026-07-19 00.15.25.jpeg",
+  "/assets/article-opel-mokka-interface-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/69_Opel Mokka/photo_2026-07-19 00.15.23.jpeg",
+  "/assets/article-opel-mokka-rear-camera-screen-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/69_Opel Mokka/photo_2026-07-19 00.15.22.jpeg",
+  "/assets/article-opel-mokka-rear-camera-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/69_Opel Mokka/photo_2026-07-19 00.15.26.jpeg",
+  "/assets/article-hyundai-santa-fe-cc2-plus-result-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/67_Hyundai Santa Fe 2007/photo_2026-07-19 00.14.33.jpeg",
+  "/assets/article-hyundai-santa-fe-camera-screen-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/67_Hyundai Santa Fe 2007/photo_2026-07-19 00.14.36.jpeg",
+  "/assets/article-uaz-patriot-cc3l-result-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/68_UAZ Patriot/photo_2026-07-19 00.14.57.jpeg",
+  "/assets/article-uaz-patriot-cc3l-apps-v1.jpeg": "disk:/TEYES Case Studio/Кейсы из Telegram/68_UAZ Patriot/photo_2026-07-19 00.14.55.jpeg"
+ }
+}
