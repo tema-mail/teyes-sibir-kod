@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-levin-2-e210-2019-2023-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Levin 2 E210 (2019-2023) Тип-A",
+   "cena": 49750,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/186c80c2616958b7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-levin-2-e210-2019-2023-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Levin 2 E210 (2019-2023) Тип-B",
+   "cena": 50350,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/186c80c2616958b7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-levin-2-e210-2019-2023-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Levin 2 E210 (2019-2023) Тип-A",
+   "cena": 70600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/859239d47e3903fa.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-levin-2-e210-2019-2023-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Levin 2 E210 (2019-2023) Тип-B",
+   "cena": 71200,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/859239d47e3903fa.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

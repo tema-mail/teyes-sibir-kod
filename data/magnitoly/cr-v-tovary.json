@@ -1,0 +1,577 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-lux-one-honda-cr-v-crv-4-rm-re-2011-2018",
+   "imya": "Штатная магнитола Teyes LUX ONE Honda CR-V CRV 4 RM RE 2011 - 2018",
+   "cena": 43300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2eaf844e82043e43.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-lux-one-honda-crv-cr-v-5-rt-rw-2017-2022",
+   "imya": "Штатная магнитола Teyes LUX ONE Honda CRV CR-V 5 RT RW 2017 - 2022",
+   "cena": 45300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5d7787becdc4b855.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-cr-v-2-2001-2006",
+   "imya": "Штатная магнитола Teyes CC3L Honda CR-V 2 2001-2006",
+   "cena": 27700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/319432ece5107814.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-a-honda-cr-v-4-2011-2018",
+   "imya": "Штатная магнитола Teyes CC3L A Honda CR-V 4 2011-2018",
+   "cena": 19500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/60d7de32c81ce801.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-b-honda-cr-v-4-2011-2018",
+   "imya": "Штатная магнитола Teyes CC3L B Honda CR-V 4 2011-2018",
+   "cena": 21200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/35f2ae9b477f38e8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-c-honda-cr-v-4-2011-2018",
+   "imya": "Штатная магнитола Teyes CC3L C Honda CR-V 4 2011-2018",
+   "cena": 19900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fec674d2e4e2def7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-cr-v-1995-2001",
+   "imya": "Штатная магнитола Teyes CC3L Honda CR-V 1995 - 2001",
+   "cena": 28500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/51b97b0bac51c593.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-cr-v-2022-2023",
+   "imya": "Штатная магнитола Teyes CC3L Honda CR-V 2022 - 2023",
+   "cena": 24950,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7ba50b1c24201e54.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-crv-cr-v-3-re-2006-2012",
+   "imya": "Штатная магнитола Teyes CC3L Honda CRV CR-V 3 RE 2006 - 2012",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1b60a591febf6810.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-a-honda-crv-cr-v-4-rm-re-2011-2018",
+   "imya": "Штатная магнитола Teyes CC3L A Honda CRV CR-V 4 RM RE 2011 - 2018",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b26e86f26774ee7b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-b-honda-crv-cr-v-4-rm-re-2011-2018",
+   "imya": "Штатная магнитола Teyes CC3L B Honda CRV CR-V 4 RM RE 2011 - 2018",
+   "cena": 30500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/25060d074f25431b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-c-honda-crv-cr-v-4-rm-re-2011-2018",
+   "imya": "Штатная магнитола Teyes CC3L C Honda CRV CR-V 4 RM RE 2011 - 2018",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fd93c47ca1d387c4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-crv-cr-v-5-rt-rw-2017-2022",
+   "imya": "Штатная магнитола Teyes CC3L Honda CRV CR-V 5 RT RW 2017 - 2022",
+   "cena": 31300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a4020d466ca84030.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-cr-v-2-crv-2001-2006",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda CR-V 2 CRV 2001-2006",
+   "cena": 61850,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/57ebe2f31813f69f.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-cr-v-2022-2023",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda CR-V 2022–2023",
+   "cena": 61850,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2a7a4c119c66f4bb.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-cr-v-crv-1995-2001",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda CR-V CRV 1995-2001",
+   "cena": 61890,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1aba03f6f8611695.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-cr-v-crv-4-rm-re-2011-2018",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda CR-V CRV 4 RM RE 2011-2018",
+   "cena": 62290,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e075e0b94446396d.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-crv-cr-v-3-re-2006-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda CRV CR-V 3 RE 2006-2012",
+   "cena": 6359,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0d45a92abb6200b7.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-crv-cr-v-4-rm-re-2011-2018",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda CRV CR-V 4 RM RE 2011-2018",
+   "cena": 62290,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b57e05527f38b8c5.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-crv-cr-v-5-rt-rw-2017-2022",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda CRV CR-V 5 RT RW 2017-2022",
+   "cena": 62690,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/76beab501c3a7249.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-cr-v-1995-1997",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda CR-V (1995-1997)",
+   "cena": 54450,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/430d228bf2de422d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-cr-v-1995-2001-rhd",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda CR-V (1995-2001) Правый руль",
+   "cena": 54350,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e9aa9143bf398e39.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-cr-v-3-re-2006-2012",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda CR-V 3 RE (2006-2012)",
+   "cena": 54850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6e8ffd023f4a37e0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-cr-v-4-rm-re-2011-2018-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda CR-V 4 RM RE (2011-2018) Тип-A",
+   "cena": 50250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/126b6c6513c98c9d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-cr-v-4-rm-re-2011-2018-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda CR-V 4 RM RE (2011-2018) Тип-B",
+   "cena": 50350,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/126b6c6513c98c9d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-cr-v-4-rm-re-2011-2018-type-c",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda CR-V 4 RM RE (2011-2018) Тип-C",
+   "cena": 50250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/126b6c6513c98c9d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-cr-v-5-rt-rw-2017-2022",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda CR-V 5 RT RW (2017-2022)",
+   "cena": 50250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e1d8ffbf00a037f2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-cr-v-1995-1997",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda CR-V (1995-1997)",
+   "cena": 75300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3b44ba764d064134.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-cr-v-1995-2001-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda CR-V (1995-2001) Правый руль",
+   "cena": 75200,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ef031d82bbeb274d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-cr-v-3-re-2006-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda CR-V 3 RE (2006-2012)",
+   "cena": 74500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/88f12eb49fc091e9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-cr-v-4-rm-re-2011-2018-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda CR-V 4 RM RE (2011-2018) Тип-A",
+   "cena": 71100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/81cc0c4a9aa20079.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-cr-v-4-rm-re-2011-2018-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda CR-V 4 RM RE (2011-2018) Тип-B",
+   "cena": 71200,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/81cc0c4a9aa20079.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-cr-v-4-rm-re-2011-2018-type-c",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda CR-V 4 RM RE (2011-2018) Тип-C",
+   "cena": 71100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/81cc0c4a9aa20079.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-cr-v-5-rt-rw-2017-2022",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda CR-V 5 RT RW (2017-2022)",
+   "cena": 71100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/83a58e9529bd381c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-cr-v-2023-2026",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda CR-V (2023-2026)",
+   "cena": 50850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-cr-v-2023-2026",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda CR-V (2023-2026)",
+   "cena": 71700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4l-honda-cr-v-4-2011-2018-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Honda CR-V 4 2011-2018 - 4+64Gb",
+   "cena": 27740,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/874ba1294c355e29.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4l-honda-crv-cr-v-4-rm-re-2011-2018-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Honda CRV CR-V 4 RM RE 2011-2018 - 4+64Gb",
+   "cena": 27740,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/874ba1294c355e29.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-honda-crv-cr-v-3-re-2006-2012-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Honda CRV CR-V 3 RE 2006-2012 - 8+128Gb",
+   "cena": 53030,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b907167d0bd2d828.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4l-honda-cr-v-4-2011-2018-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Honda CR-V 4 2011-2018 - 6+64Gb",
+   "cena": 30700,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/874ba1294c355e29.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-honda-crv-cr-v-4-rm-re-2011-2018-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Honda CRV CR-V 4 RM RE 2011-2018 - 6+64Gb",
+   "cena": 48440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf56aab3ce7ddc30.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-honda-cr-v-4-2011-2018-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Honda CR-V 4 2011-2018 - 8+128Gb",
+   "cena": 53970,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf56aab3ce7ddc30.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4l-honda-crv-cr-v-3-re-2006-2012-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Honda CRV CR-V 3 RE 2006-2012 - 6+64Gb",
+   "cena": 30650,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b69fccf12c97f364.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4l-honda-crv-cr-v-3-re-2006-2012-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Honda CRV CR-V 3 RE 2006-2012 - 4+64Gb",
+   "cena": 26640,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b69fccf12c97f364.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4l-honda-crv-cr-v-4-rm-re-2011-2018-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Honda CRV CR-V 4 RM RE 2011-2018 - 6+64Gb",
+   "cena": 30700,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/874ba1294c355e29.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-honda-crv-cr-v-4-rm-re-2011-2018-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Honda CRV CR-V 4 RM RE 2011-2018 - 8+128Gb",
+   "cena": 53970,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf56aab3ce7ddc30.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-honda-crv-cr-v-3-re-2006-2012-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Honda CRV CR-V 3 RE 2006-2012 - 6+64Gb",
+   "cena": 47580,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b907167d0bd2d828.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-honda-cr-v-4-2011-2018-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Honda CR-V 4 2011-2018 - 6+64Gb",
+   "cena": 48440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf56aab3ce7ddc30.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

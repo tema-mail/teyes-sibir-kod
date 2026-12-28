@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-stream-1-2000-2006",
+   "imya": "Штатная магнитола Teyes CC3L Honda Stream 1 2000 - 2006",
+   "cena": 28300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8df0d3f59e5cf619.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-stream-2-2006-2014",
+   "imya": "Штатная магнитола Teyes CC3L Honda Stream 2 2006 - 2014",
+   "cena": 27700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fe23869a4ed77307.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-stream-1-2000-2006",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Stream 1 2000-2006",
+   "cena": 61940,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7bda97f7943b8902.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-stream-2-right-hand-drive-2006-2014",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Stream 2 [Right hand drive] 2006-2014",
+   "cena": 56270,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cc7709ffb4487373.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

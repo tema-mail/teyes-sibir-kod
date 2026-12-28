@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-shuttle-2-2015-2020",
+   "imya": "Штатная магнитола Teyes CC3L Honda Shuttle 2 2015 - 2020",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/904affb4a796c8c2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-shuttle-2-right-hand-drive-2015-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Shuttle 2 [Right hand drive] 2015-2020",
+   "cena": 62790,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c1588e4bda8fe299.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

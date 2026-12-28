@@ -1,0 +1,205 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-lux-one-honda-odyssey-5-2021-2023",
+   "imya": "Штатная магнитола Teyes LUX ONE Honda Odyssey 5 2021 - 2023",
+   "cena": 45700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ef67063b2bccd9a5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-odyssey-3-2003-2008",
+   "imya": "Штатная магнитола Teyes CC3L Honda Odyssey 3 2003-2008",
+   "cena": 25900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/982c07d60a214c8a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-odyssey-us-edition-2005-2010",
+   "imya": "Штатная магнитола Teyes CC3L Honda Odyssey US EDITION 2005 - 2010",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/03cea303e7dbe815.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-odyssey-3-rl3-rl4-2003-2008",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Odyssey 3 RL3 RL4 2003 - 2008",
+   "cena": 61890,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/114c1930ac3e495b.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-odyssey-ra1-ra5-1996-1999",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Odyssey RA1 RA5 1996-1999",
+   "cena": 64390,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1c0e9e61d5b69750.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-odyssey-rl1-1-din-right-hand-drive-1998-2004",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Odyssey RL1 [1 Din] [Right hand drive] 1998-2004",
+   "cena": 62790,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/497bf5448b0a785d.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-odyssey-us-edition-2005-2010",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Odyssey [US EDITION] 2005-2010",
+   "cena": 61890,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2b2df140222de95f.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-odyssey-5-2021-2023",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda Odyssey 5 (2021-2023)",
+   "cena": 50550,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/142b77a94d4624f3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-odyssey-5-2021-2023",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda Odyssey 5 (2021-2023)",
+   "cena": 71400,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/29a2d2f601f751b8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-odyssey-3-rl3-rl4-2003-2008-rhd",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda Odyssey 3 RL3 RL4 (2003-2008) Правый руль",
+   "cena": 52750,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-odyssey-3-rl3-rl4-2003-2008-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda Odyssey 3 RL3 RL4 (2003-2008) Правый руль",
+   "cena": 73600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3-2k-honda-odyssey-5-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K Honda Odyssey 5 (2013-2017)",
+   "cena": 39650,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/672940cec28fe832.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-odyssey-5-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3L Honda Odyssey 5 (2013-2017)",
+   "cena": 29400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fce74d57452b9f11.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-honda-odyssey-5-2013-2017",
+   "imya": "Штатная магнитола Teyes CC4 Honda Odyssey 5 (2013-2017)",
+   "cena": 49800,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3f86e43171aa6f33.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-odyssey-5-2013-2017",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Odyssey 5 (2013-2017)",
+   "cena": 65700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/911aa8c55cc08332.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4l-honda-odyssey-5-2013-2017",
+   "imya": "Штатная магнитола Teyes CC4L Honda Odyssey 5 (2013-2017)",
+   "cena": 30400,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/39b7717fed89d3f7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4l-with-dts-honda-odyssey-5-2013-2017",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Honda Odyssey 5 (2013-2017)",
+   "cena": 36100,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/39b7717fed89d3f7.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
