@@ -1,0 +1,157 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-vitz-2-xp90-2005-2012-black-glossy",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Vitz 2 XP90 (2005-2012) (черный глянец)",
+   "cena": 54250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-vitz-2-xp90-2005-2012-black-glossy",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Vitz 2 XP90 (2005-2012) (черный глянец)",
+   "cena": 75100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-vitz-iii-xp130-2014-2019-rhd",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Vitz III XP130 (2014-2019) Правый руль",
+   "cena": 39300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3d95e2aa40378c5f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-vitz-iii-xp130-2014-2019-rhd-13",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Vitz III XP130 (2014-2019) Правый руль (13\")",
+   "cena": 40970,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4b45c2e466754a69.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-vitz-iii-xp130-2014-2019-rhd-11",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Vitz III XP130 (2014-2019) Правый руль (11\")",
+   "cena": 40070,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1256b33ffb89e38b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-vitz-iii-xp130-2014-2019-rhd-13-with-buttons",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Vitz III XP130 (2014-2019) Правый руль (13\" с кнопками)",
+   "cena": 54970,
+   "ot": false,
+   "est": true,
+   "pam": "6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/adf69635287391bc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-vitz-iii-xp130-2014-2019-rhd",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Vitz III XP130 (2014-2019) Правый руль",
+   "cena": 24800,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cefdb8588e29fe2b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-vitz-iii-xp130-2014-2019-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Vitz III XP130 (2014-2019) Правый руль",
+   "cena": 48500,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cd7c05e87f974b12.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-vitz-iii-xp130-2014-2019-rhd-11",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Vitz III XP130 (2014-2019) Правый руль (11\")",
+   "cena": 71400,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/278334de71608afb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-vitz-iii-xp130-2014-2019-rhd-13",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Vitz III XP130 (2014-2019) Правый руль (13\")",
+   "cena": 71300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/adb68e927f406f01.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-vitz-iii-xp130-2014-2019-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Vitz III XP130 (2014-2019) Правый руль",
+   "cena": 64400,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c3526d57d38c48af.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-vitz-iii-xp130-2014-2019-rhd",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Vitz III XP130 (2014-2019) Правый руль",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c90898d8caa08e95.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-vitz-iii-xp130-2014-2019-rhd",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Vitz III XP130 (2014-2019) Правый руль",
+   "cena": 34800,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c90898d8caa08e95.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

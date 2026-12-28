@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-tundra-xk50-2007-2013-sequoia-xk60-2008-2017",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Tundra XK50 2007 - 2013 Sequoia XK60 2008 - 2017",
+   "cena": 54970,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0a71bb94f1373b62.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-tundra-xk50-2013-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Tundra XK50 2013-2020",
+   "cena": 56970,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1a48aa69f91640b5.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-tundra-xk50-2007-2013-sequoia-xk60-2008-2017-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Tundra XK50 2007-2013 Sequoia XK60 2008-2017 - 4+64Gb",
+   "cena": 27890,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/069cb4054f24435a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-tundra-xk50-2007-2013-sequoia-xk60-2008-2017-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Tundra XK50 2007-2013 Sequoia XK60 2008-2017 - 8+128Gb",
+   "cena": 54120,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/779492956be5fa40.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-tundra-xk50-2007-2013-sequoia-xk60-2008-2017-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Tundra XK50 2007-2013 Sequoia XK60 2008-2017 - 6+64Gb",
+   "cena": 30850,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/069cb4054f24435a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-tundra-xk50-2007-2013-sequoia-xk60-2008-2017-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Tundra XK50 2007-2013 Sequoia XK60 2008-2017 - 6+64Gb",
+   "cena": 48590,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/779492956be5fa40.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-lux-one-toyota-vios-yaris-l-2016-2019",
+   "imya": "Штатная магнитола Teyes LUX ONE Toyota Vios Yaris L 2016 - 2019",
+   "cena": 43000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/33fc927ec2d7e3f1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-vios-yaris-l-2016-2019",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Vios Yaris L 2016-2019",
+   "cena": 57250,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0dae3dc0e1df0c10.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-yaris-xp90-f1-2005-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Yaris XP90 [F1] 2005-2012",
+   "cena": 56270,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c23769edfef97a8f.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-vios-yaris-l-2016-2019",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Vios Yaris L (2016-2019)",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b0b547745f608037.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-vios-yaris-l-2016-2019",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Vios Yaris L (2016-2019)",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8959df53de0ece30.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-yaris-2-xp90-2005-2012-black-glossy",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Yaris 2 XP90 (2005-2012) (черный глянец)",
+   "cena": 54250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-yaris-2-xp90-2005-2012-black-glossy",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Yaris 2 XP90 (2005-2012) (черный глянец)",
+   "cena": 75100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-yaris-2020-2023-rhd",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Yaris (2020-2023) Правый руль",
+   "cena": 39250,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c1822b113811fa10.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-yaris-2020-2023-rhd",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Yaris (2020-2023) Правый руль",
+   "cena": 29000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/315d31f7217b6a86.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-yaris-2020-2023-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Yaris (2020-2023) Правый руль",
+   "cena": 49800,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a7f45f178930e5ad.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-yaris-2020-2023-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Yaris (2020-2023) Правый руль",
+   "cena": 65700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0457431e9ee18b59.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-yaris-2020-2023-rhd",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Yaris (2020-2023) Правый руль",
+   "cena": 30400,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8a6bc8e976ccb383.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-yaris-2020-2023-rhd",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Yaris (2020-2023) Правый руль",
+   "cena": 36100,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8a6bc8e976ccb383.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

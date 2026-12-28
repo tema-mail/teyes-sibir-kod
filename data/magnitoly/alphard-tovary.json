@@ -1,0 +1,101 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-f1-toyota-alphard-1-h10-2002-2005",
+   "imya": "Штатная магнитола Teyes CC3L F1 Toyota Alphard 1 H10 2002 - 2005",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9aa9037d02c7b713.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-f2-toyota-alphard-1-h10-2002-2005",
+   "imya": "Штатная магнитола Teyes CC3L F2 Toyota Alphard 1 H10 2002 - 2005",
+   "cena": 26000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf56929316735a7a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-alphard-2008-2014",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Alphard 2008-2014",
+   "cena": 29900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a2ded6e9d49d46c7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-alphard-2015-2020",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Alphard 2015-2020",
+   "cena": 30300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b7bcef014c5ad1e7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-alphard-2-h20-2008-2014-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Alphard 2 H20 (2008-2014) Тип-A",
+   "cena": 54700,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1a338a3051d80235.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-alphard-2-h20-2008-2014-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Alphard 2 H20 (2008-2014) Тип-B",
+   "cena": 59450,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1a338a3051d80235.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-alphard-2-h20-2008-2014-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Alphard 2 H20 (2008-2014) Тип-A",
+   "cena": 76700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/884a53586c04c04b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-alphard-2-h20-2008-2014-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Alphard 2 H20 (2008-2014) Тип-B",
+   "cena": 80300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/884a53586c04c04b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-ipsum-2-acm20-2001-2009",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Ipsum 2 ACM20 (2001-2009)",
+   "cena": 42000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9bc1ba4fa34acecc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-ipsum-1-1996-2001-0din",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Ipsum 1 (1996-2001) (0din)",
+   "cena": 37470,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b47869c595669624.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-ipsum-2-acm20-2001-2009",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Ipsum 2 ACM20 (2001-2009)",
+   "cena": 27700,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bd3fbedf33dafd75.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-ipsum-2-acm20-2001-2009",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Ipsum 2 ACM20 (2001-2009)",
+   "cena": 51700,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/efef2125d2b49041.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-ipsum-1-1996-2001-0din",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Ipsum 1 (1996-2001) (0din)",
+   "cena": 51700,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3af5c1926aca01da.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-ipsum-2-acm20-2001-2009",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Ipsum 2 ACM20 (2001-2009)",
+   "cena": 67600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7464184f374e31bf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-ipsum-1-1996-2001-0din-13",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Ipsum 1 (1996-2001) (0din) (13\")",
+   "cena": 73500,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/feeb7f8caa8ba2d4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-ipsum-1-1996-2001-0din",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Ipsum 1 (1996-2001) (0din)",
+   "cena": 68500,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2e2cd63fbfc417a9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-ipsum-1-1996-2001-0din",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Ipsum 1 (1996-2001) (0din)",
+   "cena": 32300,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/74e0dfb78eef12ab.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-ipsum-2-acm20-2001-2009",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Ipsum 2 ACM20 (2001-2009)",
+   "cena": 32300,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fc1dc82792e28f19.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-ipsum-1-1996-2001-0din",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Ipsum 1 (1996-2001) (0din)",
+   "cena": 38000,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/74e0dfb78eef12ab.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-ipsum-2-acm20-2001-2009",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Ipsum 2 ACM20 (2001-2009)",
+   "cena": 38000,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fc1dc82792e28f19.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

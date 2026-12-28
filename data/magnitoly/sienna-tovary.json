@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-lux-one-toyota-sienna-4-xl40-2020-2023",
+   "imya": "Штатная магнитола Teyes LUX ONE Toyota Sienna 4 XL40 2020 - 2023",
+   "cena": 43600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/30841f41aa010ba9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-sienna-2-ii-xl20-2003-2010",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Sienna 2 II XL20 2003-2010",
+   "cena": 55290,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6365ec30ababd0da.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-sienna-3-xl30-2010-2014",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Sienna 3 XL30 2010-2014",
+   "cena": 58540,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9900bd4cf1f77f18.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-sienna-3-xl30-2014-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Sienna 3 XL30 2014-2020",
+   "cena": 56340,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3ea688fe49006086.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-sienna-4-xl40-2020-2023",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Sienna 4 XL40 (2020-2023)",
+   "cena": 50050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e028202dcf62941d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-sienna-4-xl40-2020-2023",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Sienna 4 XL40 (2020-2023)",
+   "cena": 70900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/845b0859a452c805.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

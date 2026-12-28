@@ -1,0 +1,85 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-wish-2-ii-xe20-2009-2017",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Wish 2 II XE20 2009-2017",
+   "cena": 55940,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8b5a91c80de66d0c.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-wish-2-xe20-2009-2017",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Wish 2 XE20 (2009-2017)",
+   "cena": 49550,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-wish-2-xe20-2009-2017",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Wish 2 XE20 (2009-2017)",
+   "cena": 70400,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-wish-2-ii-xe20-2009-2017-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Wish 2 II XE20 2009-2017 - 8+128Gb",
+   "cena": 53270,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/acfd0f3c7123ba5e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-wish-2-ii-xe20-2009-2017-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Wish 2 II XE20 2009-2017 - 4+64Gb",
+   "cena": 27040,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6b05502d1cf172ec.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-wish-2-ii-xe20-2009-2017-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Wish 2 II XE20 2009-2017 - 6+64Gb",
+   "cena": 47740,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/acfd0f3c7123ba5e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-wish-2-ii-xe20-2009-2017-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Wish 2 II XE20 2009-2017 - 6+64Gb",
+   "cena": 30000,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6b05502d1cf172ec.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
