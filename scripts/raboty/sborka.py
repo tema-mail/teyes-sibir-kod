@@ -89,7 +89,7 @@ def v_boyu(u):
 
 
 def mal(x):
-    return x if re.match('Teyes|Kenwood', x) else x[:1].lower() + x[1:]
+    return x if re.match('[A-Za-z]', x) else x[:1].lower() + x[1:]  # названия латиницей не трогать
 
 
 def otzyvy_stranicy(zapis=True):
@@ -204,7 +204,7 @@ class Rabota:
 
     def poyavilos(s):
         li = ''.join(f'<li class="tm-c"><h3>{tip(a)}</h3><p>{tip(b)}</p></li>' for a, b in s.t['poyav'])
-        return V.sec('rb-poyav', f'Что появилось в {s.t["im"]} {s.sl["poyav"]}', f'<ul class="rb-pl">{li}</ul>')
+        return V.sec('rb-poyav', f'Что появилось в {s.t["im"]} {s.sl["poyav"]}', f'<ul class="rb-pl">{li}</ul>').replace(s.t['im'], f'<span style="white-space:nowrap">{s.t["im"]}</span>', 1)
 
     def master(s):
         """Призыв с мастером-приёмщиком: он принимает машину и считает, а не ставит."""
