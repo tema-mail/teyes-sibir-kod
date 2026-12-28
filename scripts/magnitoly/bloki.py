@@ -88,7 +88,7 @@ def diler(im):
             f'<dialog class="tm-dg" aria-label="Сертификат Teyes" onclick="if(event.target===this)this.close()"><button type="button" aria-label="Закрыть" onclick="this.parentNode.close()">×</button><img src="{s}" width="1000" height="1423" loading="lazy" decoding="async" alt="{alt}"></dialog></section>')
 
 
-def otzyvy(put):
+def otzyvy(put, boy=True):
     """Отзывы этой страницы: раздача в otzyvy.py, на каждой странице свой набор."""
     def data(d):
         g, m, c = d.split('-')
@@ -98,7 +98,7 @@ def otzyvy(put):
         foto = f'<img src="{B}{FOTO}{o["kadr"]}.webp" width="800" height="600" loading="lazy" decoding="async" alt="Фото из отзыва: {e(o["avto"])}">' if o['kadr'] else ''
         return f'<li class="tm-c">{foto}<div><h3>{e(o["avto"])}</h3><q>{tip(e(o["citata"], quote=False))}</q><small>{e(o["imya"])}, {data(o["data"])}, {o["ploshchadka"]}</small></div></li>'
     oc = ''.join(f'<a href="{p["url"]}" target="_blank" rel="noopener"><b>{p["ocenka"]}</b><span>{p["imya"]}<br>{p["otzyvov"]} отзыв{"а" if p["otzyvov"] % 10 in (2, 3, 4) and p["otzyvov"] % 100 // 10 != 1 else "ов"}</span></a>' for p in OTZ['ploshchadki'])
-    return sec('mg-otzyvy', 'Больше 200 отзывов о Teyes Sibir', f'<div class="tm-oc">{oc}</div><ul class="tm-ot">{"".join(map(kart, OZ.dlya(put)))}</ul>', 'Фото и тексты – от самих владельцев, из 2ГИС и Яндекс Карт.')
+    return sec('mg-otzyvy', 'Больше 200 отзывов о Teyes Sibir', f'<div class="tm-oc">{oc}</div><ul class="tm-ot">{"".join(map(kart, OZ.dlya(put, boy)))}</ul>', 'Фото и тексты – от самих владельцев, из 2ГИС и Яндекс Карт.')
 
 
 def pochemu(im):
@@ -113,7 +113,7 @@ def pochemu(im):
 def dopy(imya, sign, foto):
     ks = (('/services/camera360', foto['kamera'], 'Камера заднего вида', 'Включили заднюю передачу – видите, что сзади', 'установка', 4500), ('/services/camera360', foto['360'], 'Камеры 360°', 'Вид на машину сверху, четыре камеры по кругу', 'установка с калибровкой', 25000),
           (sign, 'd-signalizaciya', 'Сигнализация с автозапуском', 'StarLine или Pandora, запуск с брелока или телефона', 'комплект с установкой', 27000), ('/services/dashcam', 'd-registrator', 'Видеорегистратор', 'Провод спрятан, запись на экране Teyes', 'установка', 2000))
-    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}</h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="760" height="475" loading="lazy" decoding="async" alt="{n}"><p>{tip(t)}</p><span class="tm-pr"><small>{m}</small>от{NB}{S.rub(c)}</span></a>' for u, f, n, t, m, c in ks)
+    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}</h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="760" height="475" loading="lazy" decoding="async" alt="{n} – установка на {e(imya)}"><p>{tip(t)}</p><span class="tm-pr"><small>{m}</small>от{NB}{S.rub(c)}</span></a>' for u, f, n, t, m, c in ks)
     return sec('mg-dopy', f'Что ещё поставить на {imya}', f'<div class="tm-k tm-k--4 tm-k--m">{li}</div>', 'Панель уже разобрана, поэтому камеру и регистратор удобно поставить вместе с магнитолой. Сигнализации тоже ставим мы.')
 
 

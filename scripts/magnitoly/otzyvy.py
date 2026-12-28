@@ -75,8 +75,12 @@ def razdat(zanovo=False):
     return r, raz
 
 
-def dlya(put):
-    return [PO_ID[x] for x in json.loads(RAZDACHA.read_text('utf-8'))[put]]
+def dlya(put, boy=True):
+    """Отзывы страницы. В образце новой модели, до раздачи, – первые подходящие, чтобы посмотреть вид; в бой без раздачи страница не соберётся."""
+    r = json.loads(RAZDACHA.read_text('utf-8'))
+    if put in r or boy:
+        return [PO_ID[x] for x in r[put]]
+    return [o for o in najti() if MAGNITOLA & set(o['uslugi']) and o['kadr']][:2] + [o for o in najti() if MAGNITOLA & set(o['uslugi']) and not o['kadr']][:3]
 
 
 def proverit():

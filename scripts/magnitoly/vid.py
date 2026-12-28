@@ -144,16 +144,16 @@ def korotko(pary):
 
 
 def kuzova(ks):
-    """ks: ссылка, фото, имя, годы, коротко, цена – карточка как в блоке «Услуги установочного центра»."""
-    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}<small>{g}</small></h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="720" height="450" loading="lazy" decoding="async" alt="Teyes в {n}"><p>{tip(k)}</p><span class="tm-pr">от{NB}{rub(c)}</span></a>' for u, f, n, g, k, c in ks)
+    """ks: ссылка, фото, машина с маркой, имя, годы, коротко, цена – карточка как в блоке «Услуги установочного центра»."""
+    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}<small>{g}</small></h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="720" height="450" loading="lazy" decoding="async" alt="Магнитола Teyes на {a}"><p>{tip(k)}</p><span class="tm-pr">от{NB}{rub(c)}</span></a>' for u, f, a, n, g, k, c in ks)
     return f'<div class="tm-k tm-k--m tm-k--{len(ks)}">{li}</div>'
 
 
-def linejki(ls):
+def linejki(ls, im):
     """ls: имя, фото, заголовок, текст, цена, ссылка – строка как в блоке «Стоимость установки»."""
     out = ''
     for n, f, z, t, c, u in ls:
-        out += (f'<article class="tm-ln tm-c"><div class="tm-ln__o"><img src="{B}{f}" width="720" height="720" loading="lazy" decoding="async" alt="{e(n)}"><div><h3>{n}</h3><p>{tip(z)}. {tip(t)}</p></div></div>'
+        out += (f'<article class="tm-ln tm-c"><div class="tm-ln__o"><img src="{B}{f}" width="720" height="720" loading="lazy" decoding="async" alt="Магнитола {e(n)} для {e(im)}"><div><h3>{n}</h3><p>{tip(z)}. {tip(t)}</p></div></div>'
                 f'<div class="tm-ln__c"><span class="tm-pr">от{NB}{rub(c)}</span><a class="tm-b tm-b--t" href="{B}{u}">В магазин</a></div></article>')
     return f'<div class="tm-lins">{out}</div>'
 
@@ -173,7 +173,10 @@ def dva(xs):
 def raboty(rs):
     def odna(r):
         ff = ''.join(f'<figure><img src="{B}{FOTO}{f}.webp" width="1280" height="960" loading="lazy" decoding="async" alt="{e(a)}"><figcaption>{c}</figcaption></figure>' for f, a, c in r['foto'])
-        return f'<a class="tm-rb tm-c" href="{B}{r["put"]}"><div class="tm-ff">{ff}</div><div><h3>{tip(r["h"])}</h3><p>{tip(r["p"])}</p><b>Подробнее →</b></div></a>'
+        t = f'<div class="tm-ff">{ff}</div><div><h3>{tip(r["h"])}</h3><p>{tip(r["p"])}</p>'
+        if not r.get('put'):   # работа без своей страницы: фото есть, ссылки нет
+            return f'<div class="tm-rb tm-c">{t}</div></div>'
+        return f'<a class="tm-rb tm-c" href="{B}{r["put"]}">{t}<b>Подробнее →</b></div></a>'
     return f'<div class="tm-k tm-k--{ {4: 2, 5: 5}.get(len(rs), min(len(rs), 3)) }">{"".join(map(odna, rs))}</div>'
 
 

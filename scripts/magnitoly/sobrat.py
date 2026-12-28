@@ -5,7 +5,7 @@ python3 scripts/magnitoly/sobrat.py camry --chernovik ПАПКА   образе�
 python3 scripts/magnitoly/sobrat.py camry --boy               в public/ – только после «да» Артёма
 Шапка, форма подбора и подвал – от /services/installation_teyes, вид – vid.py, тексты – teksty_<модель>.py, цены – data/magnitoly/<модель>-tovary.json.
 """
-import html, importlib, json, pathlib, re, shutil, subprocess, sys
+import hashlib, html, importlib, json, pathlib, re, shutil, subprocess, sys
 
 R = pathlib.Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(R / 'scripts/signalizacii'), str(R / 'scripts/magnitoly')]
@@ -26,18 +26,21 @@ LIN = {   # состав и порядок – Артём 28.12.2026. Цена �
 }
 
 
-LINEJKI_URL = {'cc4-pro': 'CC4 Pro', 'cc4l': 'CC4L', 'cc4': 'CC4', 'cc3-2k': 'CC3 2K', 'cc3l': 'CC3L', 'lux-one': 'LUX ONE'}
+MIN_CENA = 15000   # дешевле комплектов не бывает: такая цена в карточке – опечатка (CR-V CC4 Pro за 6 359 ₽, 28.12.2026), на страницу не берём
+LINEJKI_URL = {'cc4-pro': 'CC4 Pro', 'cc4l': 'CC4L', 'cc4': 'CC4', 'cc3-2k': 'CC3 2K', 'cc3l': 'CC3L', 'cc3': 'CC3', 'lux-one': 'LUX ONE'}
 
 
 def razbor(t, T):
-    """Кузов, вариант машины, линейка, экран и память – из адреса карточки; незнакомое имя роняет сборку. Кузов по годам решает T.kuzov (None – чужая машина, не берём)."""
+    """Кузов, вариант машины, линейка, экран и память – из адреса карточки; незнакомое имя роняет сборку. Кузов по годам решает T.kuzov (None – чужая машина, не берём). Карточка без годов – только если годы названы в T.BEZ_GODA."""
     p = t['put'].rsplit('/', 1)[1]
-    g = re.search(r'((?:19|20)\d\d)-(20\d\d)', p) or re.search(r'((?:19|20)\d\d)', p)
-    a, b = int(g[1]), int(g[2]) if len(g.groups()) > 1 else 2026
+    g = re.search(r'((?:19|20)\d\d)-((?:19|20)\d\d)', p) or re.search(r'((?:19|20)\d\d)', p)
+    if not g and not hasattr(T, 'BEZ_GODA'):
+        return None
+    a, b = (int(g[1]), int(g[2]) if len(g.groups()) > 1 else 2026) if g else T.BEZ_GODA
     k = T.kuzov(a, b, p)
     if k is None:
         return None
-    m0 = re.match(r'teyes-(?:(f\d)-)?(cc4-pro|cc4l|cc4|cc3-2k|cc3l|lux-one)-', p)
+    m0 = re.search(r'(?:^|-)teyes-(?:(f\d)-)?(cc4-pro|cc4l|cc4|cc3-2k|cc3l|cc3|lux-one)(?:-|$)', p)
     l = LINEJKI_URL[m0[2]]
     m = re.search(r'-(\d+)-(\d+)gb', p)
     h = re.sub(r'^-?(?:12-3|\d+-\d+gb|6-128)-', '', p[m0.end():])   # хвост: рамка, машина, годы, руль
@@ -49,7 +52,7 @@ def razbor(t, T):
         v += ', из США'
     elif 'lhd-rhd' in p:
         v += {'l': ', левый руль', 'r': ', правый руль'}.get(h[0] if h[1] == '-' else '', '')
-    elif re.search(r'-rhd|right-hand', p) or h.startswith('r-'):
+    elif re.search(r'-rhd|right-hand', p) or h.startswith('r-') and 'mercedes' not in t['put']:
         v += ', правый руль'
     elif re.search(r'-lhd|left-hand', p) or h.startswith('l-'):
         v += ', левый руль'
@@ -84,13 +87,24 @@ def mini(ts):
 
 
 def tablica(ts, T):
-    por = ['CC4L', 'CC3L', 'CC3 2K', 'CC4', 'CC4 Pro', 'LUX ONE']
+    por = ['CC4L', 'CC3L', 'CC3', 'CC3 2K', 'CC4', 'CC4 Pro', 'LUX ONE']
     ts = sorted(ts, key=lambda t: (t['a'], t['b'], 'США' in t['v'], por.index(t['l']), t['sh'], t['cena']))
     def tr(t):
         n = f'Teyes {t["l"]}' + (' 12,3″' if t['sh'] and t['l'] != 'LUX ONE' else '')
         return (f'<tr><th scope="row"><a href="{B}{t["put"]}">{n}</a></th><td data-l="Для {T.IM}">{e(t["v"])}</td>'
                 f'<td data-l="Память">{t["pam"] or "в карточке"}</td><td class="c" data-l="Цена"><b>{cena(t)}</b>{f"<small>+ рамка {rub(RAMKA)}</small>" if t.get("bez_ramki") else ""}</td></tr>')
     return V.tablica(['Комплект', ('Для какого ' if T.ROD == 'm' else 'Для какой ') + T.IM, 'Память', 'Цена'], [tr(t) for t in ts], n=6)
+
+
+STILI = '<!--TM-STILI-->'   # общие стили: в бою – один файл на все страницы, в образце – внутри страницы
+
+
+def stili(boy):
+    css = V.CSS + BL.CSS
+    if not boy:
+        return f'<style>{css}</style>'
+    (R / 'public' / FOTO.strip('/') / 'tm.css').write_text(css, 'utf-8')
+    return f'<link rel="stylesheet" href="{B}{FOTO}tm.css?v={hashlib.sha256(css.encode()).hexdigest()[:8]}">'
 
 
 def imya_l(l):
@@ -101,16 +115,25 @@ def iz_lin(t, l):
     return t['l'] == 'CC4' and t['sh'] if l == 'CC4 12,3' else t['l'] == l and not t['sh']
 
 
-def vse_teksty():
-    return [importlib.import_module(f.stem) for f in sorted((R / 'scripts/magnitoly').glob('teksty_*.py'))]
+def vse_teksty(boy):
+    out = []
+    for f in sorted((R / 'scripts/magnitoly').glob('teksty_*.py')):
+        try:
+            out.append(importlib.import_module(f.stem))
+        except Exception as x:   # образец собираем, даже если соседний файл ещё пишут; в бой – только когда целы все
+            if boy:
+                raise
+            print('пропущен', f.name, x, file=sys.stderr)
+    return out
 
 
 class Model:
-    def __init__(s, model):
+    def __init__(s, model, boy=False):
+        s.boy = boy
         s.T = importlib.import_module('teksty_' + model)
         s.dir = R / 'data/magnitoly'
         d = json.loads((s.dir / f'{model}-tovary.json').read_text('utf-8'))
-        s.data, s.ts = d['snyato'], [x for t in d['tovary'] if t['est'] and (x := razbor(t, s.T))]
+        s.data, s.ts = d['snyato'], [x for t in d['tovary'] if t['est'] and t['cena'] >= MIN_CENA and (x := razbor(t, s.T))]
         s.gu = json.loads((s.dir / 'linejki.json').read_text('utf-8'))['linejki']
         assert set(s.gu) == set(LIN), 'линейки в данных и на странице разошлись'
         s.kuz = {k['id']: k for k in s.T.KUZOVA}
@@ -124,7 +147,11 @@ class Model:
         s.sign = next(u for u in (getattr(s.T, 'SIGN', f'{a}/{s.T.MS}/{s.T.SLUG}'), f'{a}/{s.T.MS}', a) if est(u))
         w = R / f'public/works/{s.T.MS}/index.html'   # раздел без единой работы этой марки (Volkswagen) – не ссылаемся
         s.works = f'/works/{s.T.MS}' if w.exists() and re.search(rf'href="{B}/(?!works|assets)[^"]*{s.T.MS}', w.read_text('utf-8')) else None
-        s.sosedi = [(f'Магнитола на {t.IM}', t.K) for t in vse_teksty() if t.MS == s.T.MS and t.SLUG != s.T.SLUG and est(t.K)]
+        s.magazin = next(u for u in (f'/store/catalog/{s.T.MS}', '/store/catalog') if est(u))
+        ryad = [t for t in vse_teksty(boy) if t.MS == s.T.MS and (t.SLUG == s.T.SLUG or est(t.K))]   # по кругу: каждая модель марки получает ссылки от восьми соседних, а не все от одной
+        i = [t.SLUG for t in ryad].index(s.T.SLUG)
+        s.sosedi = [(f'Магнитола на {t.IM}', t.K) for t in (ryad[i + 1:] + ryad[:i])[:8]]
+        s.odin = len(s.T.KUZOVA) == 1   # один кузов – без выбора кузова и сводки, сразу таблица комплектов
 
     def usil(s, k):
         """Марка штатного усилителя: одна на модель или словарь по кузовам ('' – главная); '' в ответе – у машины его не бывает."""
@@ -143,14 +170,15 @@ class Model:
         return min([s.ot(l, k)[0] for l in LIN] + [s_ramkoj(t) for t in s.po(k)])
 
     def linejki(s, k):
-        return V.linejki([(imya_l(l), s.gu[l]['foto'][0].replace(SITE, ''), *LIN[l], *s.ot(l, k)) for l in LIN])
+        im = s.im(s.kuz[k]['imya'] if k else s.T.IM)
+        return V.linejki([(imya_l(l), s.gu[l]['foto'][0].replace(SITE, ''), *LIN[l], *s.ot(l, k)) for l in LIN], im)
 
     def adres(s, k):
         k0 = s.kuz.get(k, {})
         return s.T.K + (f'#{s.T.SLUG}-{k}' if k0.get('yakor') else f'/{k}/' if k else '/')
 
     def vybor_kuzova(s, krome=None):
-        return V.kuzova([(s.adres(k['id']), k['foto'], k['imya'], k['gody'], k['korotko'], s.mini(k['id'])) for k in s.T.KUZOVA if k['id'] != krome])
+        return V.kuzova([(s.adres(k['id']), k['foto'], s.im(k['imya']), k['imya'], k['gody'], k['korotko'], s.mini(k['id'])) for k in s.T.KUZOVA if k['id'] != krome])
 
     def svod(s):
         def tr(k):
@@ -185,36 +213,44 @@ class Model:
         cta2 = V.cta('Узнайте точную стоимость под ваше авто', 'Скажите год и комплектацию. Посчитаем магнитолу, рамку и установку одной суммой.', 'Узнать точную стоимость')
         nt = f'<p class="tm-n">{tip(f"Камеры, {f'адаптер под {usil}' if usil else 'адаптеры'} и сложную проводку считаем отдельно. Сумму называем до приезда, по фото панели.")}</p>'
         zr = BL.zamena(imya, s.T.ZAMENA[k]) + BL.rusifikaciya(imya, s.T.RUS[k]) + BL.diler(s.r('вашу ', 'ваш ') + IM)
-        if k:
-            sred = zr + (V.sec('mg-vybor', p['vybor']['zag'], V.dva(p['vybor']['kart']), p['vybor']['vstup']) if p.get('vybor') else '') \
+        vyb = V.sec('mg-vybor', p['vybor']['zag'], V.dva(p['vybor']['kart']), p['vybor']['vstup']) if p.get('vybor') else ''
+        if s.odin:
+            sred = zr + vyb + V.sec('mg-lin', f'Какие Teyes ставим на {IM}', s.linejki('') + cta1, 'Цена – за магнитолу вместе с рамкой, без установки.') \
+                + (V.sec('mg-kompl', f'Готовые комплекты на {IM} в магазине', tablica(ts, s.T), p.get('kompl', 'Нажмите на комплект – откроется карточка в магазине с описанием и фото.')) if ts else '')
+        elif k:
+            sred = zr + vyb \
                 + V.sec('mg-lin', f'Какие Teyes ставим на {im}', s.linejki(k) + cta1, 'Цена – за магнитолу вместе с рамкой, без установки.') \
                 + V.sec('mg-kompl', f'Готовые комплекты на {im} в магазине', tablica(ts, s.T), p.get('kompl', 'Нажмите на комплект – откроется карточка в магазине с описанием и фото.'))
         else:
-            sred = V.sec('mg-kuzov', s.r('Выберите свою ', 'Выберите свой ') + IM, s.vybor_kuzova(), 'Рамка от одного кузова не подходит к другому. Начните с года выпуска.') + zr \
+            sred = V.sec('mg-kuzov', s.r('Выберите свою ', 'Выберите свой ') + IM, s.vybor_kuzova(), 'Рамка от одного кузова не подходит к другому. Начните с года выпуска.') + zr + vyb \
                 + V.sec('mg-lin', f'Какие Teyes ставим на {IM}', s.linejki('') + cta1, 'Цена – за магнитолу вместе с рамкой, без установки.') \
                 + V.sec('mg-svod', 'Цены по кузовам', s.svod(), 'Магнитола вместе с рамкой, без установки.') \
                 + ''.join(V.sec(f'{s.T.SLUG}-{x["id"]}', x.get('yakor_zag', f'Магнитола на {x["imya"]} ({x["gody"]})'), tablica(s.po(x['id']), s.T) if s.po(x['id']) else '', x['yakor']) for x in s.T.KUZOVA if x.get('yakor'))
-        p['faq'] = p['faq'] + [dict(q='Teyes Sibir – официальный дилер Teyes в Новосибирске?', a='Да. У нас сертификат авторизованного партнёра Teyes: продаём магнитолы, устанавливаем и обслуживаем по гарантии. Сертификат есть на этой странице, оригинал покажем в магазине.'), dict(q=f'Где в Новосибирске поставить магнитолу на {imya.replace(polno, s.T.RU)}?', a=f'В {aeo.BREND}, на улице Сухарной, 35, корпус 13. Магнитола Teyes с рамкой на эту машину стоит от {rub(mn)}, вместе с установкой – от {rub(mn + USTANOVKA)}. Пришлите год и фото панели, назовём точную сумму до приезда.')]
-        chips = [(f'Все магнитолы для {s.T.MARKA}', f'/store/catalog/{s.T.MS}')] + [x for x in [getattr(s.T, 'STATYA', None)] if x] + [(f'Сигнализация на {IM}', s.sign), ('Все наши работы', '/works')] + (s.sosedi if not k else [])
+        ceny = ', '.join(f'{imya_l(l)} – от {rub(s.ot(l, k)[0])}' for l in LIN if l != 'CC2')
+        p['faq'] = p['faq'] + [dict(q=f'Какие модели Teyes есть на {im} и сколько они стоят?', a=f'Вместе с рамкой: {ceny}. Установка – от {rub(USTANOVKA)}. Разницу между ними покажем на включённых экранах в шоуруме.'), dict(q='Teyes Sibir – официальный дилер Teyes в Новосибирске?', a='Да. У нас сертификат авторизованного партнёра Teyes: продаём магнитолы, устанавливаем и обслуживаем по гарантии. Сертификат есть на этой странице, оригинал покажем в магазине.'), dict(q=f'Где в Новосибирске поставить магнитолу на {imya.replace(polno, s.T.RU)}?', a=f'В {aeo.BREND}, на улице Сухарной, 35, корпус 13. Магнитола Teyes с рамкой на эту машину стоит от {rub(mn)}, вместе с установкой – от {rub(mn + USTANOVKA)}. Пришлите год и фото панели, назовём точную сумму до приезда.')]
+        chips = [(f'Все магнитолы для {s.T.MARKA}', s.magazin)] + [x for x in [getattr(s.T, 'STATYA', None)] if x] + [(f'Сигнализация на {IM}', s.sign), ('Все наши работы', '/works')] + (s.sosedi if not k else [])
         verh = [V.hero(p, p['geroy'], f'Магнитола Teyes в салоне {imya}', BL.fakty(mn + USTANOVKA)), V.sec('mg-cena', 'Сколько стоит с установкой', V.tri(st) + nt), sred,
                 V.sec('mg-raboty', f'Сделали {BL.RABOT}: посмотрите работы на ' + (p.get('raboty_na') or (IM if p.get('raboty_obshchie') or not k else im)), V.raboty(p['raboty']) + BL.raboty_niz(s.T.MARKA, s.works), 'Живые фото из нашего цеха. В каждой работе – что стояло, что поставили и как подключили.'), cta2,
-                BL.otzyvy(p['put']), BL.pochemu(IM),
+                BL.otzyvy(p['put'], s.boy), BL.pochemu(IM),
                 V.sec('mg-vazhno', p['vazhno_zag'], V.dva(p['vazhno'])), V.ustanovka(*getattr(s.T, 'USTANOVKA', ('c55-kamera', 'Проверка камеры заднего вида на экране Teyes в Toyota Camry'))),
                 BL.dopy(im, s.sign, getattr(s.T, 'DOPY', {'kamera': 'c55-kamera', '360': 'c55-360-posle'}))]
         niz = [V.sec('mg-drugie', f'Другой кузов {IM}', s.vybor_kuzova(k)) if k else '', V.faq(p['faq']), V.sec('mg-korotko', f'Магнитола Teyes на {imya}: коротко', V.korotko(fk) + V.ssylki(chips))]
         blok = lambda x, st: f'<div class="tm" data-tm="magnitoly"{st}><div class="tm-w">{"".join(x)}</div></div>'
-        return p, f'<style>{V.CSS}{BL.CSS}</style>' + blok(verh, '') + '<!--FORMA-->' + blok(niz, ' style="padding-top:0"')
+        return p, STILI + blok(verh, '') + '<!--FORMA-->' + blok(niz, ' style="padding-top:0"')
 
-    def shema(s, p, k):
-        U, ts = SITE + p['put'], s.po(k)
+    def shema(s, p, k, telo):
+        U, ts, imya = SITE + p['put'], s.po(k), s.im(s.kuz[k]['imya'] if k else s.T.IM)
+        foto = dict((f, html.unescape(a)) for f, a in re.findall(rf'<img src="{B}{FOTO}((?!s-|o-|d-)[\w-]+)\.webp"[^>]*? alt="([^"]+)"', telo))
         baza = json.loads(re.search(r'>(.*)</script>', aeo.shema(S, p, s.data), re.S)[1])
         for x in baza['@graph']:
             if x['@type'] == 'Service':
                 x.update(serviceType='Установка магнитолы', image=SITE + FOTO + p['geroy'] + '.webp', offers=[
                     {'@type': 'Offer', 'name': 'Установка магнитолы', 'url': U, 'priceSpecification': {'@type': 'PriceSpecification', 'minPrice': USTANOVKA, 'priceCurrency': 'RUB'}},
-                    {'@type': 'AggregateOffer', 'name': 'Комплекты Teyes', 'url': U + ('#mg-kompl' if k else '#mg-svod'), 'lowPrice': s.mini(k), 'highPrice': max(map(s_ramkoj, ts)), 'offerCount': len(ts) + sum(not any(iz_lin(t, l) for t in ts) for l in LIN), 'priceCurrency': 'RUB'}])
+                    {'@type': 'AggregateOffer', 'name': 'Комплекты Teyes', 'url': U + ('#mg-lin' if not ts else '#mg-kompl' if k or s.odin else '#mg-svod'), 'lowPrice': s.mini(k), 'highPrice': max([s_ramkoj(t) for t in ts] + [s.ot(l, k)[0] for l in LIN]), 'offerCount': len(ts) + sum(not any(iz_lin(t, l) for t in ts) for l in LIN), 'priceCurrency': 'RUB'}],
+                    hasOfferCatalog={'@type': 'OfferCatalog', 'name': f'Магнитолы Teyes на {imya}', 'itemListElement': [{'@type': 'Offer', 'name': f'{imya_l(l)} на {imya} с рамкой', 'url': SITE + s.ot(l, k)[1], 'price': s.ot(l, k)[0], 'priceCurrency': 'RUB', 'seller': {'@id': SITE + '/#org'}} for l in LIN]})
             if x['@type'] == 'WebPage':
-                x.update(primaryImageOfPage=SITE + FOTO + p['geroy'] + '.webp', datePublished=s.data)
+                x.update(primaryImageOfPage=SITE + FOTO + p['geroy'] + '.webp', datePublished=s.data, image=[{'@type': 'ImageObject', 'contentUrl': f'{SITE}{FOTO}{f}.webp', 'caption': a, 'creator': {'@id': SITE + '/#org'}} for f, a in foto.items()],
+                         mentions={'@type': 'Car', 'name': imya, 'brand': {'@type': 'Brand', 'name': s.T.MARKA}, 'model': s.T.IM})
         return '<script type="application/ld+json">' + json.dumps(baza, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
 
@@ -288,8 +324,8 @@ def chernovik(s, k, K, shr):
 
 if __name__ == '__main__':
     model, rezhim = sys.argv[1:3]
-    M = Model(model)
     boy = rezhim == '--boy'
+    M = Model(model, boy)
     out = None if boy else pathlib.Path(sys.argv[3]).expanduser()
     src = (R / 'public/services/installation_teyes/index.html').read_text('utf-8') if boy else subprocess.run(['curl', '-sfL', SITE + '/services/installation_teyes/'], capture_output=True, text=True, check=True).stdout
     chasti = karkas(src)
@@ -298,10 +334,12 @@ if __name__ == '__main__':
     for f in (M.dir / 'kartinki').glob('*.webp'):
         shutil.copy(f, kuda)
     shr = '' if boy else shrifty(kuda)
+    st = stili(boy)
     for k in M.T.STR:
         p, telo = M.stranica(k)
         telo = re.sub(r'\b(CC3|CC4|' + '|'.join(map(re.escape, {M.T.IM.split()[-1], M.T.RU.split()[-1]})) + r') (\d{1,3}|Pro|2K|[A-ZА-Я]{1,2}\d*)\b', lambda m: m[1] + NB + m[2], telo)   # номер кузова не отрываем от модели
-        s = list_(*chasti, telo, M.shema(p, k), p)
+        s = list_(*chasti, telo, M.shema(p, k, telo), p)
+        s = s.replace(STILI, '').replace('</head>', st + '</head>', 1)
         f = R / 'public' / p['put'].strip('/') / 'index.html' if boy else out / model / k / 'index.html'
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(s if boy else chernovik(s, k, M.T.K, shr), 'utf-8')
