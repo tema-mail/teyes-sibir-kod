@@ -1,0 +1,89 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-a-lexus-gx470-gx-470-j120-2002-2009",
+   "imya": "Штатная магнитола Teyes CC3L A Lexus GX470 GX 470 J120 2002 - 2009",
+   "cena": 27900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5247d55fbcc11a77.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-b-lexus-gx470-gx-470-j120-2002-2009",
+   "imya": "Штатная магнитола Teyes CC3L B Lexus GX470 GX 470 J120 2002 - 2009",
+   "cena": 28400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b30593e67d23278f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-lexus-gx470-gx-470-j120-2002-2009",
+   "imya": "Штатная магнитола Teyes CC3L Lexus GX470 GX 470 J120 2002 - 2009",
+   "cena": 27900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a47d2c2a36eb458b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-gx460-2-j150-2009-2020",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus GX460 2 J150 (2009-2020)",
+   "cena": 77030,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/575d5632889c22a0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-gx470-2002-2009",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus GX470 (2002-2009)",
+   "cena": 52950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5e524d75324d9de9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-gx460-2-j150-2009-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus GX460 2 J150 (2009-2020)",
+   "cena": 98000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/08477aaab71ef4fd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-gx470-2002-2009",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus GX470 (2002-2009)",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/246b6bf813cdb1f0.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

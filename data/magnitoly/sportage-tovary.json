@@ -1,0 +1,461 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/kia/teyes-lux-one-kia-sportage-2018-2019",
+   "imya": "Штатная магнитола Teyes LUX ONE Kia Sportage 2018 - 2019",
+   "cena": 44100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ba1c339e065ba8fa.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-sportage-2-2004-2010",
+   "imya": "Штатная магнитола Teyes CC3L Kia Sportage 2 2004 - 2010",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a682f4420c66b79a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-sportage-2-2007-2009",
+   "imya": "Штатная магнитола Teyes CC3L Kia Sportage 2 2007 - 2009",
+   "cena": 28200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/afe6e5c737a34532.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-a-kia-sportage-3-sl-2010-2016",
+   "imya": "Штатная магнитола Teyes CC3L A Kia Sportage 3 SL 2010 - 2016",
+   "cena": 27400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f9475580e9eabeaf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-b-kia-sportage-3-sl-2010-2016",
+   "imya": "Штатная магнитола Teyes CC3L B Kia Sportage 3 SL 2010 - 2016",
+   "cena": 30100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3a96688224eafcf1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-c-kia-sportage-3-sl-2010-2016",
+   "imya": "Штатная магнитола Teyes CC3L C Kia Sportage 3 SL 2010 - 2016",
+   "cena": 31000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f5ff3e214a2d2f2b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-a-kia-sportage-4-ql-2016-2018",
+   "imya": "Штатная магнитола Teyes CC3L A Kia Sportage 4 QL 2016 - 2018",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1f31a5781342d9de.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-b-kia-sportage-4-ql-2016-2018",
+   "imya": "Штатная магнитола Teyes CC3L B Kia Sportage 4 QL 2016 - 2018",
+   "cena": 30300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/df1479f3b8b8a787.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-a-kia-sportage-4-ql-2018-2022",
+   "imya": "Штатная магнитола Teyes CC3L A Kia Sportage 4 QL 2018-2022",
+   "cena": 27600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e593840369d99f10.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-b-kia-sportage-4-ql-2018-2022",
+   "imya": "Штатная магнитола Teyes CC3L B Kia Sportage 4 QL 2018-2022",
+   "cena": 30300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c1417aa26293ca5f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-12-3-kia-sportage-2018-2019-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Kia Sportage (2018-2019) Тип-A",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/80af040c9060b901.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-12-3-kia-sportage-2018-2019-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Kia Sportage (2018-2019) Тип-B",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/80af040c9060b901.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-12-3-kia-sportage-2018-2019-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Kia Sportage (2018-2019) Тип-A",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f3b2ae2fed560766.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-12-3-kia-sportage-2018-2019-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Kia Sportage (2018-2019) Тип-B",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f3b2ae2fed560766.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-sportage-4-ql-2016-2018-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Sportage 4 QL 2016 - 2018 - 12+256Gb",
+   "cena": 70810,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b933916956169293.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-sportage-3-sl-2010-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia Sportage 3 SL 2010 - 2016 - 6+64Gb",
+   "cena": 30800,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c1f300461fc30f47.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-sportage-2-2007-2009-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Sportage 2 2007 - 2009 - 8+128Gb",
+   "cena": 57690,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3db6ea19207e8dd3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-sportage-4-ql-2018-2022-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia Sportage 4 QL 2018 - 2022 - 4+64Gb",
+   "cena": 26700,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1f745a9f8e20bd00.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-sportage-3-sl-2010-2016-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia Sportage 3 SL 2010 - 2016 - 4+64Gb",
+   "cena": 26790,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c1f300461fc30f47.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-sportage-4-ql-2016-2018-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Sportage 4 QL 2016 - 2018 - 8+128Gb",
+   "cena": 57380,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b933916956169293.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-sportage-4-ql-2016-2018-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia Sportage 4 QL 2016 - 2018 - 8+128Gb",
+   "cena": 53110,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3b0645bca3049025.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-sportage-2-2007-2009-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia Sportage 2 2007 - 2009 - 4+64Gb",
+   "cena": 27040,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/480f43adfa0a240b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-sportage-4-ql-2018-2022-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia Sportage 4 QL 2018 - 2022 - 8+128Gb",
+   "cena": 53090,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/93d62a98e6116295.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-sportage-2-2007-2009-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia Sportage 2 2007 - 2009 - 6+64Gb",
+   "cena": 31040,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/480f43adfa0a240b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-sportage-4-ql-2016-2018-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia Sportage 4 QL 2016 - 2018 - 6+64Gb",
+   "cena": 47670,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3b0645bca3049025.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-sportage-4-ql-2018-2022-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Sportage 4 QL 2018 - 2022 - 8+128Gb",
+   "cena": 57350,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d2ffa4d850e63981.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-sportage-3-sl-2010-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia Sportage 3 SL 2010 - 2016 - 6+64Gb",
+   "cena": 47730,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fcc812743a9ec4f3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-sportage-3-sl-2010-2016-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Sportage 3 SL 2010 - 2016 - 8+128Gb",
+   "cena": 57440,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/669ba9e2a8e35820.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-sportage-4-ql-2016-2018-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia Sportage 4 QL 2016 - 2018 - 6+64Gb",
+   "cena": 30740,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c74e450ab0acd06c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-sportage-2-2007-2009-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia Sportage 2 2007 - 2009 - 8+128Gb",
+   "cena": 53420,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/99105723b4ab3240.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-sportage-4-ql-2018-2022-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Sportage 4 QL 2018 - 2022 - 12+256Gb",
+   "cena": 70780,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d2ffa4d850e63981.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-sportage-2-2007-2009-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia Sportage 2 2007 - 2009 - 6+64Gb",
+   "cena": 47980,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/99105723b4ab3240.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-sportage-4-ql-2018-2022-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia Sportage 4 QL 2018 - 2022 - 6+64Gb",
+   "cena": 47640,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/93d62a98e6116295.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-sportage-4-ql-2016-2018-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia Sportage 4 QL 2016 - 2018 - 4+64Gb",
+   "cena": 26730,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c74e450ab0acd06c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-sportage-3-sl-2010-2016-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Sportage 3 SL 2010 - 2016 - 12+256Gb",
+   "cena": 70870,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/669ba9e2a8e35820.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-sportage-3-sl-2010-2016-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia Sportage 3 SL 2010 - 2016 - 8+128Gb",
+   "cena": 53170,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fcc812743a9ec4f3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-sportage-4-ql-2018-2022-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia Sportage 4 QL 2018 - 2022 - 6+64Gb",
+   "cena": 30710,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1f745a9f8e20bd00.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-sportage-2-2007-2009-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Sportage 2 2007 - 2009 - 12+256Gb",
+   "cena": 71120,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3db6ea19207e8dd3.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

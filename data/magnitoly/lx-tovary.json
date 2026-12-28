@@ -1,0 +1,101 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-f1-lexus-lx470-1998-2003",
+   "imya": "Штатная магнитола Teyes CC3L F1 Lexus LX470 1998-2003",
+   "cena": 27800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/72f79ca395b18ffb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-lexus-lx470-j100-1998-2003",
+   "imya": "Штатная магнитола Teyes CC3L Lexus LX470 J100 1998 - 2003",
+   "cena": 33700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a72120eb8166b158.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-a-lexus-lx570-j200-3-lll-2007-2015",
+   "imya": "Штатная магнитола Teyes CC3L A Lexus LX570 J200 3 lll 2007 - 2015",
+   "cena": 39300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6ddbbeba1bd8eca4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-b-lexus-lx570-j200-3-lll-2007-2015",
+   "imya": "Штатная магнитола Teyes CC3L B Lexus LX570 J200 3 lll 2007 - 2015",
+   "cena": 44300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d690828cffc50d9c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-c-lexus-lx570-j200-3-lll-2007-2015",
+   "imya": "Штатная магнитола Teyes CC3L C Lexus LX570 J200 3 lll 2007 - 2015",
+   "cena": 40500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf007a9618faff8b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-a-lexus-lx470-j100-2-ii-2002-2007",
+   "imya": "Штатная магнитола Teyes CC3L A Lexus LX470 J100 2 II 2002 - 2007",
+   "cena": 30500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c52749611a74d3ea.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-b-lexus-lx470-j100-2-ii-2002-2007",
+   "imya": "Штатная магнитола Teyes CC3L B Lexus LX470 J100 2 II 2002 - 2007",
+   "cena": 32750,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e6e83237c445e18f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-c-lexus-lx470-j100-2-ii-2002-2007",
+   "imya": "Штатная магнитола Teyes CC3L C Lexus LX470 J100 2 II 2002 - 2007",
+   "cena": 32100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c2d125d1832e7052.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

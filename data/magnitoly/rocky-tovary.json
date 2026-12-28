@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/daihatsu/teyes-cc3l-a-daihatsu-rocky-2-2019-2021",
+   "imya": "Штатная магнитола Teyes CC3L A Daihatsu Rocky 2 2019 - 2021",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3a71109ea2c2b907.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/daihatsu/teyes-cc3l-b-daihatsu-rocky-2-2019-2021",
+   "imya": "Штатная магнитола Teyes CC3L B Daihatsu Rocky 2 2019 - 2021",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0c1614776d6809c0.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
