@@ -1,4 +1,28 @@
 {
+ "/store/accessories/cameras-360-view-teyes-3d-360-1080p": {
+  "put": "/store/accessories/cameras-360-view-teyes-3d-360-1080p",
+  "imya": "Камеры кругового обзора Teyes 3D 360 1080P",
+  "cena": 9900,
+  "ot": false,
+  "est": true,
+  "pam": "",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/b5b0d2bd59f9e725.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/camera/cameras-360-view-360-for-teyes-cc4-pro": {
+  "put": "/store/camera/cameras-360-view-360-for-teyes-cc4-pro",
+  "imya": "Камеры кругового обзора 360 для Teyes CC4 Pro",
+  "cena": 19500,
+  "ot": false,
+  "est": true,
+  "pam": "",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/3cdb7264832d92a5.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/kia/teyes-cc4-pro-kia-rio-4-2016-2020-8-128gb": {
   "put": "/store/catalog/kia/teyes-cc4-pro-kia-rio-4-2016-2020-8-128gb",
   "imya": "Штатная магнитола Teyes CC4 Pro Kia RIO 4 2016 - 2020 - 8+128Gb",

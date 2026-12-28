@@ -14,17 +14,32 @@ for i, T in Z.RABOTY.items():
     s = f.read_text('utf-8')
     t = re.sub(r'<div id="rec780934750".*?(?=<div class="tm")', '', s[s.index('<!--tm-->'):s.index('<!--/tm-->')], flags=re.S)
     txt = chist(t)
-    err += [f'{i}: в тексте «{m}»' for m in re.findall(r'—|\bкейс\w*|\{\w+\}|\bNone\b|уникальн\w*|идеальн\w*|балалайк\w*|[\u4e00-\u9fff]|\b4 500 ₽ за магнитол', txt)]
+    svoi = chist(re.sub(r'<q>.*?</q>', ' ', t, flags=re.S))   # отзывы – слова владельцев, их не правим
+    err += [f'{i}: в тексте «{m}»' for m in re.findall(r'—|\bкейс\w*|\{\w+\}|\bNone\b|уникальн\w*|идеальн\w*|балалайк\w*|[\u4e00-\u9fff]|\b4 500 ₽ за магнитол', svoi)]
     if not 45 <= len(T['title']) <= 70 or not 120 <= len(T['desc']) <= 160 or re.match('Магнитола', T['title']):
         err.append(f'{i}: title {len(T["title"])}, desc {len(T["desc"])}')
     if len(re.findall('<h1', t)) != 1 or 'noindex' not in s or 'metrika/tag.js' in s or "form-action 'none'" not in s:
         err.append(f'{i}: h1, noindex, счётчик или замок форм')
-    if not 3 <= t.count('href="#popup:tmcena"') <= 4 or s.count('data-tooltip-hook="#popup:tmcena"') != 1 or 'tmskidka' in s:
+    if not 4 <= t.count('href="#popup:tmcena"') <= 5 or s.count('data-tooltip-hook="#popup:tmcena"') != 1 or 'tmskidka' in s:
         err.append(f'{i}: призывы или окно заявки')
     if f'Работа №{i}: ' not in s:
         err.append(f'{i}: в заявке нет номера работы')
     if len(re.findall('<q>', t)) != 3:
         err.append(f'{i}: отзывов не три')
+    for b in ('rb-korotko', 'rb-zadacha', 'rb-shagi', 'rb-poyav', 'rb-master', 'rb-cena', 'rb-vazhno', 'rb-otzyvy', 'rb-kompaniya', 'rb-svyaz', 'rb-drugie'):
+        if t.count(f'id="{b}"') != 1:
+            err.append(f'{i}: нет блока {b}')
+    if 'class="rb-kto"' not in t or f'datetime="{T["data"]}"' not in t:
+        err.append(f'{i}: наверху нет, когда и кто делал')
+    # камеры под зеркалами – всегда 360 и главная услуга; услуга стоит в title, H1, первом абзаце и ключах
+    slovo = {'360': r'360|кругов', 'zvuk': r'автозвук', 'park': r'камер.*парктроник', 'gu': r'Teyes'}[T['gl']]
+    if 'mirror' in ' '.join(x[2] for x in T['shagi']) and T['gl'] != '360':
+        err.append(f'{i}: камеры под зеркалами, а главная услуга не 360')
+    err += [f'{i}: услуги нет в {n}' for n in ('title', 'h1', 'lead', 'klyuchi') if not re.search(slovo, T[n] if n != 'lead' or T['gl'] != 'gu' else T[n] + 'Teyes', re.I | re.S)]
+    err += [f'{i}: нет Новосибирска в {n}' for n in ('title', 'desc', 'lead') if 'Новосибирск' not in T['title'] + T['desc'] and n != 'lead' or n == 'lead' and 'Новосибирск' not in T['lead']]
+    q0 = html.unescape(re.sub('<[^>]+>', '', T['faq'][0][1]))
+    if not ('Teyes Sibir' in q0 and 'Сухарн' in q0 and '{0}' in q0 and 230 <= len(q0) <= 360) or len(T['faq']) < 5 or len(T['poyav']) != 6:
+        err.append(f'{i}: вопрос «где и сколько», число вопросов или «что появилось»')
     alt = re.findall(r'<img [^>]*alt="([^"]*)"', t[:t.index('id="rb-dg"')])
     if '' in alt:
         err.append(f'{i}: фото без описания')
@@ -39,15 +54,17 @@ for i, T in Z.RABOTY.items():
             if not q.exists() or a and f'id="{a}"' not in q.read_text('utf-8', 'ignore'):
                 err.append(f'{i}: битая ссылка {h}')
     ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', s, re.S)[1])['@graph']
-    po = {x['@type']: x for x in ld}
+    po = {x['@type']: x for x in reversed(ld)}
     if not {'WebPage', 'Article', 'AutoRepair', 'Service', 'BreadcrumbList', 'FAQPage'} <= set(po):
         err.append(f'{i}: разметка неполная {set(po)}')
     for x in po['FAQPage']['mainEntity']:
         if chist(x['acceptedAnswer']['text']) not in txt.replace('\u00a0', ' ') and re.sub(r'\s+', ' ', x['acceptedAnswer']['text'].replace('\u00a0', ' ')) not in txt:
             err.append(f'{i}: ответ в разметке не как на странице: {x["name"]}')
+    if sum(x['@type'] == 'Service' for x in ld) != 1 + len(T['dop']) or not all(x.get('serviceType') for x in ld if x['@type'] == 'Service'):
+        err.append(f'{i}: услуги в разметке не разделены')
     if len(po['Article']['image']) < 5:
         err.append(f'{i}: в разметке мало фото')
-    svoj = ' '.join([T['lead'], T['zadacha'][1]] + [y for x in T['shagi'] for y in x[:2]] + [y for b in ('itog', 'vazhno') for x in T[b][1] for y in x] + [y for x in T['faq'] for y in x])
+    svoj = ' '.join([T['lead'], T['zadacha'][1]] + [y for x in T['shagi'] for y in x[:2]] + [y for b in ('poyav', 'vazhno') for x in T[b][1] for y in x] + [y for x in T['faq'] for y in x])
     w = re.findall(r'\w+', svoj.lower())
     teksty[i] = {tuple(w[k:k + 4]) for k in range(len(w) - 3)}
     n = svoj.lower().count(T['polno'].lower())

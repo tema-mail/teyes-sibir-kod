@@ -18,12 +18,13 @@ import shablon as S
 import snyat
 import sobrat as MS
 import vid as V
-from teksty import R as RABOTY
+from teksty import R as RABOTY, USLUGI
 
 B, SITE, NB, e, tip, rub = S.B, S.SITE, S.NB, html.escape, S.tip, S.rub
 KEYS = pathlib.Path('~/Sites/teyes-keysy/out').expanduser()
 D = R / 'data/raboty'
 FOTO = '/assets/raboty/'
+MASTER = 'alexey-master-priemshchik-teyes-sibir'   # общий кадр: data/raboty/kartinki → /assets/raboty/obshchee/
 MARKI = {'toyota': 'Toyota', 'kia': 'Kia', 'suzuki': 'Suzuki', 'nissan': 'Nissan', 'subaru': 'Subaru'}
 MES = 'январь февраль март апрель май июнь июль август сентябрь октябрь ноябрь декабрь'.split()
 CSS = """
@@ -37,8 +38,14 @@ CSS = """
 .tm-dg.rb-dg{width:100vw;max-width:100vw;height:100dvh;max-height:none;margin:0;border-radius:0;background:rgba(2,5,12,.94);color:#fff;overflow:hidden}.rb-dg[open]{display:grid;place-items:center}
 .rb-dg figure{display:grid;justify-items:center;gap:12px;margin:0}.tm-dg.rb-dg img{width:auto;height:auto;max-width:96vw;max-height:82dvh;border-radius:8px}.rb-dg figcaption{max-width:90vw;padding:0 12px;text-align:center;font:400 15px/1.4 TildaSans,Arial,sans-serif;color:#fff}
 .tm-dg.rb-dg button{position:fixed;float:none;margin:0;padding:0;box-sizing:border-box;width:48px;height:48px;border:1px solid rgba(255,255,255,.34)}.rb-dg .rb-x{top:14px;right:14px}.tm-dg.rb-dg .rb-l,.tm-dg.rb-dg .rb-r{top:calc(50% - 24px)}.rb-dg .rb-l{left:10px}.rb-dg .rb-r{right:10px}
-@media (min-width:640px){.rb-sh{grid-template-columns:repeat(2,1fr)}.rb-sh--5 .rb-p{grid-column:span 2}.rb-g{grid-template-columns:repeat(3,1fr)}.rb-g:has(>:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}}
-@media (min-width:960px){#rb-zadacha .tm-ff{min-height:400px}.rb-sh--3{grid-template-columns:repeat(3,1fr)}.rb-sh--5,.rb-sh--6{grid-template-columns:repeat(3,1fr)}.tm-ot.rb-ot>li,.tm-ot.rb-ot>li:nth-child(-n+2){grid-column:span 2}.tm-ot.rb-ot>li:nth-child(-n+2) img{aspect-ratio:16/10}}
+.rb-kto{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 14px!important;font-size:15px;line-height:1.4;color:var(--m)}.rb-kto b{font-weight:600;color:#fff}.rb-kto a{text-decoration:underline;text-decoration-color:#10b9a0;text-underline-offset:4px;color:#fff}
+.rb-pl{display:grid;gap:12px;margin-top:28px}.rb-pl li{position:relative;padding:20px 22px 20px 58px}.rb-pl li::before{content:"";position:absolute;left:22px;top:26px;width:18px;height:10px;border:solid #10eab0;border-width:0 0 3px 3px;transform:rotate(-45deg)}.rb-pl p{margin-top:6px;color:var(--t)}
+.rb-ml>img{object-position:30% 20%}.rb-ml .tm-bb{margin-top:24px}.rb-ml h2{margin-top:6px}.rb-ml small{font-size:15px;color:var(--m)}
+.rb-c tr.rb-v{background:rgba(16,234,176,.08)}.rb-c tr.rb-v th,.rb-c tr.rb-v td{background:none;color:#fff}.rb-o p.rb-op{max-width:860px;margin-top:14px;color:var(--t)}
+#rb-kompaniya .tm-ph img[src*=sertifikat]{object-position:50% 0}.rb-sv{display:grid;gap:18px;margin-top:60px;padding:26px 22px}.rb-sv p{margin-top:8px;color:var(--t)}.rb-sv .tm-bb{margin-top:0}
+@media (max-width:639px){.rb-g>:last-child:nth-child(odd){grid-column:span 2}.rb-g>:last-child:nth-child(odd) img{aspect-ratio:16/9}}
+@media (min-width:640px){.rb-pl{grid-template-columns:1fr 1fr}.rb-sh{grid-template-columns:repeat(2,1fr)}.rb-sh--5 .rb-p{grid-column:span 2}.rb-g{grid-template-columns:repeat(3,1fr)}.rb-g:has(>:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}}
+@media (min-width:960px){.rb-pl{grid-template-columns:repeat(3,1fr);gap:18px}.rb-sv{grid-template-columns:1fr auto;align-items:center;gap:40px;margin-top:90px;padding:36px 44px}.rb-sv .tm-bb{flex-direction:row}#rb-zadacha .tm-ff{min-height:400px}.rb-sh--3{grid-template-columns:repeat(3,1fr)}.rb-sh--5,.rb-sh--6{grid-template-columns:repeat(3,1fr)}.tm-ot.rb-ot>li,.tm-ot.rb-ot>li:nth-child(-n+2){grid-column:span 2}.tm-ot.rb-ot>li:nth-child(-n+2) img{aspect-ratio:16/10}}
 """
 # Нажатие ловим первыми: скрипт сайта через полсекунды сам переходит по ссылке и открывает голую картинку
 JS = """(function(){var a=[].slice.call(document.querySelectorAll('a.rb-f')),v=[],d=document.getElementById('rb-dg'),i=0,x;a=a.filter(function(n){if(v.indexOf(n.href)<0){v.push(n.href);return true}});
@@ -48,6 +55,13 @@ d.addEventListener('click',function(e){var b=e.target.closest('button');if(!b){i
 d.addEventListener('keydown',function(e){if(e.key==='ArrowRight')p(i+1);if(e.key==='ArrowLeft')p(i-1)});
 d.addEventListener('touchstart',function(e){x=e.touches[0].clientX},{passive:true});d.addEventListener('touchend',function(e){var q=e.changedTouches[0].clientX-x;if(Math.abs(q)>50)p(i+(q<0?1:-1))})})()"""
 DIALOG = '<dialog class="tm-dg rb-dg" id="rb-dg" aria-label="Фото работы"><button type="button" class="rb-x" aria-label="Закрыть">×</button><button type="button" class="rb-l" aria-label="Предыдущее фото">‹</button><figure><img src="data:," alt=""><figcaption></figcaption></figure><button type="button" class="rb-r" aria-label="Следующее фото">›</button></dialog>'
+
+
+FORMA = {k: {'Подберем штатную магнитолу по марке автомобиля и техническим требованиям': a, 'Автоэлектрик проконсультирует по моделям устройств и&nbsp;рассчитает точную стоимость': b, 'Подобрать магнитолу': 'Получить расчёт'} for k, a, b in (
+    ('360', 'Подберём камеры 360 по марке и году машины', 'Проверим, подойдёт ли ваша магнитола, и посчитаем камеры с&nbsp;установкой одной суммой'),
+    ('zvuk', 'Подберём автозвук под машину и бюджет', 'Посоветуем, с&nbsp;чего начать, и посчитаем колонки, шумоизоляцию и работу'),
+    ('park', 'Подберём камеру и парктроники по марке машины', 'Проверим, покажет ли картинку ваша магнитола, и посчитаем всё с&nbsp;установкой'))}
+NERAZRYV = re.compile(r'(камер[аыу]?|Prado|Cruiser|обзор[а]?|Vitara|Camry|Levorg|Hilux|Note) (?=\d)|(Kia) (?=Rio)', re.I)
 
 
 def data_slovom(d):
@@ -119,15 +133,26 @@ class Rabota:
         if isinstance(c, str):
             t = s.ceny[c]
             n = t['cena'] + (MS.RAMKA if s.s_ramkoj(x) else 0)
-            return n, ('от' + NB if m == 'от' or t['ot'] else '') + rub(n)
+            return n, ('от' + NB if m == 'ot' or t['ot'] else '') + rub(n)
         return (c, f'от{NB}{rub(c)}') if c else (None, 'посчитаем по машине')
+
+    def vmeste(s):
+        """Сумма строк vsego: магнитола, камеры и работа одной цифрой."""
+        return f'от{NB}{rub(sum(s.summa(s.t["cena"][n])[0] for n in s.t["vsego"]))}'
+
+    def vstav(s, x):
+        """{0} – цена строки 0 таблицы, {v} – всё вместе."""
+        return re.sub(r'\{(\d|v)\}', lambda m: s.vmeste() if m[1] == 'v' else s.summa(s.t['cena'][int(m[1])])[1], x)
 
     def ceny_blok(s):
         def tr(x):
             u = x[1] if isinstance(x[1], str) else x[2]
             return f'<tr><th scope="row"><a href="{B}{u}">{tip(s.imya(x))}</a></th><td class="c" data-l="Цена"><b>{s.summa(x)[1]}</b></td></tr>'
         u, n = s.t['kom'] if v_boyu(s.t['kom'][0]) else s.t['zapas']
-        return V.sec('rb-cena', f'Сколько стоит такая же установка на {s.t["im"]}', V.tablica(['Что', 'Цена'], [tr(x) for x in s.t['cena']], kl=' rb-c')
+        li = [tr(x) for x in s.t['cena']]
+        if 'vsego' in s.t:   # сумма – сразу под строками, которые она складывает
+            li.insert(max(s.t['vsego']) + 1, f'<tr class="rb-v"><th scope="row">{tip("Всё вместе: магнитола, камеры и работа")}</th><td class="c" data-l="Цена"><b>{s.vmeste()}</b></td></tr>')
+        return V.sec('rb-cena', f'Сколько стоит такая же установка на {s.t["im"]}', V.tablica(['Что', 'Цена'], li, kl=' rb-c')
                      + f'<div class="tm-bb"><a class="tm-b" href="{V.CENA}">Узнать цену для своей машины</a><a class="tm-b tm-b--t" href="{B}{u}">{tip(n)}</a></div>',
                      'Можно взять всё сразу или только часть. Точную сумму называем до приезда – по году и фото панели.')
 
@@ -151,45 +176,75 @@ class Rabota:
             f = f'<img src="{B}{V.FOTO}{o["kadr"]}.webp" width="800" height="600" loading="lazy" decoding="async" alt="Фото из отзыва: {e(o["avto"])}">' if o['kadr'] else ''
             return f'<li class="tm-c">{f}<div><h3>{e(o["avto"])}</h3><q>{tip(e(o["citata"], quote=False))}</q><small>{e(o["imya"])}, {data(o["data"])}, {o["ploshchadka"]}</small></div></li>'
         g = BL.OTZ['ploshchadki'][0]
-        n = (f'<div class="rb-n tm-c"><p><b>Teyes Sibir – официальный дилер и сертифицированный сервис Teyes в{NB}Новосибирске.</b> {tip("Сделали " + BL.RABOT + ". Магазин и цех в одном здании на Сухарной, 35, корпус 13: экраны можно посмотреть включёнными.")}</p></div>')
-        return V.sec('rb-otzyvy', f'{g["ocenka"]} в{NB}{g["imya"]}: что пишут владельцы', f'<ul class="tm-ot rb-ot">{"".join(kart(OZ.PO_ID[x]) for x in s.otz)}</ul>{n}')
+        return V.sec('rb-otzyvy', f'{g["ocenka"]} в{NB}{g["imya"]}: что пишут владельцы', f'<ul class="tm-ot rb-ot">{"".join(kart(OZ.PO_ID[x]) for x in s.otz)}</ul>')
+
+    def poyavilos(s):
+        li = ''.join(f'<li class="tm-c"><h3>{tip(a)}</h3><p>{tip(b)}</p></li>' for a, b in s.t['poyav'])
+        return V.sec('rb-poyav', f'Что появилось в {s.t["im"]} после установки', f'<ul class="rb-pl">{li}</ul>')
+
+    def master(s):
+        """Призыв с мастером-приёмщиком: он принимает машину и считает, а не ставит."""
+        im = f'<img src="{B}{FOTO}obshchee/{MASTER}.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Алексей, мастер-приёмщик Teyes Sibir, у стенда с магнитолами Teyes">'
+        return (f'<section class="tm-s tm-sp tm-c rb-ml" id="rb-master" aria-labelledby="rb-m-h">{im}<div><small>Алексей, мастер-приёмщик Teyes Sibir</small><h2 id="rb-m-h">{tip(USLUGI[s.t["gl"]]["cto"])}</h2>'
+                f'<p>{tip("Назовите марку и год, пришлите фото панели. Алексей подберёт оборудование, скажет, что сохранится из заводского, и посчитает всё одной суммой до приезда.")}</p>'
+                f'<div class="tm-bb"><a class="tm-b" href="{V.CENA}">Посчитать мою машину</a><a class="tm-b tm-b--t" href="{S.TEL}">Позвонить</a></div></div></section>')
+
+    def kompaniya(s):
+        ph = (('s-ceh', 'Цех Teyes Sibir на Сухарной'), ('s-sertifikat', 'Сертификат официального дилера Teyes'), ('s-magazin', 'Магазин Teyes Sibir: камеры, магнитолы, сертификаты'), ('s-vyveska', 'Вывеска установочного центра Teyes Sibir'))
+        p = (('Официальный дилер Teyes', 'По сертификату продаём, ставим и обслуживаем по гарантии.'), ('Больше 1000 машин', 'Работы с фото лежат на сайте, эта – одна из них.'), ('Сумму знаете до приезда', 'Считаем оборудование и работу по фото панели.'),
+             ('Можно посмотреть вживую', 'В шоуруме включены разные экраны Teyes.'), ('Показываем при выдаче', 'Объясняем меню и режимы, потом отвечаем в Telegram и MAX.'), ('Удобно платить', 'Карта, наличные, Долями или Сплит. Компаниям – договор и акты.'))
+        t = f'{aeo.BREND} – магазин и установочный центр в Новосибирске, на Сухарной, 35, корпус 13. ' + USLUGI[s.t['gl']]['pro']
+        return (f'<section class="tm-s rb-o" id="rb-kompaniya" aria-labelledby="rb-o-h"><h2 id="rb-o-h">{tip("Кто делал: установочный центр " + aeo.BREND)}</h2><p class="rb-op">{tip(t)}</p><div class="tm-ph">'
+                + ''.join(f'<img src="{B}{V.FOTO}{f}.webp" width="800" height="600" loading="lazy" decoding="async" alt="{a}">' for f, a in ph) + '</div><ul class="tm-pc">' + ''.join(f'<li><b>{a}</b>{tip(b)}</li>' for a, b in p) + '</ul></section>')
+
+    def svyaz(s):
+        """Второй призыв – для тех, кто не готов оставить заявку: спросить и показать фото."""
+        return (f'<aside class="rb-sv tm-c" id="rb-svyaz"><div><h3>{tip("Не уверены, что подойдёт? Спросите")}</h3><p>{tip("Пришлите фото панели в Telegram или позвоните: пн–пт с 11:00 до 19:00. Ответим, что можно поставить на вашу машину, даже если вы пока просто выбираете.")}</p></div>'
+                f'<div class="tm-bb"><a class="tm-b" href="{S.TG}" target="_blank" rel="noopener">Прислать фото</a><a class="tm-b tm-b--t" href="{S.TEL}">+7{NB}(995){NB}437-92-66</a></div></aside>')
 
     def stranica(s, sosedi):
-        t = s.t
-        n0, c0 = s.summa(t['cena'][0])
-        p = dict(title=t['title'], desc=t['desc'], h1=t['h1'], lead=t['lead'], put=s.put, klyuchi=t['klyuchi'], geroy=t['geroy'], imya=t['usluga'], data=t['data'],
-                 kroshki=[('Главная', '/'), ('Работы', '/works'), (s.marka, f'/works/{s.ms}'), (f'{t["im"]}: {t["chto"].split(",")[0]}', None)])
-        p['faq'] = [dict(q=q, a=a.replace('{cena}', c0)) for q, a in t['faq']]
-        fk = f'<div class="tm-fk"><span><b>{t["im"]}</b>{t["god"]}</span><span><b>{data_slovom(t["data"])}</b>работа сделана</span><a href="#rb-cena"><b>{c0}</b>{tip("магнитола с рамкой" if t["cena"][0][2] == "ramka" else "магнитола" if "catalog_teyes" in t["cena"][0][1] else "комплект магнитолы")}</a><a href="#rb-otzyvy"><b>{BL.OTZ["ploshchadki"][0]["ocenka"]} в{NB}2ГИС</b>{BL.OTZ["ploshchadki"][0]["ocenok"]}{NB}оценка</a></div>'
+        t = s.t = dict(s.t, lead=s.vstav(s.t['lead']))
+        us, c0 = USLUGI[t['gl']], s.summa(t['cena'][0])[1]
+        p = dict(title=t['title'], desc=t['desc'], h1=t['h1'], lead=t['lead'], put=s.put, klyuchi=t['klyuchi'], geroy=t['geroy'], imya=us['imya'], data=t['data'],
+                 kroshki=[('Главная', '/'), ('Работы', '/works'), (s.marka, f'/works/{s.ms}'), (f'{t["im"]}: {mal(us["kor"])}', None)])
+        p['faq'] = [dict(q=q, a=s.vstav(a)) for q, a in t['faq']]
+        chto0 = {'360': 'магнитола и 4 камеры, работа', 'zvuk': 'готовые решения', 'park': 'установка камеры'}.get(t['gl'], 'магнитола' if 'catalog_teyes' in str(t['cena'][0][1]) else 'комплект магнитолы')
+        fk = (f'<div class="tm-fk"><a href="{B}{us["url"]}"><b>{us["kor"]}</b>главная услуга</a><a href="#rb-cena"><b>{c0}</b>{chto0}</a><span><b>{t["im"]}</b>{t["god"]}</span>'
+              f'<a href="#rb-otzyvy"><b>{BL.OTZ["ploshchadki"][0]["ocenka"]} в{NB}2ГИС</b>{BL.OTZ["ploshchadki"][0]["ocenok"]}{NB}оценка</a></div>')
+        kto = f'<p class="rb-kto"><span>Сделали: <b><time datetime="{t["data"]}">{data_slovom(t["data"])}</time></b></span><span>Кто: <a href="#rb-kompaniya">мастера {aeo.BREND}</a></span></p>'
         kr = ''.join(f'<li><a href="{B}{u.rstrip("/")}/">{e(n)}</a></li>' if u else f'<li aria-current="page">{e(n)}</li>' for n, u in p['kroshki'])
         hero = (f'<nav aria-label="Хлебные крошки"><ol class="tm-kr">{kr}</ol></nav><section class="tm-hero tm-c" aria-labelledby="tm-h1">{s.img(t["geroy"], False)}'
-                f'<div><h1 id="tm-h1">{tip(t["h1"])}</h1><p>{tip(t["lead"])}</p>{fk}{V.knopki("Хочу так же", "Прислать фото панели")}</div></section>')
+                f'<div>{kto}<h1 id="tm-h1">{tip(t["h1"])}</h1><p>{tip(t["lead"])}</p>{fk}{V.knopki("Узнать цену для своей машины", "Прислать фото панели")}</div></section>')
         z, zt = t['zadacha']
         if 'do' in t:
             ff = '<div class="tm-ff">' + ''.join(f'<figure>{s.krupno(f)}<figcaption>{c}</figcaption></figure>' for (f, _), c in ((t['do'], 'До'), (t['posle'], 'После'))) + '</div>'
             podp = f'<p class="tm-n">{tip("На фото до: " + mal(t["do"][1]) + ", после: " + mal(t["posle"][1]) + ".")}</p>'
         else:
-            fs, podp = ([t['zadacha_foto']] if t.get('zadacha_foto') else []) + t.get('eshche', []), ''
-            ff = '<div class="tm-ff">' + ''.join(f'<figure>{s.krupno(f)}</figure>' for f in fs[:2]) + '</div>'
+            zf, podp = t.get('zadacha_foto'), ''
+            fs = [zf] if zf else t['eshche'][:2]
+            ff = '<div class="tm-ff">' + ''.join(f'<figure>{s.krupno(f)}</figure>' for f in fs) + '</div>'
         zad = f'<section class="tm-s tm-sp tm-c" id="rb-zadacha" aria-labelledby="rb-z-h">{ff}<div><h2 id="rb-z-h">{tip(z)}</h2><p>{tip(zt)}</p>{podp}</div></section>'
-        if 'do' not in t:
-            t = s.t = dict(t, eshche=fs[2:])
+        if 'do' not in t and not zf:
+            t = s.t = dict(t, eshche=t['eshche'][2:])
         dva = lambda i, x: V.sec(i, x[0], V.dva([dict(h=a, p=b) for a, b in x[1]]))
-        cta = V.cta(f'Поставим так же на вашу машину', 'Напишите марку, год и что хотите поставить. Менеджер проверит, что подойдёт, и назовёт сумму до приезда.', 'Узнать цену')
-        verh = [hero, zad, s.shagi(), dva('rb-itog', t['itog']), s.ceny_blok(), dva('rb-vazhno', t['vazhno']), s.otzyvy()]
-        cel = [('Машина', f'{t["polno"]}, {t["god"]}' if t['god'][:4] not in t['polno'] else t['polno'] + (', руль справа' if 'справа' in t['god'] else '')), ('Что сделали', t['chto']), ('Когда', data_slovom(t['data'])),
-               ('Сколько стоит', '; '.join(f'{s.imya(x)[:1].lower() + s.imya(x)[1:] if not x[0].startswith("Teyes") else s.imya(x)} – {s.summa(x)[1]}' for x in t['cena'] if s.summa(x)[0])),
-               ('Кто делал', f'{aeo.BREND} – официальный дилер и сертифицированный сервис Teyes в Новосибирске'), ('Где и когда', f'{aeo.BREND}, {aeo.ADRES}; пн–пт с 11:00 до 19:00; +7 (995) 437-92-66')]
+        cta = V.cta('Поставим так же на вашу машину', 'Напишите марку, год и что хотите поставить. Менеджер проверит, что подойдёт, и назовёт сумму до приезда.', 'Узнать цену')
+        dop = ', '.join(mal(n) for n, _ in t['dop'])
+        cel = [('Машина', f'{t["polno"]}, {t["god"]}' if t['god'][:4] not in t['polno'] else t['polno'] + (', руль справа' if 'справа' in t['god'] else '')), ('Главная услуга', us['imya']), ('Ещё сделали', dop),
+               ('Когда и кто', f'{data_slovom(t["data"])}, мастера {aeo.BREND} – официального дилера и сервиса Teyes'),
+               ('Сколько стоит', '; '.join(f'{mal(s.imya(x))} – {s.summa(x)[1]}' for x in t['cena'][:3] if s.summa(x)[0]) + (f'; всё вместе – {s.vmeste()}' if 'vsego' in t else '')),
+               ('Где поставить', f'{aeo.BREND}, {aeo.ADRES}; пн–пт с 11:00 до 19:00; +7 (995) 437-92-66')]
+        verh = [hero, V.sec('rb-korotko', f'{us["kor"]} {"в" if t["gl"] == "zvuk" else "на"} {t["polno"]}: коротко', V.korotko(cel)), zad, s.shagi(), s.poyavilos(), s.master(), s.ceny_blok(), dva('rb-vazhno', t['vazhno']), s.otzyvy(), s.kompaniya(), s.svyaz()]
         sos = ''.join(f'<a class="tm-rb tm-c" href="{B}{x.put}"><div class="tm-ff"><figure>{x.img(x.t["geroy"])}</figure></div><div><h3>{tip(x.t["polno"] if x.t["im"] in x.t["polno"] else x.t["im"])}</h3><p>{tip(x.t["chto"])}</p><b>Смотреть работу →</b></div></a>' for x in sosedi)
-        chips = t['ssylki'] + [(f'Все работы на {s.marka}', f'/works/{s.ms}')]
-        niz = [V.faq(p['faq']), V.sec('rb-drugie', 'Ещё работы наших мастеров', f'<div class="tm-k tm-k--3">{sos}</div>'), V.sec('rb-korotko', f'{t["polno"]}: коротко о работе', V.korotko(cel) + V.ssylki(chips)), cta]
+        chips = [(us['imya'].replace('Установка камер кругового обзора 360', 'Камеры 360: цены и как ставим'), us['url'])] + [x for x in t['dop'] if x[1] != us['url']] + t['ssylki'] + [(f'Все работы на {s.marka}', f'/works/{s.ms}')]
+        chips = list({u: (n, u) for n, u in reversed(chips)}.values())[::-1]
+        niz = [V.faq(p['faq']), V.sec('rb-drugie', 'Ещё работы наших мастеров', f'<div class="tm-k tm-k--3">{sos}</div>' + V.ssylki(chips)), cta]
         blok = lambda x, st: f'<div class="tm" data-tm="rabota"{st}><div class="tm-w">{"".join(x)}</div></div>'
         telo = f'<style>{V.CSS}{BL.CSS}{CSS}</style>' + blok(verh, '') + '<!--FORMA-->' + blok(niz, ' style="padding-top:0"') + DIALOG + f'<script>{JS}</script>'
-        return p, telo
+        return p, re.sub(r'>[^<]+', lambda m: NERAZRYV.sub(lambda k: k[0].strip() + NB, m[0]), telo)
 
     def shema(s, p, opubl):
-        U, t = SITE + p['put'], s.t
-        kart = [{'@type': 'ImageObject', 'contentUrl': f'{SITE}{FOTO}{s.i}/{f}.webp', 'caption': s.alt[f]} for f in s.foto]
+        U, t, us = SITE + p['put'], s.t, USLUGI[s.t['gl']]
+        kart = [{'@type': 'ImageObject', 'creditText': aeo.BREND, 'creator': {'@id': SITE + '/#org'}, 'contentUrl': f'{SITE}{FOTO}{s.i}/{f}.webp', 'caption': s.alt[f]} for f in s.foto]
         g = json.loads(re.search(r'>(.*)</script>', aeo.shema(S, dict(p), datetime.date.today().isoformat()), re.S)[1])
         for x in g['@graph']:
             if x['@type'] == 'Service':
@@ -198,10 +253,11 @@ class Rabota:
                     n, _ = s.summa(y)
                     if n:
                         of.append({'@type': 'Offer', 'name': s.imya(y), 'url': SITE + y[1] if isinstance(y[1], str) else U + '#rb-cena', 'priceSpecification': {'@type': 'PriceSpecification', 'minPrice': n, 'priceCurrency': 'RUB'}})
-                x.update(serviceType=t['usluga'], name=f'{t["usluga"]}: {t["polno"]}', image=kart[0]['contentUrl'], offers=of)
+                x.update(serviceType=us['imya'], name=f'{us["imya"]}: {t["polno"]}', image=kart[0]['contentUrl'], offers=of, isRelatedTo=[{'@id': f'{U}#service-{n}'} for n in range(2, len(t['dop']) + 2)])
             if x['@type'] == 'WebPage':
                 x.update(primaryImageOfPage=kart[0]['contentUrl'], datePublished=opubl)
-        g['@graph'].insert(1, {'@type': 'Article', '@id': U + '#article', 'headline': p['h1'], 'description': p['desc'], 'image': kart, 'datePublished': opubl, 'dateModified': datetime.date.today().isoformat(), 'inLanguage': 'ru-RU',
+        g['@graph'] += [{'@type': 'Service', '@id': f'{U}#service-{n}', 'name': a, 'serviceType': a, 'url': SITE + u, 'provider': {'@id': SITE + '/#org'}, 'areaServed': {'@type': 'City', 'name': 'Новосибирск'}} for n, (a, u) in enumerate(t['dop'], 2)]
+        g['@graph'].insert(1, {'@type': 'Article', '@id': U + '#article', 'headline': p['h1'], 'description': p['desc'], 'image': kart, 'dateCreated': t['data'], 'datePublished': opubl, 'dateModified': datetime.date.today().isoformat(), 'locationCreated': {'@id': SITE + '/#org'}, 'mentions': [{'@id': U + '#service'}] + [{'@id': f'{U}#service-{n}'} for n in range(2, len(t['dop']) + 2)], 'inLanguage': 'ru-RU',
                                'author': {'@id': SITE + '/#org'}, 'publisher': {'@id': SITE + '/#org'}, 'mainEntityOfPage': {'@id': U}, 'about': {'@type': 'Car', 'name': t['polno'], 'brand': {'@type': 'Brand', 'name': s.marka}}})
         return '<script type="application/ld+json">' + json.dumps(g, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
@@ -213,7 +269,7 @@ def okno(obr, rab):
     for lid in sorted(set(re.findall(r'data-input-lid="(\d+)"', o))):
         o = o.replace(lid, lid[:-2] + n[-2:] + lid[-1])
     zag = 'Узнать цену для своей машины'
-    for r, z in ((r'(id="popuptitle_\d+">)[^<]*', zag), (r'(<div class="t702__descr[^>]*>)[^<]*', 'Напишите марку и год. Менеджер посчитает магнитолу, рамку и работу одной суммой.'), (r'(name="tildaspec-formname"[^>]*value=")[^"]*', f'Работа №{rab.i}: {rab.t["polno"]}'),
+    for r, z in ((r'(id="popuptitle_\d+">)[^<]*', zag), (r'(<div class="t702__descr[^>]*>)[^<]*', 'Напишите марку и год. Менеджер посчитает магнитолу, рамку и работу одной суммой.'), (r'(name="tildaspec-formname"[^>]*value=")[^"]*', f'Работа №{rab.i}: {rab.t["polno"]} – {USLUGI[rab.t["gl"]]["kor"]}'),
                  (r'(aria-label=")Установка головного устройства', zag), (r'(class="t-btnflex__text"[^>]*>)[^<]*', 'Узнать цену')):
         o, c = re.subn(r, lambda m: m[1] + e(z), o)
         assert c == 1, (r, c)
@@ -222,6 +278,9 @@ def okno(obr, rab):
 
 def list_(chasti, telo, rab, p, sh):
     do, forma, posle, obr = chasti
+    for a, b in FORMA.get(rab.t['gl'], {}).items():
+        assert forma.count(a) == 1, a
+        forma = forma.replace(a, b)
     MS.okna = lambda *a: okno(obr, rab)
     s = MS.list_(do, forma, posle, obr, telo, sh, dict(p, imya='x на x', vash=('', '')))
     s = s.replace(SITE + V.FOTO + p['geroy'] + '.webp', f'{SITE}{FOTO}{rab.i}/{p["geroy"]}.webp')
@@ -261,16 +320,19 @@ if __name__ == '__main__':
     chasti = MS.karkas(src)
     if not boy:
         (out / 'foto').mkdir(parents=True, exist_ok=True)
-        for f in (R / 'data/magnitoly/kartinki').glob('o-*.webp'):
+        for f in [*(R / 'data/magnitoly/kartinki').glob('o-*.webp'), *(R / 'data/magnitoly/kartinki').glob('s-*.webp')]:
             shutil.copy(f, out / 'foto')
         shr = MS.shrifty(out / 'foto')
+    ob = R / 'public' / FOTO.strip('/') / 'obshchee' if boy else out / 'foto/r/obshchee'
+    ob.mkdir(parents=True, exist_ok=True)
+    shutil.copy(D / 'kartinki' / f'{MASTER}.webp', ob)
     vse = {i: Rabota(i, ceny, otz) for i in zhivye}
     for i in idy:
         r = vse[i]
         n = zhivye.index(i)
         kr = [x for x in zhivye if x != i]
-        kr.sort(key=lambda x: (vse[x].ms != r.ms, (zhivye.index(x) - n) % len(zhivye)))
-        sos = (kr[:2] + [x for x in kr[2:] if vse[x].ms != r.ms][:1])[:3] if len(kr) > 2 else kr
+        kr.sort(key=lambda x: (vse[x].t['gl'] != r.t['gl'], vse[x].ms != r.ms, (zhivye.index(x) - n) % len(zhivye)))   # сначала та же услуга, потом та же марка
+        sos = (kr[:2] + [x for x in kr[2:] if vse[x].t['gl'] != r.t['gl']][:1] + kr[2:])[:3]
         p, telo = r.stranica([vse[x] for x in sos])
         od = opubl.setdefault(str(i), datetime.date.today().isoformat()) if boy else datetime.date.today().isoformat()
         s = list_(chasti, telo, r, p, r.shema(p, od))
