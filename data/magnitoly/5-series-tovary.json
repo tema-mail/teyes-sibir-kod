@@ -1,0 +1,125 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/bmw/teyes-cc3l-bmw-5-series-2009-2017",
+   "imya": "Штатная магнитола Teyes CC3L BMW 5 Series 2009 - 2017",
+   "cena": 29090,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5c594bb22588ec06.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc3-2k-bmw-5-series-f10-f11-2009-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K BMW 5 Series F10 F11 2009 - 2017",
+   "cena": 45900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1dfc7b70973088cd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-12-3-bmw-5-series-f10-f11-cic-2010-2016-universal",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" BMW 5-Series F10 F11 (CIC) (2010-2016) Universal",
+   "cena": 52350,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3d4bc3c0553e672d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-12-3-bmw-5-series-f10-f11-nbt-2013-2017-universal",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" BMW 5-Series F10 F11 (NBT) (2013-2017) Universal",
+   "cena": 55500,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/41c3f7cf5da738f1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-12-3-bmw-5-series-gran-turismo-f07-cic-2010-2013-universal",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" BMW 5-Series Gran Turismo F07 (CIC) (2010-2013) Universal",
+   "cena": 51750,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f6aabf00adb3ef7c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-12-3-bmw-5-series-gran-turismo-f07-nbt-2013-2017-universal",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" BMW 5-Series Gran Turismo F07 (NBT) (2013-2017) Universal",
+   "cena": 52150,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/75e2e55508dd9105.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-12-3-bmw-5-series-f10-f11-cic-2010-2016-universal",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" BMW 5-Series F10 F11 (CIC) (2010-2016) Universal",
+   "cena": 73200,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/738c078d53ddbfc4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-12-3-bmw-5-series-f10-f11-nbt-2013-2017-universal",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" BMW 5-Series F10 F11 (NBT) (2013-2017) Universal",
+   "cena": 76800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f5120848c66fbc07.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-12-3-bmw-5-series-gran-turismo-f07-cic-2010-2013-universal",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" BMW 5-Series Gran Turismo F07 (CIC) (2010-2013) Universal",
+   "cena": 72600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/88dcd9d03e68f990.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-12-3-bmw-5-series-gran-turismo-f07-nbt-2013-2017-universal",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" BMW 5-Series Gran Turismo F07 (NBT) (2013-2017) Universal",
+   "cena": 73000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3d7d1795c947e7dd.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

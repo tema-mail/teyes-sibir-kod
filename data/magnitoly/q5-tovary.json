@@ -1,0 +1,113 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/audi/teyes-cc3l-audi-q5-8r-2008-2017",
+   "imya": "Штатная магнитола Teyes CC3L Audi Q5 8R 2008 - 2017",
+   "cena": 34100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1d3a92457232079a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc3-2k-a-audi-q5-8r-2008-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K A Audi Q5 8R 2008 - 2017",
+   "cena": 47700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0a107be48d583a21.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc3-2k-b-audi-q5-8r-2008-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K B Audi Q5 8R 2008 - 2017",
+   "cena": 47000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d5a1bdfcb5955a4c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-12-3-audi-q5-2-fy-2017-2024",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Audi Q5 2 FY (2017-2024)",
+   "cena": 55000,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0b8523b2c8bb478c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-12-3-audi-q5-8r-2008-2017-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Audi Q5 8R (2008-2017) Тип-A",
+   "cena": 55000,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/13787818b8b08e41.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-12-3-audi-q5-8r-2008-2017-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Audi Q5 8R (2008-2017) Тип-B",
+   "cena": 55000,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/13787818b8b08e41.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-pro-12-3-audi-q5-2-fy-2017-2024",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Audi Q5 2 FY (2017-2024)",
+   "cena": 76300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/55c03a368851ba07.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-pro-12-3-audi-q5-8r-2008-2017-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Audi Q5 8R (2008-2017) Тип-A",
+   "cena": 76300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/06cc797897d51d68.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-pro-12-3-audi-q5-8r-2008-2017-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Audi Q5 8R (2008-2017) Тип-B",
+   "cena": 76300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/06cc797897d51d68.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-12-3-bmw-x6-e71-ccc-2006-2014-universal",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" BMW X6 E71 (CCC) (2006-2014) Universal",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/be2163cfc0233094.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-12-3-bmw-x6-e71-cic-2006-2014-universal",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" BMW X6 E71 (CIC) (2006-2014) Universal",
+   "cena": 51190,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f5772c4fdf501936.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-12-3-bmw-x6-e71-ccc-2006-2014-universal",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" BMW X6 E71 (CCC) (2006-2014) Universal",
+   "cena": 74800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ade0566b443237ac.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-12-3-bmw-x6-e71-cic-2006-2014-universal",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" BMW X6 E71 (CIC) (2006-2014) Universal",
+   "cena": 72040,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7c2ff9f2a6889ebd.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/skoda/teyes-cc3l-skoda-superb-2-b6-2008-2015",
+   "imya": "Штатная магнитола Teyes CC3L Skoda Superb 2 B6 2008 - 2015",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bc0f3985507e5bfe.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc3-2k-skoda-superb-2-b6-2008-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K Skoda Superb 2 B6 2008 - 2015",
+   "cena": 42000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9a053eaaf6173ac2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc3-2k-skoda-superb-3-2015-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K Skoda Superb 3 2015 - 2019",
+   "cena": 41400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fa19fc0ee276deb0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4l-skoda-superb-2-b6-2008-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Skoda Superb 2 B6 2008-2015 - 6+64Gb",
+   "cena": 30500,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/99b7d78d29acd27e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4-pro-skoda-superb-2-b6-2008-2015-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Skoda Superb 2 B6 2008-2015 - 12+256Gb",
+   "cena": 71030,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9c361e0f637468a4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4-skoda-superb-2-b6-2008-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Skoda Superb 2 B6 2008-2015 - 6+64Gb",
+   "cena": 48240,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5812b2365737fc74.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4-skoda-superb-2-b6-2008-2015-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Skoda Superb 2 B6 2008-2015 - 8+128Gb",
+   "cena": 53770,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5812b2365737fc74.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4-pro-skoda-superb-2-b6-2008-2015-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Skoda Superb 2 B6 2008-2015 - 8+128Gb",
+   "cena": 58800,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9c361e0f637468a4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4l-skoda-superb-2-b6-2008-2015-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Skoda Superb 2 B6 2008-2015 - 4+64Gb",
+   "cena": 27540,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/99b7d78d29acd27e.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

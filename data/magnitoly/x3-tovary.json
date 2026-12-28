@@ -1,0 +1,85 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/bmw/teyes-cc3l-bmw-x3-e83-2003-2010",
+   "imya": "Штатная магнитола Teyes CC3L BMW X3 E83 2003 - 2010",
+   "cena": 35900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0b6a2b8fc9516357.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc3l-bmw-x3-f25-2010-2014",
+   "imya": "Штатная магнитола Teyes CC3L BMW X3 F25 2010 - 2014",
+   "cena": 34500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f3007686058a85cf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc3l-bmw-x3-f25-2014-2017",
+   "imya": "Штатная магнитола Teyes CC3L BMW X3 F25 2014 - 2017",
+   "cena": 35300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/45dbe6c45dccfbf8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc3-bmw-x3-e83-2003-2010",
+   "imya": "Штатная магнитола Teyes CC3 BMW X3 E83 2003 - 2010",
+   "cena": 64000,
+   "ot": false,
+   "est": true,
+   "pam": "6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6ce23f0860edeb0a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc3-2k-bmw-x3-f25-2010-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K BMW X3 F25 2010 - 2017",
+   "cena": 45000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7ddde6187122cab1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-12-3-bmw-x3-g01-2017-2021-nbt-evo",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" BMW X3 (G01) (2017-2021) (NBT, EVO)",
+   "cena": 60550,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-12-3-bmw-x3-g01-2017-2021-nbt-evo",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" BMW X3 (G01) (2017-2021) (NBT, EVO)",
+   "cena": 81400,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  }
+ ]
+}

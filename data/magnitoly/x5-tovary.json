@@ -1,0 +1,149 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/bmw/teyes-cc3l-bmw-x5-e39-e53-1999-2006",
+   "imya": "Штатная магнитола Teyes CC3L BMW X5 E39 E53 1999 - 2006",
+   "cena": 29800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/333e2a17d36d180d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc3-bmw-x5-e39-e53-1999-2006",
+   "imya": "Штатная магнитола Teyes CC3 BMW X5 E39 E53 1999 - 2006",
+   "cena": 36600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/88c66fed7e341a8c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-12-3-bmw-x5-e70-ccc-2006-2014-universal",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" BMW X5 E70 (CCC) (2006-2014) Universal",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/be2163cfc0233094.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-12-3-bmw-x5-e70-cic-2006-2014-universal",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" BMW X5 E70 (CIC) (2006-2014) Universal",
+   "cena": 51190,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f5772c4fdf501936.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-12-3-bmw-x5-e70-ccc-2006-2014-universal",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" BMW X5 E70 (CCC) (2006-2014) Universal",
+   "cena": 74800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ade0566b443237ac.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-12-3-bmw-x5-e70-cic-2006-2014-universal",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" BMW X5 E70 (CIC) (2006-2014) Universal",
+   "cena": 72040,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7c2ff9f2a6889ebd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4l-bmw-x5-e39-e53-1999-2006-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L BMW X5 E39 E53 1999-2006 - 4+64Gb",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/411675c32e312426.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-bmw-x5-e39-e53-1999-2006-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 BMW X5 E39 E53 1999-2006 - 6+64Gb",
+   "cena": 50440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a5c7f6b663a532e2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-bmw-x5-e39-e53-1999-2006-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 BMW X5 E39 E53 1999-2006 - 8+128Gb",
+   "cena": 55880,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a5c7f6b663a532e2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-bmw-x5-e39-e53-1999-2006-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro BMW X5 E39 E53 1999-2006 - 12+256Gb",
+   "cena": 73580,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b75137625fcaa6cd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4l-bmw-x5-e39-e53-1999-2006-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L BMW X5 E39 E53 1999-2006 - 6+64Gb",
+   "cena": 33310,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/411675c32e312426.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-bmw-x5-e39-e53-1999-2006-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro BMW X5 E39 E53 1999-2006 - 8+128Gb",
+   "cena": 60150,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b75137625fcaa6cd.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

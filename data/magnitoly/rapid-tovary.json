@@ -1,0 +1,41 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/skoda/teyes-cc3l-skoda-rapid-2-2019-2023",
+   "imya": "Штатная магнитола Teyes CC3L Skoda Rapid 2 2019 - 2023",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8abf2022c8b31376.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc3l-skoda-rapid-nh3-nh1-2012-2020",
+   "imya": "Штатная магнитола Teyes CC3L Skoda Rapid NH3 NH1 2012 - 2020",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4cad4e059752bb57.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc3-2k-skoda-rapid-2-2019-2023",
+   "imya": "Штатная магнитола Teyes CC3 2K Skoda Rapid 2 2019 - 2023",
+   "cena": 43100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e2da3bddedd87773.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
