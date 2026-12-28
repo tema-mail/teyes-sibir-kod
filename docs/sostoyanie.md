@@ -167,3 +167,7 @@
   задача. План: январь – automend.ru и lada-largus.com (1 389 ₽ по базе от 08.11), февраль – кандидат gazavtomir.ru; газеты, avtosreda, autoezda и a-souz
   убраны. Таблица – https://tema-mail.github.io/razbory/teyes-ploshchadki-istoriya-ba179d43/. Ждём Артёма: «да» на январь, до него ничего не покупаем.
 - 28.12.2026 – переезд чата «Ликбилдинг» в новый: выжимка ~/.claude/vyzhimki/linkbilding-teyes-2026-12-28.md.
+- 28.12.2026 – Идея Артёма: страницы «Установка Teyes + марка и модель» с товарами и связкой со статьями. Разбор: https://tema-mail.github.io/razbory/teyes-ustanovka-marka-model-4c7e19b2/.
+  Раздел уже есть – /multimedia_teyes, 214 страниц: 188 совпадают с шаблоном на 70% и больше, цен нет, ссылки на товар модели на 2; дубли Vezel, RAV4, Camry, CR-V, Corolla;
+  нет Granta, Focus, Vesta, Wish, Duster, Tiggo, Octavia. Предложено 10 первых: Corolla, Fit, Freed, Outlander, Camry, Granta, Qashqai, Prado, Forester, Vezel. **Ждём «да» Артёма**, на сайте ничего не менял.
+  Проверить: /store/catalog/honda обещает «от 6 359 ₽ с установкой» – похоже, цена не магнитолы.
