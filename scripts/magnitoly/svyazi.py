@@ -13,9 +13,11 @@ import shablon as S
 import vid as V
 
 PUB, KOREN, e = R / 'public', '/services/installation_teyes', html.escape
-STATI = {   # модель → (адрес статьи, новый заголовок статьи, description)
-    'toyota/camry': ('/multimedia_teyes/toyota/toyota_camry', 'Мультимедиа Toyota Camry по поколениям: что проверить и что сохранится',
-                     'Разбор мультимедиа Toyota Camry: чем отличаются панели разных поколений, что проверить до покупки и какие штатные функции можно сохранить.'),
+STATI = {   # модель → статьи: (адрес, новый заголовок, description); без заголовка – только ссылка: статья держит место в поиске, её заголовок не трогаем
+    'toyota/camry': [
+        ('/multimedia_teyes/toyota/toyota_camry', 'Мультимедиа Toyota Camry по поколениям: что проверить и что сохранится',
+         'Разбор мультимедиа Toyota Camry: чем отличаются панели разных поколений, что проверить до покупки и какие штатные функции можно сохранить.'),
+        ('/multimedia_teyes/toyota/camry',)],   # 28.12.2026: 1-е место в Новосибирске по «установка магнитолы камри новосибирск»
 }
 
 
@@ -48,20 +50,23 @@ def hab():
     return len(ch)
 
 
-def statya(k, put, zag, desc):
+def statya(k, put, zag=None, desc=None):
     f = PUB / put.strip('/') / 'index.html'
     s, im = f.read_text('utf-8'), mashina(PUB / KOREN.strip('/') / k / 'index.html')
-    for r, n in ((r'(<title>)[^<]*', 1), (r'(<meta property="og:title" content=")[^"]*', 1), (r'(<h1 itemprop="headline"[^>]*>)[^<]*', None), (r'("headline"\s*:\s*")[^"]*', None)):
-        s, c = re.subn(r, lambda m: m[1] + e(zag), s)
-        assert c and (n is None or c == n), (put, r, c)
-    s, c = re.subn(r'(<meta (?:name="description"|property="og:description") content=")[^"]*', lambda m: m[1] + e(desc), s)
-    assert c == 2, (put, c)
+    if zag:
+        for r in (r'(<title>)[^<]*', r'(<meta property="og:title" content=")[^"]*', r'(<h1 itemprop="headline"[^>]*>)[^<]*', r'("headline"\s*:\s*")[^"]*'):
+            s, c = re.subn(r, lambda m: m[1] + e(zag), s)
+            assert c, (put, r)
+        s, c = re.subn(r'(<meta (?:name="description"|property="og:description") content=")[^"]*', lambda m: m[1] + e(desc), s)
+        assert c == 2, (put, c)
     ss = f'<p class="tsa-lead"><a href="{S.B}{KOREN}/{k}/" style="color:inherit;text-decoration:underline">Магнитола Teyes на {e(im)}: цены с установкой и наши работы</a></p>'
     f.write_text(vstavit(s, 'tm-statya', ss, '<div class="tsa-byline">'), 'utf-8')
 
 
 if __name__ == '__main__':
-    est = {k for k, *_ in modeli()}
+    est, n = {k for k, *_ in modeli()}, 0
     for k in sorted(est & set(STATI)):
-        statya(k, *STATI[k])
-    print('ссылок в разделе услуги', hab(), '| статей связано', len(est & set(STATI)), '| без статьи', sorted(est - set(STATI)))
+        for x in STATI[k]:
+            statya(k, *x)
+            n += 1
+    print('ссылок в разделе услуги', hab(), '| статей связано', n, '| моделей без статьи', sorted(est - set(STATI)))
