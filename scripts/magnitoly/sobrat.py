@@ -149,9 +149,10 @@ class Model:
         sl = set(s.T.SLUG.split('-'))   # страницы сигнализаций бывают на две модели сразу: allion-premio, vitz-yaris, harrier-venza
         para = [f'{a}/{s.T.MS}/{d.name}' for d in sorted((R / 'public' / a.strip('/') / s.T.MS).glob('*/')) if 'cross' not in sl and (sl <= set(d.name.split('-')) or set(d.name.split('-')) <= sl)]
         s.sign = next(u for u in (getattr(s.T, 'SIGN', f'{a}/{s.T.MS}/{s.T.SLUG}'), *para, f'{a}/{s.T.MS}', a) if est(u))
-        w = R / f'public/works/{s.T.MS}/index.html'   # раздел без единой работы этой марки (Volkswagen) – не ссылаемся
-        s.works = f'/works/{s.T.MS}' if w.exists() and re.search(rf'href="{B}/(?!works|assets)[^"]*{s.T.MS}', w.read_text('utf-8')) else None
-        s.magazin = next(u for u in (f'/store/catalog/{s.T.MS}', '/store/catalog') if est(u))
+        wm = {'landrover': 'land_rover'}.get(s.T.MS, s.T.MS)   # разделы двух марок на сайте названы иначе, чем адрес страницы
+        w = R / f'public/works/{wm}/index.html'   # раздел без единой работы этой марки (Volkswagen) – не ссылаемся
+        s.works = f'/works/{wm}' if w.exists() and re.search(rf'href="{B}/(?!works|assets)[^"]*{wm.replace("_", "[_-]?")}', w.read_text('utf-8')) else None
+        s.magazin = next(u for u in (f'/store/catalog/{ {"porsche": "porche"}.get(s.T.MS, s.T.MS)}', '/store/catalog') if est(u))
         ryad = [t for t in vse_teksty(boy) if t.MS == s.T.MS and (t.SLUG == s.T.SLUG or est(t.K))]   # по кругу: каждая модель марки получает ссылки от восьми соседних, а не все от одной
         i = [t.SLUG for t in ryad].index(s.T.SLUG)
         s.sosedi = [(f'Магнитола на {t.IM}', t.K) for t in (ryad[i + 1:] + ryad[:i])[:8]]
