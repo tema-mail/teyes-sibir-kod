@@ -58,17 +58,20 @@ KOROTKO = {'toyota/rav4/40': '4 поколение', 'toyota/premio/240': 'T240'
 
 def hab():
     f = PUB / KOREN.strip('/') / 'index.html'
-    po, n = {}, 0
+    po, slug, n = {}, {}, 0
     for k, im, ku in modeli():
         marka, model = im.replace('Land Rover', 'Land\xa0Rover').split(' ', 1)
         kor = lambda x: x.replace(marka + ' ', '').replace(model + ' ', '')   # «Toyota Corolla 120» → «120»
+        slug[marka] = k.split('/')[0]
         po.setdefault(marka, []).append(f'<li><a href="{S.B}{KOREN}/{k}/">{e(im)}</a>' + ''.join(f'<a href="{S.B}{u}/" aria-label="{e(x)}">{e(KOROTKO.get(u[len(KOREN) + 1:]) or kor(x))}</a>' for x, u in ku) + '</li>')
         n += 1 + len(ku)
     def karta(m, xs):   # длинный список марки сворачиваем: ссылки в разметке остаются все
         xs = sorted(xs, key=lambda x: -x.count('<a '))
         ul = lambda y: f'<ul class="tm-hb">{"".join(y)}</ul>'
         esche = f'<details class="tm-he"><summary>Ещё {len(xs) - 8}</summary>{ul(xs[8:])}</details>' if len(xs) > 9 else ''
-        return f'<li class="tm-c"><h3>{e(m)}</h3>{ul(xs[:8] if esche else xs)}{esche}</li>'
+        put = f'{KOREN}/{slug[m]}'   # страница марки (marki.py): заголовок ведёт на неё, когда она собрана
+        zag = f'<a href="{S.B}{put}/">{e(m)}</a>' if (PUB / put.strip('/') / 'index.html').exists() else e(m)
+        return f'<li class="tm-c"><h3>{zag}</h3>{ul(xs[:8] if esche else xs)}{esche}</li>'
     karty = ''.join(karta(m, x) for m, x in sorted(po.items(), key=lambda x: (-len(x[1]), x[0])))
     telo = V.sec('teyes-po-modelyam', 'Магнитола Teyes на вашу машину', f'<ul class="tm-hs">{karty}</ul>', 'Выберите модель или сразу свой кузов: внутри цены с установкой, готовые комплекты и фото работ.')
     CSS = '.tm-hs{margin-top:28px;columns:280px 3;column-gap:14px}.tm-hs>li{break-inside:avoid;margin-bottom:14px;padding:20px 24px}.tm-he summary{display:inline-flex;align-items:center;min-height:44px;color:#10eab0;cursor:pointer}.tm-he[open] summary{color:#aeb4c2}.tm-hb{margin-top:10px}.tm-hb li{display:flex;flex-wrap:wrap;gap:0 14px}.tm-hb a{display:inline-flex;align-items:center;min-height:44px;color:#aeb4c2}.tm-hb a:first-child{color:#fff;font-weight:600}.tm-hb a:hover{text-decoration:underline}'
