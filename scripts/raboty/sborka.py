@@ -122,6 +122,11 @@ class Rabota:
         s.sl = SLOVA | USLUGI[s.t['gl']].get('slova', {})
         s.foto = []
 
+    def razdel(s, podpis):
+        """Ссылка на раздел работ марки; у Lada и Skoda раздела нет."""
+        u = f'/works/{s.ms}'
+        return [(podpis, u)] if (R / 'public' / u.strip('/') / 'index.html').exists() else []
+
     def razmer(s, f):
         with Image.open(KEYS / str(s.i) / 'foto' / f'{f}.webp') as im:
             return im.size
@@ -221,7 +226,7 @@ class Rabota:
         t = s.t = dict(s.t, lead=s.vstav(s.t['lead']))
         us, c0 = USLUGI[t['gl']], s.summa(t['cena'][0])[1]
         p = dict(title=t['title'], desc=t['desc'], h1=t['h1'], lead=t['lead'], put=s.put, klyuchi=t['klyuchi'], geroy=t['geroy'], imya=us['imya'], data=t['data'],
-                 kroshki=[('Главная', '/'), ('Работы', '/works'), (s.marka, f'/works/{s.ms}'), (f'{t["im"]}: {mal(us["kor"])}', None)])
+                 kroshki=[('Главная', '/'), ('Работы', '/works'), *s.razdel(s.marka), (f'{t["im"]}: {mal(us["kor"])}', None)])
         p['faq'] = [dict(q=q, a=s.vstav(a)) for q, a in t['faq']]
         chto0 = t.get('chto0') or {'sign': 'установка с автозапуском', '360': 'магнитола и 4 камеры, работа', 'zvuk': 'готовые решения', 'park': 'установка камеры'}.get(t['gl'], 'магнитола' if 'catalog_teyes' in str(t['cena'][0][1]) else 'комплект магнитолы')
         fk = (f'<div class="tm-fk"><a href="{B}{us["url"]}"><b>{us["kor"]}</b>главная услуга</a><a href="#rb-cena"><b>{c0}</b>{chto0}</a><span><b>{t["im"]}</b>{t["god"]}</span>'
@@ -251,7 +256,7 @@ class Rabota:
         cel = [x for x in cel if x[1]]
         verh = [hero, V.sec('rb-korotko', f'{us["kor"]} {"в" if t["gl"] == "zvuk" else "на"} {t["polno"]}: коротко', V.korotko(cel)), zad, s.shagi(), s.poyavilos(), s.master(), s.ceny_blok(), dva('rb-vazhno', t['vazhno']), s.otzyvy(), s.kompaniya(), s.svyaz()]
         sos = ''.join(f'<a class="tm-rb tm-c" href="{B}{x.put}"><div class="tm-ff"><figure>{x.img(x.t["geroy"])}</figure></div><div><h3>{tip(x.t["polno"] if x.t["im"] in x.t["polno"] else x.t["im"])}</h3><p>{tip(x.t["chto"])}</p><b>Смотреть работу →</b></div></a>' for x in sosedi)
-        chips = [(us['imya'].replace('Установка камер кругового обзора 360', 'Камеры 360: цены и как ставим'), us['url'])] + [x for x in t['dop'] if x[1] != us['url']] + t['ssylki'] + [(f'Все работы на {s.marka}', f'/works/{s.ms}')]
+        chips = [(us['imya'].replace('Установка камер кругового обзора 360', 'Камеры 360: цены и как ставим'), us['url'])] + [x for x in t['dop'] if x[1] != us['url']] + t['ssylki'] + (s.razdel(f'Все работы на {s.marka}') or [('Все работы', '/works')])
         chips = list({u: (n, u) for n, u in reversed(chips)}.values())[::-1]
         niz = [V.faq(p['faq']), V.sec('rb-drugie', 'Ещё работы наших мастеров', f'<div class="tm-k tm-k--3">{sos}</div>' + V.ssylki(chips)), cta]
         blok = lambda x, st: f'<div class="tm" data-tm="rabota"{st}><div class="tm-w">{"".join(x)}</div></div>'

@@ -63,7 +63,7 @@ if __name__ == '__main__':
     ceny, otz = json.loads((D / 'ceny.json').read_text('utf-8')), otzyvy_stranicy()
     vse = sorted((Rabota(int(i), ceny, otz) for i in json.loads((D / 'opublikovano.json').read_text('utf-8'))), key=lambda r: r.t['data'], reverse=True)
     razdel(PUB / 'works/index.html', vse)
-    for m in sorted({r.ms for r in vse}):
+    for m in sorted({r.ms for r in vse if r.razdel('')}):
         razdel(PUB / 'works' / m / 'index.html', [r for r in vse if r.ms == m])
         print(m, sum(r.ms == m for r in vse))
     kamery([r for r in vse if r.t['gl'] == '360'])

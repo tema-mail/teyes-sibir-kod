@@ -57,6 +57,13 @@ jobs:
           ADMIN_PASS: ${{ secrets.ADMIN_PASS }}
           SVERH_LOGIN: ${{ secrets.SVERH_LOGIN }}
           SVERH_PASS: ${{ secrets.SVERH_PASS }}
+      # Фото работ мастеров копия берёт с боевого сайта: партий сотни, а предел GitHub Pages – 1 ГБ
+      - name: Фото работ – с боевого сайта
+        run: |
+          grep -rlZ --include='*.html' 'teyes-sibir-kod/assets/raboty/' public | xargs -0 -r sed -i -E 's#(https://tema-mail\.github\.io)?/teyes-sibir-kod/assets/raboty/#https://teyes-sibir.ru/assets/raboty/#g'
+          rm -rf public/assets/raboty
+          ! grep -rq --include='*.html' 'teyes-sibir-kod/assets/raboty/' public
+          du -sm public
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
