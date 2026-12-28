@@ -3,7 +3,7 @@
 import html, json, pathlib, re, sys
 from concurrent.futures import ThreadPoolExecutor
 import subprocess
-from snyat import SITE, kartochka, linejki
+from snyat import R, SITE, kartochka, linejki
 from sobrat import RAMKA, USTANOVKA
 
 model, papka = sys.argv[1], pathlib.Path(sys.argv[2])
@@ -47,7 +47,7 @@ for f in sorted((papka / model).rglob('index.html')):
         err.append(f'{n}: вопросы в разметке и на странице разошлись')
 kod = lambda u: (u, subprocess.run(['curl', '-sL', '-o', '/dev/null', '-m', '25', '-w', '%{http_code}', u], capture_output=True, text=True).stdout)
 with ThreadPoolExecutor(8) as p:
-    err += [f'{c} {u}' for u, c in p.map(kod, sorted(vne - set(ceny))) if c != '200']
+    err += [f'{c} {u}' for u, c in p.map(kod, sorted(vne - set(ceny))) if c != '200' and not (R / 'public' / u.replace(SITE, '').split('#')[0].strip('/') / 'index.html').exists()]
     zh = list(p.map(lambda u: (u, kartochka(u)['cena']), ceny))
 err += [f'цена {u}: у нас {ceny[u]}, в магазине {c}' for u, c in zh if c != ceny[u]]
 mn = min(x['cena'] for x in linejki().values()) + RAMKA

@@ -1,0 +1,82 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-qashqai-2006-2013",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Qashqai 2006-2013",
+   "cena": 28300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ed41c0febb82938d.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-12-3-nissan-qashqai-1-j10-2006-2013",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Nissan Qashqai 1 J10 (2006-2013)",
+   "cena": 51150,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/604b03ccee3ae1ad.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-nissan-qashqai-1-j10-f1-2006-2013-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Nissan Qashqai 1 J10 F1 2006-2013 - 6+64Gb",
+   "cena": 47890,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a373e593cfea9f45.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-nissan-qashqai-1-j10-f1-2006-2013-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Nissan Qashqai 1 J10 F1 2006-2013 - 8+128Gb",
+   "cena": 53330,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a373e593cfea9f45.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-12-3-nissan-qashqai-1-j10-2006-2013",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Nissan Qashqai 1 J10 (2006-2013)",
+   "cena": 72000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f128d4c5c1479d3c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4l-nissan-qashqai-1-j10-f1-2006-2013-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Nissan Qashqai 1 J10 F1 2006-2013 - 4+64Gb",
+   "cena": 26950,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e8cc872a42d735a0.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4l-nissan-qashqai-1-j10-f1-2006-2013-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Nissan Qashqai 1 J10 F1 2006-2013 - 6+64Gb",
+   "cena": 30950,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e8cc872a42d735a0.webp"
+   ]
+  }
+ ]
+}

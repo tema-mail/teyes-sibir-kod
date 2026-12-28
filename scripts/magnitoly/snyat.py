@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Снимок комплектов модели из карточек магазина: python3 scripts/magnitoly/snyat.py toyota camry → data/magnitoly/<модель>-tovary.json"""
+"""Снимок комплектов модели из карточек магазина: python3 scripts/magnitoly/snyat.py toyota camry [регулярка адреса] → data/magnitoly/<модель>-tovary.json"""
 import datetime, html, json, pathlib, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -44,8 +44,9 @@ def linejki():
 
 if __name__ == '__main__':
     marka, model = sys.argv[1:3]
+    reg = sys.argv[3] if len(sys.argv) > 3 else model
     (R / 'data/magnitoly/linejki.json').write_text(json.dumps(dict(snyato=str(datetime.date.today()), linejki=linejki()), ensure_ascii=False, indent=1), 'utf-8')
-    us = [u for u in re.findall(r'<loc>([^<]+)', curl(SITE + '/sitemap-store.xml')) if re.search(rf'/store/catalog/{marka}/[^/]*{model}', u)]
+    us = [u for u in re.findall(r'<loc>([^<]+)', curl(SITE + '/sitemap-store.xml')) if re.search(rf'/store/catalog/(?:{marka})/[^/]*(?:{reg})', u)]
     with ThreadPoolExecutor(6) as p:
         t = list(p.map(kartochka, us))
     assert t, 'комплектов не найдено'

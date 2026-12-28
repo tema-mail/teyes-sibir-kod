@@ -1,0 +1,379 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-f1-ford-focus-2-mk-2-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Ford Focus 2 Mk 2 2004 - 2011",
+   "cena": 42500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/09df759e8c8646ba.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-f2-ford-focus-2-mk-2-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Ford Focus 2 Mk 2 2004 - 2011",
+   "cena": 40000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/72fea512ae5f0ea1.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-ford-focus-3-mk-3-2011-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K Ford Focus 3 Mk 3 2011 - 2019",
+   "cena": 37200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2a5b276bddbb4953.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-l-ford-focus-1-lhd-rhd-1998-2005",
+   "imya": "Штатная магнитола Teyes CC3 2K L Ford Focus 1 LHD RHD 1998 - 2005",
+   "cena": 43700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3a4e4a1f2e0cf991.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-r-ford-focus-1-lhd-rhd-1998-2005",
+   "imya": "Штатная магнитола Teyes CC3 2K R Ford Focus 1 LHD RHD 1998 - 2005",
+   "cena": 43700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/acd38fce8369c505.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-f1-ford-focus-2-mk-2-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3L F1 Ford Focus 2 Mk 2 2004 - 2011",
+   "cena": 27500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/731dba4bdb54f775.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-f2-ford-focus-2-mk-2-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3L F2 Ford Focus 2 Mk 2 2004 - 2011",
+   "cena": 27600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/496fbd3df616e8af.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-ford-focus-3-mk-3-2011-2019",
+   "imya": "Штатная магнитола Teyes CC3L Ford Focus 3 Mk 3 2011 - 2019",
+   "cena": 29800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/477eaa94d81a8381.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-l-ford-focus-1-lhd-rhd-1998-2005",
+   "imya": "Штатная магнитола Teyes CC3L L Ford Focus 1 LHD RHD 1998 - 2005",
+   "cena": 31000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/488c94feb49a8ef5.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-r-ford-focus-1-lhd-rhd-1998-2005",
+   "imya": "Штатная магнитола Teyes CC3L R Ford Focus 1 LHD RHD 1998 - 2005",
+   "cena": 31000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/afc5e529a1d4e034.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-12-3-ford-focus-3-mk-3-2011-2019",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Ford Focus 3 Mk 3 (2011-2019)",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/198a74b35944b1d5.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-12-3-ford-focus-4-mk-4-2018-2023",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Ford Focus 4 Mk 4 (2018-2023)",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0fb7396866eabe93.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-ford-focus-2-mk-2-2004-2011-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Ford Focus 2 Mk 2 2004-2011 - 6+64Gb F1",
+   "cena": 47700,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4e574a1e47ab4eab.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-ford-focus-2-mk-2-2004-2011-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Ford Focus 2 Mk 2 2004-2011 - 6+64Gb F2",
+   "cena": 47720,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4e574a1e47ab4eab.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-ford-focus-2-mk-2-2004-2011-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Ford Focus 2 Mk 2 2004-2011 - 8+128Gb F1",
+   "cena": 53140,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4e574a1e47ab4eab.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-ford-focus-2-mk-2-2004-2011-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Ford Focus 2 Mk 2 2004-2011 - 8+128Gb F2",
+   "cena": 53170,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4e574a1e47ab4eab.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-ford-focus-3-mk-3-2011-2019-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Ford Focus 3 Mk 3 2011-2019 - 6+64Gb",
+   "cena": 49040,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/853a957c28823068.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-ford-focus-3-mk-3-2011-2019-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Ford Focus 3 Mk 3 2011-2019 - 8+128Gb",
+   "cena": 54490,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/853a957c28823068.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-12-3-ford-focus-3-mk-3-2011-2019",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Ford Focus 3 Mk 3 (2011-2019)",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c54cde72b2752cd3.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-12-3-ford-focus-4-mk-4-2018-2023",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Ford Focus 4 Mk 4 (2018-2023)",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4714c7beedc04303.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-ford-focus-2-mk-2-2004-2011-12-256gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Ford Focus 2 Mk 2 2004-2011 - 12+256Gb F1",
+   "cena": 70840,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b675dd0198052731.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-ford-focus-2-mk-2-2004-2011-12-256gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Ford Focus 2 Mk 2 2004-2011 - 12+256Gb F2",
+   "cena": 70860,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b675dd0198052731.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-ford-focus-2-mk-2-2004-2011-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Ford Focus 2 Mk 2 2004-2011 - 8+128Gb F1",
+   "cena": 57410,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b675dd0198052731.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-ford-focus-2-mk-2-2004-2011-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Ford Focus 2 Mk 2 2004-2011 - 8+128Gb F2",
+   "cena": 57430,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b675dd0198052731.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-ford-focus-3-mk-3-2011-2019-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Ford Focus 3 Mk 3 2011-2019 - 12+256Gb",
+   "cena": 72180,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f81247048f8e352c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-ford-focus-3-mk-3-2011-2019-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Ford Focus 3 Mk 3 2011-2019 - 8+128Gb",
+   "cena": 58750,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f81247048f8e352c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4l-ford-focus-2-mk-2-2004-2011-4-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Ford Focus 2 Mk 2 2004-2011 - 4+64Gb F1",
+   "cena": 26760,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9f31122013b3baa8.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4l-ford-focus-2-mk-2-2004-2011-4-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Ford Focus 2 Mk 2 2004-2011 - 4+64Gb F2",
+   "cena": 26780,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9f31122013b3baa8.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4l-ford-focus-2-mk-2-2004-2011-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Ford Focus 2 Mk 2 2004-2011 - 6+64Gb F1",
+   "cena": 30760,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9f31122013b3baa8.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4l-ford-focus-2-mk-2-2004-2011-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Ford Focus 2 Mk 2 2004-2011 - 6+64Gb F2",
+   "cena": 30790,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9f31122013b3baa8.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4l-ford-focus-3-mk-3-2011-2019-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Ford Focus 3 Mk 3 2011-2019 - 4+64Gb",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d64d8898d94d756e.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4l-ford-focus-3-mk-3-2011-2019-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Ford Focus 3 Mk 3 2011-2019 - 6+64Gb",
+   "cena": 32110,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d64d8898d94d756e.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-lux-one-6-128-ford-focus-3-mk-3-2011-2019",
+   "imya": "Штатная магнитола Teyes LUX ONE 6/128 Ford Focus 3 Mk 3 (2011-2019)",
+   "cena": 46400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/63750a23a7b027b3.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/ford/teyes-lux-one-ford-focus-4-mk-4-2018-2023",
+   "imya": "Штатная магнитола Teyes LUX ONE Ford Focus 4 Mk 4 (2018-2023)",
+   "cena": 43500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e93378a16601106e.webp"
+   ]
+  }
+ ]
+}

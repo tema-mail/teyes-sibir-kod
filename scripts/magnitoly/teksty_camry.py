@@ -1,5 +1,13 @@
 """Тексты страниц «магнитола Teyes на Toyota Camry». Факты – база подбора Toyota-Camry (Teyes-контент) и наши работы; цены подставляет sobrat.py."""
 K = '/services/installation_teyes/toyota/camry'
+MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'camry', 'Camry', 'Камри', 'f'
+STATYA = ('Статья: мультимедиа в Camry', '/multimedia_teyes/toyota/toyota_camry')
+
+
+def kuzov(a, b, p):
+    return '80' if a >= 2024 else '70' if a >= 2017 else '50' if a >= 2011 else '40' if a >= 2006 else '30'
+
+
 JBL = dict(h='Динамики JBL', p='Если на динамиках надпись JBL, у машины штатный усилитель. Ему нужен свой CAN-адаптер: с неподходящим звук хрипит, а громкость скачет. Напишите нам про JBL заранее.')
 R30 = dict(put='/cc2_toyota_camry_v30', h='Camry 30: Teyes CC2', p='Сняли старую магнитолу и поставили экран в штатное место. Блок климата остался на месте.', foto=[('c30-do', 'Camry 30 до установки: старая магнитола', 'До'), ('c30-posle', 'Camry 30 после установки Teyes CC2', 'После')])
 R15 = dict(put='/toyota_camry_2015_teyes_cc3_2k', h='Camry 2015: CC3 2K и камера Sony', p='Поставили магнитолу, заменили камеру заднего вида на камеру с записью и подключили штатный микрофон.', foto=[('c55-ekran', 'Teyes CC3 2K в Camry 2015 года', 'Экран'), ('c55-kamera', 'Картинка с камеры заднего вида на экране Teyes в Camry 2015 года', 'Камера')])
@@ -12,7 +20,7 @@ KUZOVA = [
     dict(id='40', imya='Camry 40', gody='2006–2011', foto='c40-panel', korotko='Два варианта рамки: климат с ручками или с дисплеем'),
     dict(id='50', imya='Camry 50 и 55', gody='2011–2017', foto='c55-ekran', korotko='Отдельные комплекты до 2014 года, после и для машин из США'),
     dict(id='70', imya='Camry 70', gody='2017–2023', foto='c70-karta', korotko='Есть LUX ONE и комплекты для правого руля'),
-    dict(id='80', imya='Camry 80', gody='с 2024', foto='c80-panel', korotko='Рамку подбираем по фото вашей панели', yakor=True),
+    dict(id='80', imya='Camry 80', gody='с 2024', foto='c80-panel', korotko='Рамку подбираем по фото вашей панели', yakor_zag='Магнитола на Camry 80 (с 2024 года)', yakor='На новую Camry в магазине два комплекта, оба с экраном 12,3 дюйма. Перед заказом сверяем рамку по фото вашей панели.'),
 ]
 
 STR = {

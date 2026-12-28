@@ -1,0 +1,155 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-volkswagen-polo-5-2008-2020",
+   "imya": "Штатная магнитола Teyes CC3 2K Volkswagen Polo 5 2008 - 2020",
+   "cena": 41400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6b6efac097efec0e.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-volkswagen-polo-mk4-iv-4-2001-2009",
+   "imya": "Штатная магнитола Teyes CC3 2K Volkswagen Polo Mk4 IV 4 2001 - 2009",
+   "cena": 40900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/38b33ec132ce53f1.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-volkswagen-polo-mk6-vi-6-2020-2022",
+   "imya": "Штатная магнитола Teyes CC3 2K Volkswagen Polo Mk6 VI 6 2020 - 2022",
+   "cena": 42700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9816a92eae7ea230.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-f1-volkswagen-polo-5-2008-2020",
+   "imya": "Штатная магнитола Teyes CC3L F1 Volkswagen Polo 5 2008 - 2020",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4bd8ada985a696bc.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-f2-volkswagen-polo-mk4-iv-4-2001-2009",
+   "imya": "Штатная магнитола Teyes CC3L F2 Volkswagen Polo Mk4 IV 4 2001 - 2009",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8e85265a50fcde72.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-f3-volkswagen-polo-mk6-vi-6-2020-2022",
+   "imya": "Штатная магнитола Teyes CC3L F3 Volkswagen Polo Mk6 VI 6 2020 - 2022",
+   "cena": 30600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/711d6f488dbe201c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-12-3-volkswagen-polo-mk4-2005-2009",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Volkswagen Polo Mk4 (2005-2009)",
+   "cena": 53850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": []
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-12-3-volkswagen-polo-mk4-2005-2009",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Volkswagen Polo Mk4 (2005-2009)",
+   "cena": 74700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": []
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-volkswagen-polo-5-2008-2020-f1-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volkswagen POLO 5 2008 - 2020 F1 - 12+256Gb",
+   "cena": 71270,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a824095e085e9c93.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-volkswagen-polo-5-2008-2020-f1-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volkswagen POLO 5 2008 - 2020 F1 - 8+128Gb",
+   "cena": 57840,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a824095e085e9c93.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-polo-5-2008-2020-f1-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen POLO 5 2008 - 2020 F1 - 6+64Gb",
+   "cena": 48130,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/96f382a9aed1c312.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-polo-5-2008-2020-f1-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen POLO 5 2008 - 2020 F1 - 8+128Gb",
+   "cena": 53570,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/96f382a9aed1c312.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-polo-5-2008-2020-f1-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen POLO 5 2008 - 2020 F1 - 4+64Gb",
+   "cena": 27190,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5fcc8bedad1cfa2d.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-polo-5-2008-2020-f1-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen POLO 5 2008 - 2020 F1 - 6+64Gb",
+   "cena": 31190,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5fcc8bedad1cfa2d.webp"
+   ]
+  }
+ ]
+}

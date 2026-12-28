@@ -1,0 +1,104 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-stepwgn-5-2015-2021",
+   "imya": "Штатная магнитола Teyes CC3L Honda Stepwgn 5 2015-2021",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5c997bf9ed9f520b.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-stepwgn-6-2022",
+   "imya": "Штатная магнитола Teyes CC3L Honda Stepwgn 6 2022",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6347a71bf46bdf04.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-honda-stepwgn-spada-5-right-hand-drive-2015-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Honda Stepwgn Spada 5 Right hand drive 2015-2021 - 6+64Gb",
+   "cena": 48440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bc7e3150726cb28c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-honda-stepwgn-spada-5-right-hand-drive-2015-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Honda Stepwgn Spada 5 Right hand drive 2015-2021 - 8+128Gb",
+   "cena": 53970,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bc7e3150726cb28c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-stepwgn-3-2005-2009-right-hand-drive",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Stepwgn 3 2005 - 2009 Right hand drive",
+   "cena": 62940,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b454f807c674c0ce.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-stepwgn-4-2009-2015-right-hand-drive",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Stepwgn 4 2009 - 2015 Right hand drive",
+   "cena": 56070,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5767c0ce527c04cb.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-stepwgn-5-2015-2021-right-hand-drive",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Stepwgn 5 2015 - 2021 Right hand drive",
+   "cena": 56790,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/184d79f18883c09b.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4l-honda-stepwgn-spada-5-right-hand-drive-2015-2021-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Honda Stepwgn Spada 5 Right hand drive 2015-2021 - 4+64Gb",
+   "cena": 27740,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/503402bec128fdad.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4l-honda-stepwgn-spada-5-right-hand-drive-2015-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Honda Stepwgn Spada 5 Right hand drive 2015-2021 - 6+64Gb",
+   "cena": 30700,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/503402bec128fdad.webp"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,518 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-a-lexus-rx270-rx350-rx450h-al10-iii-3-2008-2015",
+   "imya": "Штатная магнитола Teyes CC3L A Lexus RX270 RX350 RX450h AL10 III 3 2008 - 2015",
+   "cena": 34800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/431653c45342af2d.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-b-lexus-rx270-rx350-rx450h-al10-iii-3-2008-2015",
+   "imya": "Штатная магнитола Teyes CC3L B Lexus RX270 RX350 RX450h AL10 III 3 2008 - 2015",
+   "cena": 36400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f98e080cc0374d56.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-f1-lexus-rx300-xu10-1997-2003",
+   "imya": "Штатная магнитола Teyes CC3L F1 Lexus RX300 XU10 1997 - 2003",
+   "cena": 31600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2823dc760c429c08.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-f2-lexus-rx300-xu10-1997-2003",
+   "imya": "Штатная магнитола Teyes CC3L F2 Lexus RX300 XU10 1997 - 2003",
+   "cena": 37200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c494a8b2794c1e27.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-lexus-rx200t-rx300-rx350-rx350l-rx450h-rx450hl-al20-iv-2020-2021",
+   "imya": "Штатная магнитола Teyes CC3L Lexus RX200t RX300 RX350 RX350l RX450h RX450hl AL20 IV 2020 - 2021",
+   "cena": 41200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fff84316ea54bd36.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-lexus-rx300-rx330-rx350-rx400h-ii-2-2003-2009",
+   "imya": "Штатная магнитола Teyes CC3L Lexus RX300 RX330 RX350 RX400H II 2 2003 - 2009",
+   "cena": 28600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7d80a62be7f4939c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx200t-rx270-rx300-rx350-rx350l-rx450h-al20-iv-2015-2019-rhd",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX200t RX270 RX300 RX350 RX350L RX450h AL20 IV (2015-2019) Правый руль",
+   "cena": 63650,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": []
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx200t-rx300-rx350-rx350l-rx450h-rx450hl-al20-iv-2020-2021",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX200t RX300 RX350 RX350l RX450h RX450hl AL20 IV (2020-2021)",
+   "cena": 57850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b5ac475b965430bc.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-A",
+   "cena": 54650,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/306ff5554d3e620c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-B",
+   "cena": 55050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/35f4508f766fc3ca.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-c",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-C",
+   "cena": 60850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/35f4508f766fc3ca.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-d",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-D",
+   "cena": 57050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/35f4508f766fc3ca.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx300-rx330-rx350-rx400h-2003-2009-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX300 RX330 RX350 RX400H (2003-2009) Тип-A",
+   "cena": 56390,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d19651b5025d002e.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx300-rx330-rx350-rx400h-2003-2009-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX300 RX330 RX350 RX400H (2003-2009) Тип-B",
+   "cena": 58330,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d19651b5025d002e.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx450h-4-al20-2015-2024-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-A",
+   "cena": 54650,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/306ff5554d3e620c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx450h-4-al20-2015-2024-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-B",
+   "cena": 55050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/35f4508f766fc3ca.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx450h-4-al20-2015-2024-type-c",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-C",
+   "cena": 60850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/35f4508f766fc3ca.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx450h-4-al20-2015-2024-type-d",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-D",
+   "cena": 57050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/35f4508f766fc3ca.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-lexus-harrier-rx300-xu10-f1-f2-1997-2003-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Lexus Harrier RX300 XU10 F1 F2 1997-2003 - 6+64Gb F1",
+   "cena": 50440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3f15c2abb1323135.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-lexus-harrier-rx300-xu10-f1-f2-1997-2003-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Lexus Harrier RX300 XU10 F1 F2 1997-2003 - 6+64Gb F2",
+   "cena": 53940,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3f15c2abb1323135.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-lexus-harrier-rx300-xu10-f1-f2-1997-2003-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Lexus Harrier RX300 XU10 F1 F2 1997-2003 - 8+128Gb F1",
+   "cena": 55450,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3f15c2abb1323135.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-lexus-harrier-rx300-xu10-f1-f2-1997-2003-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Lexus Harrier RX300 XU10 F1 F2 1997-2003 - 8+128Gb F2",
+   "cena": 59390,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3f15c2abb1323135.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-lexus-rx300-rx330-rx350-rx400h-toyota-harrier-2003-2009-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Lexus RX300 RX330 RX350 RX400H Toyota harrier 2003-2009 - 6+64Gb",
+   "cena": 48540,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7714c0988303f5cf.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-lexus-rx300-rx330-rx350-rx400h-toyota-harrier-2003-2009-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Lexus RX300 RX330 RX350 RX400H Toyota harrier 2003-2009 - 8+128Gb",
+   "cena": 53990,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7714c0988303f5cf.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx200t-rx270-rx300-rx350-rx350l-rx450h-al20-iv-2015-2019-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX200t RX270 RX300 RX350 RX350L RX450h AL20 IV (2015-2019) Правый руль",
+   "cena": 84500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": []
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx200t-rx300-rx350-rx350l-rx450h-rx450hl-al20-iv-2020-2021",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX200t RX300 RX350 RX350l RX450h RX450hl AL20 IV (2020-2021)",
+   "cena": 78700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8f3938fed96f7c56.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-A",
+   "cena": 75500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/de765052d5633d93.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-B",
+   "cena": 75900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b767384cabdfeae6.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-c",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-C",
+   "cena": 81700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b767384cabdfeae6.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-d",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-D",
+   "cena": 77900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b767384cabdfeae6.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx300-rx330-rx350-rx400h-2003-2009-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX300 RX330 RX350 RX400H (2003-2009) Тип-A",
+   "cena": 77240,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4c0083f476b5ba74.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx300-rx330-rx350-rx400h-2003-2009-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX300 RX330 RX350 RX400H (2003-2009) Тип-B",
+   "cena": 79300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4c0083f476b5ba74.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx450h-4-al20-2015-2024-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-A",
+   "cena": 75500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/de765052d5633d93.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx450h-4-al20-2015-2024-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-B",
+   "cena": 75900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b767384cabdfeae6.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx450h-4-al20-2015-2024-type-c",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-C",
+   "cena": 81700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b767384cabdfeae6.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx450h-4-al20-2015-2024-type-d",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-D",
+   "cena": 77900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b767384cabdfeae6.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-lexus-rx300-rx330-rx350-rx400h-ii-2-2003-2009-for-toyota-harrier-xu30-ii-2-2003-2013",
+   "imya": "Штатная магнитола Teyes CC4 Pro Lexus RX300 RX330 RX350 RX400H II 2 2003 - 2009 For Toyota Harrier XU30 II 2 2003 - 2013",
+   "cena": 66380,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/93ea53cb31c70aba.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-lexus-rx300-xu10-1997-2003-f1f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Lexus RX300 XU10 1997 - 2003 F1F2",
+   "cena": 57550,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3ff77f4298fa0ac8.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4l-lexus-harrier-rx300-xu10-f1-f2-1997-2003-4-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Lexus Harrier RX300 XU10 F1 F2 1997-2003 - 4+64Gb F1",
+   "cena": 31100,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a8005ca68367f378.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4l-lexus-harrier-rx300-xu10-f1-f2-1997-2003-4-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Lexus Harrier RX300 XU10 F1 F2 1997-2003 - 4+64Gb F2",
+   "cena": 33000,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a8005ca68367f378.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4l-lexus-harrier-rx300-xu10-f1-f2-1997-2003-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Lexus Harrier RX300 XU10 F1 F2 1997-2003 - 6+64Gb F1",
+   "cena": 34800,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a8005ca68367f378.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4l-lexus-harrier-rx300-xu10-f1-f2-1997-2003-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Lexus Harrier RX300 XU10 F1 F2 1997-2003 - 6+64Gb F2",
+   "cena": 37010,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a8005ca68367f378.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4l-lexus-rx300-rx330-rx350-rx400h-toyota-harrier-2003-2009-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Lexus RX300 RX330 RX350 RX400H Toyota harrier 2003-2009 - 4+64Gb",
+   "cena": 27600,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/99ad47978a5e33f3.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4l-lexus-rx300-rx330-rx350-rx400h-toyota-harrier-2003-2009-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Lexus RX300 RX330 RX350 RX400H Toyota harrier 2003-2009 - 6+64Gb",
+   "cena": 31610,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/99ad47978a5e33f3.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-lux-one-lexus-rx200t-rx300-rx350-rx350l-rx450h-rx450hl-al20-iv-2020-2021",
+   "imya": "Штатная магнитола Teyes LUX ONE Lexus RX200t RX300 RX350 RX350l RX450h RX450hl AL20 IV 2020 - 2021",
+   "cena": 52400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d4710ffea0c0e09c.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-lux-one-lexus-rx270-rx450h-2008-2015",
+   "imya": "Штатная магнитола Teyes LUX ONE Lexus RX270 RX450h 2008-2015",
+   "cena": 53900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cc75959ebb53a0c0.webp"
+   ]
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-lux-one-lexus-rx300-rx330-rx350-rx400h-ii-2-2003-2009",
+   "imya": "Штатная магнитола Teyes LUX ONE Lexus RX300 RX330 RX350 RX400H II 2 2003 - 2009",
+   "cena": 51200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ec52e8a7872e21cc.webp"
+   ]
+  }
+ ]
+}
