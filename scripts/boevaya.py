@@ -116,6 +116,8 @@ def rebase(text, js=False):
     return re.sub(r'/teyes-sibir-kod(?=["\'?#)\s])', '/', text)
 
 
+ZAKRYTO = '<!--rabota-zakryta-->'  # метка ставится и снимается в scripts/raboty/sborka.py
+RABOTY = set()  # адреса работ нового вида, вышедших в поиск (заполняет main)
 A_HREF = re.compile(r'(<a\b[^>]*?\bhref=)(["\'])(.*?)\2', re.S)
 ROBOTS = re.compile(r'<meta\s+name=["\'](?:robots|googlebot)["\'][^>]*>\s*', re.I)
 
@@ -246,9 +248,14 @@ def main():
             new = w
             canon = re.search(r'<link rel="canonical" href="([^"]+)"', new)
             own = not canon or canon.group(1).rstrip('/') == (SITE + path).rstrip('/')
+            if ZAKRYTO in new:  # готовая страница ждёт своего дня (scripts/raboty): открывается по адресу, но не для поиска и не в карте
+                new = re.sub(r'<head\b[^>]*>', lambda m: m.group(0) + '<meta name="robots" content="noindex" />', new, count=1)
+                own = False
             # в карту – только канонические адреса (сверка 14.12: 74 дубля /store/catalog/<номер>-<марка> → /store/catalog/<марка>)
             if own and not path.startswith(('/order', '/favorites', '/thankpage', '/cart')):
                 pages.append(path)
+                if 'data-tm="rabota"' in new:
+                    RABOTY.add(path)
                 t, h = re.search(r'<title>(.*?)</title>', new, re.S), re.search(r'<h1[^>]*>(.*?)</h1>', new, re.S | re.I)
                 heads[path.rstrip('/') or '/'] = (html.unescape(re.sub(r'<[^>]+>', ' ', t.group(1))) if t else '',
                                                   html.unescape(re.sub(r'<[^>]+>', ' ', h.group(1))) if h else '')
@@ -268,7 +275,7 @@ def main():
     (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /order\nDisallow: /favorites\nDisallow: /thankpage\n'
                                     'Disallow: /*?\nAllow: /*.css\nAllow: /*.js\n\n'
                                     + ''.join(f'Sitemap: {SITE}/{n}\n' for n in ('sitemap.xml', 'sitemap-store.xml', 'sitemap-feeds.xml')), 'utf-8')
-    (OUT / 'llms.txt').write_text(LLMS + llms_magnitoly(heads) + llms_signalizacii(heads), 'utf-8')
+    (OUT / 'llms.txt').write_text(LLMS + llms_magnitoly(heads) + llms_signalizacii(heads) + llms_raboty(heads), 'utf-8')
     fail = PUB / 'fail/index.html'
     if fail.exists():  # своя страница 404 Tilda – тот же вид сайта
         t = fix_links(rebase(ROBOTS.sub('', fail.read_text('utf-8'))), red)
@@ -338,6 +345,16 @@ def llms_magnitoly(heads):
     return ('\n## Магнитолы Teyes по маркам, моделям и кузовам\n'
             'Магнитола Teyes с рамкой от 21 900 ₽, установка от 5 500 ₽, вместе от 27 400 ₽. '
             'На каждой странице – комплекты под кузов и год, цены, замена штатной магнитолы, русификация, наши работы и отзывы.\n'
+            + ''.join(f'- [{" ".join(heads[p][1].split())}]({SITE}{p})\n' for p in ps))
+
+
+def llms_raboty(heads):
+    """Раздел llms.txt про работы мастеров нового вида – только открытые для поиска."""
+    ps = sorted(p for p in heads if p.startswith('/work/') and p in RABOTY)
+    if not ps:
+        return ''
+    return ('\n## Работы мастеров Teyes Sibir\n'
+            'На каждой странице – машина, что поставили, когда, фото по шагам, цены и ответы на вопросы.\n'
             + ''.join(f'- [{" ".join(heads[p][1].split())}]({SITE}{p})\n' for p in ps))
 
 
