@@ -10,7 +10,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/9b671dad7c10e8bc.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc3l-b-lada-granta-2011-2018",
@@ -21,7 +22,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/71f809b75586f3e4.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc3l-lada-granta-2018-2023",
@@ -32,7 +34,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/4c52ddb6ec85979e.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-12-3-lada-granta-2011-2018-f1",
@@ -41,7 +44,8 @@
    "ot": true,
    "est": true,
    "pam": "6/64 или 8/128 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-12-3-lada-granta-2011-2018-f2",
@@ -50,7 +54,8 @@
    "ot": true,
    "est": true,
    "pam": "6/64 или 8/128 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-lada-granta-cross-2018-2023-6-64gb",
@@ -61,7 +66,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/30718ae546f34590.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-lada-granta-cross-2018-2023-8-128gb",
@@ -72,7 +78,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/30718ae546f34590.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-lada-granta-sport-a-1-din-b-2011-2018-6-64gb",
@@ -83,7 +90,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/b32a39ba7d6fde91.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-lada-granta-sport-a-1-din-b-2011-2018-8-128gb",
@@ -94,7 +102,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/b32a39ba7d6fde91.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-pro-12-3-lada-granta-2011-2018-f1",
@@ -103,7 +112,8 @@
    "ot": true,
    "est": true,
    "pam": "8/128 или 12/256 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-pro-12-3-lada-granta-2011-2018-f2",
@@ -112,7 +122,8 @@
    "ot": true,
    "est": true,
    "pam": "8/128 или 12/256 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-pro-lada-granta-cross-2018-2023-12-256gb",
@@ -123,7 +134,8 @@
    "pam": "12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/2f72302e65d55e1a.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-pro-lada-granta-cross-2018-2023-8-128gb",
@@ -134,7 +146,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/2f72302e65d55e1a.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-pro-lada-granta-sport-a-1-din-b-2011-2018-12-256gb",
@@ -145,7 +158,8 @@
    "pam": "12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/dd1d0a83032af589.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4-pro-lada-granta-sport-a-1-din-b-2011-2018-8-128gb",
@@ -156,7 +170,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/dd1d0a83032af589.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4l-lada-granta-cross-2018-2023-4-64gb",
@@ -167,7 +182,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/3bfb7f0c85ac42e2.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4l-lada-granta-cross-2018-2023-6-64gb",
@@ -178,7 +194,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/3bfb7f0c85ac42e2.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4l-lada-granta-sport-a-1-din-b-2011-2018-4-64gb",
@@ -189,7 +206,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/f91a233da5d2125e.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/lada/teyes-cc4l-lada-granta-sport-a-1-din-b-2011-2018-6-64gb",
@@ -200,7 +218,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/f91a233da5d2125e.webp"
-   ]
+   ],
+   "bez_ramki": false
   }
  ]
 }

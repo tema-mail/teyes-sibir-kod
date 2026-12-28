@@ -10,7 +10,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/ed41c0febb82938d.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/nissan/teyes-cc4-12-3-nissan-qashqai-1-j10-2006-2013",
@@ -21,7 +22,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/604b03ccee3ae1ad.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/nissan/teyes-cc4-nissan-qashqai-1-j10-f1-2006-2013-6-64gb",
@@ -32,7 +34,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/a373e593cfea9f45.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/nissan/teyes-cc4-nissan-qashqai-1-j10-f1-2006-2013-8-128gb",
@@ -43,7 +46,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/a373e593cfea9f45.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/nissan/teyes-cc4-pro-12-3-nissan-qashqai-1-j10-2006-2013",
@@ -54,7 +58,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/f128d4c5c1479d3c.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/nissan/teyes-cc4l-nissan-qashqai-1-j10-f1-2006-2013-4-64gb",
@@ -65,7 +70,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/e8cc872a42d735a0.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/nissan/teyes-cc4l-nissan-qashqai-1-j10-f1-2006-2013-6-64gb",
@@ -76,7 +82,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/e8cc872a42d735a0.webp"
-   ]
+   ],
+   "bez_ramki": false
   }
  ]
 }

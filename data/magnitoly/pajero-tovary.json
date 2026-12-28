@@ -10,7 +10,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/c78952c29f8a6221.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc3l-mitsubishi-pajero-3-v70-v60-1999-2006",
@@ -21,7 +22,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/84b546e7fd82ad0f.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc3l-mitsubishi-pajero-4-v80-v90-2006-2014",
@@ -32,7 +34,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/ee481b8ac620bd1b.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-12-3-mitsubishi-pajero-3-v70-v60-1999-2006-f1",
@@ -43,7 +46,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/0b5f5e116525611c.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-12-3-mitsubishi-pajero-3-v70-v60-1999-2006-f2",
@@ -52,7 +56,8 @@
    "ot": true,
    "est": true,
    "pam": "6/64 или 8/128 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-12-3-mitsubishi-pajero-4-v80-v90-2006-2024-type-a",
@@ -63,7 +68,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/31deba681f06863b.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-12-3-mitsubishi-pajero-4-v80-v90-2006-2024-type-b",
@@ -74,7 +80,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/31deba681f06863b.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-12-3-mitsubishi-pajero-4-v80-v90-2006-2024-type-c",
@@ -85,7 +92,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/31deba681f06863b.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-mitsubishi-shogun-pajero-4-v80-v90-2006-2024-6-64gb",
@@ -96,7 +104,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/100d3a856fa895e2.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-mitsubishi-shogun-pajero-4-v80-v90-2006-2024-8-128gb",
@@ -107,7 +116,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/100d3a856fa895e2.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-pro-12-3-mitsubishi-pajero-3-v70-v60-1999-2006-f1",
@@ -118,7 +128,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/d10aa4c57b5ed7ea.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-pro-12-3-mitsubishi-pajero-3-v70-v60-1999-2006-f2",
@@ -127,7 +138,8 @@
    "ot": true,
    "est": true,
    "pam": "8/128 или 12/256 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-pro-12-3-mitsubishi-pajero-4-v80-v90-2006-2024-type-a",
@@ -138,7 +150,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/af7839434d61467f.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-pro-12-3-mitsubishi-pajero-4-v80-v90-2006-2024-type-b",
@@ -149,7 +162,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/af7839434d61467f.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-pro-12-3-mitsubishi-pajero-4-v80-v90-2006-2024-type-c",
@@ -160,7 +174,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/af7839434d61467f.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-pro-mitsubishi-shogun-pajero-4-v80-v90-2006-2024-12-256gb",
@@ -171,7 +186,8 @@
    "pam": "12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/0a5ba00528a4ec95.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4-pro-mitsubishi-shogun-pajero-4-v80-v90-2006-2024-8-128gb",
@@ -182,7 +198,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/0a5ba00528a4ec95.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4l-mitsubishi-shogun-pajero-4-v80-v90-2006-2024-4-64gb",
@@ -193,7 +210,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/fa41ecf91374fd06.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/mitsubishi/teyes-cc4l-mitsubishi-shogun-pajero-4-v80-v90-2006-2024-6-64gb",
@@ -204,7 +222,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/fa41ecf91374fd06.webp"
-   ]
+   ],
+   "bez_ramki": false
   }
  ]
 }

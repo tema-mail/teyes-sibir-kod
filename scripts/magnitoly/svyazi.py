@@ -54,10 +54,17 @@ def vstavit(s, metka, blok, pered):
 
 def hab():
     f = PUB / KOREN.strip('/') / 'index.html'
-    ch = [x for k, im, ku in modeli() for x in [(im, f'{KOREN}/{k}')] + ku]
-    telo = V.sec('teyes-po-modelyam', 'Магнитола Teyes на вашу машину', V.ssylki(ch), 'Цены с установкой, комплекты под кузов и фото наших работ.')
-    f.write_text(vstavit(f.read_text('utf-8'), 'tm-hab', f'<style>{V.CSS}</style><div class="tm"><div class="tm-w">{telo}</div></div>', '<div id="rec781131008"'), 'utf-8')
-    return len(ch)
+    po, n = {}, 0
+    for k, im, ku in modeli():
+        marka, model = im.split(' ', 1)
+        kor = lambda x: x.replace(marka + ' ', '').replace(model + ' ', '')   # «Toyota Corolla 120» → «120»
+        po.setdefault(marka, []).append(f'<li><a href="{S.B}{KOREN}/{k}/">{e(im)}</a>' + ''.join(f'<a href="{S.B}{u}/" aria-label="{e(x)}">{e(kor(x))}</a>' for x, u in ku) + '</li>')
+        n += 1 + len(ku)
+    karty = ''.join(f'<li class="tm-c"><h3>{e(m)}</h3><ul class="tm-hb">{"".join(x)}</ul></li>' for m, x in sorted(po.items(), key=lambda x: (-len(x[1]), x[0])))
+    telo = V.sec('teyes-po-modelyam', 'Магнитола Teyes на вашу машину', f'<ul class="tm-2 tm-2--3">{karty}</ul>', 'Выберите модель или сразу свой кузов: внутри цены с установкой, готовые комплекты и фото работ.')
+    CSS = '.tm-hb{margin-top:10px}.tm-hb li{display:flex;flex-wrap:wrap;gap:0 14px}.tm-hb a{display:inline-flex;align-items:center;min-height:44px;color:#aeb4c2}.tm-hb a:first-child{color:#fff;font-weight:600}.tm-hb a:hover{text-decoration:underline}'
+    f.write_text(vstavit(f.read_text('utf-8'), 'tm-hab', f'<style>{V.CSS}{CSS}</style><div class="tm"><div class="tm-w">{telo}</div></div>', '<div id="rec781131008"'), 'utf-8')
+    return n
 
 
 def statya(k, put, zag=None, desc=None):

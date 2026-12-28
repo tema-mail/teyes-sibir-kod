@@ -10,7 +10,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/6f8160c0609c42e8.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-rav4-xa30-2007-2012-f1",
@@ -21,7 +22,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/e98dec66c592b81d.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-rav4-xa30-2007-2012-f2",
@@ -30,7 +32,8 @@
    "ot": true,
    "est": true,
    "pam": "6/64 или 8/128 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-rav4-xa40-2012-2018-f1",
@@ -41,7 +44,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/f3136782ccb532a7.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-rav4-xa40-2012-2018-f2",
@@ -52,7 +56,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/3387c9029c14520f.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-rav4-5-xa50-2018-2026",
@@ -63,7 +68,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/587e3ea7f207572f.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-rav4-xa30-2007-2012-f1",
@@ -74,7 +80,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/4a29c35869549d8e.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-rav4-xa30-2007-2012-f2",
@@ -83,7 +90,8 @@
    "ot": true,
    "est": true,
    "pam": "8/128 или 12/256 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-rav4-xa40-2012-2018-f1",
@@ -94,7 +102,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/46b63418ea93535e.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-rav4-xa40-2012-2018-f2",
@@ -105,7 +114,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/c4a9e2f2bda2770c.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-rav4-2-ca20-ca20w-xa20-f3-2000-2003",
@@ -116,7 +126,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/1492151ec4c4c2de.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-rav4-2-ca20-ca20w-xa20-f4-2003-2005",
@@ -127,7 +138,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/945394f86293b1f5.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-rav4-3-xa30-f2-2005-2013",
@@ -138,7 +150,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/bea52fdaae7f4deb.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-rav4-4-xa40-5-xa50-left-hand-drive-2012-2018",
@@ -149,7 +162,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/1f9afcea8f135858.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-rav4-5-xa50-2018-2023",
@@ -160,7 +174,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/74bc6f853482f391.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-rav4-3-xa30-f1-2005-2016-6-64gb",
@@ -171,7 +186,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/c6eb201084496a3f.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-rav4-3-xa30-f1-2005-2016-8-128gb",
@@ -182,7 +198,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/c6eb201084496a3f.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-rav4-3-xa30-f2-2005-2013-6-64gb",
@@ -193,7 +210,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/880d5242518f2ede.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-rav4-3-xa30-f2-2005-2013-8-128gb",
@@ -204,7 +222,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/880d5242518f2ede.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-rav4-4-xa40-5-xa50-2012-2018-6-64gb-lhd",
@@ -215,7 +234,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/2822706f5106804a.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-rav4-4-xa40-5-xa50-2012-2018-6-64gb-rhd",
@@ -226,7 +246,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/2822706f5106804a.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-rav4-4-xa40-5-xa50-2012-2018-8-128gb-lhd",
@@ -237,7 +258,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/2822706f5106804a.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-rav4-4-xa40-5-xa50-2012-2018-8-128gb-rhd",
@@ -248,7 +270,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/2822706f5106804a.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-rav4-5-xa50-1-din-f1-2018-2023-6-64gb",
@@ -259,7 +282,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/c0b79d9b0aeeba97.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-rav4-5-xa50-1-din-f1-2018-2023-8-128gb",
@@ -270,7 +294,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/c0b79d9b0aeeba97.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-rav4-3-xa30-f1-2005-2016-4-64gb",
@@ -281,7 +306,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/c3f2f4d1d2c75fd6.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-rav4-3-xa30-f1-2005-2016-6-64gb",
@@ -292,7 +318,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/c3f2f4d1d2c75fd6.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-rav4-3-xa30-f2-2005-2013-4-64gb",
@@ -303,7 +330,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/92ed71d4da5a6449.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-rav4-3-xa30-f2-2005-2013-6-64gb",
@@ -314,7 +342,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/92ed71d4da5a6449.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-rav4-4-xa40-5-xa50-2012-2018-4-64gb-lhd",
@@ -325,7 +354,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/9f8b0553ee5cf5d7.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-rav4-4-xa40-5-xa50-2012-2018-4-64gb-rhd",
@@ -336,7 +366,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/9f8b0553ee5cf5d7.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-rav4-4-xa40-5-xa50-2012-2018-6-64gb-lhd",
@@ -347,7 +378,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/9f8b0553ee5cf5d7.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-rav4-4-xa40-5-xa50-2012-2018-6-64gb-rhd",
@@ -358,7 +390,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/9f8b0553ee5cf5d7.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-rav4-5-xa50-1-din-f1-2018-2023-4-64gb",
@@ -369,7 +402,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/7fd27d8d6e5eb580.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-rav4-5-xa50-1-din-f1-2018-2023-6-64gb",
@@ -380,7 +414,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/7fd27d8d6e5eb580.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-lux-one-toyota-rav4-5-xa50-2018-2023",
@@ -391,7 +426,8 @@
    "pam": "4/32 или 6/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/e4361a26c0f6cfff.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-lux-one-toyota-rav4-xa30-2007-2012",
@@ -402,7 +438,8 @@
    "pam": "4/32 или 6/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/51f90404279633fa.webp"
-   ]
+   ],
+   "bez_ramki": false
   }
  ]
 }

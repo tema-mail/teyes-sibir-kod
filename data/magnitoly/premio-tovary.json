@@ -10,7 +10,8 @@
    "pam": "4/32 или 4/64 или 6/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/3ad500ccd933cd34.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc3l-toyota-allion-premio-2001-2007",
@@ -21,7 +22,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/3392c3217b409d6c.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc3l-toyota-allion-t260-2007-2020",
@@ -32,7 +34,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/0ae3e35488eb7426.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc3l-toyota-premio-t260-2017-2021",
@@ -43,7 +46,8 @@
    "pam": "4/64 или 4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/672e6ad2a33feb76.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-allion-premio-t240-2001-2007",
@@ -54,7 +58,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/97dd9a0c1326539c.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-allion-t260-2007-2020-right-hand-drive",
@@ -65,7 +70,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/fd1bc7d888343c79.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-premio-t260-2017-2021",
@@ -76,7 +82,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/d38bc415126a0984.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-allion-premio-t240-2001-2007-6-64gb",
@@ -87,7 +94,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/c1d14da4f4721f6c.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-allion-premio-t240-2001-2007-8-128gb",
@@ -98,7 +106,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/c1d14da4f4721f6c.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4-toyota-premio-t260-2017-2021",
@@ -109,7 +118,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/e9c3e27a758ebb9d.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-allion-premio-t240-2001-2007-4-64gb",
@@ -120,7 +130,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/ffae49fa1995b3be.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-allion-premio-t240-2001-2007-6-64gb",
@@ -131,7 +142,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/ffae49fa1995b3be.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-premio-t260-2017-2021",
@@ -142,7 +154,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/9a2f09f692ca56df.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-premio-t260-2017-2021",
@@ -153,7 +166,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/9a2f09f692ca56df.webp"
-   ]
+   ],
+   "bez_ramki": false
   }
  ]
 }

@@ -70,12 +70,17 @@ def cena(t):
     return ('от' + NB if t['ot'] else '') + rub(t['cena'])
 
 
+def s_ramkoj(t):
+    """Цена вместе с рамкой: у части карточек CC4 Pro прямо написано «рамка не входит в стоимость»."""
+    return t['cena'] + (RAMKA if t.get('bez_ramki') else 0)
+
+
 def skolko(n):
     return f'{n} комплект' + ('ов' if n % 100 in range(11, 15) or n % 10 in (0, 5, 6, 7, 8, 9) else '' if n % 10 == 1 else 'а')
 
 
 def mini(ts):
-    return min((t['cena'] for t in ts), default=None)
+    return min((s_ramkoj(t) for t in ts), default=None)
 
 
 def tablica(ts, T):
@@ -84,7 +89,7 @@ def tablica(ts, T):
     def tr(t):
         n = f'Teyes {t["l"]}' + (' 12,3″' if t['sh'] and t['l'] != 'LUX ONE' else '')
         return (f'<tr><th scope="row"><a href="{B}{t["put"]}">{n}</a></th><td data-l="Для {T.IM}">{e(t["v"])}</td>'
-                f'<td data-l="Память">{t["pam"] or "в карточке"}</td><td class="c" data-l="Цена"><b>{cena(t)}</b></td></tr>')
+                f'<td data-l="Память">{t["pam"] or "в карточке"}</td><td class="c" data-l="Цена"><b>{cena(t)}</b>{f"<small>+ рамка {rub(RAMKA)}</small>" if t.get("bez_ramki") else ""}</td></tr>')
     return V.tablica(['Комплект', ('Для какого ' if T.ROD == 'm' else 'Для какой ') + T.IM, 'Память', 'Цена'], [tr(t) for t in ts], n=6)
 
 
@@ -108,7 +113,6 @@ class Model:
         s.data, s.ts = d['snyato'], [x for t in d['tovary'] if t['est'] and (x := razbor(t, s.T))]
         s.gu = json.loads((s.dir / 'linejki.json').read_text('utf-8'))['linejki']
         assert set(s.gu) == set(LIN), 'линейки в данных и на странице разошлись'
-        s.usil = getattr(s.T, 'USIL', 'JBL')   # марка штатного усилителя; '' – у машины его не бывает
         s.kuz = {k['id']: k for k in s.T.KUZOVA}
         lishnie = {t['k'] for t in s.ts} ^ {k['id'] for k in s.T.KUZOVA if not k.get('bez_komplektov')}
         assert not lishnie, ('кузова в данных и в текстах разошлись', lishnie)
@@ -118,19 +122,25 @@ class Model:
         est = lambda u: (R / 'public' / u.strip('/') / 'index.html').exists()
         a = '/services/alarm_installation'
         s.sign = next(u for u in (getattr(s.T, 'SIGN', f'{a}/{s.T.MS}/{s.T.SLUG}'), f'{a}/{s.T.MS}', a) if est(u))
-        s.works = f'/works/{s.T.MS}' if est(f'/works/{s.T.MS}') else None
+        w = R / f'public/works/{s.T.MS}/index.html'   # раздел без единой работы этой марки (Volkswagen) – не ссылаемся
+        s.works = f'/works/{s.T.MS}' if w.exists() and re.search(rf'href="{B}/(?!works|assets)[^"]*{s.T.MS}', w.read_text('utf-8')) else None
         s.sosedi = [(f'Магнитола на {t.IM}', t.K) for t in vse_teksty() if t.MS == s.T.MS and t.SLUG != s.T.SLUG and est(t.K)]
+
+    def usil(s, k):
+        """Марка штатного усилителя: одна на модель или словарь по кузовам ('' – главная); '' в ответе – у машины его не бывает."""
+        u = getattr(s.T, 'USIL', 'JBL')
+        return u.get(k, '') if isinstance(u, dict) else u
 
     def po(s, k):
         return [t for t in s.ts if not k or t['k'] == k]
 
     def ot(s, l, k):
         """Цена и карточка линейки: готовый комплект под кузов, а если его нет – магнитола плюс рамка."""
-        x = min((t for t in s.po(k) if iz_lin(t, l)), key=lambda t: t['cena'], default=None)
-        return (x['cena'], x['put']) if x else (s.gu[l]['cena'] + RAMKA, s.gu[l]['put'])
+        x = min((t for t in s.po(k) if iz_lin(t, l)), key=s_ramkoj, default=None)
+        return (s_ramkoj(x), x['put']) if x else (s.gu[l]['cena'] + RAMKA, s.gu[l]['put'])
 
     def mini(s, k):
-        return min([s.ot(l, k)[0] for l in LIN] + [t['cena'] for t in s.po(k)])
+        return min([s.ot(l, k)[0] for l in LIN] + [s_ramkoj(t) for t in s.po(k)])
 
     def linejki(s, k):
         return V.linejki([(imya_l(l), s.gu[l]['foto'][0].replace(SITE, ''), *LIN[l], *s.ot(l, k)) for l in LIN])
@@ -164,16 +174,16 @@ class Model:
         p['vash'] = (s.r('вашу ', 'ваш ') + IM, s.r('вашей ', 'вашего ') + IM)
         p['imya'] = f'Установка магнитолы Teyes на {imya}'
         p['kroshki'] = [('Главная', '/'), ('Установка Teyes', '/services/installation_teyes'), (polno, s.T.K if k else None)] + ([(ku['imya'], None)] if k else [])
-        mn = s.mini(k)
+        mn, usil = s.mini(k), s.usil(k)
         fk = [('Цена', f'магнитола с рамкой от {rub(mn)}, вместе с установкой от {rub(mn + USTANOVKA)}'), ('Кто ставит', f'{aeo.BREND} – официальный дилер и сертифицированный сервис Teyes в Новосибирске'), ('Что даёт', 'замена штатной магнитолы, меню на русском, навигация, интернет, приложения и камеры'),
               ('Для каких машин', ku['gody'] + ' годов' if k else ', '.join(f'{x["imya"]} ({x["gody"]})' for x in s.T.KUZOVA)),
-              ('Что прислать для подбора', 'год, фото панели с включённым зажиганием' + (f', есть ли надпись {s.usil} на динамиках' if s.usil else '')),
+              ('Что прислать для подбора', 'год, фото панели с включённым зажиганием' + (f', есть ли надпись {usil} на динамиках' if usil else '')),
               ('Где и когда', f'{aeo.BREND}, {aeo.ADRES}; пн–пт с 11:00 до 19:00; +7 (995) 437-92-66')]
         im = ku['imya'] if k else IM
         st = [(f'от{NB}{rub(mn + USTANOVKA)}', f'Магнитола на {im} вместе с установкой'), (f'от{NB}{rub(mn)}', 'Магнитола Teyes с рамкой'), (f'от{NB}{rub(USTANOVKA)}', 'Установка магнитолы')]
         cta1 = V.cta('Не нужно гадать, какая Teyes вам подойдёт', f'Оставьте заявку: менеджер объяснит разницу между моделями именно для {s.r("вашей", "вашего")} {IM} и под ваши задачи.', 'Оставить заявку')
         cta2 = V.cta('Узнайте точную стоимость под ваше авто', 'Скажите год и комплектацию. Посчитаем магнитолу, рамку и установку одной суммой.', 'Узнать точную стоимость')
-        nt = f'<p class="tm-n">{tip(f"Камеры, {f'адаптер под {s.usil}' if s.usil else 'адаптеры'} и сложную проводку считаем отдельно. Сумму называем до приезда, по фото панели.")}</p>'
+        nt = f'<p class="tm-n">{tip(f"Камеры, {f'адаптер под {usil}' if usil else 'адаптеры'} и сложную проводку считаем отдельно. Сумму называем до приезда, по фото панели.")}</p>'
         zr = BL.zamena(imya, s.T.ZAMENA[k]) + BL.rusifikaciya(imya, s.T.RUS[k]) + BL.diler(s.r('вашу ', 'ваш ') + IM)
         if k:
             sred = zr + (V.sec('mg-vybor', p['vybor']['zag'], V.dva(p['vybor']['kart']), p['vybor']['vstup']) if p.get('vybor') else '') \
@@ -202,7 +212,7 @@ class Model:
             if x['@type'] == 'Service':
                 x.update(serviceType='Установка магнитолы', image=SITE + FOTO + p['geroy'] + '.webp', offers=[
                     {'@type': 'Offer', 'name': 'Установка магнитолы', 'url': U, 'priceSpecification': {'@type': 'PriceSpecification', 'minPrice': USTANOVKA, 'priceCurrency': 'RUB'}},
-                    {'@type': 'AggregateOffer', 'name': 'Комплекты Teyes', 'url': U + ('#mg-kompl' if k else '#mg-svod'), 'lowPrice': s.mini(k), 'highPrice': max(t['cena'] for t in ts), 'offerCount': len(ts) + sum(not any(iz_lin(t, l) for t in ts) for l in LIN), 'priceCurrency': 'RUB'}])
+                    {'@type': 'AggregateOffer', 'name': 'Комплекты Teyes', 'url': U + ('#mg-kompl' if k else '#mg-svod'), 'lowPrice': s.mini(k), 'highPrice': max(map(s_ramkoj, ts)), 'offerCount': len(ts) + sum(not any(iz_lin(t, l) for t in ts) for l in LIN), 'priceCurrency': 'RUB'}])
             if x['@type'] == 'WebPage':
                 x.update(primaryImageOfPage=SITE + FOTO + p['geroy'] + '.webp', datePublished=s.data)
         return '<script type="application/ld+json">' + json.dumps(baza, ensure_ascii=False).replace('</', '<\\/') + '</script>'

@@ -10,7 +10,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/5c997bf9ed9f520b.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/honda/teyes-cc3l-honda-stepwgn-6-2022",
@@ -21,7 +22,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/6347a71bf46bdf04.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/honda/teyes-cc4-honda-stepwgn-spada-5-right-hand-drive-2015-2021-6-64gb",
@@ -32,7 +34,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/bc7e3150726cb28c.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/honda/teyes-cc4-honda-stepwgn-spada-5-right-hand-drive-2015-2021-8-128gb",
@@ -43,7 +46,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/bc7e3150726cb28c.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/honda/teyes-cc4-pro-honda-stepwgn-3-2005-2009-right-hand-drive",
@@ -54,7 +58,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/b454f807c674c0ce.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/honda/teyes-cc4-pro-honda-stepwgn-4-2009-2015-right-hand-drive",
@@ -65,7 +70,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/5767c0ce527c04cb.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/honda/teyes-cc4-pro-honda-stepwgn-5-2015-2021-right-hand-drive",
@@ -76,7 +82,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/184d79f18883c09b.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/honda/teyes-cc4l-honda-stepwgn-spada-5-right-hand-drive-2015-2021-4-64gb",
@@ -87,7 +94,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/503402bec128fdad.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/honda/teyes-cc4l-honda-stepwgn-spada-5-right-hand-drive-2015-2021-6-64gb",
@@ -98,7 +106,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/503402bec128fdad.webp"
-   ]
+   ],
+   "bez_ramki": false
   }
  ]
 }

@@ -39,7 +39,7 @@ im = ImageOps.exif_transpose(Image.open(f)).convert('RGB')
 vid = kadr[0] if len(kadr) == 1 else ''
 if vid:
     k = im.width / 720
-    kadr = [round(x * k) for x in dict(kart=(108, 112, 504, 378), shirok=(60, 112, 600, 378), ramka=(30, 160, 660, 405))[vid]]
+    kadr = [round(x * k) for x in dict(kart=(108, 124, 504, 366), shirok=(60, 124, 600, 366), ramka=(30, 160, 660, 405))[vid]]
 if kadr:
     x, y, w, h = map(int, kadr)
     assert x >= 0 and y >= 0 and x + w <= im.width and y + h <= im.height, f'кадр вышел за край {im.size}'

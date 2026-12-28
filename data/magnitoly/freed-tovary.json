@@ -10,7 +10,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/6775518249daa282.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/honda/teyes-cc3l-r-honda-freed-1-2008-2016",
@@ -21,7 +22,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/4a299b240fae1818.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/honda/teyes-cc4-honda-freed-1-2008-2016-6-64gb",
@@ -32,7 +34,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/dec5a3a7e25cb4f2.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/honda/teyes-cc4-honda-freed-1-2008-2016-8-128gb",
@@ -43,7 +46,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/dec5a3a7e25cb4f2.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/honda/teyes-cc4-pro-honda-freed-1-right-hand-drive-1-din-2008-2016",
@@ -54,7 +58,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/e654d03782f7f167.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/honda/teyes-cc4-pro-honda-freed-2-2016-2020",
@@ -65,7 +70,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/cef7c81f1290f989.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/honda/teyes-cc4l-honda-freed-1-2008-2016-4-64gb",
@@ -76,7 +82,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/f183e452089aad04.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/honda/teyes-cc4l-honda-freed-1-2008-2016-6-64gb",
@@ -87,7 +94,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/f183e452089aad04.webp"
-   ]
+   ],
+   "bez_ramki": false
   }
  ]
 }

@@ -10,7 +10,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/d3b5c15481d2ec3e.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc3l-b-hyundai-solaris-2-2017-2020",
@@ -21,7 +22,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/b2dcf47c4a66ab70.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-accent-3-2006-2011",
@@ -32,7 +34,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/4a7a82857a2c524d.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-accent-ii-2-lc2-1999-2012",
@@ -43,7 +46,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/cb8cecfd034bb655.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-solaris-1-2010-2016",
@@ -54,7 +58,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/5f1cda2d60dc83ff.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-solaris-2-ii-2020-2021",
@@ -65,7 +70,8 @@
    "pam": "4/32 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/9c87387cd599ef51.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-solaris-1-2010-2016-f1",
@@ -76,7 +82,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/83c60b6f3a948d95.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-solaris-1-2010-2016-f2",
@@ -87,7 +94,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/d60da675832ef5be.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-solaris-1-2010-2016-f3",
@@ -96,7 +104,8 @@
    "ot": true,
    "est": true,
    "pam": "6/64 или 8/128 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-solaris-2-2017-2020-type-a",
@@ -107,7 +116,8 @@
    "pam": "6/64 или 8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/906f2702b42a62b7.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-solaris-2-2017-2020-type-b",
@@ -116,7 +126,8 @@
    "ot": true,
    "est": true,
    "pam": "6/64 или 8/128 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-hyundai-solaris-2-f1-2017-2020-6-64gb",
@@ -127,7 +138,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/f3dc60863bc7b024.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-hyundai-solaris-2-f1-2017-2020-8-128gb",
@@ -138,7 +150,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/f3dc60863bc7b024.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-hyundai-solaris-f1-2010-2016-6-64gb",
@@ -149,7 +162,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/6f3c72b5cd7d8dae.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-hyundai-solaris-f1-2010-2016-8-128gb",
@@ -160,7 +174,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/6f3c72b5cd7d8dae.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-hyundai-verna-solaris-2-ii-2020-2021-6-64gb",
@@ -171,7 +186,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/e12747f0b97b1fe9.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-hyundai-verna-solaris-2-ii-2020-2021-8-128gb",
@@ -182,7 +198,8 @@
    "pam": "8/128 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/e12747f0b97b1fe9.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-solaris-1-2010-2016-f1",
@@ -193,7 +210,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/d3f89d50ae55fbe9.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-solaris-1-2010-2016-f2",
@@ -204,7 +222,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/1b9544ae7cdb0275.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-solaris-1-2010-2016-f3",
@@ -213,7 +232,8 @@
    "ot": true,
    "est": true,
    "pam": "8/128 или 12/256 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-solaris-2-2017-2020-type-a",
@@ -224,7 +244,8 @@
    "pam": "8/128 или 12/256 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/ff44c521f4f31eb9.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-solaris-2-2017-2020-type-b",
@@ -233,7 +254,8 @@
    "ot": true,
    "est": true,
    "pam": "8/128 или 12/256 ГБ",
-   "foto": []
+   "foto": [],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-accent-3-2006-2011",
@@ -244,7 +266,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/98b27a70d757af95.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-accent-ii-2-lc2-1999-2012",
@@ -255,7 +278,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/8206b513d19d4048.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-solaris-2-f1-2017-2020",
@@ -266,7 +290,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/05b7ca88e2a31217.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-solaris-2-ii-2020-2021",
@@ -277,7 +302,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/9b6523a2646264ba.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-solaris-f1-2010-2016",
@@ -288,7 +314,8 @@
    "pam": "",
    "foto": [
     "https://teyes-sibir.ru/img/p/df52330a580fc71e.webp"
-   ]
+   ],
+   "bez_ramki": true
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-solaris-2-f1-2017-2020-4-64gb",
@@ -299,7 +326,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/ce161e78cb0159ee.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-solaris-2-f1-2017-2020-6-64gb",
@@ -310,7 +338,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/ce161e78cb0159ee.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-solaris-f1-2010-2016-4-64gb",
@@ -321,7 +350,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/e03f9bc5e1bfe31e.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-solaris-f1-2010-2016-6-64gb",
@@ -332,7 +362,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/e03f9bc5e1bfe31e.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-verna-solaris-2-ii-2020-2021-4-64gb",
@@ -343,7 +374,8 @@
    "pam": "4/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/57784ce239344de5.webp"
-   ]
+   ],
+   "bez_ramki": false
   },
   {
    "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-verna-solaris-2-ii-2020-2021-6-64gb",
@@ -354,7 +386,8 @@
    "pam": "6/64 ГБ",
    "foto": [
     "https://teyes-sibir.ru/img/p/57784ce239344de5.webp"
-   ]
+   ],
+   "bez_ramki": false
   }
  ]
 }

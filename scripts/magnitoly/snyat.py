@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Снимок комплектов модели из карточек магазина: python3 scripts/magnitoly/snyat.py toyota camry [регулярка адреса] → data/magnitoly/<модель>-tovary.json"""
+"""Снимок комплектов модели из карточек магазина: python3 scripts/magnitoly/snyat.py toyota camry [регулярка адреса] → data/magnitoly/<модель>-tovary.json
+Обновить цены у всех снятых моделей: python3 scripts/magnitoly/snyat.py --obnovit"""
 import datetime, html, json, pathlib, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -28,7 +29,8 @@ def kartochka(u):
                 cena = o.get('price') or o.get('lowPrice')
                 img = x.get('image') or []
                 return dict(put=u.replace(SITE, ''), imya=x['name'], cena=int(float(cena)), ot=bool(o.get('highPrice')),
-                            est='InStock' in o.get('availability', ''), pam=pamyat(s), foto=(img if isinstance(img, list) else [img])[:1])
+                            est='InStock' in o.get('availability', ''), pam=pamyat(s), foto=(img if isinstance(img, list) else [img])[:1],
+                            bez_ramki=bool(re.search(r'рамка[^.<]{0,80}не вход', s, re.I)))
     raise SystemExit(f'нет цены: {u}')   # пропуск комплекта молча = неверное «от» на странице
 
 
@@ -42,7 +44,17 @@ def linejki():
     return t
 
 
+def zapisat(f, t):
+    f.write_text(json.dumps(dict(snyato=str(datetime.date.today()), tovary=t), ensure_ascii=False, indent=1), 'utf-8')
+    print(len(t), 'комплектов, без рамки', sum(x['bez_ramki'] for x in t), '→', f.relative_to(R))
+
+
 if __name__ == '__main__':
+    if sys.argv[1:] == ['--obnovit']:
+        for f in sorted((R / 'data/magnitoly').glob('*-tovary.json')):
+            with ThreadPoolExecutor(6) as p:
+                zapisat(f, list(p.map(kartochka, [SITE + t['put'] for t in json.loads(f.read_text('utf-8'))['tovary']])))
+        raise SystemExit
     marka, model = sys.argv[1:3]
     reg = sys.argv[3] if len(sys.argv) > 3 else model
     (R / 'data/magnitoly/linejki.json').write_text(json.dumps(dict(snyato=str(datetime.date.today()), linejki=linejki()), ensure_ascii=False, indent=1), 'utf-8')
@@ -50,6 +62,4 @@ if __name__ == '__main__':
     with ThreadPoolExecutor(6) as p:
         t = list(p.map(kartochka, us))
     assert t, 'комплектов не найдено'
-    f = R / f'data/magnitoly/{model}-tovary.json'
-    f.write_text(json.dumps(dict(snyato=str(datetime.date.today()), tovary=t), ensure_ascii=False, indent=1), 'utf-8')
-    print(len(t), 'комплектов →', f.relative_to(R))
+    zapisat(R / f'data/magnitoly/{model}-tovary.json', t)
