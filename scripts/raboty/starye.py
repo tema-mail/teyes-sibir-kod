@@ -140,11 +140,29 @@ def gotovo():
 MERTV = r'https?://(?:cases|articles)\.(?:xn--80aegbamtybgbg2atc|сеоконтентзавод)[^"\'\s<>)]*'
 
 
+MASTER = 'article-service-expert-teyes-sibir-v1'
+# Замер 28.12.2026 на 390 и 1440: у этих кадров в стилях страницы нет высоты, атрибут height тянет фото. Страница → файл
+RASTYANUTO = {'work/bmw/ustanovka-teyes-lux-one-bmw-x5-e70-novosibirsk': MASTER, 'work/lexus/ustanovka-teyes-lux-one-lexus-rx-novosibirsk-case-94': MASTER,
+              'work/toyota/ustanovka-teyes-lux-one-toyota-harrier-novosibirsk': MASTER,
+              **{f'work/{m}/{x}': x + '-1' for m, x in (('honda', 'ustanovka-teyes-cc3-2k-honda-vezel-1-novosibirsk'), ('toyota', 'ustanovka-teyes-cc3-2k-toyota-camry-novosibirsk'),
+                                                         ('toyota', 'ustanovka-teyes-cc3-l-toyota-rav-4-novosibirsk'))}}
+SNYATO = '<!--snyato-->'
+
+
+def rovno(t, stranitsa):
+    f = RASTYANUTO.get(stranitsa)
+    return re.sub(r'<img (?=[^>]*' + re.escape(PAPKA + f) + r'\.webp)(?![^>]*style=)', '<img style="height:auto" ', t) if f else t
+
+
 def pusto(t):
     """Файл пропал совсем: убираем рамку целиком, в разметке для поиска ставим первое живое фото страницы."""
-    t = re.sub(r'<figure\b(?:(?!</?figure\b).)*?</figure>', lambda m: '' if re.search(r'src=["\']' + MERTV, m[0]) else m[0], t, flags=re.S)
-    t = re.sub(r'<a\b[^>]*href=["\']' + MERTV + r'(?:(?!</a>).)*</a>', '', t, flags=re.S)
-    t = re.sub(r'<img\b[^>]*src=["\']' + MERTV + r'[^>]*>', '', t)
+    t = re.sub(r'<figure\b(?:(?!</?figure\b).)*?</figure>', lambda m: SNYATO if re.search(r'src=["\']' + MERTV, m[0]) else m[0], t, flags=re.S)
+    t = re.sub(r'<a\b[^>]*href=["\']' + MERTV + r'(?:(?!</a>).)*</a>', SNYATO, t, flags=re.S)
+    t = re.sub(r'<img\b[^>]*src=["\']' + MERTV + r'[^>]*>', SNYATO, t)
+    n = 1
+    while n:   # рамка, в которой ничего не осталось, уходит вместе с кадром
+        t, n = re.subn(r'<(div|p|li|span|button|picture)\b[^>]*>\s*(?:' + SNYATO + r'\s*)+</\1>', SNYATO, t)
+    t = t.replace(SNYATO, '')
     zh = re.search(re.escape(B + PAPKA) + r'[^"\'\s<>)&]+', t)
     og = re.search(r'property="og:image" content="([^"]+)"', t)
     zamena = SITE + zh[0][len(B):] if zh else og and og[1]
@@ -168,7 +186,7 @@ def zamenit(boy):
         c = len(pat.findall(t))
         vzyali |= {kakoy[x] for x in pat.findall(t)}
         t = re.sub(r'<script type="application/ld\+json">.*?</script>|<meta [^>]*>|<link [^>]*>', polno, t, flags=re.S)
-        t = pusto(pat.sub(lambda q: B + kakoy[q[0]], t))
+        t = rovno(pusto(pat.sub(lambda q: B + kakoy[q[0]], t)), f.parent.relative_to(R / 'public').as_posix())
         st += 1; zam += c
         celye += not re.search(r'(?:cases|articles)\.(?:xn--80aegbamtybgbg2atc|сеоконтентзавод)', t)
         if boy:
