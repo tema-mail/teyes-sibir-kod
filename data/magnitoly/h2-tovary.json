@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/hummer/teyes-cc3l-hummer-h2-2007-2009",
+   "imya": "Штатная магнитола Teyes CC3L Hummer H2 2007-2009",
+   "cena": 30600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8a5f40dc81949f6f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hummer/teyes-cc3-2k-hummer-h2-e85-2007-2009",
+   "imya": "Штатная магнитола Teyes CC3 2K Hummer H2 E85 2007 - 2009",
+   "cena": 43300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/318c285f30d70d70.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

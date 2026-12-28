@@ -1,0 +1,125 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/greatwall/teyes-cc3l-great-wall-hover-haval-h5-1-2010-2017",
+   "imya": "Штатная магнитола Teyes CC3L Great Wall Hover Haval H5 1 2010 - 2017",
+   "cena": 27800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6ca43ee5a3fa003b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/greatwall/teyes-cc3-2k-great-wall-hover-haval-h3-h5-2011-2016",
+   "imya": "Штатная магнитола Teyes CC3 2K Great Wall Hover Haval H3 H5 2011 - 2016",
+   "cena": 39200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8a716cd9aeeb9a74.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/haval/teyes-cc3l-haval-h3-h5-2011-2016",
+   "imya": "Штатная магнитола Teyes CC3L Haval H3 H5 2011-2016",
+   "cena": 28600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8b71a6787ae6b7d5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/haval/teyes-cc3-2k-haval-h5-2010-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K Haval H5 2010 - 2017",
+   "cena": 41300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a7001a8de2d0bc1a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/greatwall/teyes-cc4l-great-wall-haval-h3-h5-2011-2016-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L GREAT WALL Haval H3 H5 2011-2016 - 4+64Gb",
+   "cena": 26800,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c72537d5b3dcd316.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/greatwall/teyes-cc4-great-wall-haval-h3-h5-2011-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 GREAT WALL Haval H3 H5 2011-2016 - 6+64Gb",
+   "cena": 47740,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/13902dadb842bf34.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/greatwall/teyes-cc4-pro-great-wall-haval-h3-h5-2011-2016-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro GREAT WALL Haval H3 H5 2011-2016 - 8+128Gb",
+   "cena": 57450,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/df0d382eaa015b69.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/greatwall/teyes-cc4-great-wall-haval-h3-h5-2011-2016-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 GREAT WALL Haval H3 H5 2011-2016 - 8+128Gb",
+   "cena": 53190,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/13902dadb842bf34.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/greatwall/teyes-cc4l-great-wall-haval-h3-h5-2011-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L GREAT WALL Haval H3 H5 2011-2016 - 6+64Gb",
+   "cena": 30810,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c72537d5b3dcd316.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/greatwall/teyes-cc4-pro-great-wall-haval-h3-h5-2011-2016-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro GREAT WALL Haval H3 H5 2011-2016 - 12+256Gb",
+   "cena": 70880,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/df0d382eaa015b69.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

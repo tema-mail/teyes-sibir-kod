@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/greatwall/teyes-cc4-12-3-great-wall-haval-jolion-2021-2023-split",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Great Wall Haval Jolion (2021-2023) (split)",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/31a269f684fa4af6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/greatwall/teyes-cc4-pro-12-3-great-wall-haval-jolion-2021-2023-split",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Great Wall Haval Jolion (2021-2023) (split)",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/acf91e1087d6365b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

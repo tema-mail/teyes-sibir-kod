@@ -1,0 +1,141 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/geely/teyes-cc3l-geely-atlas-nl-3-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3L Geely Atlas NL-3 2016 - 2020",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7c79b58b65b6ae3b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc3-2k-geely-atlas-nl-3-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3 2K Geely Atlas NL-3 2016 - 2020",
+   "cena": 41800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/03b8e902059bfdce.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc4-12-3-geely-atlas-nl-3-2016-2022-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Geely Atlas NL-3 (2016-2022) Тип-A",
+   "cena": 50050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc4-12-3-geely-atlas-nl-3-2016-2022-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Geely Atlas NL-3 (2016-2022) Тип-B",
+   "cena": 51150,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc4-pro-12-3-geely-atlas-nl-3-2016-2022-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Geely Atlas NL-3 (2016-2022) Тип-A",
+   "cena": 70900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc4-pro-12-3-geely-atlas-nl-3-2016-2022-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Geely Atlas NL-3 (2016-2022) Тип-B",
+   "cena": 72000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc4l-geely-emgrand-x7-sport-atlas-nl-3-2016-2020-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Geely Emgrand X7 Sport Atlas NL-3 2016-2020 - 4+64Gb",
+   "cena": 27840,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5d76df37624fa7ab.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc4-geely-emgrand-x7-sport-atlas-nl-3-2016-2020-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Geely Emgrand X7 Sport Atlas NL-3 2016-2020 - 6+64Gb",
+   "cena": 48780,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/07a69092db811b24.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc4-pro-geely-emgrand-x7-sport-atlas-nl-3-2016-2020-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Geely Emgrand X7 Sport Atlas NL-3 2016-2020 - 12+256Gb",
+   "cena": 71920,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ba9005349eca68c8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc4-pro-geely-emgrand-x7-sport-atlas-nl-3-2016-2020-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Geely Emgrand X7 Sport Atlas NL-3 2016-2020 - 8+128Gb",
+   "cena": 58490,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ba9005349eca68c8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc4-geely-emgrand-x7-sport-atlas-nl-3-2016-2020-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Geely Emgrand X7 Sport Atlas NL-3 2016-2020 - 8+128Gb",
+   "cena": 54230,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/07a69092db811b24.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc4l-geely-emgrand-x7-sport-atlas-nl-3-2016-2020-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Geely Emgrand X7 Sport Atlas NL-3 2016-2020 - 6+64Gb",
+   "cena": 31850,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5d76df37624fa7ab.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/gac/teyes-cc3l-gac-gazelle-busines-2010-2021",
+   "imya": "Штатная магнитола Teyes CC3L GAC Gazelle Busines 2010 - 2021",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2f5497e75188e84f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/gaz/teyes-cc3-2k-gaz-gazelle-busines-2010-2021",
+   "imya": "Штатная магнитола Teyes CC3 2K GAZ Gazelle Busines 2010 - 2021",
+   "cena": 41500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/87f092126638af96.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/gaz/teyes-cc4-12-3-gaz-gazelle-busines-2010-2022-with-climate-with-rgb-vents",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" GAZ Gazelle Busines (2010-2022) (авто с клим., с RGB деф.)",
+   "cena": 54550,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/gaz/teyes-cc4-pro-12-3-gaz-gazelle-busines-2010-2022-with-climate-with-rgb-vents",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" GAZ Gazelle Busines (2010-2022) (авто с клим., с RGB деф.)",
+   "cena": 75400,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/gaz/teyes-cc4l-gaz-gazelle-busines-f2-2010-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L GAZ Gazelle Busines F2 2010-2021 - 6+64Gb",
+   "cena": 30770,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e919f171c65a35b7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/gaz/teyes-cc4l-gaz-gazelle-busines-f2-2010-2021-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L GAZ Gazelle Busines F2 2010-2021 - 4+64Gb",
+   "cena": 26760,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e919f171c65a35b7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/gaz/teyes-cc4-pro-gaz-gazelle-busines-f2-2010-2021-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro GAZ Gazelle Busines F2 2010-2021 - 12+256Gb",
+   "cena": 70840,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b9ac5572917469e7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/gaz/teyes-cc4-gaz-gazelle-busines-f2-2010-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 GAZ Gazelle Busines F2 2010-2021 - 6+64Gb",
+   "cena": 47700,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/94d8acb13664ed98.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/gaz/teyes-cc4-gaz-gazelle-busines-f2-2010-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 GAZ Gazelle Busines F2 2010-2021 - 8+128Gb",
+   "cena": 53150,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/94d8acb13664ed98.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/gaz/teyes-cc4-pro-gaz-gazelle-busines-f2-2010-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro GAZ Gazelle Busines F2 2010-2021 - 8+128Gb",
+   "cena": 57410,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b9ac5572917469e7.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

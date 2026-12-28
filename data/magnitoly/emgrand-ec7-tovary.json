@@ -1,0 +1,101 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/geely/teyes-cc3l-geely-emgrand-ec7-1-2016-2018",
+   "imya": "Штатная магнитола Teyes CC3L Geely Emgrand EC7 1 2016 - 2018",
+   "cena": 29000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fc98fab3bf87aca0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc3l-geely-emgrand-ec7-2009-2016",
+   "imya": "Штатная магнитола Teyes CC3L Geely Emgrand EC7 2009-2016",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/817d7b0ba8f76038.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc3l-f1-geely-gs-emgrand-ec7-1-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3L F1 Geely GS Emgrand EC7 1 2016 - 2020",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cafa0f9f9a648689.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc3l-f2-geely-gs-emgrand-ec7-1-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3L F2 Geely GS Emgrand EC7 1 2016 - 2020",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2da0e8699b8b3974.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc3-2k-geely-emgrand-ec7-1-2009-2016",
+   "imya": "Штатная магнитола Teyes CC3 2K Geely Emgrand EC7 1 2009 - 2016",
+   "cena": 42000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8ad2df6e11d67451.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc3-2k-geely-emgrand-ec7-1-2016-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K Geely Emgrand EC7 1 2016 - 2018",
+   "cena": 42200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/89442e95da9642c4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc3-2k-f1-geely-gs-emgrand-ec7-1-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Geely GS Emgrand EC7 1 2016 - 2020",
+   "cena": 41400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a4ade8ecc50a9b7c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc3-2k-f2-geely-gs-emgrand-ec7-1-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Geely GS Emgrand EC7 1 2016 - 2020",
+   "cena": 41400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/28d8af50bb59fc06.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

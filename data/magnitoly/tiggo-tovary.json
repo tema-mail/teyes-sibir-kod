@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/chery/teyes-cc3l-chery-tiggo-t11-2005-2013",
+   "imya": "Штатная магнитола Teyes CC3L Chery Tiggo T11 2005-2013",
+   "cena": 27700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/38f1a4ecbac69d8b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3-2k-chery-tiggo-t11-1-2005-2013",
+   "imya": "Штатная магнитола Teyes CC3 2K Chery Tiggo T11 1 2005 - 2013",
+   "cena": 40500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ef4823912defc36a.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

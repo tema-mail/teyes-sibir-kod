@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/greatwall/teyes-cc3l-great-wall-hover-haval-h9-2014-2020",
+   "imya": "Штатная магнитола Teyes CC3L Great Wall Hover Haval H9 2014 - 2020",
+   "cena": 23950,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2271634c6f485120.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/haval/teyes-cc3-2k-haval-h9-2014-2020",
+   "imya": "Штатная магнитола Teyes CC3 2K Haval H9 2014 - 2020",
+   "cena": 45500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c0fb0969f7d76638.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
