@@ -38,8 +38,8 @@ for i, T in Z.RABOTY.items():
     if 'class="rb-kto"' not in t or f'datetime="{T["data"]}"' not in t:
         err.append(f'{i}: наверху нет, когда и кто делал')
     # камеры под зеркалами – всегда 360 и главная услуга; услуга стоит в title, H1, первом абзаце и ключах
-    slovo = {'360': r'360|кругов', 'zvuk': r'автозвук', 'park': r'камер.*парктроник|парктроник', 'gu': r'Teyes', 'mag': r'Teyes', 'oem360': r'360|кругов', 'sign': r'сигнализац', 'shum': r'шумоизоляц'}[T['gl']]
-    if 'mirror' in ' '.join(x[2] for x in T['shagi']) and T['gl'] not in ('360', 'oem360') and 'odna_kamera' not in T:   # odna_kamera – в записи мастера прямо одна боковая камера
+    slovo = {'360': r'360|кругов', 'zvuk': r'автозвук', 'park': r'камер.*парктроник|парктроник', 'datchiki': r'парктроник', 'gu': r'Teyes', 'mag': r'Teyes', 'oem360': r'360|кругов', 'sign': r'сигнализац', 'shum': r'шумоизоляц'}[T['gl']]
+    if any('mirror' in x[2] and not re.search('dashcam|behind-mirror', x[2]) for x in T['shagi']) and T['gl'] not in ('360', 'oem360') and 'odna_kamera' not in T:   # odna_kamera – в записи мастера прямо одна боковая камера
         err.append(f'{i}: камеры под зеркалами, а главная услуга не 360')
     err += [f'{i}: услуги нет в {n}' for n in ('title', 'h1', 'lead', 'klyuchi') if not re.search(slovo, T[n] if n != 'lead' or T['gl'] not in ('gu', 'mag') else T[n] + 'Teyes', re.I | re.S)]
     err += [f'{i}: нет Новосибирска в {n}' for n in ('title', 'desc', 'lead') if 'Новосибирск' not in T['title'] + T['desc'] and n != 'lead' or n == 'lead' and 'Новосибирск' not in T['lead']]

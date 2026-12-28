@@ -55,6 +55,7 @@ CSS = """
 .rb-f i{position:absolute;left:10px;top:10px;padding:5px 10px;border-radius:8px;background:rgba(2,5,12,.72);font:400 13px/1.3 TildaSans,Arial,sans-serif;color:#fff}
 @media (max-width:639px){.rb-g>:last-child:nth-child(odd){grid-column:span 2}.rb-g>:last-child:nth-child(odd) img{aspect-ratio:16/9}}
 @media (min-width:640px){.rb-pl{grid-template-columns:1fr 1fr}.rb-sh{grid-template-columns:repeat(2,1fr)}.rb-sh--5 .rb-p{grid-column:span 2}.rb-g{grid-template-columns:repeat(3,1fr)}.rb-g:has(>:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}}
+@media (min-width:640px){.rb-sh.rb-sh--1{grid-template-columns:1fr}.rb-sh--1>li{flex-direction:row;align-items:center}.rb-sh--1>li>a{flex:0 0 56%}.rb-sh--1>li>div{padding:24px 34px}}
 @media (min-width:960px){.rb-pl{grid-template-columns:repeat(3,1fr);gap:18px}.rb-sv{grid-template-columns:1fr auto;align-items:center;gap:40px;margin-top:90px;padding:36px 44px}.rb-sv .tm-bb{flex-direction:row}#rb-zadacha .tm-ff{min-height:400px}.rb-sh--3{grid-template-columns:repeat(3,1fr)}.rb-sh--5,.rb-sh--6{grid-template-columns:repeat(3,1fr)}.tm-ot.rb-ot>li,.tm-ot.rb-ot>li:nth-child(-n+2){grid-column:span 2}.tm-ot.rb-ot>li:nth-child(-n+2) img{aspect-ratio:16/10}}
 """
 # Нажатие ловим первыми: скрипт сайта через полсекунды сам переходит по ссылке и открывает голую картинку
@@ -72,6 +73,7 @@ FORMA = {k: {'Подберем штатную магнитолу по марке
     ('zvuk', 'Подберём автозвук под машину и бюджет', 'Посоветуем, с&nbsp;чего начать, и посчитаем колонки, шумоизоляцию и работу'),
     ('sign', 'Подберём сигнализацию по марке и году машины', 'Проверим, будет ли автозапуск, и посчитаем комплект с&nbsp;установкой одной суммой'),
     ('shum', 'Подберём шумоизоляцию под машину и бюджет', 'Посоветуем, с&nbsp;чего начать, и посчитаем материалы и работу одной суммой'),
+    ('datchiki', 'Подберём парктроники по марке машины', 'Посоветуем датчики под ваш бампер и посчитаем их с&nbsp;установкой одной суммой'),
     ('park', 'Подберём камеру и парктроники по марке машины', 'Проверим, покажет ли картинку ваша магнитола, и посчитаем всё с&nbsp;установкой'))}
 NERAZRYV = re.compile(r'(камер[аыу]?|Prado|Cruiser|обзор[а]?|Vitara|Camry|Levorg|Hilux|Note) (?=\d)|(Kia) (?=Rio)', re.I)
 
@@ -113,6 +115,8 @@ def klyuch(i):
 
 
 class Rabota:
+    zakrytye = set()   # адреса работ, которые ещё не в поиске: ссылок на них не ставим
+
     def __init__(s, i, ceny, otz):
         s.i, s.t, s.k, s.ceny, s.otz = i, RABOTY[i], klyuch(i), ceny, otz[str(i)]
         s.ms, s.marka = s.k['marka_slug'], MARKI[s.k['marka_slug']]
@@ -256,7 +260,7 @@ class Rabota:
         cel = [x for x in cel if x[1]]
         verh = [hero, V.sec('rb-korotko', f'{us["kor"]} {"в" if t["gl"] == "zvuk" else "на"} {t["polno"]}: коротко', V.korotko(cel)), zad, s.shagi(), s.poyavilos(), s.master(), s.ceny_blok(), dva('rb-vazhno', t['vazhno']), s.otzyvy(), s.kompaniya(), s.svyaz()]
         sos = ''.join(f'<a class="tm-rb tm-c" href="{B}{x.put}"><div class="tm-ff"><figure>{x.img(x.t["geroy"])}</figure></div><div><h3>{tip(x.t["polno"] if x.t["im"] in x.t["polno"] else x.t["im"])}</h3><p>{tip(x.t["chto"])}</p><b>Смотреть работу →</b></div></a>' for x in sosedi)
-        chips = [(us['imya'].replace('Установка камер кругового обзора 360', 'Камеры 360: цены и как ставим'), us['url'])] + [x for x in t['dop'] if x[1] != us['url']] + t['ssylki'] + (s.razdel(f'Все работы на {s.marka}') or [('Все работы', '/works')])
+        chips = [(us['imya'].replace('Установка камер кругового обзора 360', 'Камеры 360: цены и как ставим'), us['url'])] + [x for x in t['dop'] if x[1] != us['url']] + [x for x in t['ssylki'] if x[1] not in s.zakrytye] + (s.razdel(f'Все работы на {s.marka}') or [('Все работы', '/works')])
         chips = list({u: (n, u) for n, u in reversed(chips)}.values())[::-1]
         niz = [V.faq(p['faq']), V.sec('rb-drugie', 'Ещё работы наших мастеров', f'<div class="tm-k tm-k--3">{sos}</div>' + V.ssylki(chips)), cta]
         blok = lambda x, st: f'<div class="tm" data-tm="rabota"{st}><div class="tm-w">{"".join(x)}</div></div>'
@@ -353,6 +357,8 @@ if __name__ == '__main__':
     ob.mkdir(parents=True, exist_ok=True)
     shutil.copy(D / 'kartinki' / f'{MASTER}.webp', ob)
     vse = {i: Rabota(i, ceny, otz) for i in zhivye}
+    if boy:
+        Rabota.zakrytye = {f'/work/{k["marka_slug"]}/{k["slug"]}' for i in RABOTY if str(i) not in opubl and (zakr or i not in idy) for k in [klyuch(i)]}
     for i in idy:
         r = vse[i]
         n = zhivye.index(i)
