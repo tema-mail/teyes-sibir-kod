@@ -32,7 +32,7 @@ def yarus(o, marka, model, kuzov):
     return 5 if not o['marka'] else 6
 
 
-def sleduyushchij(marka, model, kuzov, uzhe, raz, zanyaty):
+def sleduyushchij(marka, model, kuzov, uzhe, raz, zanyaty, nabory=()):
     """Следующий отзыв страницы. raz – сколько страниц уже показывают отзыв; zanyaty – отзывы соседних кузовов: повторяем только отзыв о самой этой машине."""
     ya = lambda o: yarus(o, marka, model, kuzov)
     temy = collections.Counter(t for o in uzhe for t in o['temy'][:2])
@@ -42,6 +42,8 @@ def sleduyushchij(marka, model, kuzov, uzhe, raz, zanyaty):
 
     def mozhno(o):
         y = ya(o)
+        if len(uzhe) == N - 1 and frozenset([o['id']] + [u['id'] for u in uzhe]) in nabory:   # такой пятёрки на сайте ещё нет
+            return False
         return (o not in uzhe and MAGNITOLA & set(o['uslugi']) and (o['kadr'] or not nado_foto) and not (y == 3 and semya > 1)
                 and not (y >= 5 and o['avto'] in [u['avto'] for u in uzhe]) and (o['id'] not in zanyaty or y == 0 and (kuzov or povtor < 2)))
 
@@ -67,7 +69,8 @@ def razdat(zanovo=False):
         for _ in range(N):   # по кругу: каждому кузову по отзыву, чтобы отзывы марки не достались одному
             for k, v in novye.items():
                 sosedi = {x for q in kuzova if q != k for x in r.get(adres(q), [o['id'] for o in novye.get(q, [])])}
-                v.append(sleduyushchij(marka, model, k, v, raz, sosedi))
+                nabory = {frozenset(x) for x in r.values()} | {frozenset(o['id'] for o in x) for x in novye.values() if len(x) == N}
+                v.append(sleduyushchij(marka, model, k, v, raz, sosedi, nabory))
                 raz[v[-1]['id']] += 1
         for k, v in novye.items():
             r[adres(k)] = [o['id'] for o in sorted(v, key=lambda o: (not o['kadr'], yarus(o, marka, model, k)))]
