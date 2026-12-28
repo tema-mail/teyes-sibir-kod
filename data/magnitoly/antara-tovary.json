@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/opel/teyes-cc3l-opel-antara-1-2006-2017",
+   "imya": "Штатная магнитола Teyes CC3L Opel Antara 1 2006-2017",
+   "cena": 35600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/18ebd6ce41edc1d5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc3-2k-opel-antara-1-2006-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K Opel Antara 1 2006 - 2017",
+   "cena": 45600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/68a4c3356a47b92e.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

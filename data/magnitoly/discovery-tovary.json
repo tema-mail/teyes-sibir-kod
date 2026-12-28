@@ -1,0 +1,37 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/landrover/teyes-cc3l-land-rover-freelander-3-discovery-3-2004-2009",
+   "imya": "Штатная магнитола Teyes CC3L Land Rover Freelander 3 Discovery 3 2004 - 2009",
+   "cena": 42100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/42660089b0cb1de9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/landrover/teyes-cc4-12-3-land-rover-discovery-3-2004-2009",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Land Rover Discovery 3 (2004-2009)",
+   "cena": 61250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/landrover/teyes-cc4-pro-12-3-land-rover-discovery-3-2004-2009",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Land Rover Discovery 3 (2004-2009)",
+   "cena": 82100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  }
+ ]
+}

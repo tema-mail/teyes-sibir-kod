@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/porche/teyes-cc3l-porsche-cayenne-i-1-9pa-2002-2010",
+   "imya": "Штатная магнитола Teyes CC3L Porsche Cayenne I 1 9PA 2002 - 2010",
+   "cena": 31100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/01302774b2ed9e16.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/porche/teyes-cc3-2k-porsche-cayenne-i-1-9pa-2002-2010",
+   "imya": "Штатная магнитола Teyes CC3 2K Porsche Cayenne I 1 9PA 2002 - 2010",
+   "cena": 44000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5207d8a42eb17afd.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

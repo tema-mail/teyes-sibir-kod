@@ -1,0 +1,125 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3l-chevrolet-captiva-1-2011-2016",
+   "imya": "Штатная магнитола Teyes CC3L Chevrolet Captiva 1 2011-2016",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/200994b31385e439.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3-2k-a-chevrolet-captiva-2018-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K A Chevrolet Captiva 2018 - 2019",
+   "cena": 34800,
+   "ot": false,
+   "est": true,
+   "pam": "6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/41c24afcbf80d994.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3-2k-b-chevrolet-captiva-2018-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K B Chevrolet Captiva 2018 - 2019",
+   "cena": 34200,
+   "ot": false,
+   "est": true,
+   "pam": "6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/85e8c4a0eaf4b4a0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3-2k-chevrolet-captiva-1-2011-2016",
+   "imya": "Штатная магнитола Teyes CC3 2K Chevrolet Captiva 1 2011 - 2016",
+   "cena": 42500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ea63db3b6f92a565.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc4l-chevrolet-captiva-1-2011-2016-f2-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Chevrolet Captiva 1 2011-2016 F2 - 6+64Gb",
+   "cena": 30600,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e4415e75f994df0c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc4-chevrolet-captiva-1-2011-2016-f2-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Chevrolet Captiva 1 2011-2016 F2 - 6+64Gb",
+   "cena": 48340,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1dc6f3bf0489dec9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc4l-chevrolet-captiva-1-2011-2016-f2-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Chevrolet Captiva 1 2011-2016 F2 - 4+64Gb",
+   "cena": 27640,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e4415e75f994df0c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc4-pro-chevrolet-captiva-1-2011-2016-f2-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Chevrolet Captiva 1 2011-2016 F2 - 12+256Gb",
+   "cena": 71130,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a012060058b36c07.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc4-pro-chevrolet-captiva-1-2011-2016-f2-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Chevrolet Captiva 1 2011-2016 F2 - 8+128Gb",
+   "cena": 58900,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a012060058b36c07.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc4-chevrolet-captiva-1-2011-2016-f2-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Chevrolet Captiva 1 2011-2016 F2 - 8+128Gb",
+   "cena": 53870,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1dc6f3bf0489dec9.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

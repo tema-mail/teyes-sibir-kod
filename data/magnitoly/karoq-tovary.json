@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/skoda/teyes-cc3l-a-skoda-karoq-nu7-2017-2021",
+   "imya": "Штатная магнитола Teyes CC3L A Skoda Karoq NU7 2017 - 2021",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a521571b9a24a923.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc3l-b-skoda-karoq-nu7-2017-2021",
+   "imya": "Штатная магнитола Teyes CC3L B Skoda Karoq NU7 2017 - 2021",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ed536f50506ee82f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc3-2k-a-skoda-karoq-nu7-2017-2021",
+   "imya": "Штатная магнитола Teyes CC3 2K A Skoda Karoq NU7 2017 - 2021",
+   "cena": 41500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/80250637233ae580.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc3-2k-b-skoda-karoq-nu7-2017-2021",
+   "imya": "Штатная магнитола Teyes CC3 2K B Skoda Karoq NU7 2017 - 2021",
+   "cena": 41800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9de70fae058d6f22.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

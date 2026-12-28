@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/opel/teyes-cc3l-opel-mokka-1-2012-2016",
+   "imya": "Штатная магнитола Teyes CC3L Opel Mokka 1 2012 - 2016",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/90b38760e26837ef.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc3-2k-opel-mokka-1-2012-2016",
+   "imya": "Штатная магнитола Teyes CC3 2K Opel Mokka 1 2012 - 2016",
+   "cena": 41800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/16eaa1f2bf3fde45.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
