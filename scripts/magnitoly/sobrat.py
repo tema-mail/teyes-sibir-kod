@@ -231,7 +231,7 @@ class Model:
                 + V.sec('mg-svod', 'Цены по кузовам', s.svod(), 'Магнитола вместе с рамкой, без установки.') \
                 + ''.join(V.sec(f'{s.T.SLUG}-{x["id"]}', x.get('yakor_zag', f'Магнитола на {x["imya"]} ({x["gody"]})'), tablica(s.po(x['id']), s.T) if s.po(x['id']) else '', x['yakor']) for x in s.T.KUZOVA if x.get('yakor'))
         ceny = ', '.join(f'{imya_l(l)} – от {rub(s.ot(l, k)[0])}' for l in LIN if l != 'CC2')
-        p['faq'] = p['faq'] + [dict(q=f'Какие модели Teyes есть на {im} и сколько они стоят?', a=f'Вместе с рамкой: {ceny}. Установка – от {rub(USTANOVKA)}. Разницу между ними покажем на включённых экранах в шоуруме.'), dict(q='Teyes Sibir – официальный дилер Teyes в Новосибирске?', a='Да. У нас сертификат авторизованного партнёра Teyes: продаём магнитолы, устанавливаем и обслуживаем по гарантии. Сертификат есть на этой странице, оригинал покажем в магазине.'), dict(q=f'Где в Новосибирске поставить магнитолу на {imya.replace(polno, s.T.RU)}?', a=f'В {aeo.BREND}, на улице Сухарной, 35, корпус 13. Магнитола Teyes с рамкой на эту машину стоит от {rub(mn)}, вместе с установкой – от {rub(mn + USTANOVKA)}. Пришлите год и фото панели, назовём точную сумму до приезда.')]
+        p['faq'] = p['faq'] + [dict(q=f'Какие модели Teyes есть на {im} и сколько они стоят?', a=f'Вместе с рамкой: {ceny}. Установка – от {rub(USTANOVKA)}. Разницу между ними покажем на включённых экранах в шоуруме.'), dict(q='Teyes Sibir – официальный дилер Teyes в Новосибирске?', a='Да. У нас сертификат авторизованного партнёра Teyes: продаём магнитолы, устанавливаем и обслуживаем по гарантии. Сертификат есть на этой странице, оригинал покажем в магазине.'), dict(q=f'Где в Новосибирске поставить магнитолу на {v_kogo(imya.replace(polno, s.T.RU))}?', a=f'В {aeo.BREND}, на улице Сухарной, 35, корпус 13. Магнитола Teyes с рамкой на эту машину стоит от {rub(mn)}, вместе с установкой – от {rub(mn + USTANOVKA)}. Пришлите год и фото панели, назовём точную сумму до приезда.')]
         chips = [(f'Все магнитолы для {s.T.MARKA}', s.magazin)] + [x for x in [getattr(s.T, 'STATYA', None)] if x] + [(f'Сигнализация на {IM}', s.sign), ('Все наши работы', '/works')] + (s.sosedi if not k else [])
         verh = [V.hero(p, p['geroy'], p.get('geroy_alt', f'Магнитола Teyes в салоне {imya}'), BL.fakty(mn + USTANOVKA)), V.sec('mg-cena', 'Сколько стоит с установкой', V.tri(st) + nt), sred,
                 V.sec('mg-raboty', f'Сделали {BL.RABOT}: посмотрите работы на ' + (p.get('raboty_na') or (IM if p.get('raboty_obshchie') or not k else im)), V.raboty(p['raboty']) + BL.raboty_niz(s.T.MARKA, s.works), 'Живые фото из нашего цеха. В каждой работе – что стояло, что поставили и как подключили.'), cta2,
@@ -258,9 +258,17 @@ class Model:
         return '<script type="application/ld+json">' + json.dumps(baza, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
 
+def v_kogo(ru):
+    """Поставить на что: Нива – Ниву, Октавия – Октавию. Марки Киа и имя Санта Фе не склоняем."""
+    return re.sub(r'\b(?!Киа\b|Санта\b)([А-ЯЁ][а-яё]{2,})([ая])\b', lambda m: m[1] + {'а': 'у', 'я': 'ю'}[m[2]], ru)
+
+
 def ne_rvat(telo):
-    """CX-5, CR-V, X-Trail не рвём на строке: оборачиваем, а не меняем дефис – поиск должен видеть обычное имя модели."""
-    w = lambda t: re.sub(r'(?<![\w-])[A-Z][A-Za-z]{0,2}-[A-Za-z\d]{1,5}(?![\w-])', lambda m: f'<span class="tm-nr">{m[0]}</span>', t)
+    """CX-5, CR-V, X-Trail не рвём на строке: оборачиваем, а не меняем дефис – поиск должен видеть обычное имя модели.
+    Вокруг имени есть другой текст – весь текст ещё и в <bdi>: в кнопках и вопросах (flex) одно имя стало бы отдельной колонкой."""
+    def w(t):
+        n = re.sub(r'(?<![\w-])[A-Z][A-Za-z]{0,2}-[A-Za-z\d]{1,5}(?![\w-])', lambda m: f'<bdi class="tm-nr">{m[0]}</bdi>', t)
+        return n if n == t or re.fullmatch(r'\s*<bdi class="tm-nr">[^<]*</bdi>\s*', n) else f'<bdi>{n}</bdi>'
     return ''.join(x if x.startswith('<') else w(x) for x in re.split(r'(<script.*?</script>|<style.*?</style>|<[^>]+>)', telo, flags=re.S))
 
 
