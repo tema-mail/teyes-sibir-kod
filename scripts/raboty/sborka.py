@@ -34,7 +34,9 @@ D = R / 'data/raboty'
 FOTO = '/assets/raboty/'
 MASTER = 'alexey-master-priemshchik-teyes-sibir'   # общий кадр: data/raboty/kartinki → /assets/raboty/obshchee/
 MARKI = {'toyota': 'Toyota', 'kia': 'Kia', 'suzuki': 'Suzuki', 'nissan': 'Nissan', 'subaru': 'Subaru', 'honda': 'Honda', 'hyundai': 'Hyundai', 'infiniti': 'Infiniti', 'lada': 'Lada',
-         'mazda': 'Mazda', 'skoda': 'Skoda', 'bmw': 'BMW', 'volkswagen': 'Volkswagen'}
+         'mazda': 'Mazda', 'skoda': 'Skoda', 'bmw': 'BMW', 'volkswagen': 'Volkswagen', 'renault': 'Renault', 'uaz': 'UAZ', 'daihatsu': 'Daihatsu',
+         'geely': 'Geely', 'audi': 'Audi', 'landrover': 'Land Rover', 'peugeot': 'Peugeot', 'lexus': 'Lexus', 'mitsubishi': 'Mitsubishi', 'mercedes': 'Mercedes-Benz', 'porsche': 'Porsche', 'jeep': 'Jeep'}
+RAZDEL = {'landrover': 'land_rover'}   # раздел /works/<…>, где адрес не совпадает с маркой в адресе работы
 MES = 'январь февраль март апрель май июнь июль август сентябрь октябрь ноябрь декабрь'.split()
 CSS = """
 .tm a.rb-f{display:block;position:relative;cursor:zoom-in}.tm a.rb-f::after{content:"";position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;background:rgba(2,5,12,.66) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Cpath d='M14 5h5v5M10 19H5v-5M19 5l-6 6M5 19l6-6'/%3E%3C/svg%3E") center/18px no-repeat}
@@ -127,8 +129,8 @@ class Rabota:
         s.foto = []
 
     def razdel(s, podpis):
-        """Ссылка на раздел работ марки; у Lada и Skoda раздела нет."""
-        u = f'/works/{s.ms}'
+        """Ссылка на раздел работ марки; у некоторых марок раздела нет."""
+        u = f'/works/{RAZDEL.get(s.ms, s.ms)}'
         return [(podpis, u)] if (R / 'public' / u.strip('/') / 'index.html').exists() else []
 
     def razmer(s, f):
@@ -232,7 +234,7 @@ class Rabota:
         p = dict(title=t['title'], desc=t['desc'], h1=t['h1'], lead=t['lead'], put=s.put, klyuchi=t['klyuchi'], geroy=t['geroy'], imya=us['imya'], data=t['data'],
                  kroshki=[('Главная', '/'), ('Работы', '/works'), *s.razdel(s.marka), (f'{t["im"]}: {mal(us["kor"])}', None)])
         p['faq'] = [dict(q=q, a=s.vstav(a)) for q, a in t['faq']]
-        chto0 = t.get('chto0') or {'sign': 'установка с автозапуском', '360': 'магнитола и 4 камеры, работа', 'zvuk': 'готовые решения', 'park': 'установка камеры'}.get(t['gl'], 'магнитола' if 'catalog_teyes' in str(t['cena'][0][1]) else 'комплект магнитолы')
+        chto0 = t.get('chto0') or {'sign': 'установка с автозапуском', '360': 'магнитола и 4 камеры, работа', 'zvuk': 'готовые решения', 'park': 'установка камеры', 'reg': 'установка регистратора'}.get(t['gl'], 'магнитола' if 'catalog_teyes' in str(t['cena'][0][1]) else 'комплект магнитолы')
         fk = (f'<div class="tm-fk"><a href="{B}{us["url"]}"><b>{us["kor"]}</b>главная услуга</a><a href="#rb-cena"><b>{c0}</b>{chto0}</a><span><b>{t["im"]}</b>{t["god"]}</span>'
               f'<a href="#rb-otzyvy"><b>{BL.OTZ["ploshchadki"][0]["ocenka"]} в{NB}2ГИС</b>{BL.OTZ["ploshchadki"][0]["ocenok"]}{NB}оценка</a></div>')
         kto = f'<p class="rb-kto"><span>Сделали: <b><time datetime="{t["data"]}">{data_slovom(t["data"])}</time></b></span><span>Кто: <a href="#rb-kompaniya">мастера {aeo.BREND}</a></span></p>'
