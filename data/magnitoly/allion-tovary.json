@@ -1,0 +1,101 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-allion-premio-2001-2007",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Allion Premio 2001-2007",
+   "cena": 29000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3392c3217b409d6c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-allion-t260-2007-2020",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Allion T260 2007 - 2020",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0ae3e35488eb7426.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-allion-premio-t240-2001-2007",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Allion Premio T240 2001-2007",
+   "cena": 55230,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/97dd9a0c1326539c.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-allion-t260-2007-2020-right-hand-drive",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Allion T260 2007 - 2020 Right hand drive",
+   "cena": 55080,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fd1bc7d888343c79.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-allion-premio-t240-2001-2007-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Allion Premio T240 2001-2007 - 6+64Gb",
+   "cena": 48240,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c1d14da4f4721f6c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-allion-premio-t240-2001-2007-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Allion Premio T240 2001-2007 - 8+128Gb",
+   "cena": 53690,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c1d14da4f4721f6c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-allion-premio-t240-2001-2007-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Allion Premio T240 2001-2007 - 6+64Gb",
+   "cena": 31310,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ffae49fa1995b3be.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-allion-premio-t240-2001-2007-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Allion Premio T240 2001-2007 - 4+64Gb",
+   "cena": 27300,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ffae49fa1995b3be.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

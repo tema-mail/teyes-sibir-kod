@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-a-toyota-crown-12-s180-1999-2008",
+   "imya": "Штатная магнитола Teyes CC3L A Toyota Crown 12 S180 1999 - 2008",
+   "cena": 29800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1c1afbd26a0b6c8a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-b-toyota-crown-12-s180-1999-2008",
+   "imya": "Штатная магнитола Teyes CC3L B Toyota Crown 12 S180 1999 - 2008",
+   "cena": 29800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a70dd99ca3f7c7b2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-a-toyota-crown-13-s200-2008-2012",
+   "imya": "Штатная магнитола Teyes CC3L A Toyota Crown 13 S200 2008 - 2012",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2a3192c0577f2edd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-b-toyota-crown-13-s200-2008-2012",
+   "imya": "Штатная магнитола Teyes CC3L B Toyota Crown 13 S200 2008 - 2012",
+   "cena": 30600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a11b34578f9f0cfb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-crown-majesta-3-s170-1999-2004",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Crown Majesta 3 S170 1999 - 2004",
+   "cena": 37700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/65a816d3491eb211.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

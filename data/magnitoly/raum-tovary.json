@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-raum-2-2003-2011",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Raum 2 (2003-2011)",
+   "cena": 41400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2a316a34fc79142e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-raum-2-2003-2011",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Raum 2 (2003-2011)",
+   "cena": 27100,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6839e361e7edc3b3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-raum-2-2003-2011",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Raum 2 (2003-2011)",
+   "cena": 51100,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fd5ad8f2956f12a9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-raum-2-2003-2011",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Raum 2 (2003-2011)",
+   "cena": 67000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2919020a6caa3cae.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-raum-2-2003-2011",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Raum 2 (2003-2011)",
+   "cena": 31700,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/76dbe2d282e1a013.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-raum-2-2003-2011",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Raum 2 (2003-2011)",
+   "cena": 37400,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/76dbe2d282e1a013.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

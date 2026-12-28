@@ -1,0 +1,149 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-passo-3-2016-2021-rhd",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Passo 3 (2016-2021) Правый руль",
+   "cena": 41000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ac44afe11562752a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-passo-xc10-2004-2010",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Passo XC10 (2004-2010)",
+   "cena": 38650,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fb38e68502febba1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-passo-3-2016-2021-rhd",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Passo 3 (2016-2021) Правый руль",
+   "cena": 24600,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9e1f2c530c260c16.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-passo-xc10-2004-2010",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Passo XC10 (2004-2010)",
+   "cena": 28400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/63d4e5c05ef2810e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-passo-3-2016-2021-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Passo 3 (2016-2021) Правый руль",
+   "cena": 48300,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/797b7575f722312c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-passo-xc10-2004-2010",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Passo XC10 (2004-2010)",
+   "cena": 48700,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/375577ff3be30751.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-passo-3-2016-2021-rhd",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Passo 3 (2016-2021) Правый руль",
+   "cena": 64200,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/af7560ff0f76de87.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-passo-xc10-2004-2010",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Passo XC10 (2004-2010)",
+   "cena": 64600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bd010ec6f9d4e102.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-passo-3-2016-2021-rhd",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Passo 3 (2016-2021) Правый руль",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f86754368bc32d10.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-passo-xc10-2004-2010",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Passo XC10 (2004-2010)",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fd98be1d1c6499be.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-passo-3-2016-2021-rhd",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Passo 3 (2016-2021) Правый руль",
+   "cena": 34600,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f86754368bc32d10.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-passo-xc10-2004-2010",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Passo XC10 (2004-2010)",
+   "cena": 35000,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fd98be1d1c6499be.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
