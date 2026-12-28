@@ -10,6 +10,7 @@ import html, importlib, json, pathlib, re, shutil, subprocess, sys
 R = pathlib.Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(R / 'scripts/signalizacii'), str(R / 'scripts/magnitoly')]
 import aeo
+import bloki as BL
 import shablon as S
 import vid as V
 
@@ -69,7 +70,7 @@ def tablica(ts):
         n = f'Teyes {t["l"]}' + (' 12,3″' if t['sh'] and t['l'] != 'LUX ONE' else '')
         return (f'<tr><th scope="row"><a href="{B}{t["put"]}">{n}</a></th><td data-l="Для Camry">{e(t["v"])}</td>'
                 f'<td data-l="Память">{t["pam"] or "в карточке"}</td><td class="c" data-l="Цена"><b>{cena(t)}</b></td></tr>')
-    return V.tablica(['Комплект', 'Для какой Camry', 'Память', 'Цена'], [tr(t) for t in ts])
+    return V.tablica(['Комплект', 'Для какой Camry', 'Память', 'Цена'], [tr(t) for t in ts], n=6)
 
 
 def imya_l(l):
@@ -134,7 +135,7 @@ class Model:
         p['imya'] = f'Установка магнитолы Teyes на {imya}'
         p['kroshki'] = [('Главная', '/'), ('Установка Teyes', '/services/installation_teyes'), ('Toyota Camry', s.T.K if k else None)] + ([(ku['imya'], None)] if k else [])
         mn = s.mini(k)
-        fk = [('Магнитола с рамкой', ', '.join(f'{imya_l(l)} от {rub(s.ot(l, k)[0])}' for l in LIN)), ('Установка', f'от {rub(USTANOVKA)}, точную сумму называем до приезда'),
+        fk = [('Цена', f'магнитола с рамкой от {rub(mn)}, вместе с установкой от {rub(mn + USTANOVKA)}'), ('Кто ставит', f'{aeo.BREND} – официальный дилер и сертифицированный сервис Teyes в Новосибирске'), ('Что даёт', 'замена штатной магнитолы, меню на русском, навигация, интернет, приложения и камеры'),
               ('Для каких машин', ku['gody'] + ' годов' if k else ', '.join(f'{x["imya"]} ({x["gody"]})' for x in s.T.KUZOVA)),
               ('Что прислать для подбора', 'год, фото панели с включённым зажиганием, есть ли надпись JBL на динамиках'),
               ('Где и когда', f'{aeo.BREND}, {aeo.ADRES}; пн–пт с 11:00 до 19:00; +7 (995) 437-92-66')]
@@ -143,23 +144,26 @@ class Model:
         cta1 = V.cta('Не нужно гадать, какая Teyes вам подойдёт', f'Оставьте заявку: менеджер объяснит разницу между моделями именно для вашей Camry и под ваши задачи.', 'Оставить заявку')
         cta2 = V.cta('Узнайте точную стоимость под ваше авто', 'Скажите год и комплектацию. Посчитаем магнитолу, рамку и установку одной суммой.', 'Узнать точную стоимость')
         nt = f'<p class="tm-n">{tip("Камеры, адаптер под JBL и сложную проводку считаем отдельно. Сумму называем до приезда, по фото панели.")}</p>'
+        zr = BL.zamena(imya, s.T.ZAMENA[k]) + BL.rusifikaciya(imya, s.T.RUS[k]) + BL.diler('Camry')
         if k:
-            sred = (V.sec('mg-vybor', p['vybor']['zag'], V.dva(p['vybor']['kart']), p['vybor']['vstup']) if p.get('vybor') else '') \
+            sred = zr + (V.sec('mg-vybor', p['vybor']['zag'], V.dva(p['vybor']['kart']), p['vybor']['vstup']) if p.get('vybor') else '') \
                 + V.sec('mg-lin', f'Какие Teyes ставим на {im}', s.linejki(k) + cta1, 'Цена – за магнитолу вместе с рамкой, без установки.') \
                 + V.sec('mg-kompl', f'Готовые комплекты на {im} в магазине', tablica(ts), p.get('kompl', 'Нажмите на комплект – откроется карточка в магазине с описанием и фото.'))
         else:
-            sred = V.sec('mg-kuzov', 'Выберите свою Camry', s.vybor_kuzova(), 'Рамка от одного кузова не подходит к другому. Начните с года выпуска.') \
+            sred = V.sec('mg-kuzov', 'Выберите свою Camry', s.vybor_kuzova(), 'Рамка от одного кузова не подходит к другому. Начните с года выпуска.') + zr \
                 + V.sec('mg-lin', 'Какие Teyes ставим на Camry', s.linejki('') + cta1, 'Цена – за магнитолу вместе с рамкой, без установки.') \
                 + V.sec('mg-svod', 'Цены по кузовам', s.svod(), 'Магнитола вместе с рамкой, без установки.') \
                 + V.sec('camry-80', 'Магнитола на Camry 80 (с 2024 года)', tablica(s.po('80')), 'На новую Camry в магазине два комплекта, оба с экраном 12,3 дюйма. Перед заказом сверяем рамку по фото вашей панели.')
-        p['faq'] = p['faq'] + [dict(q=f'Где в Новосибирске поставить магнитолу на {imya.replace("Toyota Camry", "Камри")}?', a=f'В {aeo.BREND}, на улице Сухарной, 35, корпус 13. Магнитола Teyes с рамкой на эту машину стоит от {rub(mn)}, вместе с установкой – от {rub(mn + USTANOVKA)}. Пришлите год и фото панели, назовём точную сумму до приезда.')]
+        p['faq'] = p['faq'] + [dict(q='Teyes Sibir – официальный дилер Teyes в Новосибирске?', a='Да. У нас сертификат авторизованного партнёра Teyes: продаём магнитолы, устанавливаем и обслуживаем по гарантии. Сертификат есть на этой странице, оригинал покажем в магазине.'), dict(q=f'Где в Новосибирске поставить магнитолу на {imya.replace("Toyota Camry", "Камри")}?', a=f'В {aeo.BREND}, на улице Сухарной, 35, корпус 13. Магнитола Teyes с рамкой на эту машину стоит от {rub(mn)}, вместе с установкой – от {rub(mn + USTANOVKA)}. Пришлите год и фото панели, назовём точную сумму до приезда.')]
         chips = [('Все магнитолы для Toyota', '/store/catalog/toyota'), ('Статья: мультимедиа в Camry', '/multimedia_teyes/toyota/toyota_camry'), ('Сигнализация на Camry', '/services/alarm_installation/toyota/camry'), ('Все наши работы', '/works')]
-        verh = [V.hero(p, p['geroy'], f'Магнитола Teyes в салоне {imya}'), V.sec('mg-cena', 'Сколько стоит с установкой', V.tri(st) + nt), sred,
-                V.sec('mg-raboty', 'Наши работы на ' + (im if k else 'Toyota Camry'), V.raboty(p['raboty'])) if p['raboty'] else '', cta2,
-                V.sec('mg-vazhno', p['vazhno_zag'], V.dva(p['vazhno'])), V.ustanovka('c55-kamera', 'Проверка камеры заднего вида на экране Teyes в Toyota Camry')]
+        verh = [V.hero(p, p['geroy'], f'Магнитола Teyes в салоне {imya}', BL.fakty(mn + USTANOVKA)), V.sec('mg-cena', 'Сколько стоит с установкой', V.tri(st) + nt), sred,
+                V.sec('mg-raboty', f'Сделали {BL.RABOT}: посмотрите работы на ' + ('Camry' if p.get('raboty_obshchie') or not k else im), V.raboty(p['raboty']) + BL.raboty_niz('Toyota', '/works/toyota'), 'Живые фото из нашего цеха. В каждой работе – что стояло, что поставили и как подключили.'), cta2,
+                BL.otzyvy('Toyota', 'Camry'), BL.pochemu('Camry'),
+                V.sec('mg-vazhno', p['vazhno_zag'], V.dva(p['vazhno'])), V.ustanovka('c55-kamera', 'Проверка камеры заднего вида на экране Teyes в Toyota Camry'),
+                BL.dopy(im, '/services/alarm_installation/toyota/camry', dict(kamera='c55-kamera', **{'360': 'c55-360-posle'}))]
         niz = [V.sec('mg-drugie', 'Другой кузов Camry', s.vybor_kuzova(k)) if k else '', V.faq(p['faq']), V.sec('mg-korotko', f'Магнитола Teyes на {imya}: коротко', V.korotko(fk) + V.ssylki(chips))]
         blok = lambda x, st: f'<div class="tm" data-tm="magnitoly"{st}><div class="tm-w">{"".join(x)}</div></div>'
-        return p, f'<style>{V.CSS}</style>' + blok(verh, '') + '<!--FORMA-->' + blok(niz, ' style="padding-top:0"')
+        return p, f'<style>{V.CSS}{BL.CSS}</style>' + blok(verh, '') + '<!--FORMA-->' + blok(niz, ' style="padding-top:0"')
 
     def shema(s, p, k):
         U, ts = SITE + p['put'], s.po(k)

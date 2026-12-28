@@ -14,8 +14,15 @@ for f in sorted((papka / model).rglob('index.html')):
     txt = html.unescape(re.sub(r'<style>.*?</style>|<[^>]+>', ' ', t, flags=re.S))
     for m in re.findall(r'—|\bкейс\w*|\{\w+\}|None', txt):
         err.append(f'{n}: в тексте «{m}»')
-    for m in re.findall(r'\b[34]\s?500\b', txt):
+    for x in re.findall(r'<(?:h[1-3]|p|li|dd)\b[^>]*>(.*?)</', html.unescape(t), re.S):   # «с установкой с установкой»
+        if m := re.search(r'(?<!\w)((?:\w+\s+){0,3}\w{2,})\s+\1(?!\w)', re.sub(r'<[^>]+>', ' | ', x)):
+            err.append(f'{n}: повтор «{m[0]}»')
+    bez = html.unescape(re.sub(r'<style>.*?</style>|<section class="tm-s" id="mg-dopy".*?</section>|<[^>]+>', ' ', t, flags=re.S))   # 4 500 ₽ за камеру – законная цена
+    for m in re.findall(r'\b[34]\s?500\b', bez):
         err.append(f'{n}: старая цена установки {m}')
+    for b in ('mg-zamena', 'mg-rus', 'mg-diler', 'mg-raboty', 'mg-otzyvy', 'mg-pochemu', 'mg-dopy'):
+        if t.count(f'id="{b}"') != 1:
+            err.append(f'{n}: нет блока {b}')
     k = t.count('href="#popup:tmcena"')
     if not 3 <= k <= 5 or s.count('data-tooltip-hook="#popup:tmcena"') != 1 or s.count('data-tooltip-hook="#popup:tmskidka"') != 1:
         err.append(f'{n}: призывов {k} (надо 3–5) или нет окна заявки')

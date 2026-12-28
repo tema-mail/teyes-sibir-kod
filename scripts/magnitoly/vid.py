@@ -87,7 +87,9 @@ background:linear-gradient(#0e0e0e,#0e0e0e) padding-box,linear-gradient(90deg,#4
 .tm-t table,.tm-t tbody,.tm-t tr{display:block}.tm-t tr{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:15px 20px;border-top:1px solid rgba(255,255,255,.09)}.tm-t tbody tr:first-child{border-top:0}
 .tm-t tbody th,.tm-t td{padding:0;border:0}.tm-t td{grid-column:1/-1;font-size:15px}.tm-t td::before{content:attr(data-l) ": ";color:var(--m)}
 .tm-t td.c{grid-area:1/2;align-self:center;font-size:17px}.tm-t td.c::before{content:none}
-.tm-t.sv tr{grid-template-columns:1fr}.tm-t .net{display:none}}
+.tm-t.sv tr{grid-template-columns:1fr}.tm-t .net{display:none}
+.tm-lins{gap:10px}.tm-ln__o{grid-template-columns:92px 1fr;gap:14px;padding:14px 14px 4px}.tm-ln__o img{width:92px;height:92px;aspect-ratio:1}.tm-ln__o p{margin-top:4px;font-size:15px;line-height:1.4}
+.tm-ln__c{flex-direction:row;justify-content:space-between;align-items:center;padding:6px 14px 12px 120px;border:0}.tm-ln__c .tm-pr{font-size:21px}.tm-ln__c .tm-b{min-height:44px;padding:0;border:0;font-size:15px;text-decoration:underline;text-decoration-color:#10b9a0;text-underline-offset:5px}}
 @media (min-width:640px){.tm{--h:18.75vw}.tm-bb{flex-direction:row;flex-wrap:wrap}.tm-3{grid-template-columns:repeat(3,1fr)}.tm-k{grid-template-columns:repeat(2,1fr)}.tm-2{grid-template-columns:repeat(2,1fr)}
 .tm-ln__o{grid-template-columns:200px 1fr;align-items:center}.tm-ln__o img{aspect-ratio:1}.tm-dl>div{grid-template-columns:220px 1fr;gap:20px}}
 @media (min-width:960px){.tm{--h:12.5vw;padding-bottom:110px}.tm-s{margin-top:120px}.tm h1{font-size:40px}.tm h2{font-size:32px}.tm h3{font-size:22px}
@@ -127,10 +129,10 @@ def knopki(a, b):
     return f'<div class="tm-bb"><a class="tm-b" href="{CENA}">{a}</a><a class="tm-b tm-b--t" href="{S.TG}" target="_blank" rel="noopener">{b}</a></div>'
 
 
-def hero(p, foto, alt):
+def hero(p, foto, alt, fk=''):
     kr = ''.join(f'<li><a href="{B}{u.rstrip("/")}/">{e(n)}</a></li>' if u else f'<li aria-current="page">{e(n)}</li>' for n, u in p['kroshki'])
     return (f'<nav aria-label="Хлебные крошки"><ol class="tm-kr">{kr}</ol></nav><section class="tm-hero tm-c" aria-labelledby="tm-h1"><img src="{B}{FOTO}{foto}.webp" width="1280" height="960" fetchpriority="high" decoding="async" alt="{e(alt)}">'
-            f'<div><h1 id="tm-h1">{tip(p["h1"])}</h1><p>{tip(p["lead"])}</p>{knopki("Узнать точную стоимость", "Прислать фото панели")}</div></section>')
+            f'<div><h1 id="tm-h1">{tip(p["h1"])}</h1><p>{tip(p["lead"])}</p>{fk}{knopki("Узнать точную стоимость", "Прислать фото панели")}</div></section>')
 
 
 def tri(st):
@@ -144,7 +146,7 @@ def korotko(pary):
 def kuzova(ks):
     """ks: ссылка, фото, имя, годы, коротко, цена – карточка как в блоке «Услуги установочного центра»."""
     li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}<small>{g}</small></h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="720" height="450" loading="lazy" decoding="async" alt="Teyes в {n}"><p>{tip(k)}</p><span class="tm-pr">от{NB}{rub(c)}</span></a>' for u, f, n, g, k, c in ks)
-    return f'<div class="tm-k tm-k--{len(ks)}">{li}</div>'
+    return f'<div class="tm-k tm-k--m tm-k--{len(ks)}">{li}</div>'
 
 
 def linejki(ls):
@@ -152,7 +154,7 @@ def linejki(ls):
     out = ''
     for n, f, z, t, c, u in ls:
         out += (f'<article class="tm-ln tm-c"><div class="tm-ln__o"><img src="{B}{f}" width="720" height="720" loading="lazy" decoding="async" alt="{e(n)}"><div><h3>{n}</h3><p>{tip(z)}. {tip(t)}</p></div></div>'
-                f'<div class="tm-ln__c"><span class="tm-pr">от{NB}{rub(c)}</span><a class="tm-b tm-b--t" href="{B}{u}">Смотреть в магазине</a></div></article>')
+                f'<div class="tm-ln__c"><span class="tm-pr">от{NB}{rub(c)}</span><a class="tm-b tm-b--t" href="{B}{u}">В магазин</a></div></article>')
     return f'<div class="tm-lins">{out}</div>'
 
 
