@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-murano-3-z52-2014-2020",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Murano 3 Z52 2014 - 2020",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/64be3c06f4af5053.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-murano-z50-2002-2015",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Murano Z50 2002 - 2015",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/25b85565482b6939.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

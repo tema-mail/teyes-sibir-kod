@@ -1,0 +1,125 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-lux-one-nissan-patrol-6-y62-2010-2020",
+   "imya": "Штатная магнитола Teyes LUX ONE Nissan Patrol 6 Y62 2010 - 2020",
+   "cena": 47900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7fa2f1e11e28de90.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-patrol-6-vi-y62-2010-2019",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Patrol 6 VI Y62 2010 - 2019",
+   "cena": 30000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c6b8c32bfd290c29.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-f1-nissan-patrol-6-y62-2010-2020",
+   "imya": "Штатная магнитола Teyes CC3L F1 Nissan Patrol 6 Y62 2010 - 2020",
+   "cena": 27900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d5175cc1071e4188.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-patrol-6-y62-2010-2020",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Patrol 6 Y62 2010 - 2020",
+   "cena": 26900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f8d09d5def7c7ce3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-l-nissan-patrol-v-5-y61-2004-2021",
+   "imya": "Штатная магнитола Teyes CC3L L Nissan Patrol V 5 Y61 2004 - 2021",
+   "cena": 27100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b9feb2bdb0bb2704.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-r-nissan-patrol-v-5-y61-2004-2021",
+   "imya": "Штатная магнитола Teyes CC3L R Nissan Patrol V 5 Y61 2004 - 2021",
+   "cena": 27100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/040a9f8f84b6beb7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-12-3-nissan-patrol-6-y62-2010-2020",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Nissan Patrol 6 Y62 (2010-2020)",
+   "cena": 54850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b2be83fda55e124c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-12-3-nissan-patrol-y62-2010-2024",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Nissan Patrol Y62 (2010-2024)",
+   "cena": 64850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bde3f33272811919.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-12-3-nissan-patrol-6-y62-2010-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Nissan Patrol 6 Y62 (2010-2020)",
+   "cena": 75700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3396b0e57781f869.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-12-3-nissan-patrol-y62-2010-2024",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Nissan Patrol Y62 (2010-2024)",
+   "cena": 85700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2123c490e12c76de.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

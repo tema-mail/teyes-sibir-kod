@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-nissan-pathfinder-4-r52-f1-2012-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Nissan Pathfinder 4 R52 [F1] 2012-2020",
+   "cena": 64570,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/893f30a2c4a26f59.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-nissan-pathfinder-r51-2004-2009",
+   "imya": "Штатная магнитола Teyes CC4 Pro Nissan Pathfinder R51 2004 - 2009",
+   "cena": 57860,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e4b039430c3af567.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

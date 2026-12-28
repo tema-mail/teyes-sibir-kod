@@ -1,0 +1,89 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-f1-nissan-sunny-2014-2019",
+   "imya": "Штатная магнитола Teyes CC3L F1 Nissan Sunny 2014 - 2019",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/18f20ab10180ca7b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-f2-nissan-sunny-2014-2019",
+   "imya": "Штатная магнитола Teyes CC3L F2 Nissan Sunny 2014 - 2019",
+   "cena": 26700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e29bf14ceedf1ed0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-sunny-versa-c17-2012-2014",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Sunny Versa C17 2012 - 2014",
+   "cena": 27900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8a0df76328d51a15.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-nissan-sunny-2014-2016",
+   "imya": "Штатная магнитола Teyes CC4 Pro Nissan Sunny 2014-2016",
+   "cena": 57900,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9b7edebdb1f05155.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-nissan-sunny-f1-left-hand-drive-f2-right-hand-drive-2014-2019",
+   "imya": "Штатная магнитола Teyes CC4 Pro Nissan Sunny [F1] [Left hand drive] [F2] [Right hand drive] 2014-2019",
+   "cena": 57900,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d7ffe38e03ccea72.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-r-nissan-latio-2014-2016",
+   "imya": "Штатная магнитола Teyes CC3L R Nissan Latio 2014-2016",
+   "cena": 26800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/20e1b2a3342058c8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-nissan-latio-n17-right-hand-drive-2014-2016",
+   "imya": "Штатная магнитола Teyes CC4 Pro Nissan Latio N17 [Right hand drive] 2014-2016",
+   "cena": 55870,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3c306a979b87f78a.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}
