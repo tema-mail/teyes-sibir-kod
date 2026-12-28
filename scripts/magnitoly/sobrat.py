@@ -48,6 +48,8 @@ def razbor(t, T):
     f = f or (m0 if m0[1] else None)
     c = re.search(r'-type-([a-d]+)(?:-|$)', h) or re.match(r'(ab?|[bcd])-', h) or re.search(r'(?:19|20)\d\d-([ab])$', re.sub(r'-\d+-\d+gb$', '', h))
     v = f'{a}–{b}' if b < 2026 else f'с {a}'
+    if 'f1-left-hand-drive-f2-right-hand-drive' in p:   # одна карточка на две рамки
+        return dict(t, k=k, l=l, sh='-12-3-' in p, pam=f'{m[1]}/{m[2]} ГБ' if m else t['pam'], v=v + ', рамка F1 – левый руль, F2 – правый', a=a, b=b)
     if 'us-edition' in p:
         v += ', из США'
     elif 'lhd-rhd' in p:
