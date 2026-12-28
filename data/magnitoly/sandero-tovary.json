@@ -1,0 +1,293 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-f1-renault-sandero-2-2013-2022",
+   "imya": "Штатная магнитола Teyes CC3L F1 Renault Sandero 2 2013 - 2022",
+   "cena": 31100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/39228f30dfe9b7f8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-f2-renault-sandero-2-2013-2022",
+   "imya": "Штатная магнитола Teyes CC3L F2 Renault Sandero 2 2013 - 2022",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ad46731269872198.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-renault-logan-1-sandero-2009-2015",
+   "imya": "Штатная магнитола Teyes CC3L Renault Logan 1 Sandero 2009 - 2015",
+   "cena": 29700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1ed69e0eb8479485.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3-2k-f1-renault-sandero-2-2013-2022",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Renault Sandero 2 2013 - 2022",
+   "cena": 40800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/edadf3a00ebf27bf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3-2k-f2-renault-sandero-2-2013-2022",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Renault Sandero 2 2013 - 2022",
+   "cena": 42400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/241ae71cc89b23a7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3-2k-renault-logan-1-sandero-2009-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K Renault Logan 1 Sandero 2009 - 2015",
+   "cena": 40300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/543e1c3ec0599d24.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-logan-2-sandero-2-f1-f2-2012-2022-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 8+128Gb F1",
+   "cena": 57540,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7455554466a5992c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-logan-2-sandero-2-f1-f2-2012-2022-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 8+128Gb F2",
+   "cena": 55450,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/85ea163561e4153c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 4+64Gb",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1cbe6b226b5bbd88.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-logan-2-sandero-2-f1-f2-2012-2022-4-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 4+64Gb F1",
+   "cena": 27040,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/87818010d9d4be35.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-logan-2-sandero-2-f1-f2-2012-2022-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 8+128Gb F1",
+   "cena": 53420,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/85ea163561e4153c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 6+64Gb",
+   "cena": 49040,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9fce18032f6cf9fc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-logan-2-sandero-2-f1-f2-2012-2022-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 6+64Gb F1",
+   "cena": 31040,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/87818010d9d4be35.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-logan-2-sandero-2-f1-f2-2012-2022-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 6+64Gb F2",
+   "cena": 50440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/85ea163561e4153c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-logan-2-sandero-2-f1-f2-2012-2022-4-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 4+64Gb F2",
+   "cena": 30670,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/87818010d9d4be35.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 6+64Gb",
+   "cena": 32110,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1cbe6b226b5bbd88.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 12+256Gb",
+   "cena": 72180,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/dd6a05da6f787e46.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-logan-2-sandero-2-f1-f2-2012-2022-12-256gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 12+256Gb F1",
+   "cena": 71120,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7455554466a5992c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-logan-2-sandero-2-f1-f2-2012-2022-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 8+128Gb F2",
+   "cena": 60860,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7455554466a5992c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 8+128Gb",
+   "cena": 54490,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9fce18032f6cf9fc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-logan-2-sandero-2-f1-f2-2012-2022-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 6+64Gb F2",
+   "cena": 34800,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/87818010d9d4be35.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-logan-2-sandero-2-f1-f2-2012-2022-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 6+64Gb F1",
+   "cena": 47980,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/85ea163561e4153c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-logan-2-sandero-2-f1-f2-2012-2022-12-256gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Logan 2 Sandero 2 F1 F2 2012-2022 - 12+256Gb F2",
+   "cena": 73580,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7455554466a5992c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 8+128Gb",
+   "cena": 58600,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/dd6a05da6f787e46.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/dacia/teyes-cc3l-dacia-duster-2010-2017",
+   "imya": "Штатная магнитола Teyes CC3L Dacia Duster 2010 - 2017",
+   "cena": 25500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1ed69e0eb8479485.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/dacia/teyes-cc3-2k-dacia-duster-2010-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K Dacia Duster 2010 - 2017",
+   "cena": 40300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/543e1c3ec0599d24.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-f2-renault-duster-2015-2021",
+   "imya": "Штатная магнитола Teyes CC3L F2 Renault Duster 2015 - 2021",
+   "cena": 36700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a2a2c88769d68260.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-f1-renault-duster-2015-2021",
+   "imya": "Штатная магнитола Teyes CC3L F1 Renault Duster 2015 - 2021",
+   "cena": 31000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2e013efab97bd7cc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-f1-renault-duster-hm-2-ii-2020-2023",
+   "imya": "Штатная магнитола Teyes CC3L F1 Renault Duster HM 2 II 2020 - 2023",
+   "cena": 30300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d62a8cd8fbd43a0d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-f2-renault-duster-hm-2-ii-2020-2023",
+   "imya": "Штатная магнитола Teyes CC3L F2 Renault Duster HM 2 II 2020 - 2023",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f1792145173a9ea8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-renault-duster-2010-2015",
+   "imya": "Штатная магнитола Teyes CC3L Renault Duster 2010 - 2015",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4214a8ecc447c5e4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3-2k-renault-duster-1-2010-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K Renault Duster 1 2010 - 2015",
+   "cena": 42400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/697909860ef837de.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3-2k-renault-duster-2015-2021",
+   "imya": "Штатная магнитола Teyes CC3 2K Renault Duster 2015 - 2021",
+   "cena": 43300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9a8ea60fdb861867.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3-2k-renault-duster-hm-2-ii-2020-2023",
+   "imya": "Штатная магнитола Teyes CC3 2K Renault Duster HM 2 II 2020 - 2023",
+   "cena": 43600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2718520f3219defb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 4+64Gb",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1cbe6b226b5bbd88.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 6+64Gb",
+   "cena": 49040,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9fce18032f6cf9fc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 6+64Gb F2",
+   "cena": 50440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8e6145c02be29760.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-duster-dacia-duster-f1-2015-2021-for-lada-largus-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Duster Dacia Duster F1 2015 - 2021 For LADA Largus 2021 - 8+128Gb",
+   "cena": 58600,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/dd6a05da6f787e46.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-duster-dacia-duster-f1-2015-2021-for-lada-largus-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Renault Duster Dacia Duster F1 2015 - 2021 For LADA Largus 2021 - 6+64Gb",
+   "cena": 32110,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1cbe6b226b5bbd88.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-4-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 4+64Gb F1",
+   "cena": 29540,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fcde4e29315413bf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-duster-dacia-duster-f1-2015-2021-for-lada-largus-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Renault Duster Dacia Duster F1 2015 - 2021 For LADA Largus 2021 - 8+128Gb",
+   "cena": 54490,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9fce18032f6cf9fc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-duster-for-nissan-terrano-3-2010-2022-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Duster For Nissan terrano 3 2010-2022 - 8+128Gb",
+   "cena": 58630,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/16cc7bb02edd7b25.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-duster-dacia-duster-f2-2015-2021-for-lada-largus-2021-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Duster Dacia Duster F2 2015 - 2021 For LADA Largus 2021 - 12+256Gb",
+   "cena": 71780,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d16819f096f400dc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-duster-dacia-duster-f2-2015-2021-for-lada-largus-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Renault Duster Dacia Duster F2 2015 - 2021 For LADA Largus 2021 - 6+64Gb",
+   "cena": 48640,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c8028de2649a199f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-duster-for-nissan-terrano-3-2010-2022-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Renault Duster For Nissan terrano 3 2010-2022 - 6+64Gb",
+   "cena": 32130,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/45428018b797c40e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 8+128Gb F1",
+   "cena": 55770,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8e6145c02be29760.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-duster-dacia-duster-f1-2015-2021-for-lada-largus-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Renault Duster Dacia Duster F1 2015 - 2021 For LADA Largus 2021 - 6+64Gb",
+   "cena": 49040,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9fce18032f6cf9fc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-4-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 4+64Gb F2",
+   "cena": 31100,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fcde4e29315413bf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 6+64Gb F1",
+   "cena": 50240,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8e6145c02be29760.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-duster-dacia-duster-f2-2015-2021-for-lada-largus-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Duster Dacia Duster F2 2015 - 2021 For LADA Largus 2021 - 8+128Gb",
+   "cena": 58200,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d16819f096f400dc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 6+64Gb F2",
+   "cena": 34800,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fcde4e29315413bf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 6+64Gb",
+   "cena": 32110,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1cbe6b226b5bbd88.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 8+128Gb F2",
+   "cena": 55880,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8e6145c02be29760.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-duster-dacia-duster-f2-2015-2021-for-lada-largus-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Renault Duster Dacia Duster F2 2015 - 2021 For LADA Largus 2021 - 6+64Gb",
+   "cena": 31710,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d7082465fda2a86b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 12+256Gb",
+   "cena": 72180,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/dd6a05da6f787e46.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-duster-dacia-duster-f2-2015-2021-for-lada-largus-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Renault Duster Dacia Duster F2 2015 - 2021 For LADA Largus 2021 - 8+128Gb",
+   "cena": 54090,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c8028de2649a199f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-12-256gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 12+256Gb F1",
+   "cena": 73030,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/315fe44eb64cd59b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-12-256gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 12+256Gb F2",
+   "cena": 73580,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/315fe44eb64cd59b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-duster-dacia-duster-f1-2015-2021-for-lada-largus-2021-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Duster Dacia Duster F1 2015 - 2021 For LADA Largus 2021 - 12+256Gb",
+   "cena": 72180,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/dd6a05da6f787e46.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-duster-for-nissan-terrano-3-2010-2022-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Renault Duster For Nissan terrano 3 2010-2022 - 8+128Gb",
+   "cena": 54510,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2ddcd7516fad14d3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-duster-for-nissan-terrano-3-2010-2022-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Renault Duster For Nissan terrano 3 2010-2022 - 6+64Gb",
+   "cena": 49070,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2ddcd7516fad14d3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 8+128Gb",
+   "cena": 54490,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9fce18032f6cf9fc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-duster-dacia-duster-f1-2015-2021-for-lada-largus-2021-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Renault Duster Dacia Duster F1 2015 - 2021 For LADA Largus 2021 - 4+64Gb",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1cbe6b226b5bbd88.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-duster-for-nissan-terrano-3-2010-2022-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Renault Duster For Nissan terrano 3 2010-2022 - 4+64Gb",
+   "cena": 28130,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/45428018b797c40e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-duster-dacia-duster-f2-2015-2021-for-lada-largus-2021-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Renault Duster Dacia Duster F2 2015 - 2021 For LADA Largus 2021 - 4+64Gb",
+   "cena": 27700,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d7082465fda2a86b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-logan-sandero-for-dacia-duster-for-lada-largus-2009-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Logan Sandero For Dacia Duster For Lada Largus 2009-2021 - 8+128Gb",
+   "cena": 58600,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/dd6a05da6f787e46.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 8+128Gb F2",
+   "cena": 63660,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/315fe44eb64cd59b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 8+128Gb F1",
+   "cena": 60800,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/315fe44eb64cd59b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-duster-for-nissan-terrano-3-2010-2022-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Duster For Nissan terrano 3 2010-2022 - 12+256Gb",
+   "cena": 72210,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/16cc7bb02edd7b25.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-duster-hm-2-ii-2020-2023-arkana-1-i-2019-2023-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Renault Duster HM 2 II 2020-2023 Arkana 1 I 2019-2023 - 6+64Gb F1",
+   "cena": 32500,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fcde4e29315413bf.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

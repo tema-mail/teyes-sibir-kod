@@ -1,0 +1,197 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-f1-renault-kaptur-2016-2019",
+   "imya": "Штатная магнитола Teyes CC3L F1 Renault Kaptur 2016 - 2019",
+   "cena": 30600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7b283baeb95a6c41.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-f2-renault-kaptur-2016-2019",
+   "imya": "Штатная магнитола Teyes CC3L F2 Renault Kaptur 2016 - 2019",
+   "cena": 31200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7e706213b7543072.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3-2k-f1-renault-kaptur-2016-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Renault Kaptur 2016 - 2019",
+   "cena": 43400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6d11a23f24b08c3a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3-2k-f2-renault-kaptur-2016-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Renault Kaptur 2016 - 2019",
+   "cena": 44100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d1517df7a59ef8b9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-captur-kaptur-f1-f2-2016-2019-4-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Renault Captur Kaptur F1 F2 2016-2019 - 4+64Gb F1",
+   "cena": 29650,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f2dd89c5c9453fe8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-captur-kaptur-f1-f2-2016-2019-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Captur Kaptur F1 F2 2016-2019 - 8+128Gb F1",
+   "cena": 60150,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/90d1a08f7e16b3a0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-captur-kaptur-f1-f2-2016-2019-4-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Renault Captur Kaptur F1 F2 2016-2019 - 4+64Gb F2",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f2dd89c5c9453fe8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-captur-kaptur-f1-f2-2016-2019-12-256gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Captur Kaptur F1 F2 2016-2019 - 12+256Gb F2",
+   "cena": 73580,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/90d1a08f7e16b3a0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-captur-kaptur-f1-f2-2016-2019-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Captur Kaptur F1 F2 2016-2019 - 8+128Gb F2",
+   "cena": 60150,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/90d1a08f7e16b3a0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-captur-kaptur-f1-f2-2016-2019-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Renault Captur Kaptur F1 F2 2016-2019 - 6+64Gb F2",
+   "cena": 50440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e930b2428afae065.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-pro-renault-captur-kaptur-f1-f2-2016-2019-12-256gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Renault Captur Kaptur F1 F2 2016-2019 - 12+256Gb F1",
+   "cena": 73730,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/90d1a08f7e16b3a0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-captur-kaptur-f1-f2-2016-2019-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Renault Captur Kaptur F1 F2 2016-2019 - 6+64Gb F1",
+   "cena": 33660,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f2dd89c5c9453fe8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-captur-kaptur-f1-f2-2016-2019-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Renault Captur Kaptur F1 F2 2016-2019 - 6+64Gb F1",
+   "cena": 50590,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e930b2428afae065.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-captur-kaptur-f1-f2-2016-2019-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Renault Captur Kaptur F1 F2 2016-2019 - 8+128Gb F1",
+   "cena": 56040,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e930b2428afae065.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4l-renault-captur-kaptur-f1-f2-2016-2019-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Renault Captur Kaptur F1 F2 2016-2019 - 6+64Gb F2",
+   "cena": 33510,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f2dd89c5c9453fe8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc4-renault-captur-kaptur-f1-f2-2016-2019-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Renault Captur Kaptur F1 F2 2016-2019 - 8+128Gb F2",
+   "cena": 55880,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e930b2428afae065.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

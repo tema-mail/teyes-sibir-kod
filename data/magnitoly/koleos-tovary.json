@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-a-renault-koleos-2008-2016",
+   "imya": "Штатная магнитола Teyes CC3L A Renault Koleos 2008 - 2016",
+   "cena": 30900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/37b4694a5863e2e2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3l-b-renault-koleos-2008-2016",
+   "imya": "Штатная магнитола Teyes CC3L B Renault Koleos 2008 - 2016",
+   "cena": 30700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4e22388c8558eae5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3-2k-a-renault-koleos-2008-2016",
+   "imya": "Штатная магнитола Teyes CC3 2K A Renault Koleos 2008 - 2016",
+   "cena": 43900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/32f3f5b5b1094988.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/renault/teyes-cc3-2k-b-renault-koleos-2008-2016",
+   "imya": "Штатная магнитола Teyes CC3 2K B Renault Koleos 2008 - 2016",
+   "cena": 43600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/92738baada226ae2.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
