@@ -1,0 +1,225 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/lada/teyes-cc3l-f1-lada-priora-2007-2013",
+   "imya": "Штатная магнитола Teyes CC3L F1 LADA Priora 2007-2013",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4f265a651cb15f11.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc3l-f2-lada-priora-2007-2013",
+   "imya": "Штатная магнитола Teyes CC3L F2 LADA Priora 2007-2013",
+   "cena": 27900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e46816a416bf6959.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc3l-lada-priora-2013-2018",
+   "imya": "Штатная магнитола Teyes CC3L LADA Priora 2013 - 2018",
+   "cena": 27600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a47fadcebb0c232d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-12-3-lada-priora-1-2007-2013-f1",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" LADA Priora 1 (2007-2013) F1",
+   "cena": 53350,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-12-3-lada-priora-1-2007-2013-f2",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" LADA Priora 1 (2007-2013) F2",
+   "cena": 51750,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-12-3-lada-priora-1-2007-2013-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" LADA Priora 1 (2007-2013) F1",
+   "cena": 74200,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-12-3-lada-priora-1-2007-2013-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" LADA Priora 1 (2007-2013) F2",
+   "cena": 72600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-lada-priora-i-1-f1-f2-2007-2013-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 LADA Priora I 1 F1 F2 2007-2013 - 6+64Gb F2",
+   "cena": 47740,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/80cd9a0e97bbc300.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4l-lada-priora-i-1-f1-f2-2007-2013-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L LADA Priora I 1 F1 F2 2007-2013 - 6+64Gb F2",
+   "cena": 30810,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8bc4ddab0c8040e2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4l-lada-priora-i-1-f1-f2-2007-2013-4-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L LADA Priora I 1 F1 F2 2007-2013 - 4+64Gb F1",
+   "cena": 27000,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8bc4ddab0c8040e2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-lada-priora-i-1-f1-f2-2007-2013-12-256gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro LADA Priora I 1 F1 F2 2007-2013 - 12+256Gb F1",
+   "cena": 71080,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3a5ec30b8ad07329.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-lada-priora-i-1-f1-f2-2007-2013-12-256gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro LADA Priora I 1 F1 F2 2007-2013 - 12+256Gb F2",
+   "cena": 70880,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3a5ec30b8ad07329.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-lada-priora-i-1-f1-f2-2007-2013-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 LADA Priora I 1 F1 F2 2007-2013 - 8+128Gb F2",
+   "cena": 53190,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/80cd9a0e97bbc300.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-lada-priora-i-1-f1-f2-2007-2013-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 LADA Priora I 1 F1 F2 2007-2013 - 8+128Gb F1",
+   "cena": 53390,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/80cd9a0e97bbc300.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-lada-priora-i-1-f1-f2-2007-2013-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro LADA Priora I 1 F1 F2 2007-2013 - 8+128Gb F2",
+   "cena": 57450,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3a5ec30b8ad07329.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4l-lada-priora-i-1-f1-f2-2007-2013-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L LADA Priora I 1 F1 F2 2007-2013 - 6+64Gb F1",
+   "cena": 31010,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8bc4ddab0c8040e2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-lada-priora-i-1-f1-f2-2007-2013-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro LADA Priora I 1 F1 F2 2007-2013 - 8+128Gb F1",
+   "cena": 57650,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3a5ec30b8ad07329.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-lada-priora-i-1-f1-f2-2007-2013-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 LADA Priora I 1 F1 F2 2007-2013 - 6+64Gb F1",
+   "cena": 47940,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/80cd9a0e97bbc300.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4l-lada-priora-i-1-f1-f2-2007-2013-4-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L LADA Priora I 1 F1 F2 2007-2013 - 4+64Gb F2",
+   "cena": 26800,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8bc4ddab0c8040e2.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

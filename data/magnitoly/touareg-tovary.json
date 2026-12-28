@@ -1,0 +1,345 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-a-volkswagen-touareg-fl-nf-2010-2018",
+   "imya": "Штатная магнитола Teyes CC3L A Volkswagen Touareg FL NF 2010 - 2018",
+   "cena": 30900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/071a0d53ab5aefd4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-b-volkswagen-touareg-fl-nf-2010-2018",
+   "imya": "Штатная магнитола Teyes CC3L B Volkswagen Touareg FL NF 2010 - 2018",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d2d7d041880a439c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-f1-volkswagen-touareg-i-1-gp-2002-2010",
+   "imya": "Штатная магнитола Teyes CC3L F1 Volkswagen Touareg I 1 GP 2002 - 2010",
+   "cena": 29900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a08ade00ae1eb956.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-a-volkswagen-touareg-fl-nf-2010-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K A Volkswagen Touareg FL NF 2010 - 2018",
+   "cena": 42300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9ba8ef190b99e378.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-b-volkswagen-touareg-fl-nf-2010-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K B Volkswagen Touareg FL NF 2010 - 2018",
+   "cena": 51700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/58d7965a1022fdc2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-f1-volkswagen-touareg-i-1-gp-2002-2010",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Volkswagen Touareg I 1 GP 2002 - 2010",
+   "cena": 30100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3690892e72968f18.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-f2-volkswagen-touareg-i-1-gp-2002-2010",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Volkswagen Touareg I 1 GP 2002 - 2010",
+   "cena": 45800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7bd4ea9b7ac67d38.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-12-3-volkswagen-touareg-fl-nf-2010-2018-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Volkswagen Touareg FL NF (2010-2018) Тип-A",
+   "cena": 58050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-12-3-volkswagen-touareg-fl-nf-2010-2018-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Volkswagen Touareg FL NF (2010-2018) Тип-B",
+   "cena": 64250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-12-3-volkswagen-touareg-fl-nf-2010-2018-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Volkswagen Touareg FL NF (2010-2018) Тип-A",
+   "cena": 78900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-12-3-volkswagen-touareg-fl-nf-2010-2018-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Volkswagen Touareg FL NF (2010-2018) Тип-B",
+   "cena": 85100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-volkswagen-touareg-i-1-gp-2002-2010-12-256gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volkswagen Touareg I 1 GP 2002-2010 - 12+256Gb F2",
+   "cena": 76980,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/757d6056a2ac4b16.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-touareg-fl-nf-2010-2018-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Touareg FL NF 2010-2018 - 6+64Gb",
+   "cena": 32020,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cf844a89c65077b7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-touareg-fl-nf-2010-2018-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Touareg FL NF 2010-2018 - 8+128Gb",
+   "cena": 54400,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/156a2f34ae4a9845.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-volkswagen-touareg-i-1-gp-2002-2010-12-256gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volkswagen Touareg I 1 GP 2002-2010 - 12+256Gb F1",
+   "cena": 71280,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/757d6056a2ac4b16.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-touareg-i-1-gp-2002-2010-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Touareg I 1 GP 2002-2010 - 8+128Gb F1",
+   "cena": 53590,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/da9b13197732d2dc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-touareg-i-1-gp-2002-2010-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Touareg I 1 GP 2002-2010 - 6+64Gb F1",
+   "cena": 48140,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/da9b13197732d2dc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-volkswagen-touareg-fl-nf-2010-2018-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volkswagen Touareg FL NF 2010-2018 - 8+128Gb",
+   "cena": 58670,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e1fa02c5653a8494.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-touareg-fl-nf-2010-2018-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Touareg FL NF 2010-2018 - 6+64Gb",
+   "cena": 48960,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/156a2f34ae4a9845.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-touareg-i-1-gp-2002-2010-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Touareg I 1 GP 2002-2010 - 8+128Gb F2",
+   "cena": 59290,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/da9b13197732d2dc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-volkswagen-touareg-fl-nf-2010-2018-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volkswagen Touareg FL NF 2010-2018 - 12+256Gb",
+   "cena": 72100,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e1fa02c5653a8494.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-touareg-fl-nf-2010-2018-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Touareg FL NF 2010-2018 - 4+64Gb",
+   "cena": 28020,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cf844a89c65077b7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-touareg-i-1-gp-2002-2010-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Touareg I 1 GP 2002-2010 - 6+64Gb F2",
+   "cena": 36910,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/439233f5a0d78049.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-touareg-i-1-gp-2002-2010-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Touareg I 1 GP 2002-2010 - 6+64Gb F1",
+   "cena": 31210,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/439233f5a0d78049.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-volkswagen-touareg-i-1-gp-2002-2010-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volkswagen Touareg I 1 GP 2002-2010 - 8+128Gb F1",
+   "cena": 57850,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/757d6056a2ac4b16.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-volkswagen-touareg-i-1-gp-2002-2010-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volkswagen Touareg I 1 GP 2002-2010 - 8+128Gb F2",
+   "cena": 63550,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/757d6056a2ac4b16.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-touareg-i-1-gp-2002-2010-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Touareg I 1 GP 2002-2010 - 6+64Gb F2",
+   "cena": 53840,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/da9b13197732d2dc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-touareg-i-1-gp-2002-2010-4-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Touareg I 1 GP 2002-2010 - 4+64Gb F2",
+   "cena": 32900,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/439233f5a0d78049.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-touareg-i-1-gp-2002-2010-4-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Touareg I 1 GP 2002-2010 - 4+64Gb F1",
+   "cena": 27200,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/439233f5a0d78049.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

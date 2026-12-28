@@ -1,0 +1,165 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/lada/teyes-cc3l-a-lada-vesta-ng-2023",
+   "imya": "Штатная магнитола Teyes CC3L A LADA Vesta NG 2023",
+   "cena": 27800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e111fdd51761565e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc3l-b-lada-vesta-ng-2023",
+   "imya": "Штатная магнитола Teyes CC3L B LADA Vesta NG 2023",
+   "cena": 27800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e3ca067711a80974.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-12-3-lada-vesta-cross-sport-2015-2022-type-b-multi-wheel",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" LADA Vesta Cross Sport (2015-2022) Тип-B мультируль",
+   "cena": 52950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2dbd9e9cd9eed648.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-12-3-lada-vesta-cross-sport-2015-2022-type-b-multi-wheel",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" LADA Vesta Cross Sport (2015-2022) Тип-B мультируль",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/daa3eabad519dca9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-12-3-lada-vesta-2015-2022-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lada Vesta (2015-2022) Тип-A",
+   "cena": 53050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-12-3-lada-vesta-2015-2022-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lada Vesta (2015-2022) Тип-B",
+   "cena": 54350,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-12-3-lada-vesta-2015-2022-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lada Vesta (2015-2022) Тип-A",
+   "cena": 73900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-12-3-lada-vesta-2015-2022-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lada Vesta (2015-2022) Тип-B",
+   "cena": 75200,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4l-lada-vesta-cross-sport-f1-2015-2022-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L LADA Vesta Cross Sport F1 2015-2022 - 4+64Gb",
+   "cena": 27240,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/765dc62897395e99.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-lada-vesta-cross-sport-f1-2015-2022-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 LADA Vesta Cross Sport F1 2015-2022 - 8+128Gb",
+   "cena": 53620,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf838d646615409f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4l-lada-vesta-cross-sport-f1-2015-2022-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L LADA Vesta Cross Sport F1 2015-2022 - 6+64Gb",
+   "cena": 31240,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/765dc62897395e99.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-lada-vesta-cross-sport-f1-2015-2022-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro LADA Vesta Cross Sport F1 2015-2022 - 8+128Gb",
+   "cena": 57890,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/502ac2b86282a990.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-lada-vesta-cross-sport-f1-2015-2022-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 LADA Vesta Cross Sport F1 2015-2022 - 6+64Gb",
+   "cena": 48180,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf838d646615409f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-lada-vesta-cross-sport-f1-2015-2022-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro LADA Vesta Cross Sport F1 2015-2022 - 12+256Gb",
+   "cena": 71320,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/502ac2b86282a990.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

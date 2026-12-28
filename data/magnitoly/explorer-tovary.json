@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-a-ford-explorer-5-2011-2019",
+   "imya": "Штатная магнитола Teyes CC3L A Ford Explorer 5 2011 - 2019",
+   "cena": 45100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/70d591fb061f92ba.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-b-ford-explorer-5-2011-2019",
+   "imya": "Штатная магнитола Teyes CC3L B Ford Explorer 5 2011 - 2019",
+   "cena": 46000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7ae422a942b1fde8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-a-ford-explorer-5-2011-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K A Ford Explorer 5 2011 - 2019",
+   "cena": 57100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/097c47d0a19eebb7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-b-ford-explorer-5-2011-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K B Ford Explorer 5 2011 - 2019",
+   "cena": 56700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cbc5de470fe9f887.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-12-3-ford-explorer-5-2011-2019",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Ford Explorer 5 (2011-2019)",
+   "cena": 55250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/53e5ab564e171740.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-12-3-ford-explorer-5-2011-2019",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Ford Explorer 5 (2011-2019)",
+   "cena": 76100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7e55e67c5792429b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

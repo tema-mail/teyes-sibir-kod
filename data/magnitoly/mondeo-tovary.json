@@ -1,0 +1,113 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-f1-ford-mondeo-3-2000-2007",
+   "imya": "Штатная магнитола Teyes CC3L F1 Ford Mondeo 3 2000 - 2007",
+   "cena": 28500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7733bf189c357dfa.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-f2-ford-mondeo-3-2000-2007",
+   "imya": "Штатная магнитола Teyes CC3L F2 Ford Mondeo 3 2000 - 2007",
+   "cena": 28500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/63218ef1613aee3e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-ford-mondeo-4-2006-2010",
+   "imya": "Штатная магнитола Teyes CC3L Ford Mondeo 4 2006-2010",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d5ee382bcde3746e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-ford-mondeo-4-2010-2014",
+   "imya": "Штатная магнитола Teyes CC3L Ford Mondeo 4 2010-2014",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/97b4dbe6d1a781c6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-f3-ford-mondeo-us-edition-2009-2012",
+   "imya": "Штатная магнитола Teyes CC3L F3 Ford Mondeo US Edition 2009 - 2012",
+   "cena": 28200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/214bfdb817322a44.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-f3-ford-mondeo-us-edition-2009-2012",
+   "imya": "Штатная магнитола Teyes CC3 2K F3 Ford Mondeo US EDITION 2009 - 2012",
+   "cena": 42200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/914031b6089f4a67.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-f1-ford-mondeo-3-2000-2007",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Ford Mondeo 3 2000 - 2007",
+   "cena": 49200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/617c816e38df4ab0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-f2-ford-mondeo-3-2000-2007",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Ford Mondeo 3 2000 - 2007",
+   "cena": 49400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/da98ed583958d282.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-ford-mondeo-4-2010-2014",
+   "imya": "Штатная магнитола Teyes CC3 2K Ford Mondeo 4 2010 - 2014",
+   "cena": 42200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9c11fcbf10885e24.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
