@@ -167,12 +167,16 @@ class Model:
         return [t for t in s.ts if not k or t['k'] == k]
 
     def ot(s, l, k):
-        """Цена и карточка линейки: готовый комплект под кузов, а если его нет – магнитола плюс рамка."""
+        """Цена и карточка линейки: готовый комплект под кузов, а если его нет – магнитола плюс рамка. Широкому экрану нужна своя рамка: без комплекта цены нет (None), «уточним по фото» (Артём 29.12.2026)."""
         x = min((t for t in s.po(k) if iz_lin(t, l)), key=s_ramkoj, default=None)
-        return (s_ramkoj(x), x['put']) if x else (s.gu[l]['cena'] + RAMKA, s.gu[l]['put'])
+        return (s_ramkoj(x), x['put']) if x else (None if l == 'CC4 12,3' else s.gu[l]['cena'] + RAMKA, s.gu[l]['put'])
+
+    def ceny(s, k):
+        """Линейки с ценой: их и отдаём в разметку, «от» и вилку."""
+        return {l: c for l in LIN if (c := s.ot(l, k)[0])}
 
     def mini(s, k):
-        return min([s.ot(l, k)[0] for l in LIN] + [s_ramkoj(t) for t in s.po(k)])
+        return min([*s.ceny(k).values()] + [s_ramkoj(t) for t in s.po(k)])
 
     def linejki(s, k):
         im = s.im(s.kuz[k]['imya'] if k else s.T.IM)
@@ -187,7 +191,7 @@ class Model:
 
     def svod(s):
         def tr(k):
-            td = ''.join(f'<td data-l="{imya_l(l)}"><b>от{NB}{rub(s.ot(l, k["id"])[0])}</b></td>' for l in LIN)
+            td = ''.join(f'<td data-l="{imya_l(l)}">{f"<b>от{NB}{rub(c)}</b>" if (c := s.ot(l, k["id"])[0]) else "уточним по фото"}</td>' for l in LIN)
             return f'<tr><th scope="row"><a href="{B}{s.adres(k["id"])}">{k["imya"]}</a>, {k["gody"]}</th>{td}</tr>'
         return V.tablica(['Кузов'] + [imya_l(l) for l in LIN], [tr(k) for k in s.T.KUZOVA], kl=' sv')
 
@@ -231,8 +235,9 @@ class Model:
                 + V.sec('mg-lin', f'Какие Teyes ставим на {IM}', s.linejki('') + cta1, 'Цена – за магнитолу вместе с рамкой, без установки.') \
                 + V.sec('mg-svod', 'Цены по кузовам', s.svod(), 'Магнитола вместе с рамкой, без установки.') \
                 + ''.join(V.sec(f'{s.T.SLUG}-{x["id"]}', x.get('yakor_zag', f'Магнитола на {x["imya"]} ({x["gody"]})'), tablica(s.po(x['id']), s.T) if s.po(x['id']) else '', x['yakor']) for x in s.T.KUZOVA if x.get('yakor'))
-        ceny = ', '.join(f'{imya_l(l)} – от {rub(s.ot(l, k)[0])}' for l in LIN if l != 'CC2')
-        p['faq'] = p['faq'] + [dict(q=f'Какие модели Teyes есть на {im} и сколько они стоят?', a=f'Вместе с рамкой: {ceny}. Установка – от {rub(USTANOVKA)}. Разницу между ними покажем на включённых экранах в шоуруме.'), dict(q='Teyes Sibir – официальный дилер Teyes в Новосибирске?', a='Да. У нас сертификат авторизованного партнёра Teyes: продаём магнитолы, устанавливаем и обслуживаем по гарантии. Сертификат есть на этой странице, оригинал покажем в магазине.'), dict(q=f'Где в Новосибирске поставить магнитолу на {v_kogo(imya.replace(polno, s.T.RU))}?', a=f'В {aeo.BREND}, на улице Сухарной, 35, корпус 13. Магнитола Teyes с рамкой на эту машину стоит от {rub(mn)}, вместе с установкой – от {rub(mn + USTANOVKA)}. Пришлите год и фото панели, назовём точную сумму до приезда.')]
+        ceny = ', '.join(f'{imya_l(l)} – от {rub(c)}' for l, c in s.ceny(k).items() if l != 'CC2')
+        shir = '' if 'CC4 12,3' in s.ceny(k) else ' Цену Teyes CC4 12,3″ уточним по фото панели.'
+        p['faq'] = p['faq'] + [dict(q=f'Какие модели Teyes есть на {im} и сколько они стоят?', a=f'Вместе с рамкой: {ceny}.{shir} Установка – от {rub(USTANOVKA)}. Разницу между ними покажем на включённых экранах в шоуруме.'), dict(q='Teyes Sibir – официальный дилер Teyes в Новосибирске?', a='Да. У нас сертификат авторизованного партнёра Teyes: продаём магнитолы, устанавливаем и обслуживаем по гарантии. Сертификат есть на этой странице, оригинал покажем в магазине.'), dict(q=f'Где в Новосибирске поставить магнитолу на {v_kogo(imya.replace(polno, s.T.RU))}?', a=f'В {aeo.BREND}, на улице Сухарной, 35, корпус 13. Магнитола Teyes с рамкой на эту машину стоит от {rub(mn)}, вместе с установкой – от {rub(mn + USTANOVKA)}. Пришлите год и фото панели, назовём точную сумму до приезда.')]
         chips = [(f'Все магнитолы для {s.T.MARKA}', s.magazin)] + [x for x in [getattr(s.T, 'STATYA', None)] if x] + [(f'Сигнализация на {IM}', s.sign), ('Все наши работы', '/works')] + (s.sosedi if not k else [])
         verh = [V.hero(p, p['geroy'], p.get('geroy_alt', f'Магнитола Teyes в салоне {imya}'), BL.fakty(mn + USTANOVKA)), V.sec('mg-cena', 'Сколько стоит с установкой', V.tri(st) + nt), sred,
                 V.sec('mg-raboty', f'Сделали {BL.RABOT}: посмотрите работы на ' + (p.get('raboty_na') or (IM if p.get('raboty_obshchie') or not k else im)), V.raboty(p['raboty']) + BL.raboty_niz(s.T.MARKA, s.works), 'Живые фото из нашего цеха. В каждой работе – что стояло, что поставили и как подключили.'), cta2,
@@ -251,8 +256,8 @@ class Model:
             if x['@type'] == 'Service':
                 x.update(serviceType='Установка магнитолы', image=SITE + FOTO + p['geroy'] + '.webp', offers=[
                     {'@type': 'Offer', 'name': 'Установка магнитолы', 'url': U, 'priceSpecification': {'@type': 'PriceSpecification', 'minPrice': USTANOVKA, 'priceCurrency': 'RUB'}},
-                    {'@type': 'AggregateOffer', 'name': 'Комплекты Teyes', 'url': U + ('#mg-lin' if not ts else '#mg-kompl' if k or s.odin else '#mg-svod'), 'lowPrice': s.mini(k), 'highPrice': max([s_ramkoj(t) for t in ts] + [s.ot(l, k)[0] for l in LIN]), 'offerCount': len(ts) + sum(not any(iz_lin(t, l) for t in ts) for l in LIN), 'priceCurrency': 'RUB'}],
-                    hasOfferCatalog={'@type': 'OfferCatalog', 'name': f'Магнитолы Teyes на {imya}', 'itemListElement': [{'@type': 'Offer', 'name': f'{imya_l(l)} на {imya} с рамкой', 'url': SITE + s.ot(l, k)[1], 'price': s.ot(l, k)[0], 'priceCurrency': 'RUB', 'seller': {'@id': SITE + '/#org'}} for l in LIN]})
+                    {'@type': 'AggregateOffer', 'name': 'Комплекты Teyes', 'url': U + ('#mg-lin' if not ts else '#mg-kompl' if k or s.odin else '#mg-svod'), 'lowPrice': s.mini(k), 'highPrice': max([s_ramkoj(t) for t in ts] + [*s.ceny(k).values()]), 'offerCount': len(ts) + sum(not any(iz_lin(t, l) for t in ts) for l in s.ceny(k)), 'priceCurrency': 'RUB'}],
+                    hasOfferCatalog={'@type': 'OfferCatalog', 'name': f'Магнитолы Teyes на {imya}', 'itemListElement': [{'@type': 'Offer', 'name': f'{imya_l(l)} на {imya} с рамкой', 'url': SITE + s.ot(l, k)[1], 'price': s.ot(l, k)[0], 'priceCurrency': 'RUB', 'seller': {'@id': SITE + '/#org'}} for l in s.ceny(k)]})
             if x['@type'] == 'WebPage':
                 x.update(primaryImageOfPage=SITE + FOTO + p['geroy'] + '.webp', datePublished=s.data, image=[{'@type': 'ImageObject', 'contentUrl': f'{SITE}{FOTO}{f}.webp', 'caption': a, 'creator': {'@id': SITE + '/#org'}} for f, a in foto.items()],
                          mentions={'@type': 'Car', 'name': imya, 'brand': {'@type': 'Brand', 'name': s.T.MARKA}, 'model': s.T.IM})

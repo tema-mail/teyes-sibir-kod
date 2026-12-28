@@ -90,7 +90,7 @@ background:linear-gradient(#0e0e0e,#0e0e0e) padding-box,linear-gradient(90deg,#4
 .tm-t td.c{grid-area:1/2;align-self:center;text-align:right;font-size:17px}.tm-t td.c::before{content:none}
 .tm-t.sv tr{grid-template-columns:1fr}.tm-t .net{display:none}
 .tm-lins{gap:10px}.tm-ln__o{grid-template-columns:92px 1fr;gap:14px;padding:14px 14px 4px}.tm-ln__o img{width:92px;height:92px;aspect-ratio:1}.tm-ln__o p{margin-top:4px;font-size:15px;line-height:1.4}
-.tm-ln__c{flex-direction:row;justify-content:space-between;align-items:center;padding:6px 14px 12px 120px;border:0}.tm-ln__c .tm-pr{font-size:21px}.tm-ln__c .tm-b{min-height:44px;padding:0;border:0;font-size:15px;text-decoration:underline;text-decoration-color:#10b9a0;text-underline-offset:5px}}
+.tm-ln__c{flex-direction:row;justify-content:space-between;align-items:center;padding:6px 14px 12px 120px;border:0}.tm-ln__c .tm-pr{font-size:21px;text-align:left}.tm-ln__c .tm-pr small{display:block}.tm-ln__c .tm-b{white-space:nowrap;flex:none;min-height:44px;padding:0;border:0;font-size:15px;text-decoration:underline;text-decoration-color:#10b9a0;text-underline-offset:5px}}
 @media (min-width:640px){.tm{--h:18.75vw}.tm-bb{flex-direction:row;flex-wrap:wrap}.tm-3{grid-template-columns:repeat(3,1fr)}.tm-k{grid-template-columns:repeat(2,1fr)}.tm-2{grid-template-columns:repeat(2,1fr)}
 .tm-ln__o{grid-template-columns:200px 1fr;align-items:center}.tm-ln__o img{aspect-ratio:1}.tm-dl>div{grid-template-columns:220px 1fr;gap:20px}}
 @media (min-width:960px){.tm{--h:12.5vw;padding-bottom:110px}.tm-s{margin-top:120px}.tm h1{font-size:40px}.tm h2{font-size:32px}.tm h3{font-size:22px}
@@ -154,8 +154,9 @@ def linejki(ls, im):
     """ls: имя, фото, заголовок, текст, цена, ссылка – строка как в блоке «Стоимость установки»."""
     out = ''
     for n, f, z, t, c, u in ls:
+        niz = f'<span class="tm-pr">от{NB}{rub(c)}</span><a class="tm-b tm-b--t" href="{B}{u}">В магазин</a>' if c else f'<span class="tm-pr"><small>Цену уточним по фото панели</small></span><a class="tm-b tm-b--t" href="{S.TG}" target="_blank" rel="noopener">Прислать фото</a>'
         out += (f'<article class="tm-ln tm-c"><div class="tm-ln__o"><img src="{B}{f}" width="720" height="720" loading="lazy" decoding="async" alt="Магнитола {e(n)} для {e(im)}"><div><h3>{n}</h3><p>{tip(z)}. {tip(t)}</p></div></div>'
-                f'<div class="tm-ln__c"><span class="tm-pr">от{NB}{rub(c)}</span><a class="tm-b tm-b--t" href="{B}{u}">В магазин</a></div></article>')
+                f'<div class="tm-ln__c">{niz}</div></article>')
     return f'<div class="tm-lins">{out}</div>'
 
 
