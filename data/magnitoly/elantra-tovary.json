@@ -1,0 +1,373 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-elantra-4-2006-2012",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai Elantra 4 2006 - 2012",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d1a6aeecce0962a6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-f1-hyundai-elantra-2011-2015",
+   "imya": "Штатная магнитола Teyes CC3L F1 Hyundai Elantra 2011 - 2015",
+   "cena": 29000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/74ab7998828666cf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-f2-hyundai-elantra-2011-2015",
+   "imya": "Штатная магнитола Teyes CC3L F2 Hyundai Elantra 2011 - 2015",
+   "cena": 30300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/97c30e9600018b14.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-a-hyundai-elantra-6-right-hand-driver-2015-2019",
+   "imya": "Штатная магнитола Teyes CC3L A Hyundai Elantra 6 Right hand driver 2015 - 2019",
+   "cena": 30300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/764c7425f46bc418.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-b-hyundai-elantra-6-right-hand-driver-2015-2019",
+   "imya": "Штатная магнитола Teyes CC3L B Hyundai Elantra 6 Right hand driver 2015 - 2019",
+   "cena": 30600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8c2da17cd734563a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-a-hyundai-elantra-6-2016-2018",
+   "imya": "Штатная магнитола Teyes CC3L A Hyundai Elantra 6 2016 - 2018",
+   "cena": 30100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/88eb9b3c7344859d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-b-hyundai-elantra-6-2016-2018",
+   "imya": "Штатная магнитола Teyes CC3L B Hyundai Elantra 6 2016 - 2018",
+   "cena": 30500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c625f21c03378ca8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-a-hyundai-elantra-6-2018-2020",
+   "imya": "Штатная магнитола Teyes CC3L A Hyundai Elantra 6 2018-2020",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a091be9706a9f0b9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-b-hyundai-elantra-6-2018-2020",
+   "imya": "Штатная магнитола Teyes CC3L B Hyundai Elantra 6 2018-2020",
+   "cena": 29700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/213ed886a223ed91.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-elantra-4-hd-2006-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Elantra 4 HD 2006 - 2012",
+   "cena": 61850,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1891656b8519a039.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-elantra-5-jk-gd-md-ud-2011-2015",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Elantra 5 JK GD MD UD 2011 - 2015",
+   "cena": 61850,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2a0b696b0723f2eb.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-elantra-6-2015-2019-right-hand-drive",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Elantra 6 2015 - 2019 Right hand drive",
+   "cena": 61850,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ae5363ac35717700.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-elantra-6-2016-2018",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Elantra 6 2016 - 2018",
+   "cena": 61850,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/766b0083e0913062.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-elantra-6-2018-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Elantra 6 2018 - 2020",
+   "cena": 63550,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9455507976126b4e.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-elantra-3-0-din-2003-2010",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Elantra 3 [0 Din] 2003-2010",
+   "cena": 61850,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/837c37d5490d65b9.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-elantra-5-jk-gd-md-ud-2013-2016-f2",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Hyundai Elantra 5 JK GD MD UD (2013-2016) F2",
+   "cena": 53050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2486232b9e22a84d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-elantra-5-jk-gd-md-ud-2013-2016-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Hyundai Elantra 5 JK GD MD UD (2013-2016) F2",
+   "cena": 73900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b8928a40a298a2dc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-elantra-7-2020-2026",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Hyundai Elantra 7 (2020-2026)",
+   "cena": 52550,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-elantra-7-2020-2026",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Hyundai Elantra 7 (2020-2026)",
+   "cena": 73400,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-avante-elantra-5-jk-gd-md-ud-f1-f2-2010-2016-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Avante Elantra 5 JK GD MD UD F1 F2 2010-2016 - 8+128Gb F1",
+   "cena": 53010,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bfc10f43941af406.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-avante-elantra-5-jk-gd-md-ud-f1-f2-2010-2016-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Avante Elantra 5 JK GD MD UD F1 F2 2010-2016 - 6+64Gb F1",
+   "cena": 30630,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2203f4b0a9681927.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-avante-elantra-5-jk-gd-md-ud-f1-f2-2010-2016-4-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Avante Elantra 5 JK GD MD UD F1 F2 2010-2016 - 4+64Gb F1",
+   "cena": 26630,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2203f4b0a9681927.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-avante-elantra-5-jk-gd-md-ud-f1-f2-2010-2016-8-128gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Avante Elantra 5 JK GD MD UD F1 F2 2010-2016 - 8+128Gb F2",
+   "cena": 53340,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bfc10f43941af406.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-avante-elantra-5-jk-gd-md-ud-f1-f2-2010-2016-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Avante Elantra 5 JK GD MD UD F1 F2 2010-2016 - 6+64Gb F2",
+   "cena": 47890,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bfc10f43941af406.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-avante-elantra-4-hd-2006-2012-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Avante Elantra 4 HD 2006 - 2012 - 6+64Gb",
+   "cena": 30910,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6ed8f83fbc065a7d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-avante-elantra-4-hd-2006-2012-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Avante Elantra 4 HD 2006 - 2012 - 8+128Gb",
+   "cena": 53290,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ebe9d773cdef9b44.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-avante-elantra-5-jk-gd-md-ud-f1-f2-2010-2016-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Avante Elantra 5 JK GD MD UD F1 F2 2010-2016 - 6+64Gb F1",
+   "cena": 47570,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bfc10f43941af406.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-avante-elantra-5-jk-gd-md-ud-f1-f2-2010-2016-6-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Avante Elantra 5 JK GD MD UD F1 F2 2010-2016 - 6+64Gb F2",
+   "cena": 30960,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2203f4b0a9681927.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-avante-elantra-5-jk-gd-md-ud-f1-f2-2010-2016-4-64gb-f2",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Avante Elantra 5 JK GD MD UD F1 F2 2010-2016 - 4+64Gb F2",
+   "cena": 26950,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2203f4b0a9681927.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-avante-elantra-4-hd-2006-2012-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Avante Elantra 4 HD 2006 - 2012 - 6+64Gb",
+   "cena": 47840,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ebe9d773cdef9b44.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-avante-elantra-4-hd-2006-2012-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Avante Elantra 4 HD 2006 - 2012 - 4+64Gb",
+   "cena": 26900,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6ed8f83fbc065a7d.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

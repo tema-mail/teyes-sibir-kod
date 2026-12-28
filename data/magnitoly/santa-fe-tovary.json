@@ -1,0 +1,257 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/hyundai/teyes-lux-one-hyundai-santa-fe-4-2018-2021",
+   "imya": "Штатная магнитола Teyes LUX ONE Hyundai Santa Fe 4 2018 - 2021",
+   "cena": 44400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6990c9123f609117.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-santa-fe-2-2006-2012",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai Santa Fe 2 2006 - 2012",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ca84bfa5193cb824.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-a-hyundai-santa-fe-3-2013-2016",
+   "imya": "Штатная магнитола Teyes CC3L A Hyundai Santa Fe 3 2013-2016",
+   "cena": 30000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1aab1cd897b9fc0c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-b-hyundai-santa-fe-3-2013-2016",
+   "imya": "Штатная магнитола Teyes CC3L B Hyundai Santa Fe 3 2013-2016",
+   "cena": 30100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e7a6294d67309de4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-c-hyundai-santa-fe-3-2013-2016",
+   "imya": "Штатная магнитола Teyes CC3L C Hyundai Santa Fe 3 2013-2016",
+   "cena": 30800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a780dbd12de49def.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-santa-fe-sm-2000-2012",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai Santa Fe SM 2000 - 2012",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1f67aaf9f4bd8be2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-santa-fe-2-2006-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Santa Fe 2 2006 - 2012",
+   "cena": 61900,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/11ad077c08e44dbf.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-santa-fe-sm-2000-2012-for-jac-s1-rein-1-2007-2013",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Santa Fe SM 2000-2012 For JAC S1 (Rein) 1 2007-2013",
+   "cena": 64060,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8bb59d0bc7095ef0.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-santa-fe-3-2013-2016",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Santa Fe 3 2013-2016",
+   "cena": 61460,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f001ecc8d423953b.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-santa-fe-2-2006-2012",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Hyundai Santa Fe 2 (2006-2012)",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/415eaa1b25f2855b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-santa-fe-4-2018-2021",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Hyundai Santa Fe 4 (2018-2021)",
+   "cena": 50120,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/df042574923c955a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-santa-fe-2-2006-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Hyundai Santa Fe 2 (2006-2012)",
+   "cena": 74800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4e5906c060a3ce2c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-santa-fe-4-2018-2021",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Hyundai Santa Fe 4 (2018-2021)",
+   "cena": 70970,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d10b59774487dba7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-santa-fe-3-2013-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Santa Fe 3 2013-2016 - 6+64Gb",
+   "cena": 48710,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/065968cce8f39136.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-santa-fe-3-2013-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Santa Fe 3 2013-2016 - 6+64Gb",
+   "cena": 31770,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3ec82d18b056cdac.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-santa-fe-2-2006-2012-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Santa Fe 2 2006 - 2012 - 8+128Gb",
+   "cena": 53390,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d44698fe1ca1af20.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-santa-fe-3-2013-2016-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Santa Fe 3 2013-2016 - 8+128Gb",
+   "cena": 54150,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/065968cce8f39136.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-santa-fe-3-2013-2016-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Santa Fe 3 2013-2016 - 4+64Gb",
+   "cena": 27770,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3ec82d18b056cdac.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-santa-fe-2-2006-2012-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Santa Fe 2 2006 - 2012 - 6+64Gb",
+   "cena": 31010,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0e32963a6ca532c5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-santa-fe-2-2006-2012-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Santa Fe 2 2006 - 2012 - 6+64Gb",
+   "cena": 47950,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d44698fe1ca1af20.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-santa-fe-2-2006-2012-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Santa Fe 2 2006 - 2012 - 4+64Gb",
+   "cena": 27010,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0e32963a6ca532c5.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

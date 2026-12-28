@@ -1,0 +1,365 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-tucson-1-2004-2009",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai Tucson 1 2004 - 2009",
+   "cena": 27800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b4508881b677dd92.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-ab-hyundai-tucson-2-2009-2015",
+   "imya": "Штатная магнитола Teyes CC3L AB Hyundai Tucson 2 2009-2015",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/849429d1dc5351c3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-c-hyundai-tucson-2-2009-2015",
+   "imya": "Штатная магнитола Teyes CC3L C Hyundai Tucson 2 2009-2015",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1b75b02c2b6c39a3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-l-hyundai-tucson-3-2015-2018",
+   "imya": "Штатная магнитола Teyes CC3L L Hyundai Tucson 3 2015 - 2018",
+   "cena": 25900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7b10226ea0790a68.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-r-hyundai-tucson-3-2015-2018",
+   "imya": "Штатная магнитола Teyes CC3L R Hyundai Tucson 3 2015 - 2018",
+   "cena": 28200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/47d16840818903f9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-a-hyundai-tucson-3-2015-2018",
+   "imya": "Штатная магнитола Teyes CC3L A Hyundai Tucson 3 2015 - 2018",
+   "cena": 27800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6f304e7ac05fbf31.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-b-hyundai-tucson-3-2015-2018",
+   "imya": "Штатная магнитола Teyes CC3L B Hyundai Tucson 3 2015 - 2018",
+   "cena": 29900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3a90dd9bcd58d71d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-tucson-1-2004-2009",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Tucson 1 2004 - 2009",
+   "cena": 55920,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e35e47c999982de3.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-tucson-2-lm-ix35-2009-2015",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Tucson 2 LM IX35 2009-2015",
+   "cena": 61420,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b0b2737b311d9bd0.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-tucson-3-2015-2018",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Tucson 3 2015 - 2018",
+   "cena": 61660,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/82233b26bc32f6c3.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-tucson-3-2015-2018-right-hand-driver",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Tucson 3 2015 - 2018 Right hand driver",
+   "cena": 61660,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/79b1a65f9fa8296f.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-tucson-2018-2021",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Hyundai Tucson (2018-2021)",
+   "cena": 50050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1c7cc323fa638987.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-tucson-2018-2021",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Hyundai Tucson (2018-2021)",
+   "cena": 70900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/73c1d2af404942b9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-tucson-2-2009-2015-no-amplifier",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Hyundai Tucson 2 (2009-2015) (авто без усилителя)",
+   "cena": 55650,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-tucson-3-2015-2018-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Hyundai Tucson 3 (2015-2018) Тип-A",
+   "cena": 53350,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-tucson-3-2015-2018-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Hyundai Tucson 3 (2015-2018) Тип-B",
+   "cena": 55950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-tucson-2-2009-2015-no-amplifier",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Hyundai Tucson 2 (2009-2015) (авто без усилителя)",
+   "cena": 76500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-tucson-3-2015-2018-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Hyundai Tucson 3 (2015-2018) Тип-A",
+   "cena": 74200,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-tucson-3-2015-2018-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Hyundai Tucson 3 (2015-2018) Тип-B",
+   "cena": 76800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-tucson-3-2015-2018-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Tucson 3 2015 - 2018 - 4+64Gb",
+   "cena": 27100,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ee9b42f7ae8c5241.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-tucson-1-2004-2009-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Tucson 1 2004 - 2009 - 6+64Gb",
+   "cena": 47700,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/08668b8e8ac04bff.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-tucson-2-lm-ix35-2009-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Tucson 2 LM IX35 2009-2015 - 6+64Gb",
+   "cena": 49040,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c39233b98b7e3919.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-tucson-2-lm-ix35-2009-2015-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Tucson 2 LM IX35 2009-2015 - 8+128Gb",
+   "cena": 54490,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c39233b98b7e3919.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-tucson-2-lm-ix35-2009-2015-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Tucson 2 LM IX35 2009-2015 - 4+64Gb",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/eea84a54a1f7b119.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-tucson-3-2015-2018-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Tucson 3 2015 - 2018 - 8+128Gb",
+   "cena": 53500,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9478f446eaba47a8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-tucson-2-lm-ix35-2009-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Tucson 2 LM IX35 2009-2015 - 6+64Gb",
+   "cena": 32110,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/eea84a54a1f7b119.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-tucson-1-2004-2009-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Tucson 1 2004 - 2009 - 6+64Gb",
+   "cena": 29960,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ab0d214a8c9ff363.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-tucson-1-2004-2009-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Tucson 1 2004 - 2009 - 8+128Gb",
+   "cena": 53230,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/08668b8e8ac04bff.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-tucson-3-2015-2018-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Tucson 3 2015 - 2018 - 6+64Gb",
+   "cena": 31110,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ee9b42f7ae8c5241.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-tucson-1-2004-2009-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Tucson 1 2004 - 2009 - 4+64Gb",
+   "cena": 27000,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ab0d214a8c9ff363.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-tucson-3-2015-2018-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Tucson 3 2015 - 2018 - 6+64Gb",
+   "cena": 48040,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9478f446eaba47a8.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

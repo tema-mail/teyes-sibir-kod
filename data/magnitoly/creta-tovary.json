@@ -1,0 +1,125 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-f1-hyundai-creta-2-ix25-2021",
+   "imya": "Штатная магнитола Teyes CC3L F1 Hyundai Creta 2 IX25 2021",
+   "cena": 27900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ffc85db6d47c44f5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-f2-hyundai-creta-2-ix25-2021",
+   "imya": "Штатная магнитола Teyes CC3L F2 Hyundai Creta 2 IX25 2021",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7b9622b6a779a6bf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-creta-ix25-2015-2019",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai Creta iX25 2015-2019",
+   "cena": 28000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/afd8519afcf8fbf6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-creta-2-ix25-2024",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Creta 2 IX25 2024",
+   "cena": 52100,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2b6384234ebe07e2.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-creta-2-ix25-f1-matte-f2-glossy-2021",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Creta 2 IX25 [F1] [Matte] [F2] [Glossy] 2021",
+   "cena": 57900,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/baa3d9399e709157.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-creta-ix25-2015-2019",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Creta IX25 2015-2019",
+   "cena": 63390,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/359a63fd280dbc1b.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-creta-ix25-2015-2019-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Creta IX25 2015-2019 - 8+128Gb",
+   "cena": 54890,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8f40992df6d2894d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-creta-ix25-2015-2019-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai Creta IX25 2015-2019 - 6+64Gb",
+   "cena": 49440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8f40992df6d2894d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-creta-ix25-2015-2019-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Creta IX25 2015-2019 - 6+64Gb",
+   "cena": 32510,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/47dcecd8e009e79b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-creta-ix25-2015-2019-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai Creta IX25 2015-2019 - 4+64Gb",
+   "cena": 28500,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/47dcecd8e009e79b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

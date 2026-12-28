@@ -1,0 +1,161 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/kia/teyes-lux-one-kia-optima-4-jf-2015-2020",
+   "imya": "Штатная магнитола Teyes LUX ONE Kia Optima 4 JF 2015 - 2020",
+   "cena": 42900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/54c68e8b60698687.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-f1-kia-optima-iii-3-tf-2010-2015",
+   "imya": "Штатная магнитола Teyes CC3L F1 Kia Optima III 3 TF 2010 - 2015",
+   "cena": 30700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b44e3a34f5cc10bb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-f2-kia-optima-iii-3-tf-2010-2015",
+   "imya": "Штатная магнитола Teyes CC3L F2 Kia Optima III 3 TF 2010 - 2015",
+   "cena": 31800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b970adb96de81f4a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-12-3-kia-optima-4-jf-2015-2020-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Kia Optima 4 JF (2015-2020) Тип-A",
+   "cena": 49050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3dbfd76c37390f27.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-12-3-kia-optima-4-jf-2015-2020-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Kia Optima 4 JF (2015-2020) Тип-B",
+   "cena": 52950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3dbfd76c37390f27.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-12-3-kia-optima-4-jf-2015-2020-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Kia Optima 4 JF (2015-2020) Тип-A",
+   "cena": 69900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2307ce91b7a9ef95.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-12-3-kia-optima-4-jf-2015-2020-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Kia Optima 4 JF (2015-2020) Тип-B",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2307ce91b7a9ef95.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-k5-optima-4-jf-1-din-2015-2020-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia K5 Optima 4 JF 1 Din 2015-2020 - 8+128Gb",
+   "cena": 58200,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5a1668e17ee569c6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-k5-optima-4-jf-1-din-2015-2020-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia K5 Optima 4 JF 1 Din 2015-2020 - 4+64Gb",
+   "cena": 26940,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/25367ddbd97596ba.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-k5-optima-4-jf-1-din-2015-2020-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia K5 Optima 4 JF 1 Din 2015-2020 - 12+256Gb",
+   "cena": 70430,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5a1668e17ee569c6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-k5-optima-4-jf-1-din-2015-2020-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia K5 Optima 4 JF 1 Din 2015-2020 - 6+64Gb",
+   "cena": 29900,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/25367ddbd97596ba.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-k5-optima-4-jf-1-din-2015-2020-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia K5 Optima 4 JF 1 Din 2015-2020 - 6+64Gb",
+   "cena": 47640,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/90be394558f6a065.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-k5-optima-4-jf-1-din-2015-2020-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia K5 Optima 4 JF 1 Din 2015-2020 - 8+128Gb",
+   "cena": 53170,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/90be394558f6a065.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

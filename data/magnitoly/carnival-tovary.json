@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-a-kia-carnival-3-yp-2014-2021",
+   "imya": "Штатная магнитола Teyes CC3L A Kia Carnival 3 YP 2014 - 2021",
+   "cena": 30100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/31a0af988188e160.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-b-kia-carnival-3-yp-2014-2021",
+   "imya": "Штатная магнитола Teyes CC3L B Kia Carnival 3 YP 2014 - 2021",
+   "cena": 31100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/46b3225ebc28b0a8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-carnival-up-gq-2002-2006",
+   "imya": "Штатная магнитола Teyes CC3L Kia Carnival UP GQ 2002 - 2006",
+   "cena": 29900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/561b8919e6d77581.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-carnival-vq-2006-2014",
+   "imya": "Штатная магнитола Teyes CC3L Kia Carnival VQ 2006 - 2014",
+   "cena": 28400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b4fe35b9ce4f0dcd.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

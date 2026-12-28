@@ -1,0 +1,217 @@
+{
+ "snyato": "2026-12-28",
+ "tovary": [
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-f1-volkswagen-tiguan-1-nf-2006-2016",
+   "imya": "Штатная магнитола Teyes CC3L F1 Volkswagen Tiguan 1 NF 2006 - 2016",
+   "cena": 29700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b1c5b71685e39466.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-f2-volkswagen-tiguan-1-nf-2006-2016",
+   "imya": "Штатная магнитола Teyes CC3L F2 Volkswagen Tiguan 1 NF 2006 - 2016",
+   "cena": 30300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/84cbb13665e53824.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-a-volkswagen-tiguan-2-mk-2016-2022",
+   "imya": "Штатная магнитола Teyes CC3L A Volkswagen Tiguan 2 Mk 2016 - 2022",
+   "cena": 30000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d6412d31dd6a52fa.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-b-volkswagen-tiguan-2-mk-2016-2022",
+   "imya": "Штатная магнитола Teyes CC3L B Volkswagen Tiguan 2 Mk 2016 - 2022",
+   "cena": 30200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/040c94166c08dfaf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-f1-volkswagen-tiguan-1-nf-2006-2016",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Volkswagen Tiguan 1 NF 2006 - 2016",
+   "cena": 41100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/91ddd7026d37138a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-f2-volkswagen-tiguan-1-nf-2006-2016",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Volkswagen Tiguan 1 NF 2006 - 2016",
+   "cena": 41300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/129b42cbecb2ded6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-a-volkswagen-tiguan-2-mk-2016-2022",
+   "imya": "Штатная магнитола Teyes CC3 2K A Volkswagen Tiguan 2 Mk 2016 - 2022",
+   "cena": 42100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/17b1e156182b5e89.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-b-volkswagen-tiguan-2-mk-2016-2022",
+   "imya": "Штатная магнитола Teyes CC3 2K B Volkswagen Tiguan 2 Mk 2016 - 2022",
+   "cena": 42100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c28539a595c2331e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-12-3-volkswagen-tiguan-l-2020-2024",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Volkswagen Tiguan L (2020-2024)",
+   "cena": 50950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-12-3-volkswagen-tiguan-l-2020-2024",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Volkswagen Tiguan L (2020-2024)",
+   "cena": 71800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-tiguan-1-nf-f2-2006-2016-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Tiguan 1 NF F2 2006 - 2016 - 4+64Gb",
+   "cena": 27500,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bc12fb76c044508f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-tiguan-1-nf-f1-2006-2016-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Tiguan 1 NF F1 2006 - 2016 - 4+64Gb",
+   "cena": 27640,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2419f60166c9c3c0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-tiguan-1-nf-f2-2006-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Tiguan 1 NF F2 2006 - 2016 - 6+64Gb",
+   "cena": 31510,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bc12fb76c044508f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-tiguan-1-nf-f2-2006-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Tiguan 1 NF F2 2006 - 2016 - 6+64Gb",
+   "cena": 48440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/79548f3085209799.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-tiguan-1-nf-f1-2006-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Tiguan 1 NF F1 2006 - 2016 - 6+64Gb",
+   "cena": 31640,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2419f60166c9c3c0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-tiguan-1-nf-f1-2006-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Tiguan 1 NF F1 2006 - 2016 - 6+64Gb",
+   "cena": 48580,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a86f61563aac3e1c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-tiguan-1-nf-f1-2006-2016-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Tiguan 1 NF F1 2006 - 2016 - 8+128Gb",
+   "cena": 54020,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a86f61563aac3e1c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-tiguan-1-nf-f2-2006-2016-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Tiguan 1 NF F2 2006 - 2016 - 8+128Gb",
+   "cena": 53890,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/79548f3085209799.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
