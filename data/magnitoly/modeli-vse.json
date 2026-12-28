@@ -1,0 +1,10674 @@
+{
+"snyato": "2026-12-28",
+"polya": "kompl – комплектов в магазине, pokol – поколений по годам товаров (оценка), rabot – наших работ, nsk/rf – спрос «магнитола + модель» в месяц, kogda – очередь страницы",
+"modeli": [
+{
+"marka": "Toyota",
+"model": "Camry",
+"kompl": 56,
+"gody": [
+2001,
+2026
+],
+"pokol": 7,
+"rabot": 11,
+"statey": 2,
+"nsk": 289,
+"rf": 4968,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Corolla",
+"kompl": 35,
+"gody": [
+2000,
+2023
+],
+"pokol": 5,
+"rabot": 6,
+"statey": 4,
+"nsk": 493,
+"rf": 9720,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Corolla Axio",
+"kompl": 6,
+"gody": [
+2012,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 3,
+"rf": 396,
+"kogda": "партия 2",
+"sosed": "Corolla Fielder"
+},
+{
+"marka": "Toyota",
+"model": "Corolla Fielder",
+"kompl": 6,
+"gody": [
+2012,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 50,
+"rf": 939,
+"kogda": "партия 1",
+"sosed": "Corolla Axio"
+},
+{
+"marka": "Toyota",
+"model": "Corolla Rumion",
+"kompl": 1,
+"gody": [
+2007,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 36,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Corolla Verso",
+"kompl": 3,
+"gody": [
+2004,
+2018
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 4,
+"rf": 89,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Corolla Cross",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 10,
+"rf": 327,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Corolla Spacio",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 56,
+"rf": 405,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "RAV4",
+"kompl": 37,
+"gody": [
+2000,
+2026
+],
+"pokol": 5,
+"rabot": 12,
+"statey": 2,
+"nsk": 207,
+"rf": 4424,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Land Cruiser",
+"kompl": 30,
+"gody": [
+1998,
+2023
+],
+"pokol": 4,
+"rabot": 11,
+"statey": 2,
+"nsk": 73,
+"rf": 2239,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Land Cruiser Prado",
+"kompl": 44,
+"gody": [
+2002,
+2020
+],
+"pokol": 4,
+"rabot": 13,
+"statey": 2,
+"nsk": 183,
+"rf": 2357,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Harrier",
+"kompl": 18,
+"gody": [
+2003,
+2022
+],
+"pokol": 3,
+"rabot": 8,
+"statey": 1,
+"nsk": 134,
+"rf": 684,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Highlander",
+"kompl": 15,
+"gody": [
+2001,
+2021
+],
+"pokol": 4,
+"rabot": 10,
+"statey": 1,
+"nsk": 71,
+"rf": 1276,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Raize",
+"kompl": 12,
+"gody": [
+2019,
+2026
+],
+"pokol": 1,
+"rabot": 7,
+"statey": 0,
+"nsk": 76,
+"rf": 723,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Rush",
+"kompl": 1,
+"gody": [
+2015,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 6,
+"rf": 128,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "C-HR",
+"kompl": 5,
+"gody": [
+2016,
+2020
+],
+"pokol": 1,
+"rabot": 3,
+"statey": 0,
+"nsk": 25,
+"rf": 169,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Venza",
+"kompl": 7,
+"gody": [
+2008,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 394,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Hilux",
+"kompl": 18,
+"gody": [
+2005,
+2020
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 1,
+"nsk": 23,
+"rf": 258,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Hilux Surf / 4Runner",
+"kompl": 4,
+"gody": [
+2009,
+2024
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 0,
+"nsk": 0,
+"rf": 102,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Tacoma",
+"kompl": 5,
+"gody": [
+2005,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": "Hilux"
+},
+{
+"marka": "Toyota",
+"model": "Tundra",
+"kompl": 6,
+"gody": [
+2007,
+2020
+],
+"pokol": 2,
+"rabot": 5,
+"statey": 2,
+"nsk": 0,
+"rf": 191,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Sequoia",
+"kompl": 5,
+"gody": [
+2007,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 58,
+"kogda": "общая страница",
+"sosed": "Tundra"
+},
+{
+"marka": "Toyota",
+"model": "Fortuner",
+"kompl": 9,
+"gody": [
+2005,
+2020
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 273,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "FJ Cruiser",
+"kompl": 2,
+"gody": [
+2006,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 27,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Alphard",
+"kompl": 8,
+"gody": [
+2002,
+2020
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 1,
+"nsk": 37,
+"rf": 375,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Vellfire",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 1,
+"rf": 58,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Noah",
+"kompl": 25,
+"gody": [
+2001,
+2023
+],
+"pokol": 4,
+"rabot": 0,
+"statey": 1,
+"nsk": 45,
+"rf": 588,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Voxy",
+"kompl": 1,
+"gody": [
+2022,
+2023
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 1,
+"nsk": 25,
+"rf": 397,
+"kogda": "партия 1",
+"sosed": "Noah"
+},
+{
+"marka": "Toyota",
+"model": "Town Ace",
+"kompl": 12,
+"gody": [
+1998,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 100,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Hiace",
+"kompl": 5,
+"gody": [
+2004,
+2022
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 232,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "GranAce",
+"kompl": 2,
+"gody": [
+2019,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": "Hiace"
+},
+{
+"marka": "Toyota",
+"model": "Coaster",
+"kompl": 2,
+"gody": [
+2013,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Sienta",
+"kompl": 29,
+"gody": [
+2003,
+2023
+],
+"pokol": 3,
+"rabot": 2,
+"statey": 1,
+"nsk": 40,
+"rf": 990,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Wish",
+"kompl": 7,
+"gody": [
+2009,
+2017
+],
+"pokol": 1,
+"rabot": 4,
+"statey": 0,
+"nsk": 132,
+"rf": 1685,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Isis",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 0,
+"nsk": 28,
+"rf": 469,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Ipsum",
+"kompl": 12,
+"gody": [
+1996,
+2009
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 64,
+"rf": 647,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Gaia",
+"kompl": 6,
+"gody": [
+1998,
+2001
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 10,
+"rf": 203,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Nadia",
+"kompl": 6,
+"gody": [
+1998,
+2003
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 7,
+"rf": 77,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Estima",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 1,
+"rf": 163,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Previa",
+"kompl": 1,
+"gody": [
+2006,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Sienna",
+"kompl": 6,
+"gody": [
+2003,
+2023
+],
+"pokol": 4,
+"rabot": 2,
+"statey": 1,
+"nsk": 0,
+"rf": 85,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Vitz",
+"kompl": 13,
+"gody": [
+2005,
+2019
+],
+"pokol": 2,
+"rabot": 2,
+"statey": 1,
+"nsk": 102,
+"rf": 1523,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Yaris",
+"kompl": 13,
+"gody": [
+2005,
+2023
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 1,
+"nsk": 65,
+"rf": 1030,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Yaris Cross",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 24,
+"rf": 214,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Vios",
+"kompl": 6,
+"gody": [
+2007,
+2020
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 5,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Passo",
+"kompl": 12,
+"gody": [
+2004,
+2021
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 0,
+"nsk": 41,
+"rf": 833,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Probox",
+"kompl": 12,
+"gody": [
+2002,
+2026
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 26,
+"rf": 289,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Raum",
+"kompl": 6,
+"gody": [
+2003,
+2011
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 0,
+"nsk": 37,
+"rf": 154,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Funcargo",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 3,
+"statey": 0,
+"nsk": 3,
+"rf": 13,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "bB",
+"kompl": 2,
+"gody": [
+2005,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 7,
+"rf": 66,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Aqua",
+"kompl": 2,
+"gody": [
+2011,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 18,
+"rf": 295,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Prius",
+"kompl": 8,
+"gody": [
+2003,
+2020
+],
+"pokol": 4,
+"rabot": 2,
+"statey": 1,
+"nsk": 111,
+"rf": 1108,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Allion",
+"kompl": 8,
+"gody": [
+2001,
+2020
+],
+"pokol": 2,
+"rabot": 3,
+"statey": 1,
+"nsk": 65,
+"rf": 474,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Premio",
+"kompl": 12,
+"gody": [
+2001,
+2021
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 1,
+"nsk": 166,
+"rf": 1178,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Avensis",
+"kompl": 13,
+"gody": [
+2003,
+2018
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 1,
+"nsk": 104,
+"rf": 2070,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Crown",
+"kompl": 5,
+"gody": [
+1999,
+2012
+],
+"pokol": 2,
+"rabot": 2,
+"statey": 1,
+"nsk": 21,
+"rf": 402,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Mark II",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 72,
+"rf": 331,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Mark X",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 81,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Caldina",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 67,
+"rf": 473,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Carina",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 38,
+"rf": 709,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Vista",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 54,
+"rf": 399,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Opa",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 53,
+"rf": 219,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Porte",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 44,
+"rf": 65,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Ist",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 18,
+"rf": 327,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Tank",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 29,
+"rf": 593,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Celsior",
+"kompl": 4,
+"gody": [
+2000,
+2006
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 9,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Altezza",
+"kompl": 1,
+"gody": [
+1998,
+2005
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 129,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Brevis",
+"kompl": 1,
+"gody": [
+2001,
+2007
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 10,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Avalon",
+"kompl": 7,
+"gody": [
+2005,
+2023
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 19,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Auris",
+"kompl": 5,
+"gody": [
+2006,
+2018
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 12,
+"rf": 955,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Levin",
+"kompl": 4,
+"gody": [
+2019,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 8,
+"rf": 262,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Wildlander",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "bZ4X",
+"kompl": 1,
+"gody": [
+2022,
+2024
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 0,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Roomy",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 1,
+"nsk": 47,
+"rf": 465,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "GT86",
+"kompl": 2,
+"gody": [
+2012,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Aygo",
+"kompl": 3,
+"gody": [
+2005,
+2021
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 5,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Etios",
+"kompl": 2,
+"gody": [
+2011,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Avanza",
+"kompl": 3,
+"gody": [
+2011,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Innova",
+"kompl": 1,
+"gody": [
+2015,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Sprinter",
+"kompl": 6,
+"gody": [
+1991,
+2002
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 165,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Vanguard",
+"kompl": 2,
+"gody": [
+2007,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Corona",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 66,
+"rf": 649,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Toyota",
+"model": "Ractis",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 15,
+"rf": 551,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "CR-V",
+"kompl": 48,
+"gody": [
+1995,
+2026
+],
+"pokol": 6,
+"rabot": 8,
+"statey": 2,
+"nsk": 122,
+"rf": 3238,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Vezel",
+"kompl": 5,
+"gody": [
+2013,
+2021
+],
+"pokol": 1,
+"rabot": 13,
+"statey": 2,
+"nsk": 84,
+"rf": 1639,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "HR-V",
+"kompl": 4,
+"gody": [
+1998,
+2017
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 9,
+"rf": 165,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "XR-V",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 1,
+"nsk": 0,
+"rf": 40,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "ZR-V",
+"kompl": 4,
+"gody": [
+2022,
+2026
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "WR-V",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 2,
+"rf": 24,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "BR-V",
+"kompl": 5,
+"gody": [
+2015,
+2023
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Fit",
+"kompl": 18,
+"gody": [
+2001,
+2020
+],
+"pokol": 3,
+"rabot": 6,
+"statey": 1,
+"nsk": 483,
+"rf": 4386,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Jazz",
+"kompl": 21,
+"gody": [
+2001,
+2021
+],
+"pokol": 4,
+"rabot": 0,
+"statey": 0,
+"nsk": 5,
+"rf": 168,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Shuttle",
+"kompl": 2,
+"gody": [
+2015,
+2020
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 1,
+"nsk": 269,
+"rf": 1387,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Freed",
+"kompl": 8,
+"gody": [
+2008,
+2020
+],
+"pokol": 2,
+"rabot": 10,
+"statey": 1,
+"nsk": 349,
+"rf": 5444,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Stepwgn",
+"kompl": 9,
+"gody": [
+2005,
+2021
+],
+"pokol": 3,
+"rabot": 4,
+"statey": 1,
+"nsk": 168,
+"rf": 3955,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Odyssey",
+"kompl": 17,
+"gody": [
+1996,
+2023
+],
+"pokol": 4,
+"rabot": 0,
+"statey": 1,
+"nsk": 113,
+"rf": 624,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Accord",
+"kompl": 20,
+"gody": [
+1997,
+2023
+],
+"pokol": 5,
+"rabot": 2,
+"statey": 1,
+"nsk": 205,
+"rf": 3338,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Civic",
+"kompl": 29,
+"gody": [
+2000,
+2023
+],
+"pokol": 5,
+"rabot": 1,
+"statey": 0,
+"nsk": 111,
+"rf": 3202,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "City",
+"kompl": 8,
+"gody": [
+2008,
+2017
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Grace",
+"kompl": 3,
+"gody": [
+2014,
+2017
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 1,
+"nsk": 0,
+"rf": 0,
+"kogda": "партия 2",
+"sosed": "City"
+},
+{
+"marka": "Honda",
+"model": "Insight",
+"kompl": 3,
+"gody": [
+2009,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 16,
+"rf": 481,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Stream",
+"kompl": 4,
+"gody": [
+2000,
+2014
+],
+"pokol": 2,
+"rabot": 2,
+"statey": 1,
+"nsk": 62,
+"rf": 859,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Mobilio",
+"kompl": 2,
+"gody": [
+2013,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 2,
+"nsk": 49,
+"rf": 463,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Airwave",
+"kompl": 1,
+"gody": [
+2005,
+2010
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 8,
+"rf": 193,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Crossroad",
+"kompl": 2,
+"gody": [
+2007,
+2010
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 5,
+"rf": 102,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Crosstour",
+"kompl": 5,
+"gody": [
+2009,
+2015
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 0,
+"nsk": 5,
+"rf": 127,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Jade",
+"kompl": 2,
+"gody": [
+2015,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 5,
+"rf": 178,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Elysion",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 10,
+"rf": 88,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Edix",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 8,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Element",
+"kompl": 2,
+"gody": [
+2002,
+2011
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 102,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Pilot",
+"kompl": 1,
+"gody": [
+2005,
+2008
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 12,
+"rf": 503,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "CR-Z",
+"kompl": 2,
+"gody": [
+2010,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 57,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "N-WGN",
+"kompl": 2,
+"gody": [
+2013,
+2019
+],
+"pokol": 1,
+"rabot": 3,
+"statey": 0,
+"nsk": 36,
+"rf": 256,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "N-BOX",
+"kompl": 2,
+"gody": [
+2017,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 27,
+"rf": 220,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "N-ONE",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 15,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "N-VAN",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 30,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Inspire",
+"kompl": 2,
+"gody": [
+2003,
+2008
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 33,
+"rf": 139,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Legend",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 6,
+"rf": 60,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Torneo",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 20,
+"rf": 170,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Domani",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 6,
+"rf": 29,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Partner",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 6,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Avancier",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 34,
+"rf": 104,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Envix",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Amaze",
+"kompl": 4,
+"gody": [
+2013,
+2023
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Vamos",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Honda",
+"model": "Acty",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "X-Trail",
+"kompl": 32,
+"gody": [
+2000,
+2022
+],
+"pokol": 3,
+"rabot": 10,
+"statey": 2,
+"nsk": 145,
+"rf": 4392,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Qashqai",
+"kompl": 7,
+"gody": [
+2006,
+2013
+],
+"pokol": 1,
+"rabot": 8,
+"statey": 1,
+"nsk": 135,
+"rf": 8880,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Dualis",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 9,
+"rf": 54,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Almera",
+"kompl": 13,
+"gody": [
+2000,
+2019
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 50,
+"rf": 5423,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Note",
+"kompl": 6,
+"gody": [
+2012,
+2021
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 1,
+"nsk": 159,
+"rf": 2060,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Juke",
+"kompl": 6,
+"gody": [
+2010,
+2014
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 1,
+"nsk": 85,
+"rf": 2165,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Tiida",
+"kompl": 6,
+"gody": [
+2004,
+2018
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 127,
+"rf": 3105,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Teana",
+"kompl": 12,
+"gody": [
+2003,
+2023
+],
+"pokol": 4,
+"rabot": 3,
+"statey": 1,
+"nsk": 82,
+"rf": 2854,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Primera",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 55,
+"rf": 2312,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Altima",
+"kompl": 1,
+"gody": [
+2018,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": "Teana"
+},
+{
+"marka": "Nissan",
+"model": "Maxima",
+"kompl": 1,
+"gody": [
+2015,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 324,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Cefiro",
+"kompl": 4,
+"gody": [
+1994,
+2003
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 16,
+"rf": 195,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Murano",
+"kompl": 2,
+"gody": [
+2002,
+2020
+],
+"pokol": 2,
+"rabot": 2,
+"statey": 1,
+"nsk": 60,
+"rf": 1849,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Pathfinder",
+"kompl": 2,
+"gody": [
+2004,
+2020
+],
+"pokol": 2,
+"rabot": 2,
+"statey": 1,
+"nsk": 17,
+"rf": 1378,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Patrol",
+"kompl": 10,
+"gody": [
+2004,
+2024
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 10,
+"rf": 449,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Armada",
+"kompl": 2,
+"gody": [
+2010,
+2024
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 56,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Navara",
+"kompl": 3,
+"gody": [
+2004,
+2021
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 354,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Frontier",
+"kompl": 1,
+"gody": [
+2009,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Xterra",
+"kompl": 2,
+"gody": [
+2008,
+2022
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Terrano",
+"kompl": 2,
+"gody": [
+2014,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 48,
+"rf": 2006,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Serena",
+"kompl": 18,
+"gody": [
+2005,
+2024
+],
+"pokol": 4,
+"rabot": 1,
+"statey": 1,
+"nsk": 48,
+"rf": 851,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Presage",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 4,
+"rf": 193,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Lafesta",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 23,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Elgrand",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 7,
+"rf": 100,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "NV200",
+"kompl": 5,
+"gody": [
+2009,
+2023
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 1,
+"nsk": 3,
+"rf": 95,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "NV350 Caravan",
+"kompl": 2,
+"gody": [
+2012,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "NV400",
+"kompl": 4,
+"gody": [
+2010,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Clipper",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Fuga",
+"kompl": 4,
+"gody": [
+2009,
+2024
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 58,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Skyline",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 5,
+"rf": 88,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Cube",
+"kompl": 1,
+"gody": [
+2008,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 21,
+"rf": 288,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "March",
+"kompl": 3,
+"gody": [
+2002,
+2013
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 19,
+"rf": 344,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Micra",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 455,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Wingroad",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 1,
+"nsk": 39,
+"rf": 197,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "AD",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 31,
+"rf": 364,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Bluebird Sylphy",
+"kompl": 2,
+"gody": [
+2012,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 38,
+"rf": 337,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Sunny / Latio",
+"kompl": 7,
+"gody": [
+2012,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 43,
+"rf": 643,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Sentra",
+"kompl": 3,
+"gody": [
+2012,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 279,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Kicks",
+"kompl": 2,
+"gody": [
+2017,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 54,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Magnite",
+"kompl": 2,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Livina",
+"kompl": 1,
+"gody": [
+2013,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Rogue",
+"kompl": 1,
+"gody": [
+2020,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 27,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Leaf",
+"kompl": 1,
+"gody": [
+2017,
+2024
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 1,
+"nsk": 46,
+"rf": 610,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Ariya",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Dayz",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 0,
+"nsk": 12,
+"rf": 223,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Nissan",
+"model": "Roox",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 117,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Mazda 3 / Axela",
+"kompl": 43,
+"gody": [
+2003,
+2023
+],
+"pokol": 4,
+"rabot": 3,
+"statey": 1,
+"nsk": 252,
+"rf": 6446,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Mazda 6 / Atenza",
+"kompl": 46,
+"gody": [
+2002,
+2021
+],
+"pokol": 5,
+"rabot": 1,
+"statey": 1,
+"nsk": 81,
+"rf": 4777,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Mazda 2 / Demio",
+"kompl": 12,
+"gody": [
+2007,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 142,
+"rf": 906,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Mazda 5 / Premacy",
+"kompl": 2,
+"gody": [
+2005,
+2015
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 39,
+"rf": 1865,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "CX-3",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 1,
+"nsk": 10,
+"rf": 249,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "CX-30",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 4,
+"rf": 77,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "CX-4",
+"kompl": 5,
+"gody": [
+2016,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 145,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "CX-5",
+"kompl": 21,
+"gody": [
+2012,
+2025
+],
+"pokol": 3,
+"rabot": 6,
+"statey": 1,
+"nsk": 38,
+"rf": 2486,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "CX-7",
+"kompl": 7,
+"gody": [
+2009,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 33,
+"rf": 954,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "CX-8",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 32,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "CX-9",
+"kompl": 1,
+"gody": [
+2006,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 2,
+"rf": 188,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "CX-60",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "CX-80",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "MPV",
+"kompl": 1,
+"gody": [
+2006,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 11,
+"rf": 255,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Biante",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 31,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Familia / 323",
+"kompl": 1,
+"gody": [
+2000,
+2003
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 14,
+"rf": 298,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Verisa",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 46,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Tribute",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 7,
+"rf": 83,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Capella",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 90,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Flair",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Carol",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Scrum",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "BT-50",
+"kompl": 3,
+"gody": [
+2006,
+2020
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 49,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "RX-8",
+"kompl": 1,
+"gody": [
+2003,
+2008
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 2,
+"rf": 24,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Mazda",
+"model": "Roadster / MX-5",
+"kompl": 1,
+"gody": [
+2008,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 11,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Outlander",
+"kompl": 35,
+"gody": [
+2002,
+2021
+],
+"pokol": 5,
+"rabot": 4,
+"statey": 1,
+"nsk": 335,
+"rf": 4811,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "ASX",
+"kompl": 12,
+"gody": [
+2010,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 29,
+"rf": 1967,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "RVR",
+"kompl": 8,
+"gody": [
+2010,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 10,
+"rf": 107,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Pajero",
+"kompl": 19,
+"gody": [
+1991,
+2024
+],
+"pokol": 3,
+"rabot": 2,
+"statey": 2,
+"nsk": 136,
+"rf": 2843,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Pajero Sport",
+"kompl": 15,
+"gody": [
+2006,
+2021
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 1,
+"nsk": 18,
+"rf": 1474,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Pajero Mini",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 3,
+"rf": 43,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Lancer",
+"kompl": 15,
+"gody": [
+2000,
+2012
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 1,
+"nsk": 82,
+"rf": 1628,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "L200",
+"kompl": 12,
+"gody": [
+2006,
+2021
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 1,
+"nsk": 21,
+"rf": 429,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Delica",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 15,
+"rf": 344,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Eclipse Cross",
+"kompl": 2,
+"gody": [
+2017,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 10,
+"rf": 445,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Colt",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 3,
+"rf": 369,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Grandis",
+"kompl": 5,
+"gody": [
+2003,
+2011
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 9,
+"rf": 183,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Galant",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 17,
+"rf": 304,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Airtrek",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 27,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Carisma",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 160,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Dingo",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 23,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Chariot",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 22,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "eK Wagon",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 5,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Minicab",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 14,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Mirage",
+"kompl": 1,
+"gody": [
+2012,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 9,
+"rf": 62,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Legnum",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Dion",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 12,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Xpander",
+"kompl": 2,
+"gody": [
+2017,
+2022
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Zinger",
+"kompl": 2,
+"gody": [
+2005,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Fuso Canter",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Mitsubishi",
+"model": "Space Star",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 141,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Forester",
+"kompl": 29,
+"gody": [
+2002,
+2023
+],
+"pokol": 4,
+"rabot": 7,
+"statey": 1,
+"nsk": 222,
+"rf": 3459,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "XV",
+"kompl": 26,
+"gody": [
+2011,
+2023
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 1,
+"nsk": 41,
+"rf": 482,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Crosstrek",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 36,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Impreza",
+"kompl": 15,
+"gody": [
+2002,
+2023
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 1,
+"nsk": 105,
+"rf": 339,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Outback",
+"kompl": 12,
+"gody": [
+2003,
+2018
+],
+"pokol": 3,
+"rabot": 3,
+"statey": 1,
+"nsk": 80,
+"rf": 596,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Legacy",
+"kompl": 12,
+"gody": [
+2003,
+2017
+],
+"pokol": 3,
+"rabot": 3,
+"statey": 1,
+"nsk": 146,
+"rf": 787,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Levorg",
+"kompl": 6,
+"gody": [
+2014,
+2020
+],
+"pokol": 1,
+"rabot": 4,
+"statey": 1,
+"nsk": 65,
+"rf": 520,
+"kogda": "партия 1",
+"sosed": "Forester"
+},
+{
+"marka": "Subaru",
+"model": "Tribeca",
+"kompl": 1,
+"gody": [
+2004,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 45,
+"rf": 421,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Exiga",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 6,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "WRX",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "BRZ",
+"kompl": 2,
+"gody": [
+2012,
+2016
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 1,
+"nsk": 0,
+"rf": 3,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Ascent",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Trezia",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Stella",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Pleo",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Justy",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Sambar",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Chiffon",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "R1 / R2",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Subaru",
+"model": "Solterra",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Grand Vitara",
+"kompl": 9,
+"gody": [
+2005,
+2015
+],
+"pokol": 1,
+"rabot": 3,
+"statey": 1,
+"nsk": 103,
+"rf": 2722,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Vitara / Escudo",
+"kompl": 2,
+"gody": [
+2014,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 93,
+"rf": 3163,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "SX4",
+"kompl": 8,
+"gody": [
+2006,
+2016
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 1,
+"nsk": 32,
+"rf": 1103,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "S-Cross",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 38,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Swift",
+"kompl": 5,
+"gody": [
+2003,
+2020
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 1,
+"nsk": 38,
+"rf": 759,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Jimny",
+"kompl": 2,
+"gody": [
+2005,
+2020
+],
+"pokol": 2,
+"rabot": 4,
+"statey": 1,
+"nsk": 39,
+"rf": 1445,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Solio",
+"kompl": 18,
+"gody": [
+2011,
+2026
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 1,
+"nsk": 12,
+"rf": 383,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "XBee",
+"kompl": 12,
+"gody": [
+2017,
+2025
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 2,
+"rf": 82,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Spacia",
+"kompl": 7,
+"gody": [
+2017,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 0,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Hustler",
+"kompl": 1,
+"gody": [
+2014,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 2,
+"rf": 164,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Ignis",
+"kompl": 1,
+"gody": [
+2016,
+2020
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 1,
+"nsk": 0,
+"rf": 203,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Wagon R",
+"kompl": 1,
+"gody": [
+2017,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 63,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Every",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 3,
+"rf": 47,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Alto",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 2,
+"rf": 68,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Lapin",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Baleno",
+"kompl": 1,
+"gody": [
+2015,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 6,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Splash",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 3,
+"rf": 37,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Celerio",
+"kompl": 7,
+"gody": [
+2014,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Ertiga",
+"kompl": 1,
+"gody": [
+2018,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Kizashi",
+"kompl": 1,
+"gody": [
+2009,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 18,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Liana",
+"kompl": 1,
+"gody": [
+2004,
+2008
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 5,
+"rf": 166,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Kei",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Carry",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Cervo",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Palette",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "MR Wagon",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Suzuki",
+"model": "Fronx",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 12,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "RX",
+"kompl": 47,
+"gody": [
+1997,
+2024
+],
+"pokol": 5,
+"rabot": 12,
+"statey": 2,
+"nsk": 183,
+"rf": 1825,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "LX",
+"kompl": 8,
+"gody": [
+1998,
+2015
+],
+"pokol": 3,
+"rabot": 2,
+"statey": 1,
+"nsk": 18,
+"rf": 313,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "GX",
+"kompl": 7,
+"gody": [
+2002,
+2020
+],
+"pokol": 2,
+"rabot": 2,
+"statey": 2,
+"nsk": 30,
+"rf": 116,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "NX",
+"kompl": 2,
+"gody": [
+2014,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 4,
+"rf": 183,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "ES",
+"kompl": 16,
+"gody": [
+2001,
+2018
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 2,
+"nsk": 0,
+"rf": 147,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "IS",
+"kompl": 6,
+"gody": [
+1999,
+2013
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 2,
+"nsk": 10,
+"rf": 315,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "GS",
+"kompl": 4,
+"gody": [
+1997,
+2011
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 11,
+"rf": 211,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "LS",
+"kompl": 9,
+"gody": [
+2000,
+2012
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 1,
+"nsk": 5,
+"rf": 95,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "CT",
+"kompl": 2,
+"gody": [
+2010,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 2,
+"rf": 41,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "HS",
+"kompl": 2,
+"gody": [
+2009,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "UX",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Lexus",
+"model": "LM",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Rocky",
+"kompl": 2,
+"gody": [
+2019,
+2021
+],
+"pokol": 1,
+"rabot": 3,
+"statey": 0,
+"nsk": 8,
+"rf": 69,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Mira",
+"kompl": 2,
+"gody": [
+2013,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 14,
+"rf": 162,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Move",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 25,
+"rf": 443,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Tanto",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 5,
+"rf": 77,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Thor",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 13,
+"rf": 128,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Taft",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 0,
+"nsk": 10,
+"rf": 88,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Atrai",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 7,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Hijet",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 8,
+"rf": 51,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Cast",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 29,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Wake",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Terios",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 65,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Boon",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 33,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Be-Go",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Copen",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 8,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Esse",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 5,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "YRV",
+"kompl": 6,
+"gody": [
+2000,
+2005
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 10,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Sonica",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 8,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Storia",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Max",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Daihatsu",
+"model": "Cuore",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "FX",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 3,
+"statey": 0,
+"nsk": 26,
+"rf": 532,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "QX70",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 1,
+"rf": 59,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "QX80",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 0,
+"nsk": 3,
+"rf": 68,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "QX56",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 1,
+"nsk": 6,
+"rf": 106,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "QX60",
+"kompl": 2,
+"gody": [
+2017,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 62,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "QX50",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 80,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "QX30",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 13,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "QX55",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "G",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 1,
+"rf": 120,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "Q50",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 44,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "Q60",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Infiniti",
+"model": "M / Q70",
+"kompl": 5,
+"gody": [
+2009,
+2024
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 5,
+"rf": 34,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Rio",
+"kompl": 28,
+"gody": [
+2005,
+2022
+],
+"pokol": 4,
+"rabot": 3,
+"statey": 1,
+"nsk": 183,
+"rf": 17647,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Sportage",
+"kompl": 38,
+"gody": [
+2004,
+2022
+],
+"pokol": 4,
+"rabot": 3,
+"statey": 1,
+"nsk": 119,
+"rf": 4165,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Sorento",
+"kompl": 33,
+"gody": [
+2002,
+2021
+],
+"pokol": 3,
+"rabot": 4,
+"statey": 1,
+"nsk": 35,
+"rf": 4459,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Cerato",
+"kompl": 38,
+"gody": [
+2004,
+2021
+],
+"pokol": 4,
+"rabot": 1,
+"statey": 1,
+"nsk": 22,
+"rf": 3046,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "K3",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 2,
+"rf": 146,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Ceed",
+"kompl": 10,
+"gody": [
+2006,
+2022
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 1,
+"nsk": 54,
+"rf": 6441,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "K5 / Optima",
+"kompl": 13,
+"gody": [
+2010,
+2020
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 0,
+"nsk": 18,
+"rf": 1075,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Soul",
+"kompl": 4,
+"gody": [
+2008,
+2020
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 1,
+"nsk": 22,
+"rf": 1308,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Seltos",
+"kompl": 1,
+"gody": [
+2019,
+2023
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 1,
+"nsk": 4,
+"rf": 266,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Sonet",
+"kompl": 2,
+"gody": [
+2020,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "KX1",
+"kompl": 6,
+"gody": [
+2018,
+2026
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 55,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "KX3",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 18,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "KX5",
+"kompl": 3,
+"gody": [
+2019,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Picanto",
+"kompl": 4,
+"gody": [
+2004,
+2020
+],
+"pokol": 4,
+"rabot": 1,
+"statey": 1,
+"nsk": 6,
+"rf": 399,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Carnival",
+"kompl": 4,
+"gody": [
+2002,
+2021
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 358,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Carens",
+"kompl": 4,
+"gody": [
+2006,
+2023
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 94,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Mohave",
+"kompl": 2,
+"gody": [
+2008,
+2016
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 1,
+"nsk": 1,
+"rf": 254,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Niro",
+"kompl": 1,
+"gody": [
+2016,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 0,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Venga",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 7,
+"rf": 149,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Stinger",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 96,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "K7 / Cadenza",
+"kompl": 1,
+"gody": [
+2011,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "K8",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "K9",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Opirus",
+"kompl": 1,
+"gody": [
+2006,
+2011
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 34,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Pegas",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Ray",
+"kompl": 1,
+"gody": [
+2011,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Bongo",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 1,
+"rf": 88,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "EV6",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Telluride",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Spectra",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 10,
+"rf": 1577,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Kia",
+"model": "Magentis",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 235,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Solaris",
+"kompl": 29,
+"gody": [
+2010,
+2021
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 1,
+"nsk": 245,
+"rf": 7244,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Creta",
+"kompl": 10,
+"gody": [
+2015,
+2019
+],
+"pokol": 1,
+"rabot": 4,
+"statey": 1,
+"nsk": 33,
+"rf": 2964,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Tucson",
+"kompl": 31,
+"gody": [
+2004,
+2021
+],
+"pokol": 4,
+"rabot": 1,
+"statey": 1,
+"nsk": 61,
+"rf": 1365,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "ix35",
+"kompl": 7,
+"gody": [
+2009,
+2015
+],
+"pokol": 1,
+"rabot": 4,
+"statey": 1,
+"nsk": 68,
+"rf": 703,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Santa Fe",
+"kompl": 21,
+"gody": [
+2000,
+2021
+],
+"pokol": 4,
+"rabot": 5,
+"statey": 1,
+"nsk": 43,
+"rf": 2847,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Elantra",
+"kompl": 31,
+"gody": [
+2003,
+2026
+],
+"pokol": 6,
+"rabot": 0,
+"statey": 1,
+"nsk": 55,
+"rf": 1428,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Avante",
+"kompl": 16,
+"gody": [
+2006,
+2026
+],
+"pokol": 4,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 219,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Sonata",
+"kompl": 23,
+"gody": [
+2001,
+2020
+],
+"pokol": 5,
+"rabot": 1,
+"statey": 1,
+"nsk": 26,
+"rf": 1569,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Accent",
+"kompl": 4,
+"gody": [
+1999,
+2012
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 5,
+"rf": 495,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Getz",
+"kompl": 6,
+"gody": [
+2002,
+2011
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 6,
+"rf": 930,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "i30",
+"kompl": 11,
+"gody": [
+2007,
+2026
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 12,
+"rf": 696,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "i40",
+"kompl": 2,
+"gody": [
+2011,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 342,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "i20",
+"kompl": 6,
+"gody": [
+2012,
+2020
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 134,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "i10",
+"kompl": 7,
+"gody": [
+2007,
+2023
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "ix20",
+"kompl": 1,
+"gody": [
+2010,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "ix55 / Veracruz",
+"kompl": 2,
+"gody": [
+2006,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 35,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "H-1 / Starex",
+"kompl": 13,
+"gody": [
+1997,
+2023
+],
+"pokol": 4,
+"rabot": 1,
+"statey": 1,
+"nsk": 11,
+"rf": 686,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Staria",
+"kompl": 2,
+"gody": [
+2021,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 24,
+"kogda": "общая страница",
+"sosed": "H-1 / Starex"
+},
+{
+"marka": "Hyundai",
+"model": "H350",
+"kompl": 2,
+"gody": [
+2015,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Matrix",
+"kompl": 2,
+"gody": [
+2001,
+2010
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 6,
+"rf": 86,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Terracan",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 1,
+"rf": 130,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Palisade",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 59,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Venue",
+"kompl": 4,
+"gody": [
+2019,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 5,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Kona / Encino",
+"kompl": 2,
+"gody": [
+2018,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 0,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Veloster",
+"kompl": 3,
+"gody": [
+2011,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 26,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Azera / Grandeur",
+"kompl": 5,
+"gody": [
+2005,
+2015
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 1,
+"nsk": 1,
+"rf": 147,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Genesis",
+"kompl": 4,
+"gody": [
+2008,
+2013
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 6,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Equus",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 46,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Eon",
+"kompl": 2,
+"gody": [
+2012,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Stargazer",
+"kompl": 1,
+"gody": [
+2022,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Custo",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Mufasa",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "Ioniq",
+"kompl": 2,
+"gody": [
+2016,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Hyundai",
+"model": "HB20",
+"kompl": 1,
+"gody": [
+2012,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Polo",
+"kompl": 14,
+"gody": [
+2001,
+2022
+],
+"pokol": 4,
+"rabot": 0,
+"statey": 1,
+"nsk": 215,
+"rf": 6616,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Tiguan",
+"kompl": 18,
+"gody": [
+2006,
+2024
+],
+"pokol": 3,
+"rabot": 2,
+"statey": 1,
+"nsk": 112,
+"rf": 2245,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Touareg",
+"kompl": 29,
+"gody": [
+2002,
+2018
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 61,
+"rf": 1242,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Passat",
+"kompl": 16,
+"gody": [
+2000,
+2018
+],
+"pokol": 4,
+"rabot": 0,
+"statey": 2,
+"nsk": 53,
+"rf": 2165,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Golf",
+"kompl": 14,
+"gody": [
+2008,
+2020
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 3,
+"nsk": 77,
+"rf": 1165,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Jetta",
+"kompl": 15,
+"gody": [
+2005,
+2022
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 1,
+"nsk": 15,
+"rf": 2056,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Touran",
+"kompl": 10,
+"gody": [
+2003,
+2015
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 1,
+"rf": 234,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Transporter",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 1,
+"nsk": 5,
+"rf": 828,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Multivan",
+"kompl": 8,
+"gody": [
+2003,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 5,
+"rf": 412,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Caravelle",
+"kompl": 2,
+"gody": [
+2015,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 300,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Caddy",
+"kompl": 2,
+"gody": [
+2004,
+2010
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 198,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Amarok",
+"kompl": 4,
+"gody": [
+2016,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 208,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Crafter",
+"kompl": 2,
+"gody": [
+2017,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 42,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Sharan",
+"kompl": 4,
+"gody": [
+2010,
+2015
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 9,
+"rf": 322,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Scirocco",
+"kompl": 14,
+"gody": [
+2008,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 25,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Beetle",
+"kompl": 6,
+"gody": [
+2002,
+2019
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 107,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Bora",
+"kompl": 4,
+"gody": [
+2008,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 169,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Lavida",
+"kompl": 5,
+"gody": [
+2019,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 13,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Sagitar",
+"kompl": 6,
+"gody": [
+2011,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 0,
+"kogda": "общая страница",
+"sosed": "Jetta"
+},
+{
+"marka": "Volkswagen",
+"model": "Teramont",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 8,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Taos / Tharu",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 173,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "T-Roc",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 0,
+"nsk": 0,
+"rf": 52,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Tayron",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 2,
+"rf": 105,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Talagon",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "Fox",
+"kompl": 2,
+"gody": [
+2010,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Volkswagen",
+"model": "ID.4 / ID.6",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Lada",
+"model": "Vesta",
+"kompl": 14,
+"gody": [
+2015,
+2022
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 111,
+"rf": 17452,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Lada",
+"model": "Granta",
+"kompl": 19,
+"gody": [
+2011,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 197,
+"rf": 19933,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Lada",
+"model": "Priora",
+"kompl": 19,
+"gody": [
+2007,
+2018
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 0,
+"nsk": 107,
+"rf": 1081,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Lada",
+"model": "XRAY",
+"kompl": 7,
+"gody": [
+2015,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 8,
+"rf": 1232,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Lada",
+"model": "Largus",
+"kompl": 4,
+"gody": [
+2012,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 109,
+"rf": 5931,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Lada",
+"model": "Kalina",
+"kompl": 2,
+"gody": [
+2013,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 22,
+"rf": 2463,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Lada",
+"model": "Niva",
+"kompl": 2,
+"gody": [
+1993,
+2023
+],
+"pokol": 2,
+"rabot": 2,
+"statey": 0,
+"nsk": 52,
+"rf": 767,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Lada",
+"model": "Iskra",
+"kompl": 6,
+"gody": [
+2025,
+2026
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 14,
+"rf": 4064,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Focus",
+"kompl": 34,
+"gody": [
+1998,
+2023
+],
+"pokol": 4,
+"rabot": 1,
+"statey": 0,
+"nsk": 174,
+"rf": 24293,
+"kogda": "в бою",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Mondeo",
+"kompl": 9,
+"gody": [
+2000,
+2014
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 45,
+"rf": 6533,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Fiesta",
+"kompl": 14,
+"gody": [
+2002,
+2019
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 8,
+"rf": 529,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Fusion",
+"kompl": 8,
+"gody": [
+2005,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 16,
+"rf": 3186,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Kuga",
+"kompl": 12,
+"gody": [
+2012,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 16,
+"rf": 2195,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Escape",
+"kompl": 16,
+"gody": [
+2000,
+2019
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 9,
+"rf": 486,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Explorer",
+"kompl": 6,
+"gody": [
+2011,
+2019
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 3,
+"rf": 860,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "EcoSport",
+"kompl": 6,
+"gody": [
+2014,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 263,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Edge",
+"kompl": 4,
+"gody": [
+2015,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 23,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Ranger",
+"kompl": 11,
+"gody": [
+2006,
+2022
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 182,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "C-MAX",
+"kompl": 4,
+"gody": [
+2003,
+2019
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 4,
+"rf": 339,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "S-MAX",
+"kompl": 4,
+"gody": [
+2006,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 187,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Mustang",
+"kompl": 9,
+"gody": [
+2009,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 62,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "F-150",
+"kompl": 3,
+"gody": [
+2008,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 44,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Expedition",
+"kompl": 2,
+"gody": [
+2006,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 23,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Everest",
+"kompl": 1,
+"gody": [
+2006,
+2011
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Transit",
+"kompl": 3,
+"gody": [
+2012,
+2021
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 9,
+"rf": 3379,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Tourneo Custom",
+"kompl": 2,
+"gody": [
+2012,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 76,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Ford",
+"model": "Figo",
+"kompl": 2,
+"gody": [
+2015,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Duster",
+"kompl": 46,
+"gody": [
+2009,
+2026
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 0,
+"nsk": 86,
+"rf": 12210,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Logan",
+"kompl": 26,
+"gody": [
+2004,
+2022
+],
+"pokol": 3,
+"rabot": 2,
+"statey": 0,
+"nsk": 53,
+"rf": 9184,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Sandero",
+"kompl": 24,
+"gody": [
+2009,
+2022
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 0,
+"nsk": 39,
+"rf": 3086,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Kaptur",
+"kompl": 16,
+"gody": [
+2016,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 32,
+"rf": 3687,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Arkana",
+"kompl": 15,
+"gody": [
+2019,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 1548,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Fluence",
+"kompl": 12,
+"gody": [
+2002,
+2014
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 1929,
+"kogda": "партия 2",
+"sosed": "Megane"
+},
+{
+"marka": "Renault",
+"model": "Megane",
+"kompl": 16,
+"gody": [
+2002,
+2014
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 27,
+"rf": 2714,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Koleos",
+"kompl": 4,
+"gody": [
+2008,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 7,
+"rf": 611,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Kadjar",
+"kompl": 2,
+"gody": [
+2015,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 45,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Latitude",
+"kompl": 2,
+"gody": [
+2010,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 30,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Dokker",
+"kompl": 2,
+"gody": [
+2012,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 50,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Master",
+"kompl": 5,
+"gody": [
+2010,
+2022
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 274,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Trafic",
+"kompl": 2,
+"gody": [
+2014,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 299,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Samsung QM6",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 10,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Kiger",
+"kompl": 2,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Kwid",
+"kompl": 2,
+"gody": [
+2015,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Triber",
+"kompl": 2,
+"gody": [
+2019,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Scenic",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 1561,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Laguna",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 913,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Kangoo",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 409,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Renault",
+"model": "Clio",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 310,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "A-Class",
+"kompl": 2,
+"gody": [
+2004,
+2012
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 1,
+"nsk": 0,
+"rf": 36,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "B-Class",
+"kompl": 9,
+"gody": [
+2003,
+2020
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 38,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "C-Class",
+"kompl": 12,
+"gody": [
+2000,
+2015
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 1,
+"nsk": 4,
+"rf": 452,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "E-Class",
+"kompl": 14,
+"gody": [
+2002,
+2016
+],
+"pokol": 2,
+"rabot": 4,
+"statey": 1,
+"nsk": 21,
+"rf": 538,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "S-Class",
+"kompl": 4,
+"gody": [
+1991,
+2005
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 3,
+"rf": 101,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "CLA",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 1,
+"nsk": 1,
+"rf": 69,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "CLK",
+"kompl": 2,
+"gody": [
+2002,
+2005
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 25,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "CLS",
+"kompl": 2,
+"gody": [
+2002,
+2010
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 25,
+"kogda": "общая страница",
+"sosed": "E-Class"
+},
+{
+"marka": "Mercedes-Benz",
+"model": "SLK",
+"kompl": 2,
+"gody": [
+2004,
+2011
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "R-Class",
+"kompl": 4,
+"gody": [
+2005,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 14,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "ML / GLE",
+"kompl": 17,
+"gody": [
+2005,
+2015
+],
+"pokol": 2,
+"rabot": 2,
+"statey": 3,
+"nsk": 26,
+"rf": 584,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "GL / GLS",
+"kompl": 16,
+"gody": [
+2005,
+2009
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 1,
+"nsk": 17,
+"rf": 299,
+"kogda": "партия 2",
+"sosed": "ML / GLE"
+},
+{
+"marka": "Mercedes-Benz",
+"model": "GLK / GLC",
+"kompl": 1,
+"gody": [
+2012,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 8,
+"rf": 219,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "GLA / GLB",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 13,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "G-Class",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 1,
+"nsk": 0,
+"rf": 7,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "Vito / Viano",
+"kompl": 13,
+"gody": [
+2003,
+2024
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 1,
+"nsk": 2,
+"rf": 338,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "Sprinter",
+"kompl": 11,
+"gody": [
+2000,
+2022
+],
+"pokol": 5,
+"rabot": 0,
+"statey": 1,
+"nsk": 4,
+"rf": 465,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Mercedes-Benz",
+"model": "Smart Fortwo",
+"kompl": 5,
+"gody": [
+2010,
+2020
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 38,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "1 Series",
+"kompl": 5,
+"gody": [
+2004,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 0,
+"rf": 172,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "2 Series",
+"kompl": 2,
+"gody": [
+2014,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "3 Series",
+"kompl": 13,
+"gody": [
+1998,
+2020
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 1,
+"nsk": 14,
+"rf": 1376,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "4 Series",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "5 Series",
+"kompl": 10,
+"gody": [
+2009,
+2017
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 1,
+"nsk": 44,
+"rf": 2309,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "6 Series",
+"kompl": 2,
+"gody": [
+2011,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "7 Series",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 165,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "X1",
+"kompl": 2,
+"gody": [
+2009,
+2012
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 1,
+"nsk": 0,
+"rf": 570,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "X3",
+"kompl": 7,
+"gody": [
+2003,
+2021
+],
+"pokol": 4,
+"rabot": 4,
+"statey": 1,
+"nsk": 12,
+"rf": 868,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "X5",
+"kompl": 12,
+"gody": [
+1999,
+2014
+],
+"pokol": 2,
+"rabot": 6,
+"statey": 4,
+"nsk": 24,
+"rf": 2113,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "X6",
+"kompl": 4,
+"gody": [
+2006,
+2014
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 1,
+"nsk": 16,
+"rf": 336,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "X7",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "Z4",
+"kompl": 2,
+"gody": [
+2009,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "Mini",
+"kompl": 8,
+"gody": [
+2000,
+2020
+],
+"pokol": 4,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 201,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "BMW",
+"model": "i3 / i4 / iX",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "A3",
+"kompl": 4,
+"gody": [
+2003,
+2020
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 0,
+"nsk": 14,
+"rf": 988,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "A4",
+"kompl": 7,
+"gody": [
+2000,
+2025
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 9,
+"rf": 3133,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "A5",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 428,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "A6",
+"kompl": 17,
+"gody": [
+1997,
+2018
+],
+"pokol": 4,
+"rabot": 1,
+"statey": 0,
+"nsk": 13,
+"rf": 3400,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "A7",
+"kompl": 12,
+"gody": [
+2011,
+2018
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 71,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "Q2",
+"kompl": 2,
+"gody": [
+2016,
+2024
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 1,
+"rf": 21,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "Q3",
+"kompl": 2,
+"gody": [
+2011,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 8,
+"rf": 381,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "Q5",
+"kompl": 9,
+"gody": [
+2008,
+2024
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 0,
+"nsk": 2,
+"rf": 696,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "Q7",
+"kompl": 3,
+"gody": [
+2005,
+2015
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 6,
+"rf": 529,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "TT",
+"kompl": 2,
+"gody": [
+2006,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 88,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "A8",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 362,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Audi",
+"model": "80 / 100",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 398,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Skoda",
+"model": "Octavia",
+"kompl": 23,
+"gody": [
+2004,
+2021
+],
+"pokol": 4,
+"rabot": 2,
+"statey": 0,
+"nsk": 59,
+"rf": 9422,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Skoda",
+"model": "Rapid",
+"kompl": 3,
+"gody": [
+2012,
+2023
+],
+"pokol": 2,
+"rabot": 2,
+"statey": 0,
+"nsk": 48,
+"rf": 5855,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Skoda",
+"model": "Fabia",
+"kompl": 11,
+"gody": [
+2007,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 9,
+"rf": 2086,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Skoda",
+"model": "Superb",
+"kompl": 9,
+"gody": [
+2008,
+2019
+],
+"pokol": 2,
+"rabot": 4,
+"statey": 0,
+"nsk": 0,
+"rf": 1010,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Skoda",
+"model": "Yeti",
+"kompl": 8,
+"gody": [
+2009,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 5,
+"rf": 1325,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Skoda",
+"model": "Kodiaq",
+"kompl": 4,
+"gody": [
+2016,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 645,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Skoda",
+"model": "Karoq",
+"kompl": 4,
+"gody": [
+2017,
+2021
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 2,
+"rf": 194,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Cruze",
+"kompl": 17,
+"gody": [
+2008,
+2023
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 51,
+"rf": 7162,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Lacetti",
+"kompl": 14,
+"gody": [
+2004,
+2013
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 18,
+"rf": 3435,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Niva",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 15,
+"rf": 1447,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Aveo",
+"kompl": 13,
+"gody": [
+2006,
+2023
+],
+"pokol": 4,
+"rabot": 0,
+"statey": 0,
+"nsk": 14,
+"rf": 3413,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Captiva",
+"kompl": 10,
+"gody": [
+2011,
+2019
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 0,
+"nsk": 18,
+"rf": 1567,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Orlando",
+"kompl": 7,
+"gody": [
+2018,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 662,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Tracker",
+"kompl": 9,
+"gody": [
+2013,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 44,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Cobalt",
+"kompl": 2,
+"gody": [
+2011,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 5,
+"rf": 288,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Spark",
+"kompl": 4,
+"gody": [
+2009,
+2018
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 285,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Epica",
+"kompl": 2,
+"gody": [
+2006,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 223,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Malibu",
+"kompl": 5,
+"gody": [
+2012,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 171,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "TrailBlazer",
+"kompl": 4,
+"gody": [
+2012,
+2019
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 387,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Tahoe",
+"kompl": 2,
+"gody": [
+2006,
+2014
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 4,
+"rf": 313,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Silverado",
+"kompl": 4,
+"gody": [
+2006,
+2019
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Colorado",
+"kompl": 2,
+"gody": [
+2006,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Equinox",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 166,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Sail",
+"kompl": 4,
+"gody": [
+2009,
+2018
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Cavalier",
+"kompl": 3,
+"gody": [
+2020,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Onix",
+"kompl": 2,
+"gody": [
+2012,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Rezzo",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 287,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Chevrolet",
+"model": "Lanos",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 6,
+"rf": 184,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Opel",
+"model": "Astra",
+"kompl": 22,
+"gody": [
+2004,
+2023
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 81,
+"rf": 11745,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Opel",
+"model": "Zafira",
+"kompl": 8,
+"gody": [
+2004,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 6,
+"rf": 1978,
+"kogda": "партия 2",
+"sosed": "Astra"
+},
+{
+"marka": "Opel",
+"model": "Corsa",
+"kompl": 4,
+"gody": [
+2014,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 8,
+"rf": 2247,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Opel",
+"model": "Insignia",
+"kompl": 6,
+"gody": [
+2008,
+2017
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 366,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Opel",
+"model": "Mokka",
+"kompl": 2,
+"gody": [
+2012,
+2016
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 8,
+"rf": 687,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Opel",
+"model": "Meriva",
+"kompl": 6,
+"gody": [
+2009,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 585,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Opel",
+"model": "Antara",
+"kompl": 2,
+"gody": [
+2006,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 18,
+"rf": 1537,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Opel",
+"model": "Vivaro",
+"kompl": 2,
+"gody": [
+2014,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 168,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Opel",
+"model": "Movano",
+"kompl": 4,
+"gody": [
+2010,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Opel",
+"model": "Grandland X",
+"kompl": 1,
+"gody": [
+2015,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 10,
+"kogda": "общая страница",
+"sosed": "Astra"
+},
+{
+"marka": "Opel",
+"model": "Vectra",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 12,
+"rf": 836,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Opel",
+"model": "Omega",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 253,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "107 / 108",
+"kompl": 5,
+"gody": [
+2005,
+2021
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 151,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "206",
+"kompl": 2,
+"gody": [
+1998,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 564,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "207",
+"kompl": 2,
+"gody": [
+2006,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 15,
+"rf": 449,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "301",
+"kompl": 2,
+"gody": [
+2012,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 27,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "307",
+"kompl": 2,
+"gody": [
+2001,
+2008
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 16,
+"rf": 834,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "308",
+"kompl": 4,
+"gody": [
+2007,
+2020
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 10,
+"rf": 2171,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "407",
+"kompl": 4,
+"gody": [
+2004,
+2011
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 461,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "408",
+"kompl": 4,
+"gody": [
+2007,
+2020
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 894,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "607",
+"kompl": 2,
+"gody": [
+2004,
+2010
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 103,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "2008",
+"kompl": 3,
+"gody": [
+2013,
+2021
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 165,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "3008",
+"kompl": 4,
+"gody": [
+2009,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 11,
+"rf": 502,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "4007",
+"kompl": 2,
+"gody": [
+2007,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 42,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "4008",
+"kompl": 3,
+"gody": [
+2016,
+2023
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 65,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "5008",
+"kompl": 3,
+"gody": [
+2016,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 46,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "Boxer",
+"kompl": 2,
+"gody": [
+2006,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 157,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "Expert",
+"kompl": 2,
+"gody": [
+2016,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 132,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "406",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 215,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Peugeot",
+"model": "Partner",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 121,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Citroen",
+"model": "C2",
+"kompl": 2,
+"gody": [
+2006,
+2013
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 52,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Citroen",
+"model": "C3 / C3-XR",
+"kompl": 6,
+"gody": [
+2010,
+2023
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 436,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Citroen",
+"model": "C4",
+"kompl": 3,
+"gody": [
+2004,
+2016
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 14,
+"rf": 2644,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Citroen",
+"model": "C5",
+"kompl": 2,
+"gody": [
+2008,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 577,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Citroen",
+"model": "C-Elysee",
+"kompl": 4,
+"gody": [
+2008,
+2016
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 44,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Citroen",
+"model": "C-Crosser",
+"kompl": 2,
+"gody": [
+2007,
+2013
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 85,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Citroen",
+"model": "Berlingo",
+"kompl": 2,
+"gody": [
+2008,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 486,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Citroen",
+"model": "Jumper",
+"kompl": 1,
+"gody": [
+2006,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 73,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Citroen",
+"model": "Jumpy",
+"kompl": 2,
+"gody": [
+2016,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 55,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Citroen",
+"model": "DS",
+"kompl": 2,
+"gody": [
+2014,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 30,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Citroen",
+"model": "Xsara Picasso",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 451,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Ducato",
+"kompl": 12,
+"gody": [
+2006,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 834,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Doblo",
+"kompl": 1,
+"gody": [
+2009,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 332,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Albea / Palio / Siena",
+"kompl": 2,
+"gody": [
+2004,
+2006
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 526,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "500 / 500L / 500X",
+"kompl": 4,
+"gody": [
+2012,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 4,
+"rf": 22,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Bravo",
+"kompl": 2,
+"gody": [
+2007,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 36,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Linea",
+"kompl": 2,
+"gody": [
+2006,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 62,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Idea",
+"kompl": 2,
+"gody": [
+2011,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Uno",
+"kompl": 2,
+"gody": [
+2014,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Sedici",
+"kompl": 1,
+"gody": [
+2005,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Mobi",
+"kompl": 2,
+"gody": [
+2016,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Argo",
+"kompl": 2,
+"gody": [
+2019,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Peron",
+"kompl": 2,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Fiat",
+"model": "Punto",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 222,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Volvo",
+"model": "XC60",
+"kompl": 4,
+"gody": [
+2008,
+2017
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 2,
+"rf": 315,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volvo",
+"model": "XC90",
+"kompl": 2,
+"gody": [
+2002,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 11,
+"rf": 1251,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volvo",
+"model": "S40",
+"kompl": 6,
+"gody": [
+2004,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 5,
+"rf": 469,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volvo",
+"model": "S60",
+"kompl": 18,
+"gody": [
+2000,
+2018
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 572,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volvo",
+"model": "S80",
+"kompl": 6,
+"gody": [
+1998,
+2006
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 395,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Volvo",
+"model": "XC70",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 209,
+"kogda": "справочно",
+"sosed": null
+},
+{
+"marka": "Land Rover",
+"model": "Freelander",
+"kompl": 9,
+"gody": [
+2004,
+2012
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 3,
+"rf": 447,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Land Rover",
+"model": "Discovery",
+"kompl": 3,
+"gody": [
+2004,
+2009
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 0,
+"nsk": 9,
+"rf": 298,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Land Rover",
+"model": "Discovery Sport",
+"kompl": 7,
+"gody": [
+2014,
+2019
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 3,
+"rf": 74,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Land Rover",
+"model": "Range Rover",
+"kompl": 2,
+"gody": [
+2005,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 6,
+"rf": 2028,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Land Rover",
+"model": "Range Rover Sport",
+"kompl": 2,
+"gody": [
+2009,
+2013
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 600,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Land Rover",
+"model": "Range Rover Evoque",
+"kompl": 4,
+"gody": [
+2011,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 434,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Porsche",
+"model": "Cayenne",
+"kompl": 2,
+"gody": [
+2002,
+2010
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 0,
+"nsk": 19,
+"rf": 813,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Porsche",
+"model": "Cayman",
+"kompl": 2,
+"gody": [
+2005,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Jeep",
+"model": "Grand Cherokee",
+"kompl": 10,
+"gody": [
+1998,
+2020
+],
+"pokol": 4,
+"rabot": 0,
+"statey": 0,
+"nsk": 23,
+"rf": 920,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Jeep",
+"model": "Cherokee / Liberty",
+"kompl": 4,
+"gody": [
+2008,
+2018
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 23,
+"rf": 1137,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Jeep",
+"model": "Compass",
+"kompl": 10,
+"gody": [
+2006,
+2018
+],
+"pokol": 3,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 275,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Jeep",
+"model": "Wrangler",
+"kompl": 12,
+"gody": [
+2007,
+2019
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 102,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Jeep",
+"model": "Renegade",
+"kompl": 2,
+"gody": [
+2014,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 67,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Jeep",
+"model": "Commander",
+"kompl": 2,
+"gody": [
+2006,
+2010
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Jeep",
+"model": "Patriot",
+"kompl": 2,
+"gody": [
+2007,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 26,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Geely",
+"model": "Atlas",
+"kompl": 12,
+"gody": [
+2016,
+2022
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 33,
+"rf": 1847,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Geely",
+"model": "Coolray",
+"kompl": 2,
+"gody": [
+2021,
+2024
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 3,
+"rf": 503,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Geely",
+"model": "Emgrand EC7",
+"kompl": 8,
+"gody": [
+2009,
+2020
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 6,
+"rf": 1379,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Geely",
+"model": "Emgrand X7",
+"kompl": 9,
+"gody": [
+2011,
+2020
+],
+"pokol": 2,
+"rabot": 1,
+"statey": 0,
+"nsk": 1,
+"rf": 301,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Geely",
+"model": "Vision X6",
+"kompl": 4,
+"gody": [
+2014,
+2021
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 45,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Geely",
+"model": "GC6",
+"kompl": 4,
+"gody": [
+2014,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 86,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Geely",
+"model": "CK",
+"kompl": 2,
+"gody": [
+2008,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 73,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Geely",
+"model": "MK",
+"kompl": 2,
+"gody": [
+2006,
+2013
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 618,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Geely",
+"model": "SC7",
+"kompl": 2,
+"gody": [
+2011,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Haval",
+"model": "Jolion",
+"kompl": 2,
+"gody": [
+2021,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 20,
+"rf": 1898,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Haval",
+"model": "F7 / F7x",
+"kompl": 2,
+"gody": [
+2019,
+2020
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 10,
+"rf": 743,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Haval",
+"model": "H3 / H5",
+"kompl": 10,
+"gody": [
+2010,
+2017
+],
+"pokol": 1,
+"rabot": 2,
+"statey": 0,
+"nsk": 0,
+"rf": 179,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Haval",
+"model": "H6",
+"kompl": 2,
+"gody": [
+2016,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 462,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Haval",
+"model": "H7",
+"kompl": 2,
+"gody": [
+2015,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 11,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Haval",
+"model": "H9",
+"kompl": 2,
+"gody": [
+2014,
+2020
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 2,
+"rf": 260,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Haval",
+"model": "M6",
+"kompl": 2,
+"gody": [
+2021,
+2025
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 11,
+"rf": 4378,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Haval",
+"model": "Dargo",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 7,
+"rf": 265,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Great Wall",
+"model": "Hover H3 / H5",
+"kompl": 8,
+"gody": [
+2010,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 343,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Great Wall",
+"model": "Hover M4",
+"kompl": 2,
+"gody": [
+2012,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Great Wall",
+"model": "Wingle",
+"kompl": 2,
+"gody": [
+2011,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 76,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Great Wall",
+"model": "Poer",
+"kompl": 3,
+"gody": [
+2022,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 60,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Tank",
+"model": "300",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 4,
+"rf": 78,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Tank",
+"model": "500",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 0,
+"nsk": 0,
+"rf": 44,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Chery",
+"model": "Tiggo",
+"kompl": 2,
+"gody": [
+2005,
+2013
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 60,
+"rf": 4340,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "Chery",
+"model": "Tiggo 3",
+"kompl": 10,
+"gody": [
+2014,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 218,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chery",
+"model": "Tiggo 4",
+"kompl": 2,
+"gody": [
+2019,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 9,
+"rf": 583,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chery",
+"model": "Tiggo 5",
+"kompl": 2,
+"gody": [
+2014,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 120,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Chery",
+"model": "Tiggo 7",
+"kompl": 3,
+"gody": [
+2016,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 6,
+"rf": 677,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chery",
+"model": "Tiggo 8",
+"kompl": 1,
+"gody": [
+2021,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 344,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chery",
+"model": "Bonus / Very",
+"kompl": 5,
+"gody": [
+2010,
+2017
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 241,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chery",
+"model": "Fora / Estina",
+"kompl": 2,
+"gody": [
+2006,
+2012
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 338,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Chery",
+"model": "Arrizo 5",
+"kompl": 2,
+"gody": [
+2010,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Chery",
+"model": "IndiS / Kimo",
+"kompl": 2,
+"gody": [
+2009,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 115,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Changan",
+"model": "CS35",
+"kompl": 2,
+"gody": [
+2013,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 151,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Changan",
+"model": "CS75",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 11,
+"rf": 76,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Changan",
+"model": "UNI-V",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Changan",
+"model": "Alsvin",
+"kompl": 2,
+"gody": [
+2014,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 321,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Changan",
+"model": "Kaicene F70",
+"kompl": 2,
+"gody": [
+2019,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 16,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Changan",
+"model": "Q05",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 6,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Lifan",
+"model": "X60",
+"kompl": 2,
+"gody": [
+2012,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 27,
+"rf": 806,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Lifan",
+"model": "X50",
+"kompl": 2,
+"gody": [
+2015,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 385,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Lifan",
+"model": "Solano 620",
+"kompl": 2,
+"gody": [
+2015,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 7,
+"rf": 1361,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Lifan",
+"model": "Smily 320",
+"kompl": 2,
+"gody": [
+2008,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 236,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "SsangYong",
+"model": "Actyon",
+"kompl": 2,
+"gody": [
+2005,
+2013
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 11,
+"rf": 726,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "SsangYong",
+"model": "Kyron",
+"kompl": 9,
+"gody": [
+2005,
+2011
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 3,
+"rf": 387,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "SsangYong",
+"model": "Rexton",
+"kompl": 8,
+"gody": [
+2006,
+2021
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 155,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "SsangYong",
+"model": "Korando",
+"kompl": 1,
+"gody": [
+2010,
+2013
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 43,
+"kogda": "общая страница",
+"sosed": "Actyon"
+},
+{
+"marka": "SsangYong",
+"model": "Tivoli",
+"kompl": 2,
+"gody": [
+2015,
+2023
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 17,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "UAZ",
+"model": "Patriot",
+"kompl": 23,
+"gody": [
+2012,
+2021
+],
+"pokol": 2,
+"rabot": 2,
+"statey": 0,
+"nsk": 122,
+"rf": 7140,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "UAZ",
+"model": "Profi",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 1,
+"rf": 72,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "GAZ",
+"model": "Gazelle Next",
+"kompl": 14,
+"gody": [
+2013,
+2021
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 203,
+"rf": 81,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "GAZ",
+"model": "Gazelle Business",
+"kompl": 10,
+"gody": [
+2010,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 203,
+"rf": 0,
+"kogda": "партия 1",
+"sosed": null
+},
+{
+"marka": "FAW",
+"model": "Besturn X80",
+"kompl": 4,
+"gody": [
+2013,
+2022
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 7,
+"rf": 63,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "FAW",
+"model": "Besturn B50",
+"kompl": 4,
+"gody": [
+2009,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 42,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "FAW",
+"model": "Besturn B30",
+"kompl": 2,
+"gody": [
+2015,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "JAC",
+"model": "S3",
+"kompl": 2,
+"gody": [
+2016,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 69,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "JAC",
+"model": "S5",
+"kompl": 2,
+"gody": [
+2013,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 23,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "JAC",
+"model": "S1",
+"kompl": 1,
+"gody": [
+2007,
+2013
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "JAC",
+"model": "T6",
+"kompl": 2,
+"gody": [
+2015,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 103,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "JAC",
+"model": "Refine M1",
+"kompl": 2,
+"gody": [
+2012,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Isuzu",
+"model": "D-Max",
+"kompl": 7,
+"gody": [
+2008,
+2023
+],
+"pokol": 3,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 18,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Buick",
+"model": "Excelle",
+"kompl": 8,
+"gody": [
+2004,
+2018
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Buick",
+"model": "Regal",
+"kompl": 6,
+"gody": [
+2008,
+2017
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Buick",
+"model": "LaCrosse",
+"kompl": 2,
+"gody": [
+2009,
+2013
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Buick",
+"model": "Enclave",
+"kompl": 2,
+"gody": [
+2007,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Buick",
+"model": "GL8",
+"kompl": 2,
+"gody": [
+2017,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Buick",
+"model": "Velite 6",
+"kompl": 4,
+"gody": [
+2019,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Seat",
+"model": "Leon",
+"kompl": 4,
+"gody": [
+2005,
+2020
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 101,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Seat",
+"model": "Altea",
+"kompl": 4,
+"gody": [
+2004,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 22,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Seat",
+"model": "Toledo",
+"kompl": 4,
+"gody": [
+2004,
+2009
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 24,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Seat",
+"model": "Ibiza",
+"kompl": 4,
+"gody": [
+2008,
+2020
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 60,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Seat",
+"model": "Ateca",
+"kompl": 2,
+"gody": [
+2016,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Dongfeng",
+"model": "AX7",
+"kompl": 2,
+"gody": [
+2015,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 30,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Dongfeng",
+"model": "S30 / H30",
+"kompl": 2,
+"gody": [
+2011,
+2018
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 23,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "GAC",
+"model": "GS3",
+"kompl": 2,
+"gody": [
+2017,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 24,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "GAC",
+"model": "GS8 / GS7",
+"kompl": 2,
+"gody": [
+2017,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 149,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "BAIC",
+"model": "BJ40",
+"kompl": 5,
+"gody": [
+2019,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Zotye",
+"model": "T600",
+"kompl": 5,
+"gody": [
+2014,
+2019
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 72,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "BYD",
+"model": "F3 / L3",
+"kompl": 5,
+"gody": [
+2005,
+2015
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 178,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Cadillac",
+"model": "CTS / SRX",
+"kompl": 2,
+"gody": [
+2002,
+2009
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 95,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Cadillac",
+"model": "Escalade",
+"kompl": 2,
+"gody": [
+2006,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 251,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Hummer",
+"model": "H2",
+"kompl": 2,
+"gody": [
+2007,
+2009
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 55,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Hummer",
+"model": "H3",
+"kompl": 2,
+"gody": [
+2005,
+2010
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 72,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Maxus",
+"model": "G10",
+"kompl": 2,
+"gody": [
+2014,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Maxus",
+"model": "T60 / T70",
+"kompl": 5,
+"gody": [
+2017,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Foton",
+"model": "View",
+"kompl": 5,
+"gody": [
+2009,
+2018
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Maserati",
+"model": "Ghibli",
+"kompl": 2,
+"gody": [
+2013,
+2020
+],
+"pokol": 2,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Maserati",
+"model": "GranTurismo",
+"kompl": 2,
+"gody": [
+2007,
+2017
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Maserati",
+"model": "Quattroporte",
+"kompl": 1,
+"gody": [
+2012,
+2020
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "GMC",
+"model": "Yukon",
+"kompl": 2,
+"gody": [
+2006,
+2014
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Chrysler",
+"model": "300C",
+"kompl": 1,
+"gody": [
+2004,
+2011
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 2,
+"rf": 126,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Chrysler",
+"model": "Grand Voyager",
+"kompl": 1,
+"gody": [
+2011,
+2015
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 94,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "Lincoln",
+"model": "Navigator",
+"kompl": 2,
+"gody": [
+2002,
+2006
+],
+"pokol": 1,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 38,
+"kogda": "партия 2",
+"sosed": null
+},
+{
+"marka": "Iveco",
+"model": "Daily",
+"kompl": 2,
+"gody": [
+2014,
+2022
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 1,
+"rf": 81,
+"kogda": "партия 3",
+"sosed": null
+},
+{
+"marka": "MG / Roewe",
+"model": "MG 3",
+"kompl": 1,
+"gody": [
+2013,
+2021
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "MG / Roewe",
+"model": "350",
+"kompl": 3,
+"gody": [
+2010,
+2016
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Zeekr",
+"model": "001",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 2,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Lynk & Co",
+"model": "09",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Scion",
+"model": "tC",
+"kompl": 0,
+"gody": null,
+"pokol": 0,
+"rabot": 1,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "нет комплекта",
+"sosed": null
+},
+{
+"marka": "Leopaard",
+"model": "Feiteng",
+"kompl": 2,
+"gody": [
+2007,
+2013
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+},
+{
+"marka": "Luxgen",
+"model": "U6",
+"kompl": 2,
+"gody": [
+2013,
+2023
+],
+"pokol": 1,
+"rabot": 0,
+"statey": 0,
+"nsk": 0,
+"rf": 0,
+"kogda": "не делать",
+"sosed": null
+}
+]
+}
