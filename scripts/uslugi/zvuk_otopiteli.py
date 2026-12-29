@@ -11,6 +11,7 @@
 import re
 import oficialnyy as O   # заодно подключает пути к shablon, bloki и vid
 import bloki as BL
+import legkie
 import shablon as S
 import svyazi
 import vid as V
@@ -90,7 +91,7 @@ def snyat(s, i):
 
 
 def blok(telo, css=False):
-    return O.blok(telo.replace(V.CENA, F), css).replace(V.FOTO + '../', '/assets/')
+    return legkie.legkie(O.blok(telo.replace(V.CENA, F), css).replace(V.FOTO + '../', '/assets/'))
 
 
 def ceny(zag, vstup, head, trs, kn):

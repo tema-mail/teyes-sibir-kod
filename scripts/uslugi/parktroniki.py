@@ -10,6 +10,7 @@ import json, re, sys, types
 import oficialnyy as O   # заодно подключает пути к shablon, bloki и vid
 sys.path.insert(0, str(O.R / 'scripts/raboty'))
 import bloki as BL
+import legkie
 import sborka as RB
 import shablon as S
 import vid as V
@@ -113,7 +114,9 @@ def stranica():
     rab = types.SimpleNamespace(i=0, t=dict(polno='услуга', gl='datchiki'), sl=dict(okno='Оставьте номер. Менеджер спросит марку и год и посчитает датчики и работу одной суммой.'))
     RB.MS.okna = lambda *a: O.raz(RB.okno(chasti[3], rab), r'Работа №0: услуга – [^"]*', 'Парктроники: страница услуги')
     s = RB.MS.list_(*chasti, RB.MS.ne_rvat(telo()), shema(), dict(P, imya='x на x', vash=('', '')))
-    return s.replace(V.FOTO + '../', '/assets/')
+    s = s.replace(V.FOTO + '../', '/assets/')
+    a, b = s.index('<!--tm-->'), s.index('<!--/tm-->')
+    return s[:a] + legkie.legkie(s[a:b]) + s[b:]
 
 
 def ssylki():
