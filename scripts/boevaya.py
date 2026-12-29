@@ -60,6 +60,11 @@ WHOLE = {'/admin'}  # эти папки убираются целиком, у о
 WORKS_ALIAS = {'landrover': 'land_rover'}
 
 
+# Общие строки шапки и подвала страниц Tilda (Артём 29.12.2026: выходим как официальный дилер Teyes). Правим при сборке, а не в тысяче файлов копии.
+OBSCHIE = (('Сайт находится в разработке.<br />Предложения', 'Предложения'),
+           (">Официальный дилер бренда Teyes в Сибири</div>", '><a href="/certificates" style="color:inherit">Официальный дилер бренда Teyes в Сибири</a></div>'))
+
+
 def low(p):
     return (p.split('?')[0].split('#')[0].rstrip('/') or '/').lower()
 
@@ -217,7 +222,7 @@ def main():
         if k.startswith('/work/') and k.count('/') == 2:
             drop(k)
 
-    pages, stat = [], {'metrika': 0, 'canonical': 0, 'links': 0, 'works': 0}
+    pages, stat = [], {'metrika': 0, 'canonical': 0, 'links': 0, 'works': 0, 'obschie': 0}
     heads = {}  # адрес → (title, h1): дерево страниц для кабинета (derevo_stranits.py)
     for f in sorted(OUT.rglob('*')):
         if not f.is_file() or f.suffix not in TEXT:
@@ -232,6 +237,9 @@ def main():
         if f.name == 'index.html':
             path = page_path(f, OUT)
             new = ROBOTS.sub('', new)
+            for a, b in OBSCHIE:
+                stat['obschie'] += a in new
+                new = new.replace(a, b)
             new = re.sub(r'<html(?![^>]*\blang=)', '<html lang="ru"', new, count=1)
             if 't-records' in new:  # поля Tilda 12–13 px: iPhone приближает страницу при касании
                 new = new.replace('</head>', '<style>input,select,textarea{font-size:16px!important}</style></head>', 1)
@@ -334,7 +342,7 @@ def main():
         f.write_bytes(b'')
     size = sum(f.stat().st_size for f in OUT.rglob('*') if f.is_file()) / 2**20
     print(f'страниц в sitemap {len(pages)}, 301 в карте {len(red)}, Метрика вставлена {stat["metrika"]}, canonical добавлен {stat["canonical"]},'
-          f' страниц с исправленными ссылками {stat["links"]}, разделов работ с новым title {stat["works"]},'
+          f' страниц с исправленными ссылками {stat["links"]}, разделов работ с новым title {stat["works"]}, общих строк шапки и подвала {stat["obschie"]},'
           f' узлов в дереве кабинета {tree["узлов"]}')
     print(f'HTML {raw / 2**20:.0f} МБ → сжатым {gz / 2**20:.0f} МБ; вся боевая сборка {size:.0f} МБ')
 
@@ -380,7 +388,7 @@ LLMS = """# TEYES Sibir
 Адрес: Новосибирск, ул. Сухарная, 35 к13, пом. 110. Телефон: +7 (995) 437-92-66. Telegram: @teyesnsk. Пн–пт 11:00–19:00.
 
 ## Услуги
-- [Установка мультимедиа Teyes](https://teyes-sibir.ru/services/installation_teyes)
+- [Установка магнитол в Новосибирске](https://teyes-sibir.ru/services/installation_teyes)
 - [Камеры и круговой обзор 360°](https://teyes-sibir.ru/services/camera360)
 - [Сигнализации StarLine с автозапуском](https://teyes-sibir.ru/services/starline)
 - [Установка сигнализаций](https://teyes-sibir.ru/services/alarm_installation)
@@ -397,6 +405,7 @@ LLMS = """# TEYES Sibir
 - [Подбор Teyes по марке и модели](https://teyes-sibir.ru/multimedia_teyes)
 - [Наши работы](https://teyes-sibir.ru/works)
 - [Магазин Teyes](https://teyes-sibir.ru/store/catalog_teyes)
+- [Сертификат официального представителя Teyes](https://teyes-sibir.ru/certificates)
 - [Контакты](https://teyes-sibir.ru/contacts)
 """
 

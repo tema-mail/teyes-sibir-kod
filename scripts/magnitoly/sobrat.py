@@ -210,7 +210,7 @@ class Model:
         imya, IM, polno = s.im(ku['imya'] if k else s.T.IM), s.T.IM, s.im(s.T.IM)
         p['vash'] = (s.r('вашу ', 'ваш ') + IM, s.r('вашей ', 'вашего ') + getattr(s.T, 'IMR', IM))
         p['imya'] = f'Установка магнитолы Teyes на {imya}'
-        p['kroshki'] = [('Главная', '/'), ('Установка Teyes', '/services/installation_teyes'), (polno, s.T.K if k else None)] + ([(ku['imya'], None)] if k else [])
+        p['kroshki'] = [('Главная', '/'), ('Установка магнитол в Новосибирске', '/services/installation_teyes'), (polno, s.T.K if k else None)] + ([(ku['imya'], None)] if k else [])
         mn, usil = s.mini(k), s.usil(k)
         fk = [('Цена', f'магнитола с рамкой от {rub(mn)}, вместе с установкой от {rub(mn + USTANOVKA)}'), ('Кто ставит', f'{aeo.BREND} – официальный дилер и сертифицированный сервис Teyes в Новосибирске'), ('Что даёт', 'замена штатной магнитолы, меню на русском, навигация, интернет, приложения и камеры'),
               ('Для каких машин', ku['gody'] + ' годов' if k else ', '.join(f'{x["imya"]} ({x["gody"]})' for x in s.T.KUZOVA)),

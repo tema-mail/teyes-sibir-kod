@@ -4,11 +4,13 @@
 1. На /services/installation_teyes – раздел «Магнитола Teyes на вашу машину» со всеми собранными моделями.
 2. В статье модели – ссылка на страницу с ценами и заголовок, который не спорит с ней за «замену» и «русификацию» (Артём 28.12.2026).
 Список моделей – из public/: что собрано, на то и ссылаемся.
+Стили раздела нужны и блокам scripts/uslugi/oficialnyy.py на той же странице.
 """
 import html, importlib, pathlib, re, sys
 
 R = pathlib.Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(R / 'scripts/signalizacii'), str(R / 'scripts/magnitoly')]
+import bloki as BL
 import shablon as S
 import vid as V
 
@@ -72,7 +74,7 @@ def hab():
     karty = ''.join(karta(m, x) for m, x in sorted(po.items(), key=lambda x: (-len(x[1]), x[0])))
     telo = V.sec('teyes-po-modelyam', 'Магнитола Teyes на вашу машину', f'<ul class="tm-hs">{karty}</ul>', 'Выберите модель или сразу свой кузов: внутри цены с установкой, готовые комплекты и фото работ.')
     CSS = '.tm-hs{margin-top:28px;columns:280px 3;column-gap:14px}.tm-hs>li{break-inside:avoid;margin-bottom:14px;padding:20px 24px}.tm-he summary{display:inline-flex;align-items:center;min-height:44px;color:#10eab0;cursor:pointer}.tm-he[open] summary{color:#aeb4c2}.tm-hb{margin-top:10px}.tm-hb li{display:flex;flex-wrap:wrap;gap:0 14px}.tm-hb a{display:inline-flex;align-items:center;min-height:44px;color:#aeb4c2}.tm-hb a:first-child{color:#fff;font-weight:600}.tm-hb a:hover{text-decoration:underline}'
-    f.write_text(vstavit(V.alt_formy(f.read_text('utf-8')), 'tm-hab', f'<style>{V.CSS}{CSS}</style><div class="tm"><div class="tm-w">{telo}</div></div>', '<div id="rec781131008"'), 'utf-8')
+    f.write_text(vstavit(V.alt_formy(f.read_text('utf-8')), 'tm-hab', f'<style>{V.CSS}{BL.CSS}{CSS}</style><div class="tm"><div class="tm-w">{telo}</div></div>', '<div id="rec781131008"'), 'utf-8')
     return n
 
 

@@ -29,7 +29,7 @@ const { current = '', dark = false } = Astro.props;
     </div>
   </div>
   <nav class="hdr__nav wrap" aria-label="Разделы сайта">
-    <span class="hdr__slogan">{SITE.slogan}</span>
+    <a class="hdr__slogan" href={u('/certificates/')}>{SITE.slogan}</a>
     <ul>
       {NAV.map(([title, href]) => (
         <li><a href={u(href)} aria-current={current === href ? 'page' : undefined}>{title}{href.startsWith('#') && <i aria-hidden="true">▾</i>}</a></li>
@@ -74,7 +74,7 @@ const { current = '', dark = false } = Astro.props;
     }
     .hdr__book:hover { background: var(--tx-surface); }
     .hdr__nav { display: flex; align-items: center; gap: 24px; min-height: 52px; border-top: 1px solid var(--tx-line); }
-    .hdr__slogan { font-size: 12px; color: var(--tx-muted); }
+    .hdr__nav .hdr__slogan { gap: 0; font-size: 12px; color: var(--tx-muted); }
     .hdr__slogan::before { content: ''; display: inline-block; width: 6px; height: 6px; margin-right: 10px; border-radius: 50%; background: var(--tx-accent); vertical-align: 2px; }
     .hdr__nav ul { display: flex; gap: 22px; margin: 0 0 0 auto; padding: 0; list-style: none; }
     .hdr__nav a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: 13px; color: var(--tx-ink); text-decoration: none; }
