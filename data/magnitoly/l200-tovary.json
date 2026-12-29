@@ -1,0 +1,149 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc3l-f1-mitsubishi-l200-5-2015-2019",
+   "imya": "Штатная магнитола Teyes CC3L F1 Mitsubishi L200 5 2015 - 2019",
+   "cena": 33400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e45d94ce75217998.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc3l-f2-mitsubishi-l200-5-2015-2019",
+   "imya": "Штатная магнитола Teyes CC3L F2 Mitsubishi L200 5 2015 - 2019",
+   "cena": 28600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/65979a38ff83de63.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc3l-l-mitsubishi-l200-5-2018-2020",
+   "imya": "Штатная магнитола Teyes CC3L L Mitsubishi L200 5 2018 - 2020",
+   "cena": 30900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/492bd49365dbb60f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc3l-mitsubishi-l200-5-2018-2021",
+   "imya": "Штатная магнитола Teyes CC3L Mitsubishi L200 5 2018 - 2021",
+   "cena": 29000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/39c8190c5bc241c0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc3l-r-mitsubishi-l200-5-2018-2020",
+   "imya": "Штатная магнитола Teyes CC3L R Mitsubishi L200 5 2018 - 2020",
+   "cena": 28600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9485f10c529a5220.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc3l-mitsubishi-pajero-sport-2-l200-4-triton-2006-2016",
+   "imya": "Штатная магнитола Teyes CC3L Mitsubishi Pajero Sport 2 L200 4 Triton 2006 - 2016",
+   "cena": 26000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/44ac80ea8eb2458c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc4-mitsubishi-pajero-sport-2-l200-triton-2008-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Mitsubishi Pajero Sport 2 L200 Triton 2008-2016 - 6+64Gb",
+   "cena": 47640,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e0b373188f7cee3c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc4l-mitsubishi-pajero-sport-2-l200-triton-2008-2016-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Mitsubishi Pajero Sport 2 L200 Triton 2008-2016 - 6+64Gb",
+   "cena": 30710,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2b37803b6e6e6839.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc4l-mitsubishi-pajero-sport-2-l200-triton-2008-2016-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Mitsubishi Pajero Sport 2 L200 Triton 2008-2016 - 4+64Gb",
+   "cena": 26780,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2b37803b6e6e6839.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc4-pro-mitsubishi-pajero-sport-2-l200-triton-2008-2016-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mitsubishi Pajero Sport 2 L200 Triton 2008-2016 - 8+128Gb",
+   "cena": 57430,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e34f6112774939a3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc4-mitsubishi-pajero-sport-2-l200-triton-2008-2016-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Mitsubishi Pajero Sport 2 L200 Triton 2008-2016 - 8+128Gb",
+   "cena": 53160,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e0b373188f7cee3c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc4-pro-mitsubishi-pajero-sport-2-l200-triton-2008-2016-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Mitsubishi Pajero Sport 2 L200 Triton 2008-2016 - 12+256Gb",
+   "cena": 70850,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e34f6112774939a3.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

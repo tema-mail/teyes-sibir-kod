@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/daihatsu/teyes-cc3l-daihatsu-mira-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3L Daihatsu Mira 2013 - 2017",
+   "cena": 26200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f0945b7b36a0399d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/daihatsu/teyes-cc3-2k-daihatsu-mira-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K Daihatsu Mira 2013 - 2017",
+   "cena": 34800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c94dd8ce66b694c4.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

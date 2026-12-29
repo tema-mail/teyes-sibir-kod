@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc3l-f1-mitsubishi-eclipse-cross-1-2017-2021",
+   "imya": "Штатная магнитола Teyes CC3L F1 Mitsubishi Eclipse Cross 1 2017 - 2021",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9a4c5f1d9102d254.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mitsubishi/teyes-cc3l-f2-mitsubishi-eclipse-cross-1-2017-2021",
+   "imya": "Штатная магнитола Teyes CC3L F2 Mitsubishi Eclipse Cross 1 2017 - 2021",
+   "cena": 29700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/71f99bfeb3522be4.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
