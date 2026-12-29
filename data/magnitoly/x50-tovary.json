@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/lifan/teyes-cc3l-lifan-x50-2015-2019",
+   "imya": "Штатная магнитола Teyes CC3L Lifan X50 2015-2019",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/998e8a69182861ac.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lifan/teyes-cc3-2k-lifan-x50-2015-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K Lifan X50 2015 - 2019",
+   "cena": 41900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf3b31de64bff010.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

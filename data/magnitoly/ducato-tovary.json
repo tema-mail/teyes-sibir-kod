@@ -1,0 +1,149 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/fiat/teyes-cc3l-a-fiat-ducato-3-2006-2022",
+   "imya": "Штатная магнитола Teyes CC3L A Fiat Ducato 3 2006 - 2022",
+   "cena": 27700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f0e4a65be9775ee6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc3l-b-fiat-ducato-3-2006-2022",
+   "imya": "Штатная магнитола Teyes CC3L B Fiat Ducato 3 2006 - 2022",
+   "cena": 29000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d47e01b6ae6d174d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc3l-fiat-ducato-van-l3h2-2021-2023",
+   "imya": "Штатная магнитола Teyes CC3L Fiat Ducato Van L3H2 2021 - 2023",
+   "cena": 31800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d257b948d29f0317.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc3-2k-a-fiat-ducato-3-2006-2022",
+   "imya": "Штатная магнитола Teyes CC3 2K A Fiat Ducato 3 2006 - 2022",
+   "cena": 40400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f96c83b3f201ce64.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc3-2k-a-fiat-ducato-van-l3h2-2021-2023",
+   "imya": "Штатная магнитола Teyes CC3 2K A Fiat Ducato Van L3H2 2021 - 2023",
+   "cena": 44400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5febacbd7e7f0c0a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc3-2k-b-fiat-ducato-van-l3h2-2021-2023",
+   "imya": "Штатная магнитола Teyes CC3 2K B Fiat Ducato Van L3H2 2021 - 2023",
+   "cena": 45000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a32209cb39327558.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc4-fiat-ducato-3-for-peugeot-boxer-2-for-citroen-jumper-2-2006-2022-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Fiat Ducato 3 For Peugeot Boxer 2 For Citroen Jumper 2 2006-2022 - 8+128Gb",
+   "cena": 54090,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5d9a297aaf91f36e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc4-pro-fiat-ducato-3-for-peugeot-boxer-2-for-citroen-jumper-2-2006-2022-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Fiat Ducato 3 For Peugeot Boxer 2 For Citroen Jumper 2 2006-2022 - 12+256Gb",
+   "cena": 71780,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/19e369535a6f1d1e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc4-fiat-ducato-3-for-peugeot-boxer-2-for-citroen-jumper-2-2006-2022-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Fiat Ducato 3 For Peugeot Boxer 2 For Citroen Jumper 2 2006-2022 - 6+64Gb",
+   "cena": 48640,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5d9a297aaf91f36e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc4-pro-fiat-ducato-3-for-peugeot-boxer-2-for-citroen-jumper-2-2006-2022-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Fiat Ducato 3 For Peugeot Boxer 2 For Citroen Jumper 2 2006-2022 - 8+128Gb",
+   "cena": 58350,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/19e369535a6f1d1e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc4l-fiat-ducato-3-for-peugeot-boxer-2-for-citroen-jumper-2-2006-2022-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Fiat Ducato 3 For Peugeot Boxer 2 For Citroen Jumper 2 2006-2022 - 6+64Gb",
+   "cena": 31710,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2ecc61b59d5ca6e3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc4l-fiat-ducato-3-for-peugeot-boxer-2-for-citroen-jumper-2-2006-2022-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Fiat Ducato 3 For Peugeot Boxer 2 For Citroen Jumper 2 2006-2022 - 4+64Gb",
+   "cena": 27700,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2ecc61b59d5ca6e3.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

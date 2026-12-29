@@ -1,0 +1,113 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc3-2k-ssangyong-kyron-2005-2011-13",
+   "imya": "Штатная магнитола Teyes CC3 2K SsangYong Kyron (2005-2011) (13\")",
+   "cena": 40840,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/01716efa1de56cc6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc3-2k-ssangyong-kyron-2005-2011-11",
+   "imya": "Штатная магнитола Teyes CC3 2K SsangYong Kyron (2005-2011) (11\")",
+   "cena": 39940,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b7909a8d4ed13b2d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc3-2k-ssangyong-kyron-2005-2011-13-with-buttons",
+   "imya": "Штатная магнитола Teyes CC3 2K SsangYong Kyron (2005-2011) (13\" с кнопками)",
+   "cena": 54800,
+   "ot": false,
+   "est": true,
+   "pam": "6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f2fb31974703b017.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc4-ssangyong-kyron-2005-2011",
+   "imya": "Штатная магнитола Teyes CC4 SsangYong Kyron (2005-2011)",
+   "cena": 48800,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/50e6b3ad75eaeaf3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc4-pro-ssangyong-kyron-2005-2011-11",
+   "imya": "Штатная магнитола Teyes CC4 Pro SsangYong Kyron (2005-2011) (11\")",
+   "cena": 71700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/54afe02cce433afb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc4-pro-ssangyong-kyron-2005-2011-13",
+   "imya": "Штатная магнитола Teyes CC4 Pro SsangYong Kyron (2005-2011) (13\")",
+   "cena": 71600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a9d60efbed954fce.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc4-pro-ssangyong-kyron-2005-2011",
+   "imya": "Штатная магнитола Teyes CC4 Pro SsangYong Kyron (2005-2011)",
+   "cena": 64700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e57bb62a825096d4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc4l-ssangyong-kyron-2005-2011",
+   "imya": "Штатная магнитола Teyes CC4L SsangYong Kyron (2005-2011)",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1110329c71c02702.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc4l-with-dts-ssangyong-kyron-2005-2011",
+   "imya": "Штатная магнитола Teyes CC4L с DTS SsangYong Kyron (2005-2011)",
+   "cena": 35100,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1110329c71c02702.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

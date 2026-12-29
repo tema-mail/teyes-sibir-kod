@@ -1,0 +1,101 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc3l-ssangyong-rexton-y250-ii-2-2006-2012",
+   "imya": "Штатная магнитола Teyes CC3L SsangYong Rexton Y250 II 2 2006 - 2012",
+   "cena": 30100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1c86174b04002505.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc3l-ssangyong-rexton-y290-iii-3-2012-2017",
+   "imya": "Штатная магнитола Teyes CC3L SsangYong Rexton Y290 III 3 2012 - 2017",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/77b78798f2e38066.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc3-2k-ssangyong-rexton-y450-y400-2018-2021",
+   "imya": "Штатная магнитола Teyes CC3 2K SsangYong Rexton Y450 Y400 (2018-2021)",
+   "cena": 38150,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/41fa872e07f40b12.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc3l-ssangyong-rexton-y450-y400-2018-2021",
+   "imya": "Штатная магнитола Teyes CC3L SsangYong Rexton Y450 Y400 (2018-2021)",
+   "cena": 27900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/844dcc2804b25160.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc4-ssangyong-rexton-y450-y400-2018-2021",
+   "imya": "Штатная магнитола Teyes CC4 SsangYong Rexton Y450 Y400 (2018-2021)",
+   "cena": 48200,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b93118e6ab8dc064.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc4-pro-ssangyong-rexton-y450-y400-2018-2021",
+   "imya": "Штатная магнитола Teyes CC4 Pro SsangYong Rexton Y450 Y400 (2018-2021)",
+   "cena": 64100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d35c779fb09279a9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc4l-ssangyong-rexton-y450-y400-2018-2021",
+   "imya": "Штатная магнитола Teyes CC4L SsangYong Rexton Y450 Y400 (2018-2021)",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/023e6dd8a2d95e39.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ssangyong/teyes-cc4l-with-dts-ssangyong-rexton-y450-y400-2018-2021",
+   "imya": "Штатная магнитола Teyes CC4L с DTS SsangYong Rexton Y450 Y400 (2018-2021)",
+   "cena": 34500,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/023e6dd8a2d95e39.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

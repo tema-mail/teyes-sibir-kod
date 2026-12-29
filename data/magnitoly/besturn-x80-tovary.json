@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/faw/teyes-cc3l-faw-besturn-x80-2013-2018",
+   "imya": "Штатная магнитола Teyes CC3L FAW Besturn X80 2013 - 2018",
+   "cena": 30800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a1603e7fe08fc4f0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/faw/teyes-cc3l-faw-besturn-x80-2018-2022",
+   "imya": "Штатная магнитола Teyes CC3L FAW Besturn X80 2018 - 2022",
+   "cena": 30800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/22328c321a7a6088.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/faw/teyes-cc3-2k-f1-faw-besturn-x80-2013-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 FAW Besturn X80 2013 - 2018",
+   "cena": 30500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b702558e095a073e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/faw/teyes-cc3-2k-f2-faw-besturn-x80-2018-2022",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 FAW Besturn X80 2018 - 2022",
+   "cena": 41000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0ddae480258f16e4.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

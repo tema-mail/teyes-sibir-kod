@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/changan/teyes-cc3l-changan-alsvin-v7-2014-2018",
+   "imya": "Штатная магнитола Teyes CC3L Changan Alsvin V7 2014-2018",
+   "cena": 28300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/503fa585ce69d8ef.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/changan/teyes-cc3-2k-changan-alsvin-v7-2014-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K Changan Alsvin V7 2014 - 2018",
+   "cena": 41100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/37d79d9fb3d32e66.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

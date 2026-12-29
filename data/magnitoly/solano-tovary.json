@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/lifan/teyes-cc3l-lifan-620ev-650ev-2015-2019",
+   "imya": "Штатная магнитола Teyes CC3L Lifan 620EV 650EV 2015 - 2019",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8551cc059e76eca1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lifan/teyes-cc3-2k-lifan-620ev-650ev-2015-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K Lifan 620EV 650EV 2015 - 2019",
+   "cena": 41400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d83e8b235717b907.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

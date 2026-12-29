@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/changan/teyes-cc3l-changan-cs35-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3L Changan CS35 2013 - 2017",
+   "cena": 26700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/67033219338cc5b7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/changan/teyes-cc3-2k-changan-cs35-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K Changan CS35 2013 - 2017",
+   "cena": 41700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/932116a4e28edc4a.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

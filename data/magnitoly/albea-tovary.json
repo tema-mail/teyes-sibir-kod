@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/fiat/teyes-cc3-2k-f1-fiat-palio-2004-2006",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Fiat Palio 2004 - 2006",
+   "cena": 41500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4998bad756632542.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/fiat/teyes-cc3-2k-f2-fiat-siena-palio-albea-weekend-2004-2006",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Fiat Siena Palio Albea Weekend 2004 - 2006",
+   "cena": 34950,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5b1d5f1ba693f37f.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

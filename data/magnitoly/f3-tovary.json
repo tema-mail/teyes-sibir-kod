@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/byd/teyes-cc3l-byd-f3-1-2005-2013",
+   "imya": "Штатная магнитола Teyes CC3L BYD F3 1 2005 - 2013",
+   "cena": 28000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/45e2416adc7e7de1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/byd/teyes-cc3l-byd-l3-2010-2015",
+   "imya": "Штатная магнитола Teyes CC3L BYD L3 2010 - 2015",
+   "cena": 29900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f350189c42b3b59c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/byd/teyes-cc3-2k-byd-f3-1-2005-2013",
+   "imya": "Штатная магнитола Teyes CC3 2K BYD F3 1 2005 - 2013",
+   "cena": 40800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f30dc74b1378bfe7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/byd/teyes-cc3-2k-byd-l3-2010-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K BYD L3 2010 - 2015",
+   "cena": 29900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f290d04b3c48fa88.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/teyes-cc4-pro-byd-f3-2005-2013",
+   "imya": "Штатная магнитола Teyes CC4 Pro BYD F3 2005 - 2013",
+   "cena": 63970,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1617f5d6924b4d2b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
