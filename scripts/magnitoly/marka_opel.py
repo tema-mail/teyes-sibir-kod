@@ -6,7 +6,7 @@ USTANOVKA = ('mokka-kamera', 'Камера заднего вида под пла
 DOPY = {'kamera': 'mokka-kamera-ekran', '360': 'ix35-360-posle'}
 
 STR = {'': dict(
-    title='Установка магнитолы на Опель: Astra, Mokka, Antara', h1='Установка магнитолы Teyes на Opel в Новосибирске', geroy='mokka-salon',
+    title='Установка магнитолы на Опель: Astra, Mokka, Antara', h1='Установка магнитолы Teyes на Opel в Новосибирске', geroy='mokka-salon', geroy_y=0,
     geroy_alt='Экран Teyes на верху панели Opel Mokka, кнопки под ним заводские',
     desc='Teyes на Опель в Новосибирске: {modelej} – Astra H, J и K, Mokka, Antara. Магнитола и рамка от {min}, готовая машина от {pk}. Рамку подберём по фото.',
     lead='У Опеля дисплей и кнопки часто стоят в разных местах панели. По фото скажем, куда встанет экран и что останется под рукой.',

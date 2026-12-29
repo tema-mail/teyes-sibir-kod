@@ -132,7 +132,9 @@ def knopki(a, b):
 
 def hero(p, foto, alt, fk=''):
     kr = ''.join(f'<li><a href="{B}{u.rstrip("/")}/">{e(n)}</a></li>' if u else f'<li aria-current="page">{e(n)}</li>' for n, u in p['kroshki'])
-    return (f'<nav aria-label="Хлебные крошки"><ol class="tm-kr">{kr}</ol></nav><section class="tm-hero tm-c" aria-labelledby="tm-h1"><img src="{B}{FOTO}{foto}.webp" width="1280" height="960" fetchpriority="high" decoding="async" alt="{e(alt)}">'
+    # geroy_y – сдвиг кадра по высоте в %, когда экран Teyes у верхнего края фото и срезается
+    sdvig = f' style="object-position:70% {p["geroy_y"]}%"' if 'geroy_y' in p else ''
+    return (f'<nav aria-label="Хлебные крошки"><ol class="tm-kr">{kr}</ol></nav><section class="tm-hero tm-c" aria-labelledby="tm-h1"><img src="{B}{FOTO}{foto}.webp" width="1280" height="960" fetchpriority="high" decoding="async" alt="{e(alt)}"{sdvig}>'
             f'<div><h1 id="tm-h1">{tip(p["h1"])}</h1><p>{tip(p["lead"])}</p>{fk}{knopki("Узнать точную стоимость", "Прислать фото панели")}</div></section>')
 
 

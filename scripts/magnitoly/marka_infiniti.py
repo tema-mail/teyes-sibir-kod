@@ -6,7 +6,7 @@ USTANOVKA = ('qx80-registrator', 'Регистратор Teyes у зеркала
 DOPY = {'kamera': 'fx-35-kamera', '360': 'qx80-zerkalo', 'alt': {'qx80-zerkalo': 'Камера кругового обзора под зеркалом Infiniti QX80'}}
 
 STR = {'': dict(
-    title='Установка магнитолы на Инфинити: FX35, QX70, QX80', h1='Установка магнитолы Teyes на Infiniti в Новосибирске', geroy='fx-35-panel',
+    title='Установка магнитолы на Инфинити: FX35, QX70, QX80', h1='Установка магнитолы Teyes на Infiniti в Новосибирске', geroy='fx-35-panel', geroy_y=10,
     geroy_alt='Teyes CC4 Pro в центральной консоли Infiniti FX35',
     desc='Магнитола Teyes на Инфинити в Новосибирске: {modelej} – FX, QX70 и QX80. Экран от {min}, вместе с работой от {pk}. Рамку заказываем по фото консоли.',
     lead='Готовых наборов на Infiniti почти нет, поэтому рамку ищем под вашу панель. В FX35, QX70S и QX80 экраны Teyes мы уже поставили.',

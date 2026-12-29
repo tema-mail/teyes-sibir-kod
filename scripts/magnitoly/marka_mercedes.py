@@ -6,7 +6,7 @@ USTANOVKA = ('ml-gle-w166-registrator', 'Регистратор за зерка�
 DOPY = {'kamera': 'e-class-e350-kamery', '360': 'e-class-w212-360'}
 
 STR = {'': dict(
-    title='Установка магнитолы на Мерседес: E-Class, ML, GLK, G-Class', h1='Установка магнитолы Teyes на Mercedes-Benz в Новосибирске', geroy='e-class-w212-salon',
+    title='Установка магнитолы на Мерседес: E-Class, ML, GLK, G-Class', h1='Установка магнитолы Teyes на Mercedes-Benz в Новосибирске', geroy='e-class-w212-salon', geroy_y=10,
     geroy_alt='Широкий LUX ONE в салоне чёрного Mercedes W212',
     desc='Магнитолы Teyes на Мерседес в Новосибирске: {modelej} – E-Class, ML, GLK и Гелендваген. От {min} за магнитолу, от {pk} с установкой. На E350 меню Mercedes осталось.',
     lead='Ставим широкий экран над панелью или обычный на место магнитолы, как позволяет кузов. Заводские кнопки проверяем до работ и после.',
