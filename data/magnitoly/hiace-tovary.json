@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-hiace-h200-2010-2018",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Hiace H200 2010 - 2018",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5107d82325b4d888.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-a-toyota-hiace-h300-vi-6-granace-i-1-2019-2022",
+   "imya": "Штатная магнитола Teyes CC3L A Toyota Hiace H300 VI 6 GranAce I 1 2019 - 2022",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/23f713e345ed37e9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-b-toyota-hiace-h300-vi-6-granace-i-1-2019-2022",
+   "imya": "Штатная магнитола Teyes CC3L B Toyota Hiace H300 VI 6 GranAce I 1 2019 - 2022",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a8e9ddba11fe62a6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-hiace-xh10-h200-5-2004-2021",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Hiace XH10 H200 5 Ⅴ 2004 - 2021",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5afb00462d118ca8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-hiace-h200-right-hand-drive-2010-2018",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Hiace H200 [Right hand drive] 2010-2018",
+   "cena": 56460,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/693dff71e604a37f.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

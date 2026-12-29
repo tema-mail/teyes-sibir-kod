@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-gaia-1998-2001-0din",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Gaia (1998-2001) (0din)",
+   "cena": 37470,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b47869c595669624.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-gaia-1998-2001-0din",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Gaia (1998-2001) (0din)",
+   "cena": 51700,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3af5c1926aca01da.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-gaia-1998-2001-0din-13",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Gaia (1998-2001) (0din) (13\")",
+   "cena": 73500,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/feeb7f8caa8ba2d4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-gaia-1998-2001-0din",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Gaia (1998-2001) (0din)",
+   "cena": 68500,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2e2cd63fbfc417a9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-gaia-1998-2001-0din",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Gaia (1998-2001) (0din)",
+   "cena": 32300,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/74e0dfb78eef12ab.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-gaia-1998-2001-0din",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Gaia (1998-2001) (0din)",
+   "cena": 38000,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/74e0dfb78eef12ab.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

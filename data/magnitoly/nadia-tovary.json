@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-nadia-1998-2003",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Nadia (1998-2003)",
+   "cena": 40250,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a0128af181c092ef.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-nadia-1998-2003",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Nadia (1998-2003)",
+   "cena": 30000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c2d74b30e4409546.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-nadia-1998-2003",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Nadia (1998-2003)",
+   "cena": 50400,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c14df85737910ecc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-nadia-1998-2003",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Nadia (1998-2003)",
+   "cena": 66300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/308c3ee0a537a652.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-nadia-1998-2003",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Nadia (1998-2003)",
+   "cena": 31000,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3e4bec1e739e66e9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-nadia-1998-2003",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Nadia (1998-2003)",
+   "cena": 36700,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3e4bec1e739e66e9.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

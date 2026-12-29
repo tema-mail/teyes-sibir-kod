@@ -1,0 +1,105 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-f1-toyota-fortuner-1-hilux-2005-2015",
+   "imya": "Штатная магнитола Teyes CC3L F1 Toyota Fortuner 1 Hilux 2005 - 2015",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4bc446df578525f0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-f2-toyota-fortuner-1-hilux-2005-2015",
+   "imya": "Штатная магнитола Teyes CC3L F2 Toyota Fortuner 1 Hilux 2005 - 2015",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5443e42d4daa9f2c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-fortuner-2-2015-2018",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Fortuner 2 2015 - 2018",
+   "cena": 30100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fbe06c0907463a34.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-fortuner-1-an50-an60-hilux-revo-vigo-2005-2014",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Fortuner 1 AN50 AN60 HILUX Revo Vigo 2005 - 2014",
+   "cena": 55660,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/64c6442280c916bb.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-fortuner-2-2015-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Fortuner 2 2015 - 2020",
+   "cena": 56060,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6601ca835c8e4121.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-fortuner-2005-2015-with-ac-no-steering-buttons",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Fortuner (2005-2015) (с конд., без кнопок на руле)",
+   "cena": 54150,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-fortuner-2008-2015-with-ac-no-steering-buttons",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Fortuner (2008-2015) (с конд., без кнопок на руле)",
+   "cena": 54050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-fortuner-2005-2015-with-ac-no-steering-buttons",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Fortuner (2005-2015) (с конд., без кнопок на руле)",
+   "cena": 75000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-12-3-toyota-fortuner-2008-2015-with-ac-no-steering-buttons",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Toyota Fortuner (2008-2015) (с конд., без кнопок на руле)",
+   "cena": 74900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  }
+ ]
+}
