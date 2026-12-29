@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/geely/teyes-cc3l-geely-mk-2006-2013",
+   "imya": "Штатная магнитола Teyes CC3L Geely MK 2006-2013",
+   "cena": 28500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0bc56db5714eaee6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/geely/teyes-cc3-2k-geely-mk-1-2006-2013",
+   "imya": "Штатная магнитола Teyes CC3 2K Geely MK 1 2006 - 2013",
+   "cena": 41500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/db629a0dc3ecaffd.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

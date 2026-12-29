@@ -1,0 +1,41 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/chery/teyes-cc3l-chery-tiggo-7-1-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3L Chery Tiggo 7 1 2016 - 2020",
+   "cena": 29000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cd051f888057d27c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3-2k-chery-tiggo-7-1-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3 2K Chery Tiggo 7 1 2016 - 2020",
+   "cena": 42700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a68cfbc01f3bdf3c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3-2k-f2-chery-tiggo-7-1-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Chery Tiggo 7 1 2016 - 2020",
+   "cena": 42300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7c6a447923eae35b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

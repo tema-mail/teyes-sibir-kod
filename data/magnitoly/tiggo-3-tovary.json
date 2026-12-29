@@ -1,0 +1,125 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/chery/teyes-cc3l-chery-tiggo-3-2014-2015",
+   "imya": "Штатная магнитола Teyes CC3L Chery Tiggo 3 2014-2015",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/956f626687b39ea8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3l-chery-tiggo-3-2016-2018",
+   "imya": "Штатная магнитола Teyes CC3L Chery Tiggo 3 2016-2018",
+   "cena": 28600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/14664d1b8c1f63e7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3-2k-chery-tiggo-3-2014-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K Chery Tiggo 3 2014 - 2015",
+   "cena": 42800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a5a69310689f38cc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3-2k-chery-tiggo-3-2016-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K Chery Tiggo 3 2016 - 2018",
+   "cena": 41400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/999aff7a9b1e1e84.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3-2k-chery-tiggo-3x-1-2021-2023",
+   "imya": "Штатная магнитола Teyes CC3 2K Chery Tiggo 3x 1 (2021-2023)",
+   "cena": 39900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d040f177cf19c6ea.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3l-chery-tiggo-3x-1-2021-2023",
+   "imya": "Штатная магнитола Teyes CC3L Chery Tiggo 3x 1 (2021-2023)",
+   "cena": 29100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2ce474b6f774660d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc4-chery-tiggo-3x-1-2021-2023",
+   "imya": "Штатная магнитола Teyes CC4 Chery Tiggo 3x 1 (2021-2023)",
+   "cena": 54370,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6268eaeb49fc9469.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc4-pro-chery-tiggo-3x-1-2021-2023",
+   "imya": "Штатная магнитола Teyes CC4 Pro Chery Tiggo 3x 1 (2021-2023)",
+   "cena": 70160,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9cb6ec23485f8a7f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc4l-chery-tiggo-3x-1-2021-2023",
+   "imya": "Штатная магнитола Teyes CC4L Chery Tiggo 3x 1 (2021-2023)",
+   "cena": 40200,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d171482f89349bbb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc4l-with-dts-chery-tiggo-3x-1-2021-2023",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Chery Tiggo 3x 1 (2021-2023)",
+   "cena": 47900,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d171482f89349bbb.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

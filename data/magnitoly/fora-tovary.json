@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/chery/teyes-cc3-2k-chery-fora-a5-a21-2006-2010",
+   "imya": "Штатная магнитола Teyes CC3 2K Chery Fora A5 A21 2006 - 2010",
+   "cena": 42600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9cf830c04b82aac1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3-2k-vortex-estina-2008-2012",
+   "imya": "Штатная магнитола Teyes CC3 2K Vortex Estina 2008 - 2012",
+   "cena": 42600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9cf830c04b82aac1.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

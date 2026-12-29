@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/chery/teyes-cc3l-chery-bonus-e3-a19-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3L Chery Bonus E3 A19 2013 - 2017",
+   "cena": 25680,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/175d7946e280e6be.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3l-chery-fulwin-2-2013-2016",
+   "imya": "Штатная магнитола Teyes CC3L Chery Fulwin 2 2013-2016",
+   "cena": 41550,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f1b7811bccb0f8ff.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3-2k-chery-bonus-e3-a19-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K Chery Bonus E3 A19 2013 - 2017",
+   "cena": 39000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/962ed53699b4d349.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3-2k-f1-chery-fulwin-2-very-a13-2013-2016",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Chery Fulwin 2 Very A13 2013 - 2016",
+   "cena": 40700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8715ba674d05e21d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chery/teyes-cc3-2k-chery-fulwin-2-2010-2012",
+   "imya": "Штатная магнитола Teyes CC3 2K Chery Fulwin 2 2010 - 2012",
+   "cena": 40800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c0113ba2554aea6e.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

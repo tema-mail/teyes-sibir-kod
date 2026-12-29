@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/haval/teyes-cc4-12-3-haval-m6-2021-2025",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Haval M6 (2021-2025)",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f0b1513c959789b5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/haval/teyes-cc4-pro-12-3-haval-m6-2021-2025",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Haval M6 (2021-2025)",
+   "cena": 80870,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/204c85fbc6f1bc6a.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
