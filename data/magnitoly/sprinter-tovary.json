@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3-2k-toyota-sprinter-7-e100-1991-2002-rhd-f2",
+   "imya": "Штатная магнитола Teyes CC3 2K Toyota Sprinter 7 E100 (1991-2002) Правый руль F2",
+   "cena": 39650,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2439c40e36a847de.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-sprinter-7-e100-1991-2002-rhd-f2",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Sprinter 7 E100 (1991-2002) Правый руль F2",
+   "cena": 24800,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e214c3f91c375c22.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-toyota-sprinter-7-e100-1991-2002-rhd-f2",
+   "imya": "Штатная магнитола Teyes CC4 Toyota Sprinter 7 E100 (1991-2002) Правый руль F2",
+   "cena": 48500,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/12b968387b399178.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-sprinter-7-e100-1991-2002-rhd-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Sprinter 7 E100 (1991-2002) Правый руль F2",
+   "cena": 64400,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a57c25497d333750.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-toyota-sprinter-7-e100-1991-2002-rhd-f2",
+   "imya": "Штатная магнитола Teyes CC4L Toyota Sprinter 7 E100 (1991-2002) Правый руль F2",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/250f403331dc04ff.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-sprinter-7-e100-1991-2002-rhd-f2",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Sprinter 7 E100 (1991-2002) Правый руль F2",
+   "cena": 34800,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/250f403331dc04ff.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

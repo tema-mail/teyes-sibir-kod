@@ -1,0 +1,89 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-avalon-3-2005-2010",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Avalon 3 2005-2010",
+   "cena": 45300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2fced0fd1886c7cc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-avalon-4-iv-xx40-2012-2018",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Avalon 4 IV XX40 2012 - 2018",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1fc89b189906ef4d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-avalon-5-xx50-2022-2023",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Avalon 5 XX50 2022 - 2023",
+   "cena": 30500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/70de65f0987eee03.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-avalon-3-2005-2010",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Avalon 3 2005 - 2010",
+   "cena": 56500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ce5b983d4366a953.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-avalon-3-xx30-2010-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Avalon 3 XX30 2010 - 2012",
+   "cena": 55940,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/df3f02bd3011ca76.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-avalon-4-iv-xx40-2012-2018",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Avalon 4 IV XX40 2012 - 2018",
+   "cena": 57260,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f0c00e044f241942.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-avalon-5-xx50-left-hand-drive-2022-2023",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Avalon 5 XX50 [ Left hand drive] 2022-2023",
+   "cena": 59160,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5c70493c45e43d1f.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

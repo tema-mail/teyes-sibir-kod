@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-l-toyota-aqua-2011-2017",
+   "imya": "Штатная магнитола Teyes CC3L L Toyota Aqua 2011-2017",
+   "cena": 26900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5dc2defbb85807a7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-r-toyota-aqua-2011-2017",
+   "imya": "Штатная магнитола Teyes CC3L R Toyota Aqua 2011-2017",
+   "cena": 29000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/182f8dad6e8b5798.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

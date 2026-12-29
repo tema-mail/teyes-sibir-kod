@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-auris-1-e150-2006-2012",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Auris 1 E150 2006 - 2012",
+   "cena": 36900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/808cdd851e9d2ba6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-toyota-auris-2-e180-2012-2015",
+   "imya": "Штатная магнитола Teyes CC3L Toyota Auris 2 E180 2012 - 2015",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2d15b9ff91f3e869.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-l-toyota-corolla-11-auris-lhd-rhd-2017-2018",
+   "imya": "Штатная магнитола Teyes CC3L L Toyota Corolla 11 Auris LHD RHD 2017 - 2018",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1357d4af13df62d9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc3l-r-toyota-corolla-11-auris-lhd-rhd-2017-2018",
+   "imya": "Штатная магнитола Teyes CC3L R Toyota Corolla 11 Auris LHD RHD 2017 - 2018",
+   "cena": 31300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/509de849d4f9901a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-auris-1-e150-2006-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro Toyota Auris 1 E150 2006 - 2012",
+   "cena": 57070,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/96fe2e893e511077.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}
