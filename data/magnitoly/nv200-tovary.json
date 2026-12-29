@@ -1,0 +1,57 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-nv200-m20-2009-2023",
+   "imya": "Штатная магнитола Teyes CC3L Nissan NV200 M20 2009 - 2023",
+   "cena": 27900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5a1c246d09c048be.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-12-3-nissan-nv200-m20-2009-2023-f1",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Nissan NV200 M20 (2009-2023) F1",
+   "cena": 55150,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-12-3-nissan-nv200-m20-2009-2023-f2",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Nissan NV200 M20 (2009-2023) F2",
+   "cena": 55150,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-12-3-nissan-nv200-m20-2009-2023-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Nissan NV200 M20 (2009-2023) F1",
+   "cena": 76000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-12-3-nissan-nv200-m20-2009-2023-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Nissan NV200 M20 (2009-2023) F2",
+   "cena": 76000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  }
+ ]
+}

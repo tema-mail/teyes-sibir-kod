@@ -1,0 +1,41 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-navara-3-d40-2004-2010",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Navara 3 D40 2004 - 2010",
+   "cena": 26200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7c5123dd3098a1aa.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-a-nissan-navara-d23-iv-4-2014-2021",
+   "imya": "Штатная магнитола Teyes CC3L A Nissan Navara D23 IV 4 2014 - 2021",
+   "cena": 26300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9a0ab3b76811dc7f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-b-nissan-navara-d23-iv-4-2014-2021",
+   "imya": "Штатная магнитола Teyes CC3L B Nissan Navara D23 IV 4 2014 - 2021",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/383ef06597b29289.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

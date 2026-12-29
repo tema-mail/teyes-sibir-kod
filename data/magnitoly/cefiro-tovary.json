@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-cefiro-2-a32-1994-2000",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Cefiro 2 A32 1994 - 2000",
+   "cena": 28200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/dff7fa82169400f9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-cefiro-a33-1998-2003",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Cefiro A33 1998 - 2003",
+   "cena": 31910,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/412e6eecca2e2413.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-nissan-cefiro-2-a32-1994-2000",
+   "imya": "Штатная магнитола Teyes CC4 Pro Nissan Cefiro 2 A32 1994 - 2000",
+   "cena": 56400,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/aa0856f1bc84ab7c.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-nissan-cefiro-a33-1998-2003",
+   "imya": "Штатная магнитола Teyes CC4 Pro Nissan Cefiro A33 1998 - 2003",
+   "cena": 56470,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/30c73347abf4ee11.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

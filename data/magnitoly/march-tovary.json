@@ -1,0 +1,41 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-march-3-k12-2002-2010",
+   "imya": "Штатная магнитола Teyes CC3L Nissan March 3 K12 2002 - 2010",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/38c78f4b4f487a6f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-march-k13-2010-2013",
+   "imya": "Штатная магнитола Teyes CC3L Nissan March K13 2010 - 2013",
+   "cena": 26100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9ca14f606ed97be3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-nissan-march-3-k12-2002-2010",
+   "imya": "Штатная магнитола Teyes CC4 Pro Nissan March 3 K12 2002-2010",
+   "cena": 56740,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/057240f64e22e007.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

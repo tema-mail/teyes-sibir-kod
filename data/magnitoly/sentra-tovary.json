@@ -1,0 +1,37 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/nissan/teyes-cc3l-nissan-sentra-2012-2017",
+   "imya": "Штатная магнитола Teyes CC3L Nissan Sentra 2012-2017",
+   "cena": 27600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/722c2341a1116324.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-12-3-nissan-sentra-b17-2012-2017",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Nissan Sentra B17 (2012–2017)",
+   "cena": 51650,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/nissan/teyes-cc4-pro-12-3-nissan-sentra-b17-2012-2017",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Nissan Sentra B17 (2012–2017)",
+   "cena": 72500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  }
+ ]
+}
