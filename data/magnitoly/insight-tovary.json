@@ -1,0 +1,41 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-l-honda-insight-2-2009-2014",
+   "imya": "Штатная магнитола Teyes CC3L L Honda Insight 2 2009-2014",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e39b83fe61688b28.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-r-honda-insight-2-2009-2014",
+   "imya": "Штатная магнитола Teyes CC3L R Honda Insight 2 2009-2014",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ce6cbb3124dca624.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-insight-2-2009-2014",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Insight 2 2009-2014",
+   "cena": 62090,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5f190a50ff75d1ee.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

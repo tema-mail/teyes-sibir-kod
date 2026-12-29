@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-r-honda-n-box-ii-2-jf3-4-2017-2021",
+   "imya": "Штатная магнитола Teyes CC3L R Honda N-BOX II 2 JF3 4 2017 - 2021",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/09ef9b9789809f31.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-n-box-ii-2-jf34-right-hand-drive-2017-2021",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda N-BOX II 2 JF34 [Right hand drive] 2017-2021",
+   "cena": 56970,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f998c859b28370ee.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-a-honda-city-grace-2014-2017",
+   "imya": "Штатная магнитола Teyes CC3L A Honda City Grace 2014-2017",
+   "cena": 24380,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7de8df49167d8020.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-b-honda-city-grace-2014-2017",
+   "imya": "Штатная магнитола Teyes CC3L B Honda City Grace 2014-2017",
+   "cena": 24380,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e95429127282982a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-city-grace-2014-2017",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda City Grace 2014-2017",
+   "cena": 55770,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/df85c502ef402ead.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

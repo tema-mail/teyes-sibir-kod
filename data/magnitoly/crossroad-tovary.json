@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-honda-crossroad-2007-2010",
+   "imya": "Штатная магнитола Teyes CC3L Honda Crossroad 2007-2010",
+   "cena": 30900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f534a9e52c0cd84d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-crossroad-right-hand-drive-2007-2010",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Crossroad [Right hand drive] 2007-2010",
+   "cena": 64290,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/33ee00051c66007b.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

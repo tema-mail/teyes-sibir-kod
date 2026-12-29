@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/honda/teyes-cc3l-r-honda-jade-2015-2020",
+   "imya": "Штатная магнитола Teyes CC3L R Honda Jade 2015 - 2020",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/23f879832b24cd6c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/honda/teyes-cc4-pro-honda-jade-2015-2020-right-hand-drive",
+   "imya": "Штатная магнитола Teyes CC4 Pro Honda Jade 2015 - 2020 Right hand drive",
+   "cena": 63090,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/532f4b7ef15760c4.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}
