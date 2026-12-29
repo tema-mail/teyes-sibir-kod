@@ -1,0 +1,221 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/volvo/teyes-cc3-2k-volvo-s60-2000-2004",
+   "imya": "Штатная магнитола Teyes CC3 2K Volvo S60 (2000-2004)",
+   "cena": 42700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1826e8824ab3c23a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc3-2k-volvo-s60-2004-2010",
+   "imya": "Штатная магнитола Teyes CC3 2K Volvo S60 (2004-2010)",
+   "cena": 42070,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/76c5530d72fffc1f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc3-2k-volvo-s60-y20-2010-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K Volvo S60 Y20 (2010-2018)",
+   "cena": 40500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a0a8907b1c5bdfd1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc3l-volvo-s60-2000-2004",
+   "imya": "Штатная магнитола Teyes CC3L Volvo S60 (2000-2004)",
+   "cena": 27200,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/dce8101ae7f0de16.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc3l-volvo-s60-2004-2010",
+   "imya": "Штатная магнитола Teyes CC3L Volvo S60 (2004-2010)",
+   "cena": 27800,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8a7deacdedef53f2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc3l-volvo-s60-y20-2010-2018",
+   "imya": "Штатная магнитола Teyes CC3L Volvo S60 Y20 (2010-2018)",
+   "cena": 30200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a7ec5f5bdf8f788e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4-volvo-s60-2000-2004",
+   "imya": "Штатная магнитола Teyes CC4 Volvo S60 (2000-2004)",
+   "cena": 51200,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c248fae3e272d540.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4-volvo-s60-2004-2010",
+   "imya": "Штатная магнитола Teyes CC4 Volvo S60 (2004-2010)",
+   "cena": 51300,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8b1678d66d37d565.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4-volvo-s60-y20-2010-2018",
+   "imya": "Штатная магнитола Teyes CC4 Volvo S60 Y20 (2010-2018)",
+   "cena": 54370,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/977080505f3eda2f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4-pro-volvo-s60-2000-2004",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volvo S60 (2000-2004)",
+   "cena": 67100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/813da5b607de485c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4-pro-volvo-s60-2004-2010",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volvo S60 (2004-2010)",
+   "cena": 67200,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/79f70ec811e84cfe.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4-pro-volvo-s60-y20-2010-2018",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volvo S60 Y20 (2010-2018)",
+   "cena": 70160,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7a277668871df543.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4l-volvo-s60-2000-2004",
+   "imya": "Штатная магнитола Teyes CC4L Volvo S60 (2000-2004)",
+   "cena": 31800,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ea4109130ff31a60.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4l-volvo-s60-2004-2010",
+   "imya": "Штатная магнитола Teyes CC4L Volvo S60 (2004-2010)",
+   "cena": 31900,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ffc77f9ff5d22530.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4l-volvo-s60-y20-2010-2018",
+   "imya": "Штатная магнитола Teyes CC4L Volvo S60 Y20 (2010-2018)",
+   "cena": 40300,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4464cb0b5ade85c3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4l-with-dts-volvo-s60-2000-2004",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Volvo S60 (2000-2004)",
+   "cena": 37500,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ea4109130ff31a60.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4l-with-dts-volvo-s60-2004-2010",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Volvo S60 (2004-2010)",
+   "cena": 37600,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ffc77f9ff5d22530.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc4l-with-dts-volvo-s60-y20-2010-2018",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Volvo S60 Y20 (2010-2018)",
+   "cena": 48000,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4464cb0b5ade85c3.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

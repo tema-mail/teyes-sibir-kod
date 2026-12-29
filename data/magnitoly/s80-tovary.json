@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/teyes-cc4l-volvo-s80-1-1998-2006-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volvo S80 1 1998-2006 - 4+64Gb",
+   "cena": 28360,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3237b7fe66b9a822.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/teyes-cc4l-volvo-s80-1-1998-2006-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volvo S80 1 1998-2006 - 6+64Gb",
+   "cena": 32370,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3237b7fe66b9a822.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/teyes-cc4-volvo-s80-1-1998-2006-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Volvo S80 1 1998-2006 - 6+64Gb",
+   "cena": 49300,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/42557297d34b69a7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/teyes-cc4-volvo-s80-1-1998-2006-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Volvo S80 1 1998-2006 - 8+128Gb",
+   "cena": 54750,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/42557297d34b69a7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc3l-volvo-s80-1-1998-2006",
+   "imya": "Штатная магнитола Teyes CC3L Volvo S80 1 1998 - 2006",
+   "cena": 30400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9e271351d3cb0370.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc3-2k-volvo-s80-1-1998-2006",
+   "imya": "Штатная магнитола Teyes CC3 2K Volvo S80 1 1998 - 2006",
+   "cena": 41800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4b9e387827fb7c9b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

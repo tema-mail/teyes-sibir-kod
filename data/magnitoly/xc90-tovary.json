@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/volvo/teyes-cc3l-volvo-xc90-c-2002-2014",
+   "imya": "Штатная магнитола Teyes CC3L Volvo XC90 C 2002 - 2014",
+   "cena": 31800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3cd3e7300f53ba9e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volvo/teyes-cc3-2k-volvo-xc90-2002-2014",
+   "imya": "Штатная магнитола Teyes CC3 2K Volvo XC90 2002 - 2014",
+   "cena": 43200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7be63eba4b991b3c.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

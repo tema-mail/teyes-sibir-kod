@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/audi/teyes-cc3l-audi-q3-1-8u-2011-2018",
+   "imya": "Штатная магнитола Teyes CC3L Audi Q3 1 8U 2011 - 2018",
+   "cena": 59500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/da60d2450dc79a4d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc3-audi-q3-1-8u-2011-2018",
+   "imya": "Штатная магнитола Teyes CC3 Audi Q3 1 8U 2011 - 2018",
+   "cena": 36800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d9336d847be85d8f.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

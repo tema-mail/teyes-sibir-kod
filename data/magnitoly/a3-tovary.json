@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/audi/teyes-cc3l-audi-a3-2-8p-s3-2-rs3-1-2003-2013",
+   "imya": "Штатная магнитола Teyes CC3L Audi A3 2 8P S3 2 RS3 1 2003 - 2013",
+   "cena": 25500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ac137e1f23e4ccba.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc3-2k-audi-a3-2-8p-s3-2-2003-2013",
+   "imya": "Штатная магнитола Teyes CC3 2K Audi A3 2 8P S3 2 2003 - 2013",
+   "cena": 41300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c55c3646d7fffdbf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-12-3-audi-a3-3-8v-2012-2020",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Audi A3 3 8V (2012-2020)",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a6123836d4385cb4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-pro-12-3-audi-a3-3-8v-2012-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Audi A3 3 8V (2012-2020)",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/44189a8517283a4b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

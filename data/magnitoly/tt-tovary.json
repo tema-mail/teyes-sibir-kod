@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/audi/teyes-cc3l-audi-tt-2-8j-2006-2014",
+   "imya": "Штатная магнитола Teyes CC3L Audi TT 2 8J 2006 - 2014",
+   "cena": 28300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fc1bc73a81e080b4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc3-2k-audi-tt-2-8j-2006-2014",
+   "imya": "Штатная магнитола Teyes CC3 2K Audi TT 2 8J 2006 - 2014",
+   "cena": 41100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b652360a0f4ae6d7.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

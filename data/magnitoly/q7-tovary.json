@@ -1,0 +1,41 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/audi/teyes-cc3l-audi-q7-2005-2015",
+   "imya": "Штатная магнитола Teyes CC3L Audi Q7 2005 - 2015",
+   "cena": 53900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fcbeb11386151b5f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc3-2k-audi-q7-4l-2005-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K Audi Q7 4L 2005-2015",
+   "cena": 49000,
+   "ot": true,
+   "est": false,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/02dde199129e085f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/oem-multimedia-teyes-cc3-2k-audi-q7-4l-2005-2015",
+   "imya": "Штатная мультимедиа Teyes CC3 2K Audi Q7 4L 2005-2015",
+   "cena": 49000,
+   "ot": true,
+   "est": false,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/02dde199129e085f.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

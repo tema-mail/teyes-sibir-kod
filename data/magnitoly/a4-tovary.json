@@ -1,0 +1,89 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/audi/teyes-cc3l-audi-a4-ii-2-b6-iii-3-b7-s4-rs4-2000-2009",
+   "imya": "Штатная магнитола Teyes CC3L Audi A4 II 2 B6 III 3 B7 S4 RS4 2000 - 2009",
+   "cena": 34990,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1882fed35b1f12ba.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-12-3-audi-a4-b8-2007-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Audi A4 B8 (2007-2015) Тип-A",
+   "cena": 57000,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/13787818b8b08e41.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-12-3-audi-a4-b8-2007-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Audi A4 B8 (2007-2015) Тип-B",
+   "cena": 54030,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/13787818b8b08e41.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-12-3-audi-a4-b9-2015-2025",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Audi A4 B9 (2015-2025)",
+   "cena": 54550,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e420c7cf5782f426.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-pro-12-3-audi-a4-b8-2007-2015-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Audi A4 B8 (2007-2015) Тип-A",
+   "cena": 78300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/06cc797897d51d68.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-pro-12-3-audi-a4-b8-2007-2015-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Audi A4 B8 (2007-2015) Тип-B",
+   "cena": 75000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/06cc797897d51d68.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/audi/teyes-cc4-pro-12-3-audi-a4-b9-2015-2025",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Audi A4 B9 (2015-2025)",
+   "cena": 75400,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5fd87019990f3663.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
