@@ -1,0 +1,101 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/skoda/teyes-cc3l-skoda-yeti-5l-2009-2014",
+   "imya": "Штатная магнитола Teyes CC3L Skoda Yeti 5L 2009 - 2014",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3b6e3d6caf345849.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc3-2k-skoda-yeti-5l-2009-2014",
+   "imya": "Штатная магнитола Teyes CC3 2K Skoda Yeti 5L 2009 - 2014",
+   "cena": 42800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ba4ffee1c3b67b97.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4-pro-skoda-yeti-5l-2009-2014-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Skoda Yeti 5L 2009-2014 - 8+128Gb",
+   "cena": 58800,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/56bea5f961f7b30a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4l-skoda-yeti-5l-2009-2014-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Skoda Yeti 5L 2009-2014 - 6+64Gb",
+   "cena": 30500,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d48873ebb4443abd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4-skoda-yeti-5l-2009-2014-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Skoda Yeti 5L 2009-2014 - 8+128Gb",
+   "cena": 53770,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/941274d5bf0d70aa.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4-pro-skoda-yeti-5l-2009-2014-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Skoda Yeti 5L 2009-2014 - 12+256Gb",
+   "cena": 71030,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/56bea5f961f7b30a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4l-skoda-yeti-5l-2009-2014-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Skoda Yeti 5L 2009-2014 - 4+64Gb",
+   "cena": 27540,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d48873ebb4443abd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/skoda/teyes-cc4-skoda-yeti-5l-2009-2014-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Skoda Yeti 5L 2009-2014 - 6+64Gb",
+   "cena": 48240,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/941274d5bf0d70aa.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

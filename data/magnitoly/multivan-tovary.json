@@ -1,0 +1,101 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-volkswagen-multivan-t5-2003-2015",
+   "imya": "Штатная магнитола Teyes CC3L Volkswagen Multivan T5 2003 - 2015",
+   "cena": 29900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/901927fde5bc3e9d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-volkswagen-multivan-t5-2003-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K Volkswagen Multivan T5 2003 - 2015",
+   "cena": 41500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d0e56a1445b43f43.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-multivan-t5-1-din-2003-2015-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Multivan T5 1 Din 2003-2015 - 8+128Gb",
+   "cena": 54140,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c8d2d1f3cb829327.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-volkswagen-multivan-t5-1-din-2003-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Volkswagen Multivan T5 1 Din 2003-2015 - 6+64Gb",
+   "cena": 48680,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c8d2d1f3cb829327.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-multivan-t5-1-din-2003-2015-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Multivan T5 1 Din 2003-2015 - 6+64Gb",
+   "cena": 31740,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/aca5df6a69beaca4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-volkswagen-multivan-t5-1-din-2003-2015-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volkswagen Multivan T5 1 Din 2003-2015 - 8+128Gb",
+   "cena": 58390,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0d26b79d8b565a76.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4l-volkswagen-multivan-t5-1-din-2003-2015-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Volkswagen Multivan T5 1 Din 2003-2015 - 4+64Gb",
+   "cena": 27740,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/aca5df6a69beaca4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-volkswagen-multivan-t5-1-din-2003-2015-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Volkswagen Multivan T5 1 Din 2003-2015 - 12+256Gb",
+   "cena": 71820,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0d26b79d8b565a76.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

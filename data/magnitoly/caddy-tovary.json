@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-volkswagen-caddy-2k-3-iii-2004-2010",
+   "imya": "Штатная магнитола Teyes CC3L Volkswagen Caddy 2K 3 III 2004 - 2010",
+   "cena": 30400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/290daa12e19371ee.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-volkswagen-caddy-2k-3-iii-2004-2010",
+   "imya": "Штатная магнитола Teyes CC3 2K Volkswagen Caddy 2K 3 III 2004 - 2010",
+   "cena": 42500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ff3afe1df01bdcbf.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

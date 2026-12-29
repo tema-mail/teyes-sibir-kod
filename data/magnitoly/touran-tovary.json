@@ -1,0 +1,125 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/volkswagen/teyes-lux-one-volkswagen-bora-golf-6-passat-scirocco-sharan-touran-amarok",
+   "imya": "Штатная магнитола Teyes LUX ONE Volkswagen Bora Golf 6 Passat Scirocco Sharan Touran Amarok",
+   "cena": 44000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2b7d1b16fb7d2d44.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-volkswagen-bora-golf-6-passat-scirocco-sharan-touran-amarok",
+   "imya": "Штатная магнитола Teyes CC3L Volkswagen Bora Golf 6 Passat Scirocco Sharan Touran Amarok",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4f20278f76690622.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-f1-volkswagen-touran-1-2003-2010",
+   "imya": "Штатная магнитола Teyes CC3L F1 Volkswagen Touran 1 2003 - 2010",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/08b3b54402a3b350.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-f2-volkswagen-touran-1-2003-2010",
+   "imya": "Штатная магнитола Teyes CC3L F2 Volkswagen Touran 1 2003 - 2010",
+   "cena": 30200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/82853d52e397d805.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-volkswagen-touran-2-1t-2010-2015",
+   "imya": "Штатная магнитола Teyes CC3L Volkswagen Touran 2 1T 2010 - 2015",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8cd6bee9c0fe21a2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-f1-volkswagen-touran-1-2003-2010",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Volkswagen Touran 1 2003 - 2010",
+   "cena": 35700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9c1845b0360b3e5f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-f2-volkswagen-touran-1-2003-2010",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Volkswagen Touran 1 2003 - 2010",
+   "cena": 42300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d9edfe17b9102f47.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-volkswagen-touran-2-1t-2010-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K Volkswagen Touran 2 1T 2010 - 2015",
+   "cena": 41500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2c9cf060d889af40.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-12-3-volkswagen-touran-2003-2015",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Volkswagen Touran (2003-2015)",
+   "cena": 50950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1ac82f19371ca8f5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc4-pro-12-3-volkswagen-touran-2003-2015",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Volkswagen Touran (2003-2015)",
+   "cena": 71800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0a451186b4720d1d.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

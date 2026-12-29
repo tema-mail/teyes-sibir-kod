@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/volkswagen/teyes-lux-one-volkswagen-bora-golf-6-passat-scirocco-sharan-touran-amarok",
+   "imya": "Штатная магнитола Teyes LUX ONE Volkswagen Bora Golf 6 Passat Scirocco Sharan Touran Amarok",
+   "cena": 44000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2b7d1b16fb7d2d44.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-volkswagen-amarok-1-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3L Volkswagen Amarok 1 2016 - 2020",
+   "cena": 31200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4dcf35c52df77b99.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3l-volkswagen-bora-golf-6-passat-scirocco-sharan-touran-amarok",
+   "imya": "Штатная магнитола Teyes CC3L Volkswagen Bora Golf 6 Passat Scirocco Sharan Touran Amarok",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4f20278f76690622.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/volkswagen/teyes-cc3-2k-volkswagen-amarok-1-2016-2020",
+   "imya": "Штатная магнитола Teyes CC3 2K Volkswagen Amarok 1 2016 - 2020",
+   "cena": 42800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b55b13daf7cf74c3.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
