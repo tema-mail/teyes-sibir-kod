@@ -1,0 +1,113 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/lexus/teyes-lux-one-lexus-ls430-xf30-ls-430-2000-2006",
+   "imya": "Штатная магнитола Teyes LUX ONE Lexus LS430 XF30 LS 430 2000 - 2006",
+   "cena": 54900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1648cb680d4bfc7d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-f1-lexus-ls430-2000-2006",
+   "imya": "Штатная магнитола Teyes CC3L F1 Lexus LS430 2000-2006",
+   "cena": 31000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fb107cc45f85d44b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-f2-lexus-ls430-2000-2006",
+   "imya": "Штатная магнитола Teyes CC3L F2 Lexus LS430 2000-2006",
+   "cena": 31000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c448a02d1c16f2ed.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-a-lexus-ls460-ls600h-xf40-4-lv-2006-2012",
+   "imya": "Штатная магнитола Teyes CC3L A Lexus LS460 LS600H XF40 4 lV 2006 - 2012",
+   "cena": 72640,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d186aa7ab53af9bc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-b-lexus-ls460-ls600h-xf40-4-lv-2006-2012",
+   "imya": "Штатная магнитола Teyes CC3L B Lexus LS460 LS600H XF40 4 lV 2006 - 2012",
+   "cena": 72640,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c4f3a7d4c39f1b68.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-lexus-ls430-xf30-ls-430-2000-2006-for-toyota-celsior-xf30-iii-3-2000-2006-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Lexus LS430 XF30 LS 430 2000 - 2006 For Toyota Celsior XF30 III 3 2000 - 2006 [F1]",
+   "cena": 63150,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6afda02a76c5c5a3.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-lexus-ls430-xf30-ls-430-2000-2006-for-toyota-celsior-xf30-iii-3-2000-2006-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Lexus LS430 XF30 LS 430 2000 - 2006 For Toyota Celsior XF30 III 3 2000 - 2006 [F2]",
+   "cena": 62950,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a1cd7a267daa4080.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-ls430-xf30-2000-2006",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus LS430 XF30 (2000-2006)",
+   "cena": 61400,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d73d7b99417fb3dc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-ls430-xf30-2000-2006",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus LS430 XF30 (2000-2006)",
+   "cena": 82700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5ec1c3657bca3752.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

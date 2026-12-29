@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-lexus-is200-xe10-1999-2005",
+   "imya": "Штатная магнитола Teyes CC3L Lexus IS200 XE10 1999 - 2005",
+   "cena": 35900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d01fabc4f84ee9aa.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-lexus-is250-xe20-2005-2013",
+   "imya": "Штатная магнитола Teyes CC3L Lexus IS250 XE20 2005 - 2013",
+   "cena": 25380,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e6fce34fce26c614.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-a-lexus-is250-xe20-2005-2013",
+   "imya": "Штатная магнитола Teyes CC3L A Lexus IS250 XE20 2005 - 2013",
+   "cena": 33200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2e3399387728c0af.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-b-lexus-is250-xe20-2005-2013",
+   "imya": "Штатная магнитола Teyes CC3L B Lexus IS250 XE20 2005 - 2013",
+   "cena": 31500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/435a999430153de6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-is-f-200d-220d-250-250c-300-350-350c-2-xe20-2005-2013",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus IS F 200D 220D 250 250C 300 350 350C 2 XE20 (2005-2013)",
+   "cena": 58450,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5b7ee6563c11a11c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-is-f-200d-220d-250-250c-300-350-350c-2-xe20-2005-2013",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus IS F 200D 220D 250 250C 300 350 350C 2 XE20 (2005-2013)",
+   "cena": 79300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d37540f3018b4986.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

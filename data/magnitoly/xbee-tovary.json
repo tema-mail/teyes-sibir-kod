@@ -1,0 +1,149 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3-2k-suzuki-xbee-2017-2025-type-a",
+   "imya": "Штатная магнитола Teyes CC3 2K Suzuki XBee (2017-2025) Тип-A",
+   "cena": 39400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/24347498140a0550.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3-2k-suzuki-xbee-2017-2025-type-b",
+   "imya": "Штатная магнитола Teyes CC3 2K Suzuki XBee (2017-2025) Тип-B",
+   "cena": 40900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/24347498140a0550.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-xbee-2017-2025-type-a",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki XBee (2017-2025) Тип-A",
+   "cena": 25000,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/56c3e482b167183e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-xbee-2017-2025-type-b",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki XBee (2017-2025) Тип-B",
+   "cena": 26200,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/56c3e482b167183e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-suzuki-xbee-2017-2025-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Suzuki XBee (2017-2025) Тип-A",
+   "cena": 48800,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e0d040f919b4b485.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-suzuki-xbee-2017-2025-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Suzuki XBee (2017-2025) Тип-B",
+   "cena": 50100,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e4294d821da79571.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-pro-suzuki-xbee-2017-2025-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro Suzuki XBee (2017-2025) Тип-A",
+   "cena": 64700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cac7888ef15e95de.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-pro-suzuki-xbee-2017-2025-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro Suzuki XBee (2017-2025) Тип-B",
+   "cena": 66000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cac7888ef15e95de.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-suzuki-xbee-2017-2025-type-a",
+   "imya": "Штатная магнитола Teyes CC4L Suzuki XBee (2017-2025) Тип-A",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f61edf30c1cb6ad6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-suzuki-xbee-2017-2025-type-b",
+   "imya": "Штатная магнитола Teyes CC4L Suzuki XBee (2017-2025) Тип-B",
+   "cena": 30700,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf4dab92ecb092f7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-with-dts-suzuki-xbee-2017-2025-type-a",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Suzuki XBee (2017-2025) Тип-A",
+   "cena": 35100,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f61edf30c1cb6ad6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-with-dts-suzuki-xbee-2017-2025-type-b",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Suzuki XBee (2017-2025) Тип-B",
+   "cena": 36400,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf4dab92ecb092f7.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

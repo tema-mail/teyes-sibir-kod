@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-lexus-ct200-2010-2018",
+   "imya": "Штатная магнитола Teyes CC3L Lexus CT200 2010 - 2018",
+   "cena": 30800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3e3e18318b7a919e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-lexus-ct200-ct200h-2010-2018",
+   "imya": "Штатная магнитола Teyes CC4 Pro Lexus CT200 CT200h 2010 - 2018",
+   "cena": 58970,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/140686e26b76f012.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

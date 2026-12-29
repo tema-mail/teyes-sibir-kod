@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-lexus-nx200-2014-2020",
+   "imya": "Штатная магнитола Teyes CC3L Lexus NX200 2014-2020",
+   "cena": 39900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9eabd6d1ea8b14f0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-lexus-nx200-z10-nx-200-2014-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Lexus NX200 Z10 NX 200 2014 - 2020",
+   "cena": 66380,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b46cea7c6f77b241.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

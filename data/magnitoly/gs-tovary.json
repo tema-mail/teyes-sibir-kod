@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/lexus/teyes-cc3l-lexus-gs300-s190-gs350-gs400-gs430-gs450h-gs460-gs-300-iii-3-350-400-430-450h-460-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3L Lexus GS300 S190 GS350 GS400 GS430 GS450h GS460 GS 300 III 3 350 400 430 450h 460 2004 - 2011",
+   "cena": 36000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7cad1bd977582274.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-lexus-gs300-2-s160-1997-2004",
+   "imya": "Штатная магнитола Teyes CC4 Pro Lexus GS300 2 S160 1997 - 2004",
+   "cena": 63870,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/aef31eebeeab2d87.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-gs300-350-400-430-450h-460-3-s190-2004-2011",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus GS300 350 400 430 450h 460 3 S190 (2004-2011)",
+   "cena": 60600,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1d4c370969a3c1a3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-gs300-350-400-430-450h-460-3-s190-2004-2011",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus GS300 350 400 430 450h 460 3 S190 (2004-2011)",
+   "cena": 81900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5cf7d6ed86837cf2.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

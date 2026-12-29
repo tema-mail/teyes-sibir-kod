@@ -1,0 +1,221 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3-2k-suzuki-solio-2-2011-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K Suzuki Solio 2 (2011-2015)",
+   "cena": 40500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/47b1e354b95d50fd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3-2k-suzuki-solio-3-2015-2020",
+   "imya": "Штатная магнитола Teyes CC3 2K Suzuki Solio 3 (2015-2020)",
+   "cena": 40350,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/305eba4da93f96ab.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3-2k-suzuki-solio-4-2020-2026",
+   "imya": "Штатная магнитола Teyes CC3 2K Suzuki Solio 4 (2020-2026)",
+   "cena": 40300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cf8a587c04905955.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-solio-2-2011-2015",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki Solio 2 (2011-2015)",
+   "cena": 26200,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4d930fb44748e9e5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-solio-3-2015-2020",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki Solio 3 (2015-2020)",
+   "cena": 26100,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7bdd8fa30697db75.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-solio-4-2020-2026",
+   "imya": "Штатная магнитола Teyes CC3L Suzuki Solio 4 (2020-2026)",
+   "cena": 30200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ecb2450c0f7f3680.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-suzuki-solio-2-2011-2015",
+   "imya": "Штатная магнитола Teyes CC4 Suzuki Solio 2 (2011-2015)",
+   "cena": 50100,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bac5bec0bde0cce8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-suzuki-solio-3-2015-2020",
+   "imya": "Штатная магнитола Teyes CC4 Suzuki Solio 3 (2015-2020)",
+   "cena": 50000,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/23efb14d56645122.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-suzuki-solio-4-2020-2026",
+   "imya": "Штатная магнитола Teyes CC4 Suzuki Solio 4 (2020-2026)",
+   "cena": 50200,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9412ca105f783a0a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-pro-suzuki-solio-2-2011-2015",
+   "imya": "Штатная магнитола Teyes CC4 Pro Suzuki Solio 2 (2011-2015)",
+   "cena": 66000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/264934427afbe9e8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-pro-suzuki-solio-3-2015-2020",
+   "imya": "Штатная магнитола Teyes CC4 Pro Suzuki Solio 3 (2015-2020)",
+   "cena": 65900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bd48e60475e42401.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4-pro-suzuki-solio-4-2020-2026",
+   "imya": "Штатная магнитола Teyes CC4 Pro Suzuki Solio 4 (2020-2026)",
+   "cena": 66100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2d60f8d47b67fd4d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-suzuki-solio-2-2011-2015",
+   "imya": "Штатная магнитола Teyes CC4L Suzuki Solio 2 (2011-2015)",
+   "cena": 30700,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/85d48e242213dbc7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-suzuki-solio-3-2015-2020",
+   "imya": "Штатная магнитола Teyes CC4L Suzuki Solio 3 (2015-2020)",
+   "cena": 30600,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bd717ecd74b7b961.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-suzuki-solio-4-2020-2026",
+   "imya": "Штатная магнитола Teyes CC4L Suzuki Solio 4 (2020-2026)",
+   "cena": 30800,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7fcfa7e0c5b5d2eb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-with-dts-suzuki-solio-2-2011-2015",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Suzuki Solio 2 (2011-2015)",
+   "cena": 36400,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/85d48e242213dbc7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-with-dts-suzuki-solio-3-2015-2020",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Suzuki Solio 3 (2015-2020)",
+   "cena": 36300,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bd717ecd74b7b961.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/suzuki/teyes-cc4l-with-dts-suzuki-solio-4-2020-2026",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Suzuki Solio 4 (2020-2026)",
+   "cena": 36500,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7fcfa7e0c5b5d2eb.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
