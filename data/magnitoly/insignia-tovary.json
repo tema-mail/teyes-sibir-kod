@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/opel/teyes-cc3l-a-opel-insignia-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3L A Opel Insignia 2013-2017",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5f61450090790a5f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc3l-b-opel-insignia-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3L B Opel Insignia 2013-2017",
+   "cena": 31600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f428873f073a9f6b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc3-2k-a-opel-insignia-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K A Opel Insignia 2013 - 2017",
+   "cena": 38900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/98df77015fa8f38a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc3-2k-b-opel-insignia-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3 2K B Opel Insignia 2013 - 2017",
+   "cena": 38900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f3ad5d48244f85e6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc4-12-3-opel-insignia-g09-zg09-2008-2013",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Opel Insignia G09 ZG09 (2008-2013)",
+   "cena": 53250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5c22f6e3d18fcab6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc4-pro-12-3-opel-insignia-g09-zg09-2008-2013",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Opel Insignia G09 ZG09 (2008-2013)",
+   "cena": 74100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/20a180fa7a35d05d.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

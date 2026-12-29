@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/opel/teyes-cc3-2k-opel-meriva-b-2009-2014-0din",
+   "imya": "Штатная магнитола Teyes CC3 2K Opel Meriva B (2009-2014) (0din)",
+   "cena": 37240,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/36648a152866ef89.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc4-opel-meriva-b-2009-2014-0din",
+   "imya": "Штатная магнитола Teyes CC4 Opel Meriva B (2009-2014) (0din)",
+   "cena": 51900,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/305e09115e1fe9fe.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc4-pro-opel-meriva-b-2009-2014-0din-13",
+   "imya": "Штатная магнитола Teyes CC4 Pro Opel Meriva B (2009-2014) (0din) (13\")",
+   "cena": 73700,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/983f626cebc9ba89.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc4-pro-opel-meriva-b-2009-2014-0din",
+   "imya": "Штатная магнитола Teyes CC4 Pro Opel Meriva B (2009-2014) (0din)",
+   "cena": 68700,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/37410912b5a430f8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc4l-opel-meriva-b-2009-2014-0din",
+   "imya": "Штатная магнитола Teyes CC4L Opel Meriva B (2009-2014) (0din)",
+   "cena": 32500,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b062329da54a0d29.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc4l-with-dts-opel-meriva-b-2009-2014-0din",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Opel Meriva B (2009-2014) (0din)",
+   "cena": 38200,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b062329da54a0d29.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

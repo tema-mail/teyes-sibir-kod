@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/opel/teyes-cc3l-opel-corsa-2014-2019",
+   "imya": "Штатная магнитола Teyes CC3L Opel Corsa 2014 - 2019",
+   "cena": 26400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/52f6976a34e8b7da.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc3l-opel-corsa-f-2019-2023",
+   "imya": "Штатная магнитола Teyes CC3L Opel Corsa F 2019 - 2023",
+   "cena": 27300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/94a34dfb96b47cd5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc3-2k-opel-corsa-2014-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K Opel Corsa 2014 - 2019",
+   "cena": 37800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5d96b4edf9e44dfb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/opel/teyes-cc3-2k-opel-corsa-f-2019-2023",
+   "imya": "Штатная магнитола Teyes CC3 2K Opel Corsa F 2019 - 2023",
+   "cena": 41300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1516dc137a736f49.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
