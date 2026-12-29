@@ -127,6 +127,30 @@
   "foto": [],
   "bez_ramki": false
  },
+ "/store/catalog/honda/teyes-cc3l-a-honda-city-grace-2014-2017": {
+  "put": "/store/catalog/honda/teyes-cc3l-a-honda-city-grace-2014-2017",
+  "imya": "Штатная магнитола Teyes CC3L A Honda City Grace 2014-2017",
+  "cena": 24380,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/7de8df49167d8020.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/honda/teyes-cc3l-a-honda-jazz-3-fit-3-2015-2020": {
+  "put": "/store/catalog/honda/teyes-cc3l-a-honda-jazz-3-fit-3-2015-2020",
+  "imya": "Штатная магнитола Teyes CC3L A Honda Jazz 3 Fit 3 2015 - 2020",
+  "cena": 27600,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/138c83843fe63a6d.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/honda/teyes-cc3l-honda-accord-7-2002-2008": {
   "put": "/store/catalog/honda/teyes-cc3l-honda-accord-7-2002-2008",
   "imya": "Штатная магнитола Teyes CC3L Honda Accord 7 2002 - 2008",
@@ -139,6 +163,30 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/honda/teyes-cc3l-honda-n-wgn-2013-2019": {
+  "put": "/store/catalog/honda/teyes-cc3l-honda-n-wgn-2013-2019",
+  "imya": "Штатная магнитола Teyes CC3L Honda N-WGN 2013 -2019",
+  "cena": 28200,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/95fb6f3626e92feb.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/honda/teyes-cc3l-honda-stepwgn-5-2015-2021": {
+  "put": "/store/catalog/honda/teyes-cc3l-honda-stepwgn-5-2015-2021",
+  "imya": "Штатная магнитола Teyes CC3L Honda Stepwgn 5 2015-2021",
+  "cena": 29200,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/5c997bf9ed9f520b.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/honda/teyes-cc3l-honda-stepwgn-6-2022": {
   "put": "/store/catalog/honda/teyes-cc3l-honda-stepwgn-6-2022",
   "imya": "Штатная магнитола Teyes CC3L Honda Stepwgn 6 2022",
@@ -148,6 +196,18 @@
   "pam": "4/32 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/6347a71bf46bdf04.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/honda/teyes-cc4-12-3-honda-fit-3-gp-gk-2013-2020": {
+  "put": "/store/catalog/honda/teyes-cc4-12-3-honda-fit-3-gp-gk-2013-2020",
+  "imya": "Штатная магнитола Teyes CC4 12.3\" Honda Fit 3 GP GK (2013-2020)",
+  "cena": 49650,
+  "ot": true,
+  "est": true,
+  "pam": "6/64 или 8/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/f7ce4c9d302cbb39.webp"
   ],
   "bez_ramki": false
  },
@@ -183,6 +243,64 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/honda/teyes-cc4-honda-stepwgn-spada-5-right-hand-drive-2015-2021-6-64gb": {
+  "put": "/store/catalog/honda/teyes-cc4-honda-stepwgn-spada-5-right-hand-drive-2015-2021-6-64gb",
+  "imya": "Штатная магнитола Teyes CC4 Honda Stepwgn Spada 5 Right hand drive 2015-2021 - 6+64Gb",
+  "cena": 48440,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/bc7e3150726cb28c.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/honda/teyes-cc4-pro-12-3-honda-vezel-1-2013-2021-type-a": {
+  "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-vezel-1-2013-2021-type-a",
+  "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda Vezel 1 (2013-2021) Тип-A",
+  "cena": 70900,
+  "ot": true,
+  "est": true,
+  "pam": "8/128 или 12/256 ГБ",
+  "foto": [],
+  "bez_ramki": false
+ },
+ "/store/catalog/honda/teyes-cc4-pro-honda-city-grace-2014-2017": {
+  "put": "/store/catalog/honda/teyes-cc4-pro-honda-city-grace-2014-2017",
+  "imya": "Штатная магнитола Teyes CC4 Pro Honda City Grace 2014-2017",
+  "cena": 55770,
+  "ot": true,
+  "est": true,
+  "pam": "",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/df85c502ef402ead.webp"
+  ],
+  "bez_ramki": true
+ },
+ "/store/catalog/honda/teyes-cc4-pro-honda-n-wgn-2013-2019": {
+  "put": "/store/catalog/honda/teyes-cc4-pro-honda-n-wgn-2013-2019",
+  "imya": "Штатная магнитола Teyes CC4 Pro Honda N-WGN 2013-2019",
+  "cena": 63120,
+  "ot": true,
+  "est": true,
+  "pam": "",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/470109cc3c6ef610.webp"
+  ],
+  "bez_ramki": true
+ },
+ "/store/catalog/honda/teyes-cc4-pro-honda-stepwgn-5-2015-2021-right-hand-drive": {
+  "put": "/store/catalog/honda/teyes-cc4-pro-honda-stepwgn-5-2015-2021-right-hand-drive",
+  "imya": "Штатная магнитола Teyes CC4 Pro Honda Stepwgn 5 2015 - 2021 Right hand drive",
+  "cena": 56790,
+  "ot": true,
+  "est": true,
+  "pam": "",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/184d79f18883c09b.webp"
+  ],
+  "bez_ramki": true
+ },
  "/store/catalog/honda/teyes-cc4l-honda-cr-v-4-2011-2018-4-64gb": {
   "put": "/store/catalog/honda/teyes-cc4l-honda-cr-v-4-2011-2018-4-64gb",
   "imya": "Штатная магнитола Teyes CC4L Honda CR-V 4 2011-2018 - 4+64Gb",
@@ -207,6 +325,18 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/hyundai/teyes-cc3l-a-hyundai-solaris-2-2017-2020": {
+  "put": "/store/catalog/hyundai/teyes-cc3l-a-hyundai-solaris-2-2017-2020",
+  "imya": "Штатная магнитола Teyes CC3L A Hyundai Solaris 2 2017-2020",
+  "cena": 28800,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/d3b5c15481d2ec3e.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/hyundai/teyes-cc3l-hyundai-creta-ix25-2015-2019": {
   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-creta-ix25-2015-2019",
   "imya": "Штатная магнитола Teyes CC3L Hyundai Creta iX25 2015-2019",
@@ -216,6 +346,30 @@
   "pam": "4/32 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/afd8519afcf8fbf6.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/hyundai/teyes-cc3l-hyundai-h1-2-grand-starex-tq-2017-2022": {
+  "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-h1-2-grand-starex-tq-2017-2022",
+  "imya": "Штатная магнитола Teyes CC3L Hyundai H1 2 Grand Starex TQ 2017 - 2022",
+  "cena": 28400,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/f1e18be7859d9c48.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-santa-fe-4-2018-2021": {
+  "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-santa-fe-4-2018-2021",
+  "imya": "Штатная магнитола Teyes CC4 12.3\" Hyundai Santa Fe 4 (2018-2021)",
+  "cena": 50120,
+  "ot": true,
+  "est": true,
+  "pam": "6/64 или 8/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/df042574923c955a.webp"
   ],
   "bez_ramki": false
  },
@@ -267,6 +421,18 @@
   ],
   "bez_ramki": true
  },
+ "/store/catalog/hyundai/teyes-cc4-pro-hyundai-h1-2-grand-starex-tq-2017-2022": {
+  "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-h1-2-grand-starex-tq-2017-2022",
+  "imya": "Штатная магнитола Teyes CC4 Pro Hyundai H1 2 Grand Starex TQ 2017 - 2022",
+  "cena": 61890,
+  "ot": true,
+  "est": true,
+  "pam": "",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/60f4fe453c1a7959.webp"
+  ],
+  "bez_ramki": true
+ },
  "/store/catalog/hyundai/teyes-cc4l-hyundai-santa-fe-3-2013-2016-4-64gb": {
   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-santa-fe-3-2013-2016-4-64gb",
   "imya": "Штатная магнитола Teyes CC4L Hyundai Santa Fe 3 2013-2016 - 4+64Gb",
@@ -276,6 +442,30 @@
   "pam": "4/64 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/3ec82d18b056cdac.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/hyundai/teyes-cc4l-hyundai-solaris-2-f1-2017-2020-4-64gb": {
+  "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-solaris-2-f1-2017-2020-4-64gb",
+  "imya": "Штатная магнитола Teyes CC4L Hyundai Solaris 2 F1 2017-2020 - 4+64Gb",
+  "cena": 26720,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/ce161e78cb0159ee.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/hyundai/teyes-lux-one-hyundai-santa-fe-4-2018-2021": {
+  "put": "/store/catalog/hyundai/teyes-lux-one-hyundai-santa-fe-4-2018-2021",
+  "imya": "Штатная магнитола Teyes LUX ONE Hyundai Santa Fe 4 2018 - 2021",
+  "cena": 44400,
+  "ot": true,
+  "est": true,
+  "pam": "4/32 или 6/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/6990c9123f609117.webp"
   ],
   "bez_ramki": false
  },
@@ -363,6 +553,30 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/lada/teyes-cc3l-f1-lada-priora-2007-2013": {
+  "put": "/store/catalog/lada/teyes-cc3l-f1-lada-priora-2007-2013",
+  "imya": "Штатная магнитола Teyes CC3L F1 LADA Priora 2007-2013",
+  "cena": 29100,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/4f265a651cb15f11.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/lada/teyes-cc3l-lada-priora-2013-2018": {
+  "put": "/store/catalog/lada/teyes-cc3l-lada-priora-2013-2018",
+  "imya": "Штатная магнитола Teyes CC3L LADA Priora 2013 - 2018",
+  "cena": 27600,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/a47fadcebb0c232d.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/landrover/teyes-cc3l-land-rover-freelander-3-discovery-3-2004-2009": {
   "put": "/store/catalog/landrover/teyes-cc3l-land-rover-freelander-3-discovery-3-2004-2009",
   "imya": "Штатная магнитола Teyes CC3L Land Rover Freelander 3 Discovery 3 2004 - 2009",
@@ -385,6 +599,54 @@
   "foto": [],
   "bez_ramki": false
  },
+ "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx200t-rx300-rx350-rx350l-rx450h-rx450hl-al20-iv-2020-2021": {
+  "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx200t-rx300-rx350-rx350l-rx450h-rx450hl-al20-iv-2020-2021",
+  "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX200t RX300 RX350 RX350l RX450h RX450hl AL20 IV (2020-2021)",
+  "cena": 57850,
+  "ot": true,
+  "est": true,
+  "pam": "6/64 или 8/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/b5ac475b965430bc.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-a": {
+  "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-a",
+  "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-A",
+  "cena": 54650,
+  "ot": true,
+  "est": true,
+  "pam": "6/64 или 8/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/306ff5554d3e620c.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx200t-rx300-rx350-rx350l-rx450h-rx450hl-al20-iv-2020-2021": {
+  "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx200t-rx300-rx350-rx350l-rx450h-rx450hl-al20-iv-2020-2021",
+  "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX200t RX300 RX350 RX350l RX450h RX450hl AL20 IV (2020-2021)",
+  "cena": 78700,
+  "ot": true,
+  "est": true,
+  "pam": "8/128 или 12/256 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/8f3938fed96f7c56.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx450h-4-al20-2015-2024-type-a": {
+  "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx450h-4-al20-2015-2024-type-a",
+  "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-A",
+  "cena": 75500,
+  "ot": true,
+  "est": true,
+  "pam": "8/128 или 12/256 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/de765052d5633d93.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/lexus/teyes-cc4-pro-lexus-ls430-xf30-ls-430-2000-2006-for-toyota-celsior-xf30-iii-3-2000-2006-f2": {
   "put": "/store/catalog/lexus/teyes-cc4-pro-lexus-ls430-xf30-ls-430-2000-2006-for-toyota-celsior-xf30-iii-3-2000-2006-f2",
   "imya": "Штатная магнитола Teyes CC4 Pro Lexus LS430 XF30 LS 430 2000 - 2006 For Toyota Celsior XF30 III 3 2000 - 2006 [F2]",
@@ -397,6 +659,54 @@
   ],
   "bez_ramki": true
  },
+ "/store/catalog/lexus/teyes-lux-one-lexus-rx200t-rx300-rx350-rx350l-rx450h-rx450hl-al20-iv-2020-2021": {
+  "put": "/store/catalog/lexus/teyes-lux-one-lexus-rx200t-rx300-rx350-rx350l-rx450h-rx450hl-al20-iv-2020-2021",
+  "imya": "Штатная магнитола Teyes LUX ONE Lexus RX200t RX300 RX350 RX350l RX450h RX450hl AL20 IV 2020 - 2021",
+  "cena": 52400,
+  "ot": true,
+  "est": true,
+  "pam": "4/32 или 6/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/d4710ffea0c0e09c.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/lexus/teyes-lux-one-lexus-rx270-rx450h-2008-2015": {
+  "put": "/store/catalog/lexus/teyes-lux-one-lexus-rx270-rx450h-2008-2015",
+  "imya": "Штатная магнитола Teyes LUX ONE Lexus RX270 RX450h 2008-2015",
+  "cena": 53900,
+  "ot": true,
+  "est": true,
+  "pam": "4/32 или 6/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/cc75959ebb53a0c0.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/mazda/teyes-cc4-12-3-mazda-3-bm-2013-2017-type-a": {
+  "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-3-bm-2013-2017-type-a",
+  "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda 3 BM (2013-2017) Тип-A",
+  "cena": 49750,
+  "ot": true,
+  "est": true,
+  "pam": "6/64 или 8/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/09cb0aae0330299f.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/mazda/teyes-cc4-12-3-mazda-axela-3-2013-2017-type-a-rhd": {
+  "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-axela-3-2013-2017-type-a-rhd",
+  "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda Axela 3 (2013-2017) Тип-A Правый руль",
+  "cena": 49750,
+  "ot": true,
+  "est": true,
+  "pam": "6/64 или 8/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/09cb0aae0330299f.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/mazda/teyes-cc4-12-3-mazda-cx-5-2-kf-2017-2023-usa-and-europe": {
   "put": "/store/catalog/mazda/teyes-cc4-12-3-mazda-cx-5-2-kf-2017-2023-usa-and-europe",
   "imya": "Штатная магнитола Teyes CC4 12.3\" Mazda CX-5 2 KF (2017-2023) (США и Европа)",
@@ -405,6 +715,42 @@
   "est": true,
   "pam": "6/64 или 8/128 ГБ",
   "foto": [],
+  "bez_ramki": false
+ },
+ "/store/catalog/mazda/teyes-lux-one-mazda-3-axela-bm-2013-2017": {
+  "put": "/store/catalog/mazda/teyes-lux-one-mazda-3-axela-bm-2013-2017",
+  "imya": "Штатная магнитола Teyes LUX ONE Mazda 3 Axela BM 2013 - 2017",
+  "cena": 42900,
+  "ot": true,
+  "est": true,
+  "pam": "4/32 или 6/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/bf5e5f73fe52a270.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/mitsubishi/teyes-cc3l-f1-mitsubishi-l200-5-2015-2019": {
+  "put": "/store/catalog/mitsubishi/teyes-cc3l-f1-mitsubishi-l200-5-2015-2019",
+  "imya": "Штатная магнитола Teyes CC3L F1 Mitsubishi L200 5 2015 - 2019",
+  "cena": 33400,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/e45d94ce75217998.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/mitsubishi/teyes-cc3l-mitsubishi-pajero-sport-2-l200-4-triton-2006-2016": {
+  "put": "/store/catalog/mitsubishi/teyes-cc3l-mitsubishi-pajero-sport-2-l200-4-triton-2006-2016",
+  "imya": "Штатная магнитола Teyes CC3L Mitsubishi Pajero Sport 2 L200 4 Triton 2006 - 2016",
+  "cena": 26000,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/44ac80ea8eb2458c.webp"
+  ],
   "bez_ramki": false
  },
  "/store/catalog/mitsubishi/teyes-cc4-mitsubishi-outlander-3-iii-gf0w-gg0w-2018-2021-6-64gb": {
@@ -416,6 +762,30 @@
   "pam": "6/64 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/3587c383db396ec4.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/mitsubishi/teyes-cc4l-mitsubishi-outlander-2-cw0w-2005-2013-citroen-c-crosser-1-2007-2013-peugeot-4007-2007-2012-4-64gb": {
+  "put": "/store/catalog/mitsubishi/teyes-cc4l-mitsubishi-outlander-2-cw0w-2005-2013-citroen-c-crosser-1-2007-2013-peugeot-4007-2007-2012-4-64gb",
+  "imya": "Штатная магнитола Teyes CC4L Mitsubishi Outlander 2 CW0W 2005-2013 Citroen C-Crosser 1 2007-2013 Peugeot 4007 2007-2012 - 4+64Gb",
+  "cena": 26720,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/fd424d1545d1b3ca.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/mitsubishi/teyes-cc4l-mitsubishi-pajero-sport-2-l200-triton-2008-2016-4-64gb": {
+  "put": "/store/catalog/mitsubishi/teyes-cc4l-mitsubishi-pajero-sport-2-l200-triton-2008-2016-4-64gb",
+  "imya": "Штатная магнитола Teyes CC4L Mitsubishi Pajero Sport 2 L200 Triton 2008-2016 - 4+64Gb",
+  "cena": 26780,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/2b37803b6e6e6839.webp"
   ],
   "bez_ramki": false
  },
@@ -440,6 +810,18 @@
   "pam": "4/32 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/1b15224e9078be2a.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/nissan/teyes-cc3l-nissan-qashqai-2006-2013": {
+  "put": "/store/catalog/nissan/teyes-cc3l-nissan-qashqai-2006-2013",
+  "imya": "Штатная магнитола Teyes CC3L Nissan Qashqai 2006-2013",
+  "cena": 28300,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/ed41c0febb82938d.webp"
   ],
   "bez_ramki": false
  },
@@ -479,6 +861,18 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/nissan/teyes-cc4-nissan-qashqai-1-j10-f1-2006-2013-6-64gb": {
+  "put": "/store/catalog/nissan/teyes-cc4-nissan-qashqai-1-j10-f1-2006-2013-6-64gb",
+  "imya": "Штатная магнитола Teyes CC4 Nissan Qashqai 1 J10 F1 2006-2013 - 6+64Gb",
+  "cena": 47890,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/a373e593cfea9f45.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/nissan/teyes-cc4-nissan-serena-3-c25-2005-2008": {
   "put": "/store/catalog/nissan/teyes-cc4-nissan-serena-3-c25-2005-2008",
   "imya": "Штатная магнитола Teyes CC4 Nissan Serena 3 C25 (2005-2008)",
@@ -512,6 +906,18 @@
   "pam": "4/64 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/a484fd812395b86f.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/nissan/teyes-cc4l-nissan-qashqai-1-j10-f1-2006-2013-4-64gb": {
+  "put": "/store/catalog/nissan/teyes-cc4l-nissan-qashqai-1-j10-f1-2006-2013-4-64gb",
+  "imya": "Штатная магнитола Teyes CC4L Nissan Qashqai 1 J10 F1 2006-2013 - 4+64Gb",
+  "cena": 26950,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/e8cc872a42d735a0.webp"
   ],
   "bez_ramki": false
  },
@@ -563,6 +969,54 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/skoda/teyes-cc3-2k-a-skoda-karoq-nu7-2017-2021": {
+  "put": "/store/catalog/skoda/teyes-cc3-2k-a-skoda-karoq-nu7-2017-2021",
+  "imya": "Штатная магнитола Teyes CC3 2K A Skoda Karoq NU7 2017 - 2021",
+  "cena": 41500,
+  "ot": true,
+  "est": true,
+  "pam": "4/32 или 6/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/80250637233ae580.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/skoda/teyes-cc3l-a-skoda-karoq-nu7-2017-2021": {
+  "put": "/store/catalog/skoda/teyes-cc3l-a-skoda-karoq-nu7-2017-2021",
+  "imya": "Штатная магнитола Teyes CC3L A Skoda Karoq NU7 2017 - 2021",
+  "cena": 28700,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/a521571b9a24a923.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/skoda/teyes-cc3l-skoda-octavia-2-2008-2013": {
+  "put": "/store/catalog/skoda/teyes-cc3l-skoda-octavia-2-2008-2013",
+  "imya": "Штатная магнитола Teyes CC3L Skoda Octavia 2 2008-2013",
+  "cena": 30000,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/e1c28592c79e5499.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/subaru/teyes-cc3l-l-subaru-outback-4-legacy-5-2009-2014": {
+  "put": "/store/catalog/subaru/teyes-cc3l-l-subaru-outback-4-legacy-5-2009-2014",
+  "imya": "Штатная магнитола Teyes CC3L L Subaru Outback 4 Legacy 5 2009-2014",
+  "cena": 25900,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/d7fb4ef33308d7b2.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/subaru/teyes-cc4-12-3-subaru-forester-5-2018-2023": {
   "put": "/store/catalog/subaru/teyes-cc4-12-3-subaru-forester-5-2018-2023",
   "imya": "Штатная магнитола Teyes CC4 12.3\" Subaru Forester 5 (2018-2023)",
@@ -585,6 +1039,54 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/subaru/teyes-cc4-subaru-forester-4-sj-2012-2015-6-64gb": {
+  "put": "/store/catalog/subaru/teyes-cc4-subaru-forester-4-sj-2012-2015-6-64gb",
+  "imya": "Штатная магнитола Teyes CC4 Subaru Forester 4 SJ 2012-2015 - 6+64Gb",
+  "cena": 47980,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/9c4a94fcf954ca76.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/subaru/teyes-cc4-subaru-forester-4-sj-2016-2018-levorg-vm-2014-2020-6-64gb": {
+  "put": "/store/catalog/subaru/teyes-cc4-subaru-forester-4-sj-2016-2018-levorg-vm-2014-2020-6-64gb",
+  "imya": "Штатная магнитола Teyes CC4 Subaru Forester 4 SJ 2016-2018 Levorg VM 2014-2020 - 6+64Gb",
+  "cena": 49180,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/11f87b1a0ac43ba2.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/subaru/teyes-cc4l-subaru-forester-4-sj-2012-2015-4-64gb": {
+  "put": "/store/catalog/subaru/teyes-cc4l-subaru-forester-4-sj-2012-2015-4-64gb",
+  "imya": "Штатная магнитола Teyes CC4L Subaru Forester 4 SJ 2012-2015 - 4+64Gb",
+  "cena": 27040,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/854c50963eba87f3.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/suzuki/teyes-cc3l-suzuki-grand-vitara-3-2005-2015": {
+  "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-grand-vitara-3-2005-2015",
+  "imya": "Штатная магнитола Teyes CC3L Suzuki Grand Vitara 3 2005-2015",
+  "cena": 27200,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/1284a92457b3ef12.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/suzuki/teyes-cc3l-suzuki-solio-3-2015-2020": {
   "put": "/store/catalog/suzuki/teyes-cc3l-suzuki-solio-3-2015-2020",
   "imya": "Штатная магнитола Teyes CC3L Suzuki Solio 3 (2015-2020)",
@@ -595,6 +1097,16 @@
   "foto": [
    "https://teyes-sibir.ru/img/p/7bdd8fa30697db75.webp"
   ],
+  "bez_ramki": false
+ },
+ "/store/catalog/suzuki/teyes-cc4-12-3-suzuki-grand-vitara-3-2005-2015-with-steering-buttons": {
+  "put": "/store/catalog/suzuki/teyes-cc4-12-3-suzuki-grand-vitara-3-2005-2015-with-steering-buttons",
+  "imya": "Штатная магнитола Teyes CC4 12.3\" Suzuki Grand Vitara 3 (2005-2015) (авто с кнопками на руле)",
+  "cena": 56650,
+  "ot": true,
+  "est": true,
+  "pam": "6/64 или 8/128 ГБ",
+  "foto": [],
   "bez_ramki": false
  },
  "/store/catalog/suzuki/teyes-cc4-suzuki-grand-vitara-3-1-din-2005-2015-6-64gb": {
@@ -621,6 +1133,18 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/suzuki/teyes-cc4l-suzuki-grand-vitara-3-1-din-2005-2015-4-64gb": {
+  "put": "/store/catalog/suzuki/teyes-cc4l-suzuki-grand-vitara-3-1-din-2005-2015-4-64gb",
+  "imya": "Штатная магнитола Teyes CC4L Suzuki Grand Vitara 3 1 Din 2005-2015 - 4+64Gb",
+  "cena": 26670,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/a64e4aa5a1abf966.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/toyota/teyes-cc3l-toyota-camry-8-xv-70-2017-2021": {
   "put": "/store/catalog/toyota/teyes-cc3l-toyota-camry-8-xv-70-2017-2021",
   "imya": "Штатная магнитола Teyes CC3L Toyota Camry 8 XV 70 2017 - 2021",
@@ -642,6 +1166,18 @@
   "pam": "4/32 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/28ccb5320751b7cb.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/toyota/teyes-cc3l-toyota-highlander-1-xu20-2001-2007": {
+  "put": "/store/catalog/toyota/teyes-cc3l-toyota-highlander-1-xu20-2001-2007",
+  "imya": "Штатная магнитола Teyes CC3L Toyota Highlander 1 XU20 2001 - 2007",
+  "cena": 33100,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/5b623b3863b44257.webp"
   ],
   "bez_ramki": false
  },
@@ -717,6 +1253,18 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/toyota/teyes-cc4-pro-toyota-allion-t260-2007-2020-right-hand-drive": {
+  "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-allion-t260-2007-2020-right-hand-drive",
+  "imya": "Штатная магнитола Teyes CC4 Pro Toyota Allion T260 2007 - 2020 Right hand drive",
+  "cena": 55080,
+  "ot": true,
+  "est": true,
+  "pam": "8/128 или 12/256 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/fd1bc7d888343c79.webp"
+  ],
+  "bez_ramki": true
+ },
  "/store/catalog/toyota/teyes-cc4-pro-toyota-c-hr-chr-2016-2020-right-hand-drive": {
   "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-c-hr-chr-2016-2020-right-hand-drive",
   "imya": "Штатная магнитола Teyes CC4 Pro Toyota C-HR CHR 2016 - 2020 Right hand drive",
@@ -726,6 +1274,18 @@
   "pam": "8/128 или 12/256 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/ad2f389ed5e87758.webp"
+  ],
+  "bez_ramki": true
+ },
+ "/store/catalog/toyota/teyes-cc4-pro-toyota-harrier-xu60-f1-f2-2013-2020": {
+  "put": "/store/catalog/toyota/teyes-cc4-pro-toyota-harrier-xu60-f1-f2-2013-2020",
+  "imya": "Штатная магнитола Teyes CC4 Pro Toyota Harrier XU60 [F1] [F2] 2013-2020",
+  "cena": 55780,
+  "ot": true,
+  "est": true,
+  "pam": "",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/87da8735a5295c16.webp"
   ],
   "bez_ramki": true
  },
@@ -825,6 +1385,42 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/toyota/teyes-cc4-toyota-camry-7-2011-2014-6-64gb": {
+  "put": "/store/catalog/toyota/teyes-cc4-toyota-camry-7-2011-2014-6-64gb",
+  "imya": "Штатная магнитола Teyes CC4 Toyota Camry 7 2011-2014 - 6+64Gb",
+  "cena": 48090,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/8c3f71b6f2d7d908.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/toyota/teyes-cc4-toyota-harrier-xu60-f1-f2-2013-2020-6-64gb-f2": {
+  "put": "/store/catalog/toyota/teyes-cc4-toyota-harrier-xu60-f1-f2-2013-2020-6-64gb-f2",
+  "imya": "Штатная магнитола Teyes CC4 Toyota Harrier XU60 F1 F2 2013-2020 - 6+64Gb F2",
+  "cena": 48710,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/c9f3f1ab855d9bb6.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-6-64gb-type-b": {
+  "put": "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-6-64gb-type-b",
+  "imya": "Штатная магнитола Teyes CC4 Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 6+64Gb тип B",
+  "cena": 48480,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/bce5783977e5ac7d.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-prado-120-3-for-lexus-gx470-gx-470-j120-2002-2009-f1-6-64gb": {
   "put": "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-prado-120-3-for-lexus-gx470-gx-470-j120-2002-2009-f1-6-64gb",
   "imya": "Штатная магнитола Teyes CC4 Toyota Land Cruiser Prado 120 3 For Lexus GX470 GX 470 J120 2002-2009 F1 - 6+64Gb",
@@ -846,6 +1442,30 @@
   "pam": "6/64 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/dcdada588066c0d0.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-prado-150-2013-2017-6-64gb": {
+  "put": "/store/catalog/toyota/teyes-cc4-toyota-land-cruiser-prado-150-2013-2017-6-64gb",
+  "imya": "Штатная магнитола Teyes CC4 Toyota Land Cruiser Prado 150 2013-2017 - 6+64Gb",
+  "cena": 48110,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/085c4fe4cb91355d.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/toyota/teyes-cc4-toyota-raize-2019-2026-f1-rhd": {
+  "put": "/store/catalog/toyota/teyes-cc4-toyota-raize-2019-2026-f1-rhd",
+  "imya": "Штатная магнитола Teyes CC4 Toyota Raize (2019-2026) F1 Правый руль",
+  "cena": 54890,
+  "ot": true,
+  "est": true,
+  "pam": "6/64 или 8/128 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/930ed631d8e91dd9.webp"
   ],
   "bez_ramki": false
  },
@@ -882,6 +1502,42 @@
   "pam": "4/64 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/ffae49fa1995b3be.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/toyota/teyes-cc4l-toyota-harrier-xu60-f1-f2-2013-2020-4-64gb-f2": {
+  "put": "/store/catalog/toyota/teyes-cc4l-toyota-harrier-xu60-f1-f2-2013-2020-4-64gb-f2",
+  "imya": "Штатная магнитола Teyes CC4L Toyota Harrier XU60 F1 F2 2013-2020 - 4+64Gb F2",
+  "cena": 28010,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/d48cebdc4b74f633.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/toyota/teyes-cc4l-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-4-64gb-type-b": {
+  "put": "/store/catalog/toyota/teyes-cc4l-toyota-land-cruiser-lc-100-a-b-c-2002-2007-lexus-lx470-j100-2-ii-c-2002-2007-4-64gb-type-b",
+  "imya": "Штатная магнитола Teyes CC4L Toyota Land Cruiser LC 100 A B C 2002-2007 Lexus LX470 J100 2 II C 2002-2007 - 4+64Gb тип B",
+  "cena": 27780,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/32a74f24b38464d8.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/toyota/teyes-cc4l-toyota-land-cruiser-prado-150-2009-2013-4-64gb-type-ab": {
+  "put": "/store/catalog/toyota/teyes-cc4l-toyota-land-cruiser-prado-150-2009-2013-4-64gb-type-ab",
+  "imya": "Штатная магнитола Teyes CC4L Toyota Land Cruiser Prado 150 2009-2013 - 4+64Gb тип AB",
+  "cena": 27500,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/42410fb2f6abeea1.webp"
   ],
   "bez_ramki": false
  },
