@@ -8,7 +8,7 @@ name: Выкладка в бой (teyes-sibir.ru)
 on:
   push:
     branches: [main]
-    paths: ["public/**", "site/**", "scripts/boevaya.py", "scripts/derevo_stranits.py", "data/karta.csv"]  # правка самого workflow сайт не меняет – запуск руками
+    paths: ["public/**", "site/**", "scripts/boevaya.py", "scripts/foto_sborki.py", "scripts/derevo_stranits.py", "data/karta.csv"]  # правка самого workflow сайт не меняет – запуск руками
   workflow_dispatch:
     inputs:
       dry:
@@ -43,6 +43,13 @@ jobs:
         env:
           PUBLIC_BASE: /
           PUBLIC_ADMIN_ROOT: 1   # кабинет admin.teyes-sibir.ru живёт в корне домена, не в /admin/ (Артём 14.12.2026)
+      - name: Лёгкие копии фото прошлых сборок
+        uses: actions/cache@v4
+        with:
+          path: .foto-kesh
+          key: foto-${{ github.run_id }}
+          restore-keys: foto-
+      - run: python3 -m pip install --quiet --user --break-system-packages pillow==12.3.0
       - run: python3 scripts/boevaya.py
       - name: Ключ выкладки
         run: |

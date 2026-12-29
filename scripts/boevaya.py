@@ -16,6 +16,8 @@ HTML хранится сжатым (index.html.gz + пустой index.html дл
 """
 import csv, gzip, hashlib, html, json, pathlib, re, shutil, sys, urllib.parse
 
+import foto_sborki
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB, DIST, OUT = ROOT / 'public', ROOT / 'site/dist', ROOT / 'boevoy'
 KARTA = ROOT / 'data/karta.csv'  # карта адресов Tilda → код (без колонок Метрики: репо публичный)
@@ -331,6 +333,7 @@ def main():
             if m:
                 p = page_path(d, OUT)
                 fh.write(f'"~^(?!{re.escape(p)}/?$)/multimedia_teyes/[^/]+/{m.group(1)}-" "{p}";\n')
+    foto_sborki.sdelat(OUT)   # лёгкие копии фото и srcset на всех страницах (Артём 29.12.2026)
     # HTML – сжатым: index.html.gz, а index.html пустой (нужен try_files), отдаёт nginx gzip_static always + gunzip
     raw = gz = 0
     for f in OUT.rglob('*.html'):
