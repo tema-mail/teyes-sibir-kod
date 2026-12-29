@@ -13,7 +13,8 @@ TYAZHELOE, SHIRE = 40_000, 600          # легче 40 КБ или уже 600 p
 # Класс рамки → нужная ширина на компьютере, px, и доля экрана телефона. Снято с живых страниц 29.12.2026 (1440 и 390).
 # Телефону – 2/3 настоящей рамки: экран ×3 иначе тянул бы полный кадр, а 800 px ему хватает.
 RAMKI = (('tm-ph', 300, 32), ('tm-kz', 300, 32), ('tm-ln__o', 220, 27), ('tm-rb', 380, 62), ('rb-sh', 380, 62), ('tm-ot', 380, 62),
-         ('tsb-work', 380, 62), ('tm-sf', 300, 42), ('product__block', 640, 62), ('tm-hero', 660, 62))
+         ('tsb-work', 380, 62), ('tm-sf', 300, 42), ('product__block', 640, 62), ('tm-hero', 660, 62),
+         *((f't-width_{n}', n * 100 - 40, 62) for n in range(3, 13)))   # колонки Tilda: 8 колонок – 760 px
 NEZNAKOMAYA = '(min-width:960px) 100vw, 66vw'   # рамку не знаем: компьютеру – как было, телефону – легче
 PUSTYE = {'img', 'br', 'hr', 'meta', 'link', 'input', 'source', 'area', 'base', 'col', 'embed', 'track', 'wbr', 'path', 'use'}
 TEG = re.compile(r'<!--.*?-->|<(script|style|noscript)\b.*?</\1>|<(/?)([a-zA-Z][\w-]*)((?:[^<>"\']|"[^"]*"|\'[^\']*\')*)>', re.S)
@@ -83,7 +84,9 @@ def tyazhelye(s, out, znaem):
             if a and 'srcset=' not in m[4]:
                 f = znaem.setdefault(a[3], out / a[3].split('?')[0].lstrip('/'))
                 if f.is_file() and f.stat().st_size > TYAZHELOE:
-                    naydeno.append((m.start(), m.end(), a[3], razmer(stek, s[m.end():m.end() + 1500])))
+                    k = KLASS.search(m[4])
+                    svoy = [['img', k[1] if k else '', 0, 0]]   # у Tilda ширина бывает в классе самого фото
+                    naydeno.append((m.start(), m.end(), a[3], razmer(stek + svoy, s[m.end():m.end() + 1500])))
         elif t not in PUSTYE and not m[4].rstrip().endswith('/'):
             k = KLASS.search(m[4])
             p = POLE.search(m[4]) if k and 't396__elem' in k[1] and 'data-field-widthunits-value="%"' not in m[4] else None
