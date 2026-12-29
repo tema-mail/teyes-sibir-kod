@@ -1,0 +1,49 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3l-mercedes-benz-s-class-w220-vv220-1998-2005",
+   "imya": "Штатная магнитола Teyes CC3L Mercedes Benz S-Class W220 VV220 1998 - 2005",
+   "cena": 31200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5139b70a3ba5da08.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3-2k-mercedes-benz-s-class-s-class-w220-vv220-1998-2005",
+   "imya": "Штатная магнитола Teyes CC3 2K Mercedes Benz S-Class S Class W220 VV220 1998 - 2005",
+   "cena": 43900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/02cc437a022b6a43.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc4-12-3-mercedes-benz-s-class-w140-1991-1998",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mercedes-Benz S-class (W140) (1991-1998)",
+   "cena": 52150,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc4-pro-12-3-mercedes-benz-s-class-w140-1991-1998",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mercedes-Benz S-class (W140) (1991-1998)",
+   "cena": 73000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  }
+ ]
+}

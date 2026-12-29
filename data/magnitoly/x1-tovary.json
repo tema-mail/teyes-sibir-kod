@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/bmw/teyes-cc3l-bmw-x1-2009-2012",
+   "imya": "Штатная магнитола Teyes CC3L BMW X1 2009-2012",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/caa5a8c9dbdc0f31.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc3-2k-bmw-x1-e84-2009-2012",
+   "imya": "Штатная магнитола Teyes CC3 2K BMW X1 E84 2009 - 2012",
+   "cena": 42800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3c8248f4ace8270b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

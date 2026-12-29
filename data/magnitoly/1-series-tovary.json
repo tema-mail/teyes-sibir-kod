@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/bmw/teyes-cc3l-f1-bmw-1-series-1-series-e88-e82-e81-e87-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3L F1 BMW 1-Series 1 Series E88 E82 E81 E87 2004 - 2011",
+   "cena": 37400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8fa30417bdc9b298.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc3l-f2-bmw-1-series-1-series-e88-e82-e81-e87-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3L F2 BMW 1-Series 1 Series E88 E82 E81 E87 2004 - 2011",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a59561a1d2a75689.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc3-f2-bmw-1-series-1-series-e88-e82-e81-e87-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3 F2 BMW 1-Series 1 Series E88 E82 E81 E87 2004 - 2011",
+   "cena": 36300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/81a9721302387b9b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-12-3-bmw-1-series-f21-f20-f52-evo-2017-2023",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" BMW 1-Series F21 F20 F52 (EVO) (2017-2023)",
+   "cena": 55940,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/77447b68171a4ec3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/bmw/teyes-cc4-pro-12-3-bmw-1-series-f21-f20-f52-evo-2017-2023",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" BMW 1-Series F21 F20 F52 (EVO) (2017-2023)",
+   "cena": 76800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a1b2ed56dda45bf8.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

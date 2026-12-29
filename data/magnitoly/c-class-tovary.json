@@ -1,0 +1,149 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3l-mercedes-benz-c-class-w203-cl203-c209-a209-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3L Mercedes Benz C-Class W203 CL203 C209 A209 2004 - 2011",
+   "cena": 31900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5a4483c4bf3cebbc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3l-mercedes-benz-c-class-3-2006-2011",
+   "imya": "Штатная магнитола Teyes CC3L Mercedes Benz C-Class 3 2006-2011",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5f21d561db6f6a58.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3l-mercedes-benz-c-class-3-w204-c204-s204-2011-2015",
+   "imya": "Штатная магнитола Teyes CC3L Mercedes Benz C-Class 3 W204 C204 S204 2011 - 2015",
+   "cena": 32800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/184d7d569aee68f2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3l-f1-mercedes-benz-c-class-s203-cl203-w203-2000-2004",
+   "imya": "Штатная магнитола Teyes CC3L F1 Mercedes Benz C Class S203 CL203 W203 2000 - 2004",
+   "cena": 24950,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/02b22a66f6a0c33f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3-2k-f1-mercedes-benz-c-class-s203-cl203-w203-2000-2004",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Mercedes Benz C Class S203 CL203 W203 2000 - 2004",
+   "cena": 42500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c9f59acc64bd4667.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3-2k-mercedes-benz-c-class-c-class-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3 2K Mercedes Benz C-Class C Class 2004 - 2011",
+   "cena": 45200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/44ffcb26bc93c442.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3-2k-mercedes-benz-c-class-3-w204-s204-2006-2011",
+   "imya": "Штатная магнитола Teyes CC3 2K Mercedes Benz C Class 3 W204 S204 2006 - 2011",
+   "cena": 42200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/79212c1ec51e5797.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3-2k-mercedes-benz-c-class-3-w204-c204-s204-2011-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K Mercedes-Benz C-Class 3 W204 C204 S204 2011 - 2015",
+   "cena": 45600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/df17f3babe86caf7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc4-12-3-mercedes-benz-c-class-w204-c204-s204-ntg-4-0-2011-2015-universal",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mercedes-Benz C-Class W204 C204 S204 (NTG 4.0) (2011-2015) Universal",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3ff7582cc37d834f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc4-12-3-mercedes-benz-c-class-w204-c204-s204-ntg-4-5-2011-2015-universal",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Mercedes-Benz C-Class W204 C204 S204 (NTG 4.5) (2011-2015) Universal",
+   "cena": 52250,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/526aaeb05ffd9d99.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc4-pro-12-3-mercedes-benz-c-class-w204-c204-s204-ntg-4-0-2011-2015-universal",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mercedes-Benz C-Class W204 C204 S204 (NTG 4.0) (2011-2015) Universal",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1ce33fff929b45d3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc4-pro-12-3-mercedes-benz-c-class-w204-c204-s204-ntg-4-5-2011-2015-universal",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Mercedes-Benz C-Class W204 C204 S204 (NTG 4.5) (2011-2015) Universal",
+   "cena": 73100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/54a7e16e36bed14a.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

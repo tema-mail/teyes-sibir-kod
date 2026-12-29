@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3l-mercedes-benz-a-class-2-w169-c169-2004-2012",
+   "imya": "Штатная магнитола Teyes CC3L Mercedes Benz A-Class 2 W169 C169 2004-2012",
+   "cena": 29600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5bb22ccb9660257c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/mercedes/teyes-cc3-2k-mercedes-benz-a-class-2-w169-c169-2004-2012",
+   "imya": "Штатная магнитола Teyes CC3 2K Mercedes-Benz A-Class 2 W169 C169 2004 - 2012",
+   "cena": 42300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/86bff5e2c16b81c1.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
