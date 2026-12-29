@@ -75,8 +75,13 @@ def ld(s, *xs):
     return svyazi.vstavit(s, 'tm-ld', ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in xs), '</head>')
 
 
+# Блок стоит посреди страницы: место под шапку и отступ первой секции не нужны, ~120 px уже даёт блок Tilda над ним.
+# Артём 29.12.2026: «зачем воздуха столько» – на главной было 399 px. Второе правило – для списка моделей, он идёт следом за нашим блоком.
+VNUTRI = '<style>.tm.tm--v,.tm--v~.tm{padding-top:0}.tm--v>.tm-w>:first-child,.tm--v~.tm>.tm-w>:first-child{margin-top:0}</style>'
+
+
 def blok(telo, css=True):
-    return (f'<style>{V.CSS}{BL.CSS}</style>' if css else '') + f'<div class="tm"><div class="tm-w">{telo}</div></div>'
+    return (f'<style>{V.CSS}{BL.CSS}</style>' if css else '') + VNUTRI + f'<div class="tm tm--v"><div class="tm-w">{telo}</div></div>'
 
 
 def sertifikat():

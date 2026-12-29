@@ -90,8 +90,7 @@ def snyat(s, i):
 
 
 def blok(telo, css=False):
-    # внутри страницы отступ под шапку не нужен, расстояние задают сами секции
-    return O.blok(telo.replace(V.CENA, F), css).replace('<div class="tm">', '<div class="tm" style="padding:0 0 clamp(56px,7vw,100px)">').replace(V.FOTO + '../', '/assets/')
+    return O.blok(telo.replace(V.CENA, F), css).replace(V.FOTO + '../', '/assets/')
 
 
 def ceny(zag, vstup, head, trs, kn):
