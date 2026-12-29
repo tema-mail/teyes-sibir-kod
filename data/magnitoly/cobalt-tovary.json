@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3l-chevrolet-cobalt-2-2011-2018",
+   "imya": "Штатная магнитола Teyes CC3L Chevrolet Cobalt 2 2011-2018",
+   "cena": 30500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/99060511b9f37c55.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3-2k-chevrolet-cobalt-2-2011-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K Chevrolet Cobalt 2 2011 - 2018",
+   "cena": 42100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d2878413643deafd.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

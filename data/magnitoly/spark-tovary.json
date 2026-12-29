@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3l-chevrolet-spark-beat-2015-2018",
+   "imya": "Штатная магнитола Teyes CC3L Chevrolet Spark Beat 2015 - 2018",
+   "cena": 26700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ec8f66c481d60b83.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3l-chevrolet-spark-m300-2009-2016",
+   "imya": "Штатная магнитола Teyes CC3L Chevrolet Spark M300 2009 - 2016",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/059d2e13b855be29.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3-2k-chevrolet-spark-m300-2009-2016",
+   "imya": "Штатная магнитола Teyes CC3 2K Chevrolet Spark M300 2009 - 2016",
+   "cena": 41600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/0825b849bcf1070d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3-2k-chevrolet-spark-beat-2015-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K Chevrolet Spark Beat 2015 - 2018",
+   "cena": 40700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8fc4260552901d20.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/lada/teyes-cc4-lada-iskra-sw-cross-2025-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 LADA Iskra SW Cross 2025 - 8+128Gb",
+   "cena": 52970,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/13528e2d10b6f7ca.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-lada-iskra-sw-cross-2025-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro LADA Iskra SW Cross 2025 - 8+128Gb",
+   "cena": 58000,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d567bac23964e2e2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-lada-iskra-sw-cross-2025-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro LADA Iskra SW Cross 2025 - 12+256Gb",
+   "cena": 70230,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d567bac23964e2e2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-lada-iskra-sw-cross-2025-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 LADA Iskra SW Cross 2025 - 6+64Gb",
+   "cena": 47440,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/13528e2d10b6f7ca.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4l-lada-iskra-sw-cross-2025-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L LADA Iskra SW Cross 2025 - 6+64Gb",
+   "cena": 29700,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/869faf7cb6a0b453.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4l-lada-iskra-sw-cross-2025-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L LADA Iskra SW Cross 2025 - 4+64Gb",
+   "cena": 26740,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/869faf7cb6a0b453.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

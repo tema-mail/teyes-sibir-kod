@@ -1,0 +1,89 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/chevrolet/teyes-lux-one-6-128-chevrolet-orlando-2-2018-2023",
+   "imya": "Штатная магнитола Teyes LUX ONE 6/128 Chevrolet Orlando 2 (2018-2023)",
+   "cena": 52400,
+   "ot": false,
+   "est": true,
+   "pam": "6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d046eb69bdd0af60.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3l-4-32-chevrolet-orlando-2-2018-2023",
+   "imya": "Штатная магнитола Teyes CC3L 4/32 Chevrolet Orlando 2 (2018-2023)",
+   "cena": 44000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/e87d416526845157.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3-2k-chevrolet-orlando-2-2018-2023",
+   "imya": "Штатная магнитола Teyes CC3 2K Chevrolet Orlando 2 2018 - 2023",
+   "cena": 45200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/05b3993371494e96.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc4-12-3-chevrolet-orlando-2-2018-2023-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Chevrolet Orlando 2 (2018-2023) Тип-A",
+   "cena": 49350,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6e0007d808399bc6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc4-12-3-chevrolet-orlando-2-2018-2023-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Chevrolet Orlando 2 (2018-2023) Тип-B",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6e0007d808399bc6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc4-pro-12-3-chevrolet-orlando-2-2018-2023-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Chevrolet Orlando 2 (2018-2023) Тип-A",
+   "cena": 70200,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ea36b4ef9024d3f1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc4-pro-12-3-chevrolet-orlando-2-2018-2023-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Chevrolet Orlando 2 (2018-2023) Тип-B",
+   "cena": 74800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ea36b4ef9024d3f1.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

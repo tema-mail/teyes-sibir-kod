@@ -1,0 +1,89 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/lada/teyes-cc3l-lada-xray-2015-2019",
+   "imya": "Штатная магнитола Teyes CC3L LADA Xray 2015-2019",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/926419746eb69d0f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-lada-xray-2015-2019-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro LADA Xray 2015-2019 - 12+256Gb",
+   "cena": 71000,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/860ff1d754f77454.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-lada-xray-2015-2019-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 LADA Xray 2015-2019 - 6+64Gb",
+   "cena": 47860,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/36d1f0785efaa6e3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4l-lada-xray-2015-2019-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L LADA Xray 2015-2019 - 6+64Gb",
+   "cena": 30920,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/36142f92350a7a3b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4l-lada-xray-2015-2019-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L LADA Xray 2015-2019 - 4+64Gb",
+   "cena": 26920,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/36142f92350a7a3b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-lada-xray-2015-2019-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 LADA Xray 2015-2019 - 8+128Gb",
+   "cena": 53300,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/36d1f0785efaa6e3.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/lada/teyes-cc4-pro-lada-xray-2015-2019-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro LADA Xray 2015-2019 - 8+128Gb",
+   "cena": 57570,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/860ff1d754f77454.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

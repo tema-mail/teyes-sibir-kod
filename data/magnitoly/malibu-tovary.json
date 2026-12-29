@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3l-chevrolet-malibu-8-2012-2015",
+   "imya": "Штатная магнитола Teyes CC3L Chevrolet Malibu 8 2012-2015",
+   "cena": 25800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3e51adaf895cecc4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3l-f1-chevrolet-malibu-9-2015-2023",
+   "imya": "Штатная магнитола Teyes CC3L F1 Chevrolet Malibu 9 2015 - 2023",
+   "cena": 27600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c944440d199d54b4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3l-f2-chevrolet-malibu-9-2015-2023",
+   "imya": "Штатная магнитола Teyes CC3L F2 Chevrolet Malibu 9 2015 - 2023",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ae21deb685a63cbe.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3l-f3-chevrolet-malibu-9-2015-2022",
+   "imya": "Штатная магнитола Teyes CC3L F3 Chevrolet Malibu 9 2015 - 2022",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/349b351fc8c5d2bd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/chevrolet/teyes-cc3-2k-chevrolet-malibu-8-2012-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K Chevrolet Malibu 8 2012 - 2015",
+   "cena": 41400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6c4e99b68cf26844.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
