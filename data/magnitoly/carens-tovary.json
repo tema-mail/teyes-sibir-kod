@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-carens-ky-4-iv-right-hand-driver-2022-2023",
+   "imya": "Штатная магнитола Teyes CC3L Kia Carens KY 4 IV Right hand driver 2022 - 2023",
+   "cena": 34570,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/13b4c665de250f55.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-carens-rp-3-iii-2013-2019",
+   "imya": "Штатная магнитола Teyes CC3L Kia Carens RP 3 III 2013 - 2019",
+   "cena": 28300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/07ebf0bef00a03b0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-f1-kia-carens-un-2006-2012",
+   "imya": "Штатная магнитола Teyes CC3L F1 Kia Carens UN 2006 - 2012",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f4ea18616c5b4501.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-f2-kia-carens-un-2006-2012",
+   "imya": "Штатная магнитола Teyes CC3L F2 Kia Carens UN 2006 - 2012",
+   "cena": 29600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2bb0c33725c294c1.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

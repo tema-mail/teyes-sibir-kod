@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-soul-1-am-2008-2011",
+   "imya": "Штатная магнитола Teyes CC3L Kia Soul 1 AM 2008 - 2011",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a74c839431211a00.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-a-kia-soul-2-ps-2013-2019",
+   "imya": "Штатная магнитола Teyes CC3L A Kia Soul 2 PS 2013 - 2019",
+   "cena": 30900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/06b642e45fb96be1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-b-kia-soul-2-ps-2013-2019",
+   "imya": "Штатная магнитола Teyes CC3L B Kia Soul 2 PS 2013 - 2019",
+   "cena": 28300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a65986a294aa20ea.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-soul-sk3-2019-2020",
+   "imya": "Штатная магнитола Teyes CC3L Kia Soul SK3 2019 - 2020",
+   "cena": 30500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7678e5a785083d51.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

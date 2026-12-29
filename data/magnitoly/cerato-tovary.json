@@ -1,0 +1,461 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/kia/teyes-lux-one-kia-cerato-4-iv-2018-2021",
+   "imya": "Штатная магнитола Teyes LUX ONE Kia Cerato 4 IV 2018 - 2021",
+   "cena": 44200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/459392a1145a31b8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-lux-one-kia-forte-2018-2019",
+   "imya": "Штатная магнитола Teyes LUX ONE Kia Forte 2018 - 2019",
+   "cena": 43700,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bf62bc5dfa51bddc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-f1-kia-cerato-1-ld-2004-2008",
+   "imya": "Штатная магнитола Teyes CC3L F1 Kia Cerato 1 LD 2004 - 2008",
+   "cena": 27900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7983a31c7be5b916.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-f2-kia-cerato-1-ld-2004-2008",
+   "imya": "Штатная магнитола Teyes CC3L F2 Kia Cerato 1 LD 2004 - 2008",
+   "cena": 27700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/18c42df080cf628f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-f1-kia-cerato-2-td-2008-2013",
+   "imya": "Штатная магнитола Teyes CC3L F1 Kia Cerato 2 TD 2008 - 2013",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1509e3839154da7a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-f2-kia-cerato-2-td-2008-2013",
+   "imya": "Штатная магнитола Teyes CC3L F2 Kia Cerato 2 TD 2008 - 2013",
+   "cena": 28800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b5d53c8e2eec743a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-a-kia-cerato-3-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3L A Kia Cerato 3 2013 - 2017",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2d267d36c0e0a81b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-b-kia-cerato-3-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3L B Kia Cerato 3 2013 - 2017",
+   "cena": 29500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2d267d36c0e0a81b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-c-kia-cerato-3-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3L C Kia Cerato 3 2013 - 2017",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f0640cadd3d105c4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-f3-kia-cerato-3-2013-2017",
+   "imya": "Штатная магнитола Teyes CC3L F3 Kia Cerato 3 2013 - 2017",
+   "cena": 29800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2f7bd3da16cb982f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-a-kia-cerato-3-2013-2020",
+   "imya": "Штатная магнитола Teyes CC3L A Kia Cerato 3 2013 - 2020",
+   "cena": 26800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f6275140764015a8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-b-kia-cerato-3-2013-2020",
+   "imya": "Штатная магнитола Teyes CC3L B Kia Cerato 3 2013 - 2020",
+   "cena": 26800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f6275140764015a8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-c-kia-cerato-3-2013-2020",
+   "imya": "Штатная магнитола Teyes CC3L C Kia Cerato 3 2013 - 2020",
+   "cena": 27500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/52e384a07f6c4482.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-cerato-4-iv-2018-2021",
+   "imya": "Штатная магнитола Teyes CC3L Kia Cerato 4 IV 2018 - 2021",
+   "cena": 28900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ed9543541a8e0c91.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-a-kia-forte-2018-2019",
+   "imya": "Штатная магнитола Teyes CC3L A Kia Forte 2018 - 2019",
+   "cena": 21900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/15075af35f703d37.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-b-kia-forte-2018-2019",
+   "imya": "Штатная магнитола Teyes CC3L B Kia Forte 2018 - 2019",
+   "cena": 23500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1628ce63a70a7c3c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-12-3-kia-cerato-4-2018-2021",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Kia Cerato 4 (2018-2021)",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ba6ddc14bf490bc6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-12-3-kia-forte-2018-2019",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Kia Forte (2018-2019)",
+   "cena": 49750,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b2d29ca0f5fe553d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-12-3-kia-cerato-4-2018-2021",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Kia Cerato 4 (2018-2021)",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2dd890387de0c28f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-12-3-kia-forte-2018-2019",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Kia Forte (2018-2019)",
+   "cena": 70600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3ebd7a778016c245.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-forte-cerato-3-f1-f3-2013-2017-12-256gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Forte Cerato 3 F1 F3 2013-2017 - 12+256Gb F1",
+   "cena": 73180,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a26ed71667d99aab.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-forte-cerato-3-f1-f3-2013-2017-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Forte Cerato 3 F1 F3 2013-2017 - 8+128Gb F1",
+   "cena": 59750,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a26ed71667d99aab.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-forte-cerato-3-f1-f3-2013-2017-8-128gb-f3",
+   "imya": "Штатная магнитола Teyes CC4 Kia Forte Cerato 3 F1 F3 2013-2017 - 8+128Gb F3",
+   "cena": 54860,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6645592162ac0fa1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-forte-cerato-4-1-din-2018-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia Forte Cerato 4 1 Din 2018-2021 - 8+128Gb",
+   "cena": 54580,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c1a3ad3c4e75701b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-forte-cerato-4-1-din-2018-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Kia Forte Cerato 4 1 Din 2018-2021 - 6+64Gb",
+   "cena": 49120,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c1a3ad3c4e75701b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-forte-cerato-3-f1-f3-2013-2017-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Kia Forte Cerato 3 F1 F3 2013-2017 - 6+64Gb F1",
+   "cena": 50040,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6645592162ac0fa1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-forte-cerato-3-f1-f3-2013-2017-4-64gb-f3",
+   "imya": "Штатная магнитола Teyes CC4L Kia Forte Cerato 3 F1 F3 2013-2017 - 4+64Gb F3",
+   "cena": 28460,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/540cc68c015dfd0c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-forte-cerato-3-f1-f3-2013-2017-8-128gb-f1",
+   "imya": "Штатная магнитола Teyes CC4 Kia Forte Cerato 3 F1 F3 2013-2017 - 8+128Gb F1",
+   "cena": 55500,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6645592162ac0fa1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-forte-cerato-3-f1-f3-2013-2017-6-64gb-f3",
+   "imya": "Штатная магнитола Teyes CC4L Kia Forte Cerato 3 F1 F3 2013-2017 - 6+64Gb F3",
+   "cena": 32460,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/540cc68c015dfd0c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-kia-forte-cerato-3-f1-f3-2013-2017-6-64gb-f3",
+   "imya": "Штатная магнитола Teyes CC4 Kia Forte Cerato 3 F1 F3 2013-2017 - 6+64Gb F3",
+   "cena": 49400,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6645592162ac0fa1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-forte-cerato-4-1-din-2018-2021-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia Forte Cerato 4 1 Din 2018-2021 - 4+64Gb",
+   "cena": 28180,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/99c37690d03009e9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-forte-cerato-4-1-din-2018-2021-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Forte Cerato 4 1 Din 2018-2021 - 12+256Gb",
+   "cena": 72260,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c16a2ca37939e622.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-forte-cerato-3-f1-f3-2013-2017-4-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Kia Forte Cerato 3 F1 F3 2013-2017 - 4+64Gb F1",
+   "cena": 29100,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/540cc68c015dfd0c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-forte-cerato-3-f1-f3-2013-2017-12-256gb-f3",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Forte Cerato 3 F1 F3 2013-2017 - 12+256Gb F3",
+   "cena": 72540,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a26ed71667d99aab.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-forte-cerato-4-1-din-2018-2021-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Forte Cerato 4 1 Din 2018-2021 - 8+128Gb",
+   "cena": 58830,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c16a2ca37939e622.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-forte-cerato-3-f1-f3-2013-2017-6-64gb-f1",
+   "imya": "Штатная магнитола Teyes CC4L Kia Forte Cerato 3 F1 F3 2013-2017 - 6+64Gb F1",
+   "cena": 33110,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/540cc68c015dfd0c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4l-kia-forte-cerato-4-1-din-2018-2021-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Kia Forte Cerato 4 1 Din 2018-2021 - 6+64Gb",
+   "cena": 32180,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/99c37690d03009e9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc4-pro-kia-forte-cerato-3-f1-f3-2013-2017-8-128gb-f3",
+   "imya": "Штатная магнитола Teyes CC4 Pro Kia Forte Cerato 3 F1 F3 2013-2017 - 8+128Gb F3",
+   "cena": 59110,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a26ed71667d99aab.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/infiniti/teyes-lux-one-infiniti-q70-2009-2024",
+   "imya": "Штатная магнитола Teyes LUX ONE Infiniti Q70 2009 - 2024",
+   "cena": 55600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/37cdc277fa2b9445.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/infiniti/teyes-cc4-12-3-infiniti-q70-1-m25-m37-m56-4-2009-2024-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Infiniti Q70 1 M25 M37 M56 4 (2009-2024) Тип-A",
+   "cena": 60920,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/58fa9a6a2ffd035b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/infiniti/teyes-cc4-12-3-infiniti-q70-1-m25-m37-m56-4-2009-2024-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Infiniti Q70 1 M25 M37 M56 4 (2009-2024) Тип-B",
+   "cena": 60450,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/58fa9a6a2ffd035b.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/infiniti/teyes-cc4-pro-12-3-infiniti-q70-1-m25-m37-m56-4-2009-2024-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Infiniti Q70 1 M25 M37 M56 4 (2009-2024) Тип-A",
+   "cena": 81770,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3a1b9fef574752d4.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/infiniti/teyes-cc4-pro-12-3-infiniti-q70-1-m25-m37-m56-4-2009-2024-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Infiniti Q70 1 M25 M37 M56 4 (2009-2024) Тип-B",
+   "cena": 81300,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3a1b9fef574752d4.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

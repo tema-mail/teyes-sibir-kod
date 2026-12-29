@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-mohave-2008-2016",
+   "imya": "Штатная магнитола Teyes CC3L Kia Mohave 2008 - 2016",
+   "cena": 29600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d31d002088334c5a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-borrego-2008-2011",
+   "imya": "Штатная магнитола Teyes CC3L Kia Borrego 2008 - 2011",
+   "cena": 24900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d31d002088334c5a.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

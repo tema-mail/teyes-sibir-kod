@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-morning-2-picanto-2011-2017",
+   "imya": "Штатная магнитола Teyes CC3L Kia Morning 2 Picanto 2011 - 2017",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/dcf5a147d9f1c3b8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-morning-3-picanto-2017-2020",
+   "imya": "Штатная магнитола Teyes CC3L Kia Morning 3 Picanto 2017 - 2020",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ec81fbe61bed8b86.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-morning-picanto-2007-2011",
+   "imya": "Штатная магнитола Teyes CC3L Kia Morning Picanto 2007 - 2011",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/890257e9575447bf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/kia/teyes-cc3l-kia-picanto-2004-2007",
+   "imya": "Штатная магнитола Teyes CC3L Kia Picanto 2004-2007",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4fc9a702251a65c9.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
