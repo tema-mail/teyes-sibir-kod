@@ -119,7 +119,7 @@ class Marka(M.Model):
                 V.sec('mg-vazhno', p['vazhno_zag'], V.dva(p['vazhno'])),
                 BL.zamena(IM, T.ZAMENA['']), BL.rusifikaciya(IM, T.RUS['']), BL.diler(s.r('вашу ', 'ваш ') + IM),
                 V.sec('mg-lin', f'Какие Teyes ставим на {IM}', s.linejki('') + cta1, 'Цена – самая низкая среди моделей марки, вместе с рамкой и без установки.'),
-                V.sec('mg-raboty', f'Наши работы на {IM}: магнитолы Teyes', V.raboty(s.raboty()) + BL.raboty_niz(IM, s.works), p['raboty_vstup']), cta2,
+                V.sec('mg-raboty', p.get('raboty_zag', f'Наши работы на {IM}: магнитолы Teyes'), V.raboty(s.raboty()) + BL.raboty_niz(IM, s.works), p['raboty_vstup']), cta2,
                 BL.otzyvy(T.K, s.boy), BL.pochemu(IM), V.ustanovka(*T.USTANOVKA), BL.dopy(IM, s.sign, T.DOPY)]
         niz = [V.faq(p['faq']), V.sec('mg-korotko', f'Установка Teyes на {IM}: коротко', V.korotko(fk) + V.ssylki(ssylki))]
         blok = lambda x, st='': f'<div class="tm" data-tm="magnitoly"{st}><div class="tm-w">{"".join(x)}</div></div>'
