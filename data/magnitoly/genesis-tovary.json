@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-f3-hyundai-rohens-coupe-2012",
+   "imya": "Штатная магнитола Teyes CC3L F3 Hyundai Rohens Coupe 2012",
+   "cena": 35900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/3fa84e39a0da2fd6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-f1-hyundai-rohens-genesis-coupe-2008-2013",
+   "imya": "Штатная магнитола Teyes CC3L F1 Hyundai Rohens Genesis Coupe 2008 - 2013",
+   "cena": 30800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f54bd5e86173f7cc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-rohens-coupe-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Rohens Coupe 2012",
+   "cena": 67660,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/58f94a793a54ef15.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-rohens-genesis-f1-2008-2013",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Rohens Genesis [F1] 2008-2013",
+   "cena": 64860,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/63dcfd6bdee4968b.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

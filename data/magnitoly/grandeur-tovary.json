@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-azera-2-ii-2011-2014",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai Azera 2 II 2011 - 2014",
+   "cena": 32600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2e19430da4aedd8a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-azera-2014-2015",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai Azera 2014 - 2015",
+   "cena": 32600,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d82e29bb366ec8b9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-azera-2-2011-2014-f2",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Azera 2 2011 - 2014 [F2]",
+   "cena": 59070,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/acb3f11ef609b6f1.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-azera-2014-2015",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Azera 2014 - 2015",
+   "cena": 57770,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/434c1c6c2439e6ea.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-azera-tg-2005-2011-f1",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Azera TG 2005 - 2011 [F1]",
+   "cena": 55970,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/219662c235110d7e.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

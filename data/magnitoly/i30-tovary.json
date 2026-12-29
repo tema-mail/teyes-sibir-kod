@@ -1,0 +1,133 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-f1-hyundai-i30-1-fd-2007-2012",
+   "imya": "Штатная магнитола Teyes CC3L F1 Hyundai i30 1 FD 2007 - 2012",
+   "cena": 29700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ce3e122b70d6a6c9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-f2-hyundai-i30-1-fd-2007-2012",
+   "imya": "Штатная магнитола Teyes CC3L F2 Hyundai i30 1 FD 2007 - 2012",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/306b6e3969f5f663.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-i30-1-fd-2007-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai i30 1 FD 2007 - 2012",
+   "cena": 61330,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a13681d8e73dc308.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-12-3-hyundai-i30-1-fd-2007-2012",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Hyundai i30 1 FD (2007-2012)",
+   "cena": 56150,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-12-3-hyundai-i30-1-fd-2007-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Hyundai i30 1 FD (2007-2012)",
+   "cena": 77000,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3-2k-hyundai-i30-3-2018-2026",
+   "imya": "Штатная магнитола Teyes CC3 2K Hyundai i30 3 (2018-2026)",
+   "cena": 39900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 4/64 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ddcd4b0e6b046e07.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-i30-3-2018-2026",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai i30 3 (2018-2026)",
+   "cena": 25900,
+   "ot": true,
+   "est": true,
+   "pam": "4/64 или 4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/58b86ecd6a3bc12e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-i30-3-2018-2026",
+   "imya": "Штатная магнитола Teyes CC4 Hyundai i30 3 (2018-2026)",
+   "cena": 49200,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ae481cfcff3a0fdb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-i30-3-2018-2026",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai i30 3 (2018-2026)",
+   "cena": 65100,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ba016f7d27d93e0c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-i30-3-2018-2026",
+   "imya": "Штатная магнитола Teyes CC4L Hyundai i30 3 (2018-2026)",
+   "cena": 29800,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f5f84cb6b003816e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4l-with-dts-hyundai-i30-3-2018-2026",
+   "imya": "Штатная магнитола Teyes CC4L с DTS Hyundai i30 3 (2018-2026)",
+   "cena": 35500,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f5f84cb6b003816e.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-getz-1-right-hand-driver-2002-2011",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai Getz 1 Right hand driver 2002 - 2011",
+   "cena": 27400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/404afef9fa479578.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-f1-hyundai-getz-1-2002-2011",
+   "imya": "Штатная магнитола Teyes CC3L F1 Hyundai Getz 1 2002 - 2011",
+   "cena": 31800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fc6dd6302419f3be.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-f2-hyundai-getz-1-2002-2011",
+   "imya": "Штатная магнитола Teyes CC3L F2 Hyundai Getz 1 2002 - 2011",
+   "cena": 28200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/79de19ba29c288eb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-getz-2002-2011",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Getz 2002–2011",
+   "cena": 63290,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a50bcbe3722e8e4a.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-getz-1-f1-1-din-f2-left-hand-drive-2002-2011",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Getz 1 [F1] [1 Din] [F2] [Left hand drive] 2002-2011",
+   "cena": 62290,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ce42b57c62c7259d.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-getz-1-right-hand-drive-2002-2011",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Getz 1 [Right hand drive] 2002-2011",
+   "cena": 62290,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ce42b57c62c7259d.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

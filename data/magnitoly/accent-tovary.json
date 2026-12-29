@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-accent-3-2006-2011",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai Accent 3 2006 - 2011",
+   "cena": 27700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4a7a82857a2c524d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-accent-ii-2-lc2-1999-2012",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai Accent II 2 LC2 1999 - 2012",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cb8cecfd034bb655.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-accent-3-2006-2011",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Accent 3 2006 - 2011",
+   "cena": 55070,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/98b27a70d757af95.webp"
+   ],
+   "bez_ramki": true
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-accent-ii-2-lc2-1999-2012",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Accent II 2 LC2 1999 - 2012",
+   "cena": 57770,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8206b513d19d4048.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

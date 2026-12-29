@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-matrix-2001-2010",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai Matrix 2001 - 2010",
+   "cena": 28200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/980b0b6ce1a6f3bc.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-matrix-2001-2010",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Matrix 2001 - 2010",
+   "cena": 62390,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5db476aff0b491d4.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}

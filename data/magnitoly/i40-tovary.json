@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/hyundai/teyes-cc3l-hyundai-i40-2011-2019",
+   "imya": "Штатная магнитола Teyes CC3L Hyundai i40 2011-2019",
+   "cena": 29800,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/30b336c2b34d9869.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-i40-2011-2019",
+   "imya": "Штатная магнитола Teyes CC4 Pro Hyundai i40 2011-2019",
+   "cena": 61890,
+   "ot": true,
+   "est": true,
+   "pam": "",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/962e617d1b84013b.webp"
+   ],
+   "bez_ramki": true
+  }
+ ]
+}
