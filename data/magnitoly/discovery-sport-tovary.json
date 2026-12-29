@@ -1,0 +1,89 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/landrover/teyes-lux-one-land-rover-discovery-sport-l550-2014-2019",
+   "imya": "Штатная магнитола Teyes LUX ONE Land Rover Discovery Sport L550 2014 - 2019",
+   "cena": 52600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/483efcfb0718bd8f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/landrover/teyes-cc3l-land-rover-discovery-sport-2014-2019",
+   "imya": "Штатная магнитола Teyes CC3L Land Rover Discovery Sport 2014 - 2019",
+   "cena": 41200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/72244802469caab1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/landrover/teyes-cc3-2k-land-rover-discovery-sport-2014-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K Land Rover Discovery Sport 2014 - 2019",
+   "cena": 53900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f3439c0aff444ada.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/landrover/teyes-cc4-12-3-land-rover-discovery-sport-l550-2014-2019-type-a",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Land Rover Discovery Sport L550 (2014-2019) Тип-A",
+   "cena": 55650,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/92bb6d21bf2a14da.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/landrover/teyes-cc4-12-3-land-rover-discovery-sport-l550-2014-2019-type-b",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Land Rover Discovery Sport L550 (2014-2019) Тип-B",
+   "cena": 52750,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/92bb6d21bf2a14da.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/landrover/teyes-cc4-pro-12-3-land-rover-discovery-sport-l550-2014-2019-type-a",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Land Rover Discovery Sport L550 (2014-2019) Тип-A",
+   "cena": 76500,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/58f895f938ceb422.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/landrover/teyes-cc4-pro-12-3-land-rover-discovery-sport-l550-2014-2019-type-b",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Land Rover Discovery Sport L550 (2014-2019) Тип-B",
+   "cena": 73600,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/58f895f938ceb422.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

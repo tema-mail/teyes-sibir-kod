@@ -1,0 +1,121 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/jeep/teyes-cc3l-jeep-compass-1-2009-2015",
+   "imya": "Штатная магнитола Teyes CC3L Jeep Compass 1 2009-2015",
+   "cena": 29200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5a79313309439d6c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/jeep/teyes-cc3l-jeep-compass-2-2016-2018",
+   "imya": "Штатная магнитола Teyes CC3L Jeep Compass 2 2016-2018",
+   "cena": 30300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/5a30b33f15ae1b29.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/jeep/teyes-cc3l-jeep-compass-2006-2010",
+   "imya": "Штатная магнитола Teyes CC3L Jeep Compass 2006-2010",
+   "cena": 32100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/694a1348f969618a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/jeep/teyes-cc3-2k-jeep-compass-1-mk-2009-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K Jeep Compass 1 MK 2009 - 2015",
+   "cena": 42500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8ceb872e80e4f239.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/jeep/teyes-cc3-2k-jeep-compass-2-mp-2016-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K Jeep Compass 2 MP 2016 - 2018",
+   "cena": 43000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c17da6f40358cb7c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/jeep/teyes-cc3-2k-jeep-compass-1-mk-2006-2010",
+   "imya": "Штатная магнитола Teyes CC3 2K Jeep Compass 1 MK 2006 - 2010",
+   "cena": 45400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d82a919b03e5267e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/jeep/teyes-cc4-12-3-jeep-compass-mk-2010-2016",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Jeep Compass MK (2010-2016)",
+   "cena": 53100,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2f685e8871f4d216.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/jeep/teyes-cc4-pro-12-3-jeep-compass-mk-2010-2016",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Jeep Compass MK (2010-2016)",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/11a270f654e98c74.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/jeep/teyes-cc4-12-3-jeep-compass-2007-2017",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Jeep Compass (2007-2017)",
+   "cena": 51850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/jeep/teyes-cc4-pro-12-3-jeep-compass-2007-2017",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Jeep Compass (2007-2017)",
+   "cena": 72700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  }
+ ]
+}
