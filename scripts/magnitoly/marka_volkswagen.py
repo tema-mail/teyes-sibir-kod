@@ -3,7 +3,7 @@ K = '/services/installation_teyes/volkswagen'
 MARKA, MS, SLUG, IM, RU, ROD = 'Volkswagen', 'volkswagen', 'volkswagen', 'Volkswagen', 'Фольксваген', 'm'
 POPULYARNYE = ['polo', 'tiguan', 'golf', 'touareg', 'passat', 'jetta', 'sharan', 'transporter']
 USTANOVKA = ('t-roc-mikrofon', 'Место под микрофон Teyes в плафоне Volkswagen T-Roc')
-DOPY = {'kamera': 'transporter-kamera', '360': 'ix35-360-posle', 'alt': {'transporter-kamera': 'Вид с камеры заднего вида на экране Teyes в Volkswagen Transporter'}}
+DOPY = {'kamera': 'transporter-kamera', '360': 'land-cruiser-200-360', 'alt': {'transporter-kamera': 'Вид с камеры заднего вида на экране Teyes в Volkswagen Transporter'}}
 
 STR = {'': dict(
     title='Установка магнитолы на Фольксваген: Polo, Tiguan, Golf, Passat, Touareg', h1='Установка магнитолы Teyes на Volkswagen в Новосибирске', geroy='tiguan-2-bolshoy',

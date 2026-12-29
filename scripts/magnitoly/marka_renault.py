@@ -3,7 +3,7 @@ K = '/services/installation_teyes/renault'
 MARKA, MS, SLUG, IM, RU, ROD = 'Renault', 'renault', 'renault', 'Renault', 'Рено', 'm'
 POPULYARNYE = ['duster', 'logan', 'sandero', 'kaptur', 'megane', 'koleos', 'fluence', 'arkana']
 USTANOVKA = ('sandero-2-ekran', 'Teyes CC3L в панели Renault Sandero Stepway после сборки')
-DOPY = {'kamera': 'logan-2-kamera', '360': 'ix35-360-posle', 'alt': {'logan-2-kamera': 'Камера заднего вида на синем Renault Logan'}}
+DOPY = {'kamera': 'logan-2-kamera', '360': 'land-cruiser-200-360', 'alt': {'logan-2-kamera': 'Камера заднего вида на синем Renault Logan'}}
 
 STR = {'': dict(
     title='Установка магнитолы на Рено: Duster, Logan, Sandero, Kaptur, Megane', h1='Установка магнитолы Teyes на Renault в Новосибирске', geroy='logan-2-salon',

@@ -3,7 +3,7 @@ K = '/services/installation_teyes/gaz'
 MARKA, MS, SLUG, IM, RU, ROD = 'ГАЗ', 'gaz', 'gaz', 'ГАЗ', 'Газель', 'm'
 POPULYARNYE = ['gazelle-next', 'gazelle-business']
 USTANOVKA = ('gazelle-next-dver', 'Новый динамик в двери Газели Next, обшивка снята')
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 STR = {'': dict(
     title='Установка магнитолы на Газель: Next и Бизнес, Новосибирск', h1='Установка магнитолы Teyes на ГАЗ в Новосибирске: Газель Next и Бизнес', geroy='gazelle-next-f1',

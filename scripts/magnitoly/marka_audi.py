@@ -3,7 +3,7 @@ K = '/services/installation_teyes/audi'
 MARKA, MS, SLUG, IM, RU, ROD = 'Audi', 'audi', 'audi', 'Audi', 'Ауди', 'f'
 POPULYARNYE = ['a3', 'a6', 'a4', 'q3', 'q7', 'q5', 'q2', 'a5', 'tt']
 USTANOVKA = ('a5-snaruzhi', 'Белая Audi A5 у нас в цехе')
-DOPY = {'kamera': 'q5-8r-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'q5-8r-kamera', '360': 'land-cruiser-200-360'}
 
 STR = {'': dict(
     title='Установка магнитолы на Ауди: A3, A4, A6, Q3, Q5, Q7 в Новосибирске', h1='Установка магнитолы Teyes на Audi в Новосибирске', geroy='a5-posle',

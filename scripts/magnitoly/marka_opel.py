@@ -5,7 +5,7 @@ POPULYARNYE = ['astra', 'antara', 'vectra', 'corsa', 'mokka', 'zafira', 'insigni
 KUZOVA_KRATKO = {'corsa': 'Две рамки: до 2019 года и на Corsa F', 'insignia': 'До 2013 года и после обновления'}
 FOTO_MODELI = {x: ('s-shourum', 'Экраны Teyes в шоуруме, где их выбирают до заказа рамки') for x in ('vectra', 'meriva')}
 USTANOVKA = ('mokka-kamera', 'Камера заднего вида под планкой багажника Opel Mokka')
-DOPY = {'kamera': 'mokka-kamera-ekran', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'mokka-kamera-ekran', '360': 'land-cruiser-200-360'}
 
 STR = {'': dict(
     title='Установка магнитолы на Опель: Astra, Antara, Zafira, Corsa, Mokka', h1='Установка магнитолы Teyes на Opel в Новосибирске', geroy='mokka-salon', geroy_y=0,

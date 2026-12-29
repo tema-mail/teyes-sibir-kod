@@ -43,7 +43,7 @@ def odna(f, papka, chern=False):
         err.append(f'нет разметки {n}')
     if put.count('/') == 3:   # страница марки: в разметке список всех её моделей, и каждая есть ссылкой на странице
         sp = next((x['itemListElement'] for x in ld if x['@type'] == 'ItemList'), [])
-        if not sp or any(f'{x["url"].removeprefix(SITE)}/"' not in t for x in sp):
+        if not sp or any(not re.search(re.escape(x["url"].removeprefix(SITE)) + r'/?"', t) for x in sp):
             err.append(f'список моделей: {len(sp)}, ссылки есть не на все')
     vopr = next((x['mainEntity'] for x in ld if x['@type'] == 'FAQPage'), [])
     d['voprosov'] = len(vopr)
