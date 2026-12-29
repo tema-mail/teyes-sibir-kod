@@ -16,6 +16,8 @@
   «Метрику» кабинета с 14.12.2026 рисует сервер admin.teyes-sibir.ru/metrika/). `run.sh` собирает его (`npm ci && npm run build`, нужен Node) до `build.py`, который
   вливает `site/dist` в `public/` поверх страниц Tilda (`scripts/overlay.py`, его же зовёт GitHub Actions после
   каждого коммита). Страницы Astro – `site/src/pages`, острова – `site/src/islands`.
+- Фото под размер экрана: копии 480/800 px и `srcset` всем страницам ставит боевая сборка (`scripts/foto_sborki.py`,
+  зовёт `boevaya.py`), в репо копии не класть. Новый вид рамки – строка в `RAMKI`. Проверка – `~/.claude/shablony/proverka-foto.py`.
 - Товары ведёт админка сайта `/admin/` (коммит в `site/src/data/products.json` и `site/public/img/p` через GitHub
   API): руками и `products.py` их не править; `products.py --from-tilda` пересобирает из снимка Tilda и затирает
   правки админки – только по решению владельца. Лимит Pages – 1 ГБ (сайт ~0,9 ГБ).
