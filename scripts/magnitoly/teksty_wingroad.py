@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Nissan', 'nissan', 'wingroad', 'Wingroad', 'Ви
 USIL = ''   # про штатный усилитель у Wingroad ничего не известно
 STATYA = ('Статья: мультимедиа в Nissan Wingroad', '/multimedia_teyes/nissan/wingroad')
 USTANOVKA = ('wingroad-dinamik', 'Новый динамик на проставке в передней двери Nissan Wingroad')
-DOPY = {'kamera': 'wingroad-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'wingroad-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

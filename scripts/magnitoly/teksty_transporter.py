@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Volkswagen', 'volkswagen', 'transporter', 'Trans
 STATYA = ('Статья: магнитола на Volkswagen Transporter', '/multimedia_teyes/volkswagen/transporter')
 USIL = ''
 USTANOVKA = ('transporter-registrator', 'Регистратор Teyes за зеркалом Volkswagen Transporter')
-DOPY = {'kamera': 'transporter-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'transporter-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

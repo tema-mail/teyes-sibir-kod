@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'vitz', 'Vitz', 'Витц', '
 STATYA = ('Статья: мультимедиа в Toyota Vitz', '/multimedia_teyes/toyota/vitz')
 USIL = ''   # в базе усилитель у Vitz не разобран
 USTANOVKA = ('vitz-salon', 'Экран Teyes CC4 в круглой панели Toyota Vitz, ниже три ручки печки')
-DOPY = {'kamera': 'vitz-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'vitz-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

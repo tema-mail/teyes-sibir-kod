@@ -4,7 +4,7 @@ K = '/services/installation_teyes/infiniti/fx'
 MARKA, MS, SLUG, IM, RU, ROD = 'Infiniti', 'infiniti', 'fx', 'FX', 'Инфинити FX', 'm'
 USIL = ''   # в базе усилитель у FX не описан
 USTANOVKA = ('fx-35-panel', 'Teyes CC4 Pro после установки в Infiniti FX35')
-DOPY = {'kamera': 'fx-35-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'fx-35-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

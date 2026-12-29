@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/hyundai/genesis'
 MARKA, MS, SLUG, IM, RU, ROD = 'Hyundai', 'hyundai', 'genesis', 'Genesis', 'Хендай Генезис', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Hyundai Genesis', '/multimedia_teyes/hyundai/genesis')
 USIL = 'Infinity'
 

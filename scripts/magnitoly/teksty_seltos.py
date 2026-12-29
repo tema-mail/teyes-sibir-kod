@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Kia', 'kia', 'seltos', 'Seltos', 'Киа Сел�
 STATYA = ('Статья: мультимедиа в Kia Seltos', '/multimedia_teyes/kia/seltos')
 USIL = ''
 USTANOVKA = ('seltos-posle', 'Teyes CC3 2K на торпедо Kia Seltos, под ним дефлекторы и аварийка')
-DOPY = {'kamera': 'seltos-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'seltos-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

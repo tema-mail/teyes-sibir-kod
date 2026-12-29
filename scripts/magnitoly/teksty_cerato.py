@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Kia', 'kia', 'cerato', 'Cerato', 'Киа Цер�
 USIL = ''   # в базе усилитель не подтверждён
 STATYA = ('Статья: мультимедиа в Kia Cerato', '/multimedia_teyes/kia/cerato')
 USTANOVKA = ('cerato-2-panel', 'Kia Cerato 2 после установки Teyes CC3 2K, часы над экраном светятся')
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

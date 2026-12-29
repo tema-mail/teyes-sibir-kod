@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/subaru/brz'
 MARKA, MS, SLUG, IM, RU, ROD = 'Subaru', 'subaru', 'brz', 'BRZ', 'БРЗ', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Subaru BRZ', '/multimedia_teyes/subaru/brz')
 USIL = ''
 USTANOVKA = ('brz-kuzov', 'Белая Subaru BRZ в цехе Teyes Sibir')

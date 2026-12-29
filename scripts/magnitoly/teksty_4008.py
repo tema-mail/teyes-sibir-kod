@@ -4,7 +4,7 @@ K = '/services/installation_teyes/peugeot/4008'
 MARKA, MS, SLUG, IM, RU, ROD = 'Peugeot', 'peugeot', '4008', 'Peugeot 4008', 'Пежо 4008', 'm'
 USIL = ''
 USTANOVKA = ('4008-kamera', 'Камера заднего вида, которую мастера Teyes Sibir поставили на Peugeot 4008')
-DOPY = {'kamera': '4008-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': '4008-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

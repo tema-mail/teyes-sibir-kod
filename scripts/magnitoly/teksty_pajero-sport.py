@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/mitsubishi/pajero-sport'
 MARKA, MS, SLUG, IM, RU, ROD = 'Mitsubishi', 'mitsubishi', 'pajero-sport', 'Pajero Sport', 'Паджеро Спорт', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 STATYA = ('Статья: мультимедиа в Mitsubishi Pajero Sport', '/multimedia_teyes/mitsubishi/pajero-sport')
 

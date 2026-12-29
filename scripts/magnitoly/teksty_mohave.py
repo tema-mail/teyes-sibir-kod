@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Kia', 'kia', 'mohave', 'Mohave', 'Киа Мох�
 USIL = ''   # усилитель у части машин есть, марка в источниках не названа
 STATYA = ('Статья: мультимедиа в Kia Mohave', '/multimedia_teyes/kia/mohave')
 USTANOVKA = ('mohave-salon', 'Kia Mohave в цехе: руль в чехле, Teyes уже включён')
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

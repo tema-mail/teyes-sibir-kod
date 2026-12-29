@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Mitsubishi', 'mitsubishi', 'outlander', 'Outland
 STATYA = ('Статья: мультимедиа в Mitsubishi Outlander', '/multimedia_teyes/mitsubishi/outlander')
 USIL = {'': 'Rockford Fosgate'}   # база: Rockford подтверждён только у Outlander 2, на страницах 1 и 3 кузова не упоминаем
 USTANOVKA = ('outlander-3-ekran', 'Teyes CC3L в Mitsubishi Outlander: проверяем камеру заднего вида')
-DOPY = {'kamera': 'outlander-3-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'outlander-3-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

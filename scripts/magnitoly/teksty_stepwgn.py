@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'stepwgn', 'Stepwgn', 'Степ
 STATYA = ('Статья: мультимедиа в Honda Stepwgn', '/multimedia_teyes/honda/honda_stepwgn')
 USIL = ''   # база: штатного усилителя у Stepwgn не нашли
 USTANOVKA = ('o-stepwgn', 'Большой экран Teyes в Honda Stepwgn Spada, фото владельца')
-DOPY = {'kamera': 'c55-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

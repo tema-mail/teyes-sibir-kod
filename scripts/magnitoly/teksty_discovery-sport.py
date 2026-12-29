@@ -3,7 +3,7 @@ from zagotovka import dopisat
 K = '/services/installation_teyes/landrover/discovery-sport'
 MARKA, MS, SLUG, IM, RU, ROD = 'Land Rover', 'landrover', 'discovery-sport', 'Discovery Sport', 'Ленд Ровер Дискавери Спорт', 'm'
 USIL = ''
-DOPY = {'kamera': 'discovery-4-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'discovery-4-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

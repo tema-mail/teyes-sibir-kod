@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'odyssey', 'Odyssey', 'Одис
 STATYA = ('Статья: мультимедиа в Honda Odyssey', '/multimedia_teyes/honda/odyssey')
 USIL = ''   # про штатный усилитель у Odyssey ничего не известно
 USTANOVKA = ('freed-2-kamera', 'Проверка задней камеры в праворульном минивэне Honda Freed')
-DOPY = {'kamera': 'freed-2-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'freed-2-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

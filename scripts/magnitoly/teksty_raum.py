@@ -4,7 +4,7 @@ K = '/services/installation_teyes/toyota/raum'
 MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'raum', 'Raum', 'Раум', 'm'
 USIL = ''   # базы подбора по модели нет
 USTANOVKA = ('raum-salon', 'Toyota Raum после установки Teyes, вид с пассажирского места')
-DOPY = {'kamera': 'raum-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'raum-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

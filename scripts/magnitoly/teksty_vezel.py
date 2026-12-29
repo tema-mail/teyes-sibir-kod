@@ -6,7 +6,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'vezel', 'Vezel', 'Везел',
 STATYA = ('Статья: мультимедиа в Honda Vezel', '/multimedia_teyes/honda/honda_vezel')
 USIL = ''
 USTANOVKA = ('vezel-kamera', 'Проверка камеры заднего вида на экране Teyes в Honda Vezel')
-DOPY = {'kamera': 'vezel-cc3l-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'vezel-cc3l-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

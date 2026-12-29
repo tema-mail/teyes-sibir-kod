@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/toyota/avalon'
 MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'avalon', 'Avalon', 'Авалон', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''   # база: JBL на Avalon ни для одного кузова не подтверждён
 
 

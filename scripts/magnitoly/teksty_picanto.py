@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Kia', 'kia', 'picanto', 'Picanto', 'Киа Пи�
 USIL = ''   # в базе усилитель не подтверждён
 STATYA = ('Статья: мультимедиа в Kia Picanto', '/multimedia_teyes/kia/picanto')
 USTANOVKA = ('picanto-4-ruchka', 'Камера в нише ручки багажника Kia Morning')
-DOPY = {'kamera': 'picanto-4-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'picanto-4-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

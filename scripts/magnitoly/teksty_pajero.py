@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Mitsubishi', 'mitsubishi', 'pajero', 'Pajero', '
 STATYA = ('Статья: мультимедиа в Mitsubishi Pajero', '/multimedia_teyes/mitsubishi/pajero')
 USIL = {'': 'Rockford Fosgate', '4': 'Rockford Fosgate'}   # база: у Pajero 2 такого усилителя не нашли
 USTANOVKA = ('pajero-4-salon', 'Teyes CC3 2K в Mitsubishi Pajero 4 после установки')
-DOPY = {'kamera': 'outlander-3-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'outlander-3-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

@@ -3,7 +3,7 @@ from zagotovka import dopisat
 K = '/services/installation_teyes/dodge/caliber'
 MARKA, MS, SLUG, IM, RU, ROD = 'Dodge', 'dodge', 'caliber', 'Caliber', 'Додж Калибр', 'm'
 USIL = ''
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

@@ -4,7 +4,7 @@ K = '/services/installation_teyes/chevrolet/tahoe'
 MARKA, MS, SLUG, IM, RU, ROD = 'Chevrolet', 'chevrolet', 'tahoe', 'Tahoe', 'Шевроле Тахо', 'm'
 USIL = ''
 USTANOVKA = ('tahoe-salon', 'Teyes CC3 2K над климатом Chevrolet Tahoe после установки')
-DOPY = {'kamera': 'tahoe-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'tahoe-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

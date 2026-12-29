@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/mercedes/s-class'
 MARKA, MS, SLUG, IM, RU, ROD = 'Mercedes-Benz', 'mercedes', 's-class', 'S-Class', 'Мерседес S-класс', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Mercedes S-Class', '/multimedia_teyes/mercedes/s-class')
 USIL = ''   # в базе премиум-звук W220 – «не подтверждено», поэтому марку не называем
 

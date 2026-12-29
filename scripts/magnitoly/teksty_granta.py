@@ -4,7 +4,7 @@ K = '/services/installation_teyes/lada/granta'
 MARKA, MS, SLUG, IM, RU, ROD = 'Lada', 'lada', 'granta', 'Granta', 'Гранта', 'f'
 USIL = ''
 USTANOVKA = ('granta-logan', 'Teyes CC3 2K в панели Renault Logan 2 после установки')
-DOPY = {'kamera': 'granta-logan-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'granta-logan-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

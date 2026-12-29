@@ -4,7 +4,7 @@ K = '/services/installation_teyes/lexus/ct'
 MARKA, MS, SLUG, IM, RU, ROD = 'Lexus', 'lexus', 'ct', 'CT', 'Лексус СТ', 'm'
 STATYA = ('Статья: мультимедиа в Lexus CT', '/multimedia_teyes/lexus/ct')
 USIL = ''   # в базе про усилитель CT ничего нет
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

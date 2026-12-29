@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/geely/coolray'
 MARKA, MS, SLUG, IM, RU, ROD = 'Geely', 'geely', 'coolray', 'Coolray', 'Джили Кулрей', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 USTANOVKA = ('coolray-konsol', 'Консоль Geely Coolray с установленным Teyes CC4')
 

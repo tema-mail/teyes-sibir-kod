@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/daihatsu/taft'
 MARKA, MS, SLUG, IM, RU, ROD = 'Daihatsu', 'daihatsu', 'taft', 'Taft', 'Дайхатсу Тафт', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 USTANOVKA = ('taft-speredi', 'Песочный Daihatsu Taft в цехе Teyes Sibir')
 

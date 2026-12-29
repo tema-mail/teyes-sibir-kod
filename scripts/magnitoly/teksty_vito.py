@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/mercedes/vito'
 MARKA, MS, SLUG, IM, RU, ROD = 'Mercedes-Benz', 'mercedes', 'vito', 'Vito', 'Мерседес Вито', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Mercedes Vito и V-Class', '/multimedia_teyes/mercedes/vito-v-class')
 USIL = ''
 

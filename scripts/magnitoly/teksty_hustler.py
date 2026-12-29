@@ -4,7 +4,7 @@ K = '/services/installation_teyes/suzuki/hustler'
 MARKA, MS, SLUG, IM, RU, ROD = 'Suzuki', 'suzuki', 'hustler', 'Hustler', 'Хастлер', 'm'
 STATYA = ('Статья: мультимедиа в Suzuki Hustler', '/multimedia_teyes/suzuki/hustler')
 USIL = ''   # сведений об усилителе нет
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

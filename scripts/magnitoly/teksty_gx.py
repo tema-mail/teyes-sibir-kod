@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Lexus', 'lexus', 'gx', 'GX', 'Лексус GX', 
 STATYA = ('Статья: мультимедиа в Lexus GX 470', '/multimedia_teyes/lexus/gx-470')
 USIL = 'Mark Levinson'
 USTANOVKA = ('gx-470-do', 'Консоль Lexus GX 470 перед заменой: магнитола LEXUS с кассетой')
-DOPY = {'kamera': 'gx-470-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'gx-470-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

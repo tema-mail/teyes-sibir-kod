@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/skoda/fabia'
 MARKA, MS, SLUG, IM, RU, ROD = 'Skoda', 'skoda', 'fabia', 'Fabia', 'Шкода Фабия', 'f'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 BEZ_GODA = (2007, 2014)   # общая карточка Octavia/Fabia 2: по базе Fabia 2 – 2007–2014
 

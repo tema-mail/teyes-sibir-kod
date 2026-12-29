@@ -4,7 +4,7 @@ K = '/services/installation_teyes/kia/k3'
 MARKA, MS, SLUG, IM, RU, ROD = 'Kia', 'kia', 'k3', 'K3', 'Киа К3', 'm'
 USIL = ''
 USTANOVKA = ('k3-lux', 'Широкий Teyes LUX ONE за рулём Kia с панелью как у K3')
-DOPY = {'kamera': 'c55-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

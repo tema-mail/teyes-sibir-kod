@@ -4,7 +4,7 @@ K = '/services/installation_teyes/lada/vesta'
 MARKA, MS, SLUG, IM, RU, ROD = 'Lada', 'lada', 'vesta', 'Vesta', 'Веста', 'f'
 USIL = ''
 USTANOVKA = ('vesta-ng-salon', 'Включённый Teyes CC4L на панели Lada Vesta NG')
-DOPY = {'kamera': 'vesta-ng-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'vesta-ng-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

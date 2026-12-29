@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Kia', 'kia', 'soul', 'Soul', 'Киа Соул', 
 USIL = ''   # в базе усилитель не подтверждён
 STATYA = ('Статья: мультимедиа в Kia Soul', '/multimedia_teyes/kia/soul')
 USTANOVKA = ('seltos-posle', 'Готовая установка Teyes CC3 2K в салоне Kia Seltos')
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

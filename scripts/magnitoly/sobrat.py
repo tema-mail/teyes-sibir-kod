@@ -269,7 +269,7 @@ class Model:
                 V.sec('mg-raboty', f'Сделали {BL.RABOT}: посмотрите работы на ' + (p.get('raboty_na') or (IM if p.get('raboty_obshchie') or not k else im)), V.raboty(p['raboty']) + BL.raboty_niz(s.T.MARKA, s.works), 'Живые фото из нашего цеха. В каждой работе – что стояло, что поставили и как подключили.'), cta2,
                 BL.otzyvy(p['put'], s.boy), BL.pochemu(IM),
                 V.sec('mg-vazhno', p['vazhno_zag'], V.dva(p['vazhno'])), V.ustanovka(*getattr(s.T, 'USTANOVKA', ('c55-kamera', 'Проверка камеры заднего вида на экране Teyes в Toyota Camry'))),
-                BL.dopy(im, s.sign, getattr(s.T, 'DOPY', {'kamera': 'c55-kamera', '360': 'c55-360-posle'}), s.T.SLUG)]
+                BL.dopy(im, s.sign, getattr(s.T, 'DOPY', {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}), s.T.SLUG)]
         niz = [V.sec('mg-drugie', f'Другой кузов {IM}', s.vybor_kuzova(k)) if k else '', V.faq(p['faq']), V.sec('mg-korotko', f'Магнитола Teyes на {imya}: коротко', V.korotko(fk) + V.ssylki(chips))]
         blok = lambda x, st: f'<div class="tm" data-tm="magnitoly"{st}><div class="tm-w">{"".join(x)}</div></div>'
         return p, STILI + blok(verh, '') + '<!--FORMA-->' + blok(niz, ' style="padding-top:0"')

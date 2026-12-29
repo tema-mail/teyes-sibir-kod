@@ -4,7 +4,7 @@ K = '/services/installation_teyes/suzuki/wagon-r'
 MARKA, MS, SLUG, IM, RU, ROD = 'Suzuki', 'suzuki', 'wagon-r', 'Wagon R', 'Вагон Р', 'm'
 STATYA = ('Статья: мультимедиа в Suzuki Wagon R', '/multimedia_teyes/suzuki/wagon-r')
 USIL = ''   # сведений об усилителе нет
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

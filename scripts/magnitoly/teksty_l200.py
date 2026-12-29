@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/mitsubishi/l200'
 MARKA, MS, SLUG, IM, RU, ROD = 'Mitsubishi', 'mitsubishi', 'l200', 'L200', 'Л200', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 STATYA = ('Статья: мультимедиа в Mitsubishi L200', '/multimedia_teyes/mitsubishi/l200')
 USTANOVKA = ('l200-mashina', 'Чёрный Mitsubishi L200 в цехе Teyes Sibir')

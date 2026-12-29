@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Kia', 'kia', 'sportage', 'Sportage', 'Киа С�
 STATYA = ('Статья: мультимедиа в Kia Sportage', '/multimedia_teyes/kia/sportage')
 USIL = ''
 USTANOVKA = ('sportage-3-cc3', 'Teyes CC3 2K между дефлекторами Kia Sportage 3 после установки')
-DOPY = {'kamera': 'sportage-3-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'sportage-3-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

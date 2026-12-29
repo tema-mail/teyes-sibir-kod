@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/hyundai/accent'
 MARKA, MS, SLUG, IM, RU, ROD = 'Hyundai', 'hyundai', 'accent', 'Accent', 'Хендай Акцент', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Hyundai Accent', '/multimedia_teyes/hyundai/accent')
 USIL = ''
 

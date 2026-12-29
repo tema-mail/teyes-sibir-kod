@@ -4,7 +4,7 @@ K = '/services/installation_teyes/lexus/ls'
 MARKA, MS, SLUG, IM, RU, ROD = 'Lexus', 'lexus', 'ls', 'LS', 'Лексус ЛС', 'm'
 STATYA = ('Статья: мультимедиа в Lexus LS', '/multimedia_teyes/lexus/ls')
 USIL = ''   # в базе про усилитель LS ничего нет
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USTANOVKA = ('ls-salon', 'Lexus LS 430 в цехе: руль в чехле Teyes Sibir, новый экран включён')
 
 

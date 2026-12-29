@@ -4,7 +4,7 @@ K = '/services/installation_teyes/suzuki/s-cross'
 MARKA, MS, SLUG, IM, RU, ROD = 'Suzuki', 'suzuki', 's-cross', 'S-Cross', 'С-Кросс', 'm'
 STATYA = ('Статья: мультимедиа в Suzuki S-Cross', '/multimedia_teyes/suzuki/s-cross')
 USIL = ''   # сведений об усилителе нет
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

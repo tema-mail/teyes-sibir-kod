@@ -4,7 +4,7 @@ K = '/services/installation_teyes/toyota/yaris-cross'
 MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'yaris-cross', 'Yaris Cross', 'Ярис Кросс', 'm'
 USIL = ''   # базы подбора по модели нет
 USTANOVKA = ('yaris-cross-posle', 'Teyes CC3 над ручками климата в Toyota Yaris Cross')
-DOPY = {'kamera': 'yaris-cross-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'yaris-cross-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

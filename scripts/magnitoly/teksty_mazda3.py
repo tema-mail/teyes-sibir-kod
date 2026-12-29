@@ -6,7 +6,7 @@ STATYA = ('Статья: мультимедиа в Mazda Axela', '/multimedia_te
 SIGN = '/services/alarm_installation/mazda/3-axela'
 USIL = 'Bose'
 USTANOVKA = ('mazda3-bl-ekran', 'Экран Teyes CC3 2K в панели Mazda 3 после установки')
-DOPY = {'kamera': 'mazda3-bl-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'mazda3-bl-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

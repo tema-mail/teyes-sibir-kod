@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/citroen/c4'
 MARKA, MS, SLUG, IM, RU, ROD = 'Citroen', 'citroen', 'c4', 'C4', 'Ситроен С4', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 
 

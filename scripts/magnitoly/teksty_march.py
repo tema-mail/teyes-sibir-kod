@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/nissan/march'
 MARKA, MS, SLUG, IM, RU, ROD = 'Nissan', 'nissan', 'march', 'March', 'Марч', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''   # база: усилитель не подтверждён
 
 

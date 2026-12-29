@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Infiniti', 'infiniti', 'g', 'G35', 'Инфини
 USIL = ''   # в базе усилитель не описан
 STATYA = ('Статья: мультимедиа в Infiniti G25', '/multimedia_teyes/infiniti/g25')
 USTANOVKA = ('fx-35-klimat', 'Температура и обдув на экране Teyes, проверка в Infiniti FX35')
-DOPY = {'kamera': 'fx-35-kamera', '360': 'ix35-360-posle', 'alt': {'fx-35-kamera': 'Проверка камеры на Teyes в Infiniti FX35'}}
+DOPY = {'kamera': 'fx-35-kamera', '360': 'land-cruiser-200-360', 'alt': {'fx-35-kamera': 'Проверка камеры на Teyes в Infiniti FX35'}}
 
 
 def kuzov(a, b, p):

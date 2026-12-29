@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Hyundai', 'hyundai', 'santa-fe', 'Santa Fe', 'Х
 STATYA = ('Статья: мультимедиа в Hyundai Santa Fe', '/multimedia_teyes/hyundai/santa-fe')
 USIL = ''
 USTANOVKA = ('santa-fe-3-bolshoy', 'Большой экран Teyes CC4 на панели Hyundai Santa Fe 3')
-DOPY = {'kamera': 'santa-fe-1-posle', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'santa-fe-1-posle', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

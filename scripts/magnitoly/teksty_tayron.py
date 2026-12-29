@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/volkswagen/tayron'
 MARKA, MS, SLUG, IM, RU, ROD = 'Volkswagen', 'volkswagen', 'tayron', 'Tayron', 'Фольксваген Тайрон', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: русификация мультимедиа Volkswagen Tayron', '/multimedia_teyes/volkswagen/tayron')
 USIL = ''
 

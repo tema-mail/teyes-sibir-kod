@@ -4,7 +4,7 @@ K = '/services/installation_teyes/skoda/rapid'
 MARKA, MS, SLUG, IM, RU, ROD = 'Skoda', 'skoda', 'rapid', 'Rapid', 'Шкода Рапид', 'm'
 USIL = ''
 USTANOVKA = ('rapid-2-registrator', 'Регистратор на лобовом стекле Skoda Rapid')
-DOPY = {'kamera': 'rapid-2-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'rapid-2-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

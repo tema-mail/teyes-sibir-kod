@@ -4,7 +4,7 @@ K = '/services/installation_teyes/kia/pegas'
 MARKA, MS, SLUG, IM, RU, ROD = 'Kia', 'kia', 'pegas', 'Pegas', 'Киа Пегас', 'm'
 USIL = ''
 USTANOVKA = ('rio-4-ekran', 'Teyes SPRO Plus над печкой Kia Rio 4, пример установки')
-DOPY = {'kamera': 'picanto-4-kamera', '360': 'ix35-360-posle', 'alt': {'picanto-4-kamera': 'Задняя камера на экране Teyes, проверка в Kia Morning'}}
+DOPY = {'kamera': 'picanto-4-kamera', '360': 'land-cruiser-200-360', 'alt': {'picanto-4-kamera': 'Задняя камера на экране Teyes, проверка в Kia Morning'}}
 
 
 def kuzov(a, b, p):

@@ -4,7 +4,7 @@ K = '/services/installation_teyes/uaz/profi'
 MARKA, MS, SLUG, IM, RU, ROD = 'УАЗ', 'uaz', 'profi', 'Профи', 'УАЗ Профи', 'm'
 USIL = ''
 USTANOVKA = ('profi-do', 'УАЗ Профи в цехе перед работой, руль закрыт чехлом')
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/bmw/7-series'
 MARKA, MS, SLUG, IM, RU, ROD = 'BMW', 'bmw', '7-series', 'BMW 7 Series', 'БМВ 7 серии', 'f'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в BMW 7 Series F01', '/multimedia_teyes/7-series-f01')
 USIL = ''
 

@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/volvo/s80'
 MARKA, MS, SLUG, IM, RU, ROD = 'Volvo', 'volvo', 's80', 'S80', 'Вольво С80', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 USTANOVKA = ('xc60-sboku', 'Салон Volvo XC60 с экраном Teyes, вид от двери')
 

@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/peugeot/408'
 MARKA, MS, SLUG, IM, RU, ROD = 'Peugeot', 'peugeot', '408', 'Peugeot 408', 'Пежо 408', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 
 

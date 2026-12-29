@@ -4,7 +4,7 @@ K = '/services/installation_teyes/kia/optima-k5'
 MARKA, MS, SLUG, IM, RU, ROD = 'Kia', 'kia', 'optima-k5', 'Optima', 'Киа Оптима', 'f'
 USIL = ''
 USTANOVKA = ('optima-3-posle', 'Kia K5 в нашем цехе: Teyes уже в панели, руль закрыт чехлом')
-DOPY = {'kamera': 'c55-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

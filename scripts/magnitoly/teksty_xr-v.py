@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'xr-v', 'XR-V', 'ХР-В', 'm'
 STATYA = ('Статья: мультимедиа в Honda XR-V', '/multimedia_teyes/honda/x-rv')
 USIL = ''   # про штатный усилитель у XR-V ничего не известно
 USTANOVKA = ('xr-v-klimat', 'Экран с камерой и сенсорный климат Honda XR-V после установки')
-DOPY = {'kamera': 'xr-v-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'xr-v-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

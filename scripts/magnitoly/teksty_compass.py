@@ -4,7 +4,7 @@ K = '/services/installation_teyes/jeep/compass'
 MARKA, MS, SLUG, IM, RU, ROD = 'Jeep', 'jeep', 'compass', 'Compass', 'Джип Компас', 'm'
 USIL = ''
 USTANOVKA = ('compass-2-mikrofon', 'Место для микрофона в потолке Jeep Compass при установке Teyes')
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/toyota/vellfire'
 MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'vellfire', 'Vellfire', 'Велфайр', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Toyota Vellfire', '/multimedia_teyes/toyota/vellfire')
 USIL = ''   # в базе усилитель у Vellfire не разобран
 

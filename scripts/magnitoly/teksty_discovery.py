@@ -4,7 +4,7 @@ K = '/services/installation_teyes/landrover/discovery'
 MARKA, MS, SLUG, IM, RU, ROD = 'Land Rover', 'landrover', 'discovery', 'Discovery', 'Ленд Ровер Дискавери', 'm'
 USIL = ''
 USTANOVKA = ('discovery-3-karta', 'Карта на экране Teyes CC4 в Land Rover Discovery 3')
-DOPY = {'kamera': 'discovery-4-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'discovery-4-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

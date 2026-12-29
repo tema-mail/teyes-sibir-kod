@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'tundra', 'Tundra', 'Тунд
 STATYA = ('Статья: мультимедиа в Toyota Tundra', '/multimedia_teyes/toyota/toyota_tundra')
 USIL = ''   # в базе усилитель у Tundra есть, а марка не названа – спрашиваем про него в карточке ниже
 USTANOVKA = ('tundra-2019-ekran', 'Экран Teyes CC3 2K 13 дюймов над крутилками климата в Toyota Tundra')
-DOPY = {'kamera': 'tundra-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'tundra-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Hyundai', 'hyundai', 'tucson', 'Tucson', 'Хен
 STATYA = ('Статья: мультимедиа в Hyundai Tucson', '/multimedia_teyes/hyundai/tucson')
 USIL = ''
 USTANOVKA = ('tucson-1-posle', 'Teyes CC4 Pro под дефлекторами Hyundai Tucson первого поколения')
-DOPY = {'kamera': 'c55-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

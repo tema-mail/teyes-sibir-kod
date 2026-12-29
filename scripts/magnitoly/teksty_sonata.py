@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/hyundai/sonata'
 MARKA, MS, SLUG, IM, RU, ROD = 'Hyundai', 'hyundai', 'sonata', 'Sonata', 'Хендай Соната', 'f'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Hyundai Sonata', '/multimedia_teyes/hyundai/sonata')
 USIL = ''
 USTANOVKA = ('sonata-lf-salon', 'Руль Hyundai Sonata в защитном чехле, справа включённый Teyes')

@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/toyota/bz4x'
 MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'bz4x', 'bZ4X', 'bZ4X', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: русификация Toyota bZ4X', '/multimedia_teyes/toyota/bz4x')
 USIL = ''
 

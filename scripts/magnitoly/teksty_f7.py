@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/haval/f7'
 MARKA, MS, SLUG, IM, RU, ROD = 'Haval', 'haval', 'f7', 'F7', 'Хавал Ф7', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 USTANOVKA = ('f7-chehol', 'Haval F7 в нашем цехе: руль под чехлом, экран Teyes включён')
 

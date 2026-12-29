@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'accord', 'Accord', 'Аккор
 STATYA = ('Статья: мультимедиа в Honda Accord', '/multimedia_teyes/honda/accord')
 USIL = ''   # база: усилитель у Accord не подтверждён
 USTANOVKA = ('accord-8-ekran', 'Teyes LUX ONE над панелью Honda Accord 8 в нашем цехе')
-DOPY = {'kamera': 'c55-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

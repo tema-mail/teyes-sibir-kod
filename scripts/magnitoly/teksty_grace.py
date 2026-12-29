@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'grace', 'Grace', 'Грейс',
 STATYA = ('Статья: мультимедиа в Honda Grace', '/multimedia_teyes/honda/grace')
 USIL = ''
 USTANOVKA = ('grace-rul', 'Проверка Teyes CC3L после установки в праворульном Honda Grace')
-DOPY = {'kamera': 'grace-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'grace-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

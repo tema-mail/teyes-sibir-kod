@@ -4,7 +4,7 @@ K = '/services/installation_teyes/landrover/freelander'
 MARKA, MS, SLUG, IM, RU, ROD = 'Land Rover', 'landrover', 'freelander', 'Freelander', 'Ленд Ровер Фрилендер', 'm'
 USIL = ''
 USTANOVKA = ('freelander-2-ekran', 'Teyes CC4 Pro над кнопкой аварийки в Land Rover Freelander 2')
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

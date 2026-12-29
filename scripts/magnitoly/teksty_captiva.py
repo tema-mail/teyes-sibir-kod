@@ -4,7 +4,7 @@ K = '/services/installation_teyes/chevrolet/captiva'
 MARKA, MS, SLUG, IM, RU, ROD = 'Chevrolet', 'chevrolet', 'captiva', 'Captiva', 'Шевроле Каптива', 'f'
 USIL = ''
 USTANOVKA = ('captiva-panel', 'Меню Teyes CC3 2K в Chevrolet Captiva после установки')
-DOPY = {'kamera': 'captiva-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'captiva-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

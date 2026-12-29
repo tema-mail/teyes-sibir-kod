@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'hilux', 'Hilux', 'Тойот
 STATYA = ('Статья: мультимедиа на Toyota Hilux', '/multimedia_teyes/toyota/hilux')
 USIL = ''   # в базе про штатный усилитель у Hilux ничего нет
 USTANOVKA = ('hilux-an120-posle', 'Teyes CC4 в панели Toyota Hilux 2019 года после установки')
-DOPY = {'kamera': 'hilux-an120-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'hilux-an120-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

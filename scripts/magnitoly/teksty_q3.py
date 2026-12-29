@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/audi/q3'
 MARKA, MS, SLUG, IM, RU, ROD = 'Audi', 'audi', 'q3', 'Q3', 'Ауди Q3', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 USTANOVKA = ('q7-kamera', 'Камера Teyes над номером Audi Q7, соседней модели')
 

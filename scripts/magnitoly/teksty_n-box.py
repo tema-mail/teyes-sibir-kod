@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/honda/n-box'
 MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'n-box', 'N-BOX', 'Н-Бокс', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Honda N-BOX', '/multimedia_teyes/honda/n-box')
 USIL = ''
 

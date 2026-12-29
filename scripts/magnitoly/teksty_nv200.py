@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/nissan/nv200'
 MARKA, MS, SLUG, IM, RU, ROD = 'Nissan', 'nissan', 'nv200', 'NV200', 'НВ200', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''   # база: усилитель не подтверждён
 STATYA = ('Статья: мультимедиа в Nissan NV200', '/multimedia_teyes/nissan/nv200')
 USTANOVKA = ('nv200-ekran', 'Teyes CC4 над ручками печки Nissan NV200 после установки')

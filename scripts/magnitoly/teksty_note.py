@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Nissan', 'nissan', 'note', 'Note', 'Ноут', '
 STATYA = ('Статья: мультимедиа в Nissan Note', '/multimedia_teyes/nissan/note')
 USIL = ''
 USTANOVKA = ('note-cc3l-salon', 'Проверяем Teyes CC3L после сборки панели Nissan Note')
-DOPY = {'kamera': 'note-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'note-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

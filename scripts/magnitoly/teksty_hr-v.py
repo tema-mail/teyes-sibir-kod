@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/honda/hr-v'
 MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'hr-v', 'HR-V', 'HR-V', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 
 

@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Kia', 'kia', 'carens', 'Carens', 'Киа Кар�
 USIL = ''
 STATYA = ('Статья: мультимедиа в Kia Carens', '/multimedia_teyes/kia/carens')
 USTANOVKA = ('sorento-2-posle', 'Teyes CC3L на панели Kia Sorento 2, пример установки')
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

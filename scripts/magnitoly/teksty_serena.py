@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Nissan', 'nissan', 'serena', 'Serena', 'Сере
 USIL = ''   # база: усилитель не подтверждён ни для одной ветки
 STATYA = ('Статья: мультимедиа в Nissan Serena', '/multimedia_teyes/nissan/serena')
 USTANOVKA = ('serena-c27-kuzov', 'Белая Nissan Serena C27 e-POWER в цехе Teyes Sibir')
-DOPY = {'kamera': 'serena-c25-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'serena-c25-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

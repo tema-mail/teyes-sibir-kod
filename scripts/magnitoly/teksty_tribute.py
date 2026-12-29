@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/mazda/tribute'
 MARKA, MS, SLUG, IM, RU, ROD = 'Mazda', 'mazda', 'tribute', 'Tribute', 'Трибьют', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''   # база: усилитель не установлен
 STATYA = ('Статья: мультимедиа в Mazda Tribute', '/multimedia_teyes/mazda/tribute')
 

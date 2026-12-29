@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Kia', 'kia', 'rio', 'Rio', 'Рио', 'm'
 USIL = ''
 STATYA = ('Статья: мультимедиа в Kia Rio', '/multimedia_teyes/kia/rio')
 USTANOVKA = ('rio-4-spro', 'Teyes SPRO Plus в салоне Kia Rio 4 сразу после установки')
-DOPY = {'kamera': 'rio-morning-posle', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'rio-morning-posle', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

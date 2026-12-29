@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/mazda/mpv'
 MARKA, MS, SLUG, IM, RU, ROD = 'Mazda', 'mazda', 'mpv', 'MPV', 'МПВ', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''   # база: усилитель не установлен
 STATYA = ('Статья: мультимедиа в Mazda MPV', '/multimedia_teyes/mazda/mpv')
 

@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/mazda/familia-323'
 MARKA, MS, SLUG, IM, RU, ROD = 'Mazda', 'mazda', 'familia-323', 'Familia', 'Фамилия', 'f'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''   # база: усилитель не установлен
 STATYA = ('Статья: мультимедиа в Mazda Familia', '/multimedia_teyes/mazda/familia')
 

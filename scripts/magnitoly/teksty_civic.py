@@ -4,7 +4,7 @@ K = '/services/installation_teyes/honda/civic'
 MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'civic', 'Civic', 'Цивик', 'm'
 USIL = ''   # про штатный усилитель у Civic ничего не известно
 USTANOVKA = ('civic-10-kamera', 'Проверка камеры заднего вида Teyes в праворульном Honda Civic 10')
-DOPY = {'kamera': 'civic-10-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'civic-10-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

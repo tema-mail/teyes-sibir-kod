@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Subaru', 'subaru', 'legacy', 'Legacy', 'Лега
 STATYA = ('Статья: мультимедиа в Legacy', '/multimedia_teyes/subaru/legacy')
 USIL = ''   # база: марка усилителя у Legacy не подтверждена
 USTANOVKA = ('legacy-2006-posle', 'Teyes CC4 Pro работает в Subaru Legacy 2006 года сразу после установки')
-DOPY = {'kamera': 'legacy-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'legacy-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

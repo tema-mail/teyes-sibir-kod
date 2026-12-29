@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Subaru', 'subaru', 'levorg', 'Levorg', 'Лево
 STATYA = ('Статья: мультимедиа в Levorg', '/multimedia_teyes/subaru/levorg')
 USIL = ''   # база: усилитель у Levorg не подтверждён
 USTANOVKA = ('levorg-12-salon', 'Праворульный Subaru Levorg после установки широкого экрана Teyes')
-DOPY = {'kamera': 'levorg-12-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'levorg-12-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

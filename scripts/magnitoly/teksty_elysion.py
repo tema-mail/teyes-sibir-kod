@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/honda/elysion'
 MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'elysion', 'Elysion', 'Элизион', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Honda Elysion', '/multimedia_teyes/honda/elysion')
 USIL = ''
 

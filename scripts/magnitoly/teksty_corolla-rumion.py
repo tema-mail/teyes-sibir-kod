@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/toyota/corolla-rumion'
 MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'corolla-rumion', 'Corolla Rumion', 'Королла Румион', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''   # базы подбора по модели нет
 
 

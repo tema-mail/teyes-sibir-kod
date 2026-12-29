@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/chery/tiggo-7'
 MARKA, MS, SLUG, IM, RU, ROD = 'Chery', 'chery', 'tiggo-7', 'Tiggo 7', 'Чери Тигго 7', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 
 

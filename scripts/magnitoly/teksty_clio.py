@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/renault/clio'
 MARKA, MS, SLUG, IM, RU, ROD = 'Renault', 'renault', 'clio', 'Clio', 'Рено Клио', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 
 

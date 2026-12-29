@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Mitsubishi', 'mitsubishi', 'lancer', 'Lancer', '
 STATYA = ('Статья: мультимедиа в Mitsubishi Lancer', '/multimedia_teyes/mitsubishi/lancer')
 USIL = ''   # усилитель у Lancer 10 бывает (карточки CC3L), но марка в базе не подтверждена
 USTANOVKA = ('lancer-x-mikrofon', 'Прокладка микрофона через потолочный плафон Mitsubishi Lancer 10')
-DOPY = {'kamera': 'lancer-x-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'lancer-x-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

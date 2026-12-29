@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'crown', 'Crown', 'Краун
 USIL = ''   # в базе штатный усилитель не описан
 STATYA = ('Статья: мультимедиа в Toyota Crown', '/multimedia_teyes/toyota/toyotacrown')
 USTANOVKA = ('crown-180-salon', 'Салон Toyota Crown 180 после установки Teyes')
-DOPY = {'kamera': 'crown-180-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'crown-180-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

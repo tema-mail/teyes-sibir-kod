@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/honda/domani'
 MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'domani', 'Domani', 'Домани', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 USTANOVKA = ('domani-posle', 'Honda Domani в нашем цехе: Teyes CC3L включён, руль под чехлом')
 

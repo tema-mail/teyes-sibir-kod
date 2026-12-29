@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Nissan', 'nissan', 'leaf', 'Leaf', 'Лиф', 'm'
 USIL = ''   # база: про усилитель ничего нет
 STATYA = ('Статья: мультимедиа в Nissan Leaf', '/multimedia_teyes/nissan/leaf')
 USTANOVKA = ('leaf-ze0-ekran', 'Экран Teyes CC3L под дефлекторами и аварийкой в Nissan Leaf ZE0')
-DOPY = {'kamera': 'leaf-ze0-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'leaf-ze0-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

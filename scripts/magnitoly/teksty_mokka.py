@@ -4,7 +4,7 @@ K = '/services/installation_teyes/opel/mokka'
 MARKA, MS, SLUG, IM, RU, ROD = 'Opel', 'opel', 'mokka', 'Mokka', 'Опель Мокка', 'f'
 USIL = ''
 USTANOVKA = ('mokka-klimat', 'Температура климата поверх карты на Teyes в Opel Mokka')
-DOPY = {'kamera': 'mokka-kamera-ekran', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'mokka-kamera-ekran', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/lada/kalina'
 MARKA, MS, SLUG, IM, RU, ROD = 'Lada', 'lada', 'kalina', 'Kalina', 'Калина', 'f'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 
 

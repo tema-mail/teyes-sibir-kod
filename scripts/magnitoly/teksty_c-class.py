@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/mercedes/c-class'
 MARKA, MS, SLUG, IM, RU, ROD = 'Mercedes-Benz', 'mercedes', 'c-class', 'C-Class', 'Мерседес С-класс', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Mercedes C-Class', '/multimedia_teyes/mercedes/c-class')
 USIL = ''
 

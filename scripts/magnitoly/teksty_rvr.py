@@ -2,7 +2,7 @@
 from zagotovka import dopisat, usilitel
 K = '/services/installation_teyes/mitsubishi/rvr'
 MARKA, MS, SLUG, IM, RU, ROD = 'Mitsubishi', 'mitsubishi', 'rvr', 'RVR', 'РВР', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = 'Rockford Fosgate'
 
 

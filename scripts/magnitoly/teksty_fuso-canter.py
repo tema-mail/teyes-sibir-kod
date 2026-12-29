@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/mitsubishi/fuso-canter'
 MARKA, MS, SLUG, IM, RU, ROD = 'Mitsubishi', 'mitsubishi', 'fuso-canter', 'Fuso Canter', 'Фусо Кантер', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 USTANOVKA = ('fuso-canter-panel', 'Кабина Mitsubishi Fuso Canter с установленным Teyes CC4 Pro')
 

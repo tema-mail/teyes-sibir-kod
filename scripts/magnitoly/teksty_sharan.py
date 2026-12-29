@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/volkswagen/sharan'
 MARKA, MS, SLUG, IM, RU, ROD = 'Volkswagen', 'volkswagen', 'sharan', 'Sharan', 'Фольксваген Шаран', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 BEZ_GODA = (2010, 2015)   # общая карточка Bora/Golf 6/…/Sharan: в базе у Sharan один кузов, 2010–2015
 

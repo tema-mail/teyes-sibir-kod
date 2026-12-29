@@ -4,7 +4,7 @@ K = '/services/installation_teyes/audi/q5'
 MARKA, MS, SLUG, IM, RU, ROD = 'Audi', 'audi', 'q5', 'Q5', 'Ауди Q5', 'm'
 USIL = ''
 USTANOVKA = ('q5-8r-kamera', 'Проверка камеры на экране Teyes в Audi Q5')
-DOPY = {'kamera': 'q5-8r-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'q5-8r-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

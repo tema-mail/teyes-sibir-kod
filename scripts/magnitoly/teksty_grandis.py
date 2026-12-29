@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/mitsubishi/grandis'
 MARKA, MS, SLUG, IM, RU, ROD = 'Mitsubishi', 'mitsubishi', 'grandis', 'Grandis', 'Грандис', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 STATYA = ('Статья: мультимедиа в Mitsubishi Grandis', '/multimedia_teyes/mitsubishi/grandis')
 

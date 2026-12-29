@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'stream', 'Stream', 'Стрим
 STATYA = ('Статья: мультимедиа в Honda Stream', '/multimedia_teyes/honda/stream')
 USIL = ''   # про штатный усилитель у Stream ничего не известно
 USTANOVKA = ('stream-2-ekran', 'Проверка радио и приложений на Teyes в Honda Stream после установки')
-DOPY = {'kamera': 'freed-2-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'freed-2-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

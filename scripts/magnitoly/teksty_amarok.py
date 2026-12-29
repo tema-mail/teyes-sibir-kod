@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/volkswagen/amarok'
 MARKA, MS, SLUG, IM, RU, ROD = 'Volkswagen', 'volkswagen', 'amarok', 'Amarok', 'Фольксваген Амарок', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Volkswagen Amarok', '/multimedia_teyes/volkswagen/amarok')
 USIL = ''
 

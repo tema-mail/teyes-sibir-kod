@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Nissan', 'nissan', 'x-trail', 'X-Trail', 'Х-Т�
 USIL = 'Bose'
 STATYA = ('Статья: мультимедиа в Nissan X-Trail', '/multimedia_teyes/nissan/x-trail')
 USTANOVKA = ('x-trail-t32-posle', 'Teyes CC4 Pro в панели Nissan X-Trail T32 после установки')
-DOPY = {'kamera': 'x-trail-t30-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'x-trail-t30-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

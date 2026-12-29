@@ -4,7 +4,7 @@ K = '/services/installation_teyes/renault/logan'
 MARKA, MS, SLUG, IM, RU, ROD = 'Renault', 'renault', 'logan', 'Logan', 'Рено Логан', 'm'
 USIL = ''
 USTANOVKA = ('logan-2-salon', 'Салон Renault Logan 2 с экраном Teyes после сборки')
-DOPY = {'kamera': 'logan-2-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'logan-2-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Hyundai', 'hyundai', 'creta', 'Creta', 'Хенд
 STATYA = ('Статья: мультимедиа в Hyundai Creta', '/multimedia_teyes/hyundai/creta')
 USIL = ''
 USTANOVKA = ('creta-1-posle', 'Hyundai Creta: Teyes в панели, на экране картинка с камеры')
-DOPY = {'kamera': 'creta-1-pro-posle', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'creta-1-pro-posle', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

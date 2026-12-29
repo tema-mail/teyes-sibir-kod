@@ -4,7 +4,7 @@ K = '/services/installation_teyes/skoda/superb'
 MARKA, MS, SLUG, IM, RU, ROD = 'Skoda', 'skoda', 'superb', 'Superb', 'Шкода Суперб', 'm'
 USIL = ''
 USTANOVKA = ('superb-3r-kamera', 'Камера в штатном месте под ручкой багажника Skoda Superb')
-DOPY = {'kamera': 'superb-3r-ekran', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'superb-3r-ekran', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

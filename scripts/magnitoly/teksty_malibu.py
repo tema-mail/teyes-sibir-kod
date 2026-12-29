@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/chevrolet/malibu'
 MARKA, MS, SLUG, IM, RU, ROD = 'Chevrolet', 'chevrolet', 'malibu', 'Malibu', 'Шевроле Малибу', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 
 

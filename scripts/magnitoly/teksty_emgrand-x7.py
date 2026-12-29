@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/geely/emgrand-x7'
 MARKA, MS, SLUG, IM, RU, ROD = 'Geely', 'geely', 'emgrand-x7', 'Emgrand X7', 'Джили Эмгранд Х7', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 USTANOVKA = ('emgrand-x7-salon', 'Салон Geely Emgrand X7 после установки Teyes CC3 2K')
 

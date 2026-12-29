@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/nissan/cube'
 MARKA, MS, SLUG, IM, RU, ROD = 'Nissan', 'nissan', 'cube', 'Cube', 'Куб', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 USIL = ''
 STATYA = ('Статья: мультимедиа в Nissan Cube', '/multimedia_teyes/nissan/cube')
 

@@ -4,7 +4,7 @@ K = '/services/installation_teyes/honda/n-wgn'
 MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'n-wgn', 'N-WGN', 'N-WGN', 'm'
 USIL = ''
 USTANOVKA = ('n-wgn-2-salon', 'Teyes CC3 2K в светлом салоне Honda N-WGN, руль под чехлом')
-DOPY = {'kamera': 'n-wgn-2-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'n-wgn-2-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

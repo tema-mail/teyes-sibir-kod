@@ -3,7 +3,7 @@ from zagotovka import dopisat
 K = '/services/installation_teyes/lexus/nx'
 MARKA, MS, SLUG, IM, RU, ROD = 'Lexus', 'lexus', 'nx', 'NX', 'Лексус НХ', 'm'
 USIL = ''   # сведений об усилителе нет
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

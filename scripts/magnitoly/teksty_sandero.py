@@ -4,7 +4,7 @@ K = '/services/installation_teyes/renault/sandero'
 MARKA, MS, SLUG, IM, RU, ROD = 'Renault', 'renault', 'sandero', 'Sandero', 'Рено Сандеро', 'm'
 USIL = ''
 USTANOVKA = ('sandero-2-ekran', 'Экран Teyes CC3L над ручками печки в Renault Sandero Stepway')
-DOPY = {'kamera': 'sandero-2-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'sandero-2-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

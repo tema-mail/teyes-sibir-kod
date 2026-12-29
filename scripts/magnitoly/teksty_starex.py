@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Hyundai', 'hyundai', 'starex', 'Starex', 'Хен
 STATYA = ('Статья: мультимедиа в Hyundai Grand Starex', '/multimedia_teyes/hyundai/grand-starex')
 USIL = ''
 USTANOVKA = ('starex-h1-posle', 'Hyundai H-1 с Teyes CC4: экран между вертикальными дефлекторами')
-DOPY = {'kamera': 'starex-h1-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'starex-h1-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

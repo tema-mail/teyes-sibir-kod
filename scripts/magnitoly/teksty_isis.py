@@ -4,7 +4,7 @@ K = '/services/installation_teyes/toyota/isis'
 MARKA, MS, SLUG, IM, RU, ROD = 'Toyota', 'toyota', 'isis', 'Isis', 'Исис', 'm'
 USIL = ''   # в базе усилитель у Isis не разобран
 USTANOVKA = ('isis-ekran', 'Teyes CC3 между дефлекторами Toyota Isis, снизу родной климат')
-DOPY = {'kamera': 'isis-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'isis-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

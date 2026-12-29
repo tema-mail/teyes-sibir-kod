@@ -2,7 +2,7 @@
 from zagotovka import dopisat
 K = '/services/installation_teyes/honda/jade'
 MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'jade', 'Jade', 'Джейд', 'm'
-DOPY = {'kamera': 'c55-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'c55-kamera', '360': 'land-cruiser-200-360'}
 STATYA = ('Статья: мультимедиа в Honda Jade', '/multimedia_teyes/honda/jade')
 USIL = ''
 

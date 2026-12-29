@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Subaru', 'subaru', 'xv', 'XV', 'ХВ', 'm'
 STATYA = ('Статья: мультимедиа в Subaru XV', '/multimedia_teyes/subaru/xv')
 USIL = ''   # в базе про усилитель ничего нет
 USTANOVKA = ('xv-2-registrator', 'Видеорегистратор за зеркалом Subaru XV, установлен вместе с магнитолой')
-DOPY = {'kamera': 'xv-2-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'xv-2-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

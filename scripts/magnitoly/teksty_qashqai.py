@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Nissan', 'nissan', 'qashqai', 'Qashqai', 'Каш
 USIL = 'Bose'
 STATYA = ('Статья: мультимедиа в Nissan Qashqai', '/multimedia_teyes/nissan/qashqai')
 USTANOVKA = ('qashqai-j10-salon', 'Салон Nissan Qashqai J10 после установки Teyes, на экране камера заднего вида')
-DOPY = {'kamera': 'qashqai-j10-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'qashqai-j10-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

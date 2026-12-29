@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Hyundai', 'hyundai', 'ix35', 'ix35', 'Хенда
 STATYA = ('Статья: мультимедиа в Hyundai ix35', '/multimedia_teyes/hyundai/ix35')
 USIL = ''
 USTANOVKA = ('ix35-2k-posle', 'Teyes CC3 2K в рамке с козырьком, салон Hyundai ix35')
-DOPY = {'kamera': 'ix35-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'ix35-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

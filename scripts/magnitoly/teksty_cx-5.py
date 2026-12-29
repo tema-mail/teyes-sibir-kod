@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Mazda', 'mazda', 'cx-5', 'CX-5', 'СХ-5', 'f'
 STATYA = ('Статья: мультимедиа в Mazda CX-5', '/multimedia_teyes/mazda/cx-5')
 USIL = ''   # база: штатный усилитель не установлен
 USTANOVKA = ('cx-5-1-salon', 'Включённая Teyes в Mazda CX-5: проверяем экран перед выдачей машины')
-DOPY = {'kamera': 'cx-5-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'cx-5-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

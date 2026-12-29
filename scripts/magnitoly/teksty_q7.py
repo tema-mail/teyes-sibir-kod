@@ -4,7 +4,7 @@ K = '/services/installation_teyes/audi/q7'
 MARKA, MS, SLUG, IM, RU, ROD = 'Audi', 'audi', 'q7', 'Q7', 'Ауди Q7', 'm'
 USIL = 'Bose'
 USTANOVKA = ('q7-kamera', 'Камера заднего вида над номером Audi Q7')
-DOPY = {'kamera': 'q7-kamera', '360': 'ix35-360-posle', 'alt': {'q7-kamera': 'Камера, которую поставили на Audi Q7'}}
+DOPY = {'kamera': 'q7-kamera', '360': 'land-cruiser-200-360', 'alt': {'q7-kamera': 'Камера, которую поставили на Audi Q7'}}
 
 
 def kuzov(a, b, p):

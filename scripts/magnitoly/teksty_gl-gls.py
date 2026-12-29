@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Mercedes-Benz', 'mercedes', 'gl-gls', 'GL', 'М�
 STATYA = ('Статья: мультимедиа в Mercedes X166', '/multimedia_teyes/mercedes/x166')
 USIL = ''
 USTANOVKA = ('gl-gls-x164-snaruzhi', 'Чёрный Mercedes GL 500 в цехе Teyes Sibir')
-DOPY = {'kamera': 'gl-gls-x164-kamera', '360': 'ix35-360-posle'}
+DOPY = {'kamera': 'gl-gls-x164-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):

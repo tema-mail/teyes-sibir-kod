@@ -5,7 +5,7 @@ MARKA, MS, SLUG, IM, RU, ROD = 'Honda', 'honda', 'shuttle', 'Shuttle', 'Шатт
 STATYA = ('Статья: мультимедиа в Honda Shuttle', '/multimedia_teyes/honda/honda_shuttle')
 USIL = ''   # про штатный усилитель у Shuttle ничего не известно
 USTANOVKA = ('shuttle-kamera', 'Родная камера Honda Shuttle на экране Teyes CC3L')
-DOPY = {'kamera': 'shuttle-kamera', '360': 'c55-360-posle'}
+DOPY = {'kamera': 'shuttle-kamera', '360': 'land-cruiser-200-360'}
 
 
 def kuzov(a, b, p):
