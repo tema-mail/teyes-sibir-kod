@@ -28,7 +28,7 @@
   {
    "put": "/store/catalog/lexus/teyes-cc3l-f1-lexus-rx300-xu10-1997-2003",
    "imya": "Штатная магнитола Teyes CC3L F1 Lexus RX300 XU10 1997 - 2003",
-   "cena": 31600,
+   "cena": 30000,
    "ot": false,
    "est": true,
    "pam": "4/32 ГБ",
@@ -40,7 +40,7 @@
   {
    "put": "/store/catalog/lexus/teyes-cc3l-f2-lexus-rx300-xu10-1997-2003",
    "imya": "Штатная магнитола Teyes CC3L F2 Lexus RX300 XU10 1997 - 2003",
-   "cena": 37200,
+   "cena": 34200,
    "ot": false,
    "est": true,
    "pam": "4/32 ГБ",
@@ -52,7 +52,7 @@
   {
    "put": "/store/catalog/lexus/teyes-cc3l-lexus-rx200t-rx300-rx350-rx350l-rx450h-rx450hl-al20-iv-2020-2021",
    "imya": "Штатная магнитола Teyes CC3L Lexus RX200t RX300 RX350 RX350l RX450h RX450hl AL20 IV 2020 - 2021",
-   "cena": 41200,
+   "cena": 41900,
    "ot": false,
    "est": true,
    "pam": "4/32 ГБ",
@@ -98,7 +98,7 @@
   {
    "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-a",
    "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-A",
-   "cena": 54650,
+   "cena": 57900,
    "ot": true,
    "est": true,
    "pam": "6/64 или 8/128 ГБ",
@@ -122,7 +122,7 @@
   {
    "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-c",
    "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-C",
-   "cena": 60850,
+   "cena": 63500,
    "ot": true,
    "est": true,
    "pam": "6/64 или 8/128 ГБ",
@@ -170,7 +170,7 @@
   {
    "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx450h-4-al20-2015-2024-type-a",
    "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-A",
-   "cena": 54650,
+   "cena": 57900,
    "ot": true,
    "est": true,
    "pam": "6/64 или 8/128 ГБ",
@@ -194,7 +194,7 @@
   {
    "put": "/store/catalog/lexus/teyes-cc4-12-3-lexus-rx450h-4-al20-2015-2024-type-c",
    "imya": "Штатная магнитола Teyes CC4 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-C",
-   "cena": 60850,
+   "cena": 63500,
    "ot": true,
    "est": true,
    "pam": "6/64 или 8/128 ГБ",
@@ -312,7 +312,7 @@
   {
    "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-a",
    "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-A",
-   "cena": 75500,
+   "cena": 73100,
    "ot": true,
    "est": true,
    "pam": "8/128 или 12/256 ГБ",
@@ -336,7 +336,7 @@
   {
    "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx270-3-rx450h-3-al10-2008-2015-type-c",
    "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX270 3 RX450h 3 AL10 (2008-2015) Тип-C",
-   "cena": 81700,
+   "cena": 78700,
    "ot": true,
    "est": true,
    "pam": "8/128 или 12/256 ГБ",
@@ -384,7 +384,7 @@
   {
    "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx450h-4-al20-2015-2024-type-a",
    "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-A",
-   "cena": 75500,
+   "cena": 73100,
    "ot": true,
    "est": true,
    "pam": "8/128 или 12/256 ГБ",
@@ -408,7 +408,7 @@
   {
    "put": "/store/catalog/lexus/teyes-cc4-pro-12-3-lexus-rx450h-4-al20-2015-2024-type-c",
    "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Lexus RX450h 4 AL20 (2015-2024) Тип-C",
-   "cena": 81700,
+   "cena": 78700,
    "ot": true,
    "est": true,
    "pam": "8/128 или 12/256 ГБ",

@@ -40,7 +40,7 @@
   {
    "put": "/store/catalog/volvo/teyes-cc3l-volvo-s60-2000-2004",
    "imya": "Штатная магнитола Teyes CC3L Volvo S60 (2000-2004)",
-   "cena": 27200,
+   "cena": 30000,
    "ot": true,
    "est": true,
    "pam": "4/64 или 4/32 ГБ",
@@ -52,7 +52,7 @@
   {
    "put": "/store/catalog/volvo/teyes-cc3l-volvo-s60-2004-2010",
    "imya": "Штатная магнитола Teyes CC3L Volvo S60 (2004-2010)",
-   "cena": 27800,
+   "cena": 30600,
    "ot": true,
    "est": true,
    "pam": "4/64 или 4/32 ГБ",
@@ -172,7 +172,7 @@
   {
    "put": "/store/catalog/volvo/teyes-cc4l-volvo-s60-y20-2010-2018",
    "imya": "Штатная магнитола Teyes CC4L Volvo S60 Y20 (2010-2018)",
-   "cena": 40300,
+   "cena": 30000,
    "ot": false,
    "est": true,
    "pam": "4/64 ГБ",
@@ -208,7 +208,7 @@
   {
    "put": "/store/catalog/volvo/teyes-cc4l-with-dts-volvo-s60-y20-2010-2018",
    "imya": "Штатная магнитола Teyes CC4L с DTS Volvo S60 Y20 (2010-2018)",
-   "cena": 48000,
+   "cena": 34300,
    "ot": false,
    "est": true,
    "pam": "6/64 ГБ",

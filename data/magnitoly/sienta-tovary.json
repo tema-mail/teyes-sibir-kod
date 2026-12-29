@@ -88,7 +88,7 @@
   {
    "put": "/store/catalog/toyota/teyes-cc3l-toyota-sienta-1-2003-2015",
    "imya": "Штатная магнитола Teyes CC3L Toyota Sienta 1 (2003-2015)",
-   "cena": 26200,
+   "cena": 29000,
    "ot": true,
    "est": true,
    "pam": "4/64 или 4/32 ГБ",
@@ -280,7 +280,7 @@
   {
    "put": "/store/catalog/toyota/teyes-cc4l-toyota-sienta-2-xp170-2015-2022",
    "imya": "Штатная магнитола Teyes CC4L Toyota Sienta 2 XP170 (2015-2022)",
-   "cena": 40200,
+   "cena": 33700,
    "ot": false,
    "est": true,
    "pam": "4/64 ГБ",
@@ -328,7 +328,7 @@
   {
    "put": "/store/catalog/toyota/teyes-cc4l-with-dts-toyota-sienta-2-xp170-2015-2022",
    "imya": "Штатная магнитола Teyes CC4L с DTS Toyota Sienta 2 XP170 (2015-2022)",
-   "cena": 47900,
+   "cena": 36000,
    "ot": false,
    "est": true,
    "pam": "6/64 ГБ",
