@@ -132,7 +132,9 @@ def knopki(a, b):
 
 def hero(p, foto, alt, fk=''):
     kr = ''.join(f'<li><a href="{B}{u.rstrip("/")}/">{e(n)}</a></li>' if u else f'<li aria-current="page">{e(n)}</li>' for n, u in p['kroshki'])
-    return (f'<nav aria-label="Хлебные крошки"><ol class="tm-kr">{kr}</ol></nav><section class="tm-hero tm-c" aria-labelledby="tm-h1"><img src="{B}{FOTO}{foto}.webp" width="1280" height="960" fetchpriority="high" decoding="async" alt="{e(alt)}">'
+    # geroy_y – сдвиг кадра по высоте в %, когда экран Teyes у верхнего края фото и срезается
+    sdvig = f' style="object-position:70% {p["geroy_y"]}%"' if 'geroy_y' in p else ''
+    return (f'<nav aria-label="Хлебные крошки"><ol class="tm-kr">{kr}</ol></nav><section class="tm-hero tm-c" aria-labelledby="tm-h1"><img src="{B}{FOTO}{foto}.webp" width="1280" height="960" fetchpriority="high" decoding="async" alt="{e(alt)}"{sdvig}>'
             f'<div><h1 id="tm-h1">{tip(p["h1"])}</h1><p>{tip(p["lead"])}</p>{fk}{knopki("Узнать точную стоимость", "Прислать фото панели")}</div></section>')
 
 
@@ -144,10 +146,10 @@ def korotko(pary):
     return '<dl class="tm-dl tm-c">' + ''.join(f'<div><dt>{tip(a)}</dt><dd>{tip(b[:1].upper() + b[1:])}</dd></div>' for a, b in pary) + '</dl>'
 
 
-def kuzova(ks):
-    """ks: ссылка, фото, машина с маркой, имя, годы, коротко, цена – карточка как в блоке «Услуги установочного центра»."""
-    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}<small>{g}</small></h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="720" height="450" loading="lazy" decoding="async" alt="{"Экраны Teyes в шоуруме" if f == "s-shourum" else f"Магнитола Teyes на {a}"}"><p>{tip(k)}</p><span class="tm-pr">от{NB}{rub(c)}</span></a>' for u, f, a, n, g, k, c in ks)
-    return f'<div class="tm-k tm-k--m tm-k--{len(ks)}">{li}</div>'
+def kuzova(ks, alt={}, kl=None):
+    """ks: ссылка, фото, машина с маркой, имя, годы, коротко, цена – карточка как в блоке «Услуги установочного центра». alt – подписи кадров, на которых не магнитола; kl – сетка, если не по числу карточек."""
+    li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}<small>{g}</small></h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="720" height="450" loading="lazy" decoding="async" alt="{alt.get(f) or ("Экраны Teyes в шоуруме" if f == "s-shourum" else f"Магнитола Teyes на {a}")}"><p>{tip(k)}</p><span class="tm-pr">от{NB}{rub(c)}</span></a>' for u, f, a, n, g, k, c in ks)
+    return f'<div class="tm-k tm-k--m tm-k--{kl or len(ks)}">{li}</div>'
 
 
 def linejki(ls, im):

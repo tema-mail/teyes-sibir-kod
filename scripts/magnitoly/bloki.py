@@ -113,7 +113,8 @@ def pochemu(im):
 def dopy(imya, sign, foto, slug=''):
     """Подпись кадра говорит, что на нём: модель называем, только если снята она сама."""
     chto = {'Камера заднего вида': 'Картинка с камеры заднего вида на экране Teyes', 'Камеры 360°': 'Обзор 360° вокруг машины на экране Teyes', 'Сигнализация с автозапуском': 'Комплект StarLine S97 GPS: метка, антенна и телефон с приложением', 'Видеорегистратор': 'Салон с экраном Teyes, на который выводят видеорегистратор'}
-    alt = lambda n, f: f'{n} на {imya}' if slug and f.startswith(slug + '-') else chto[n]
+    svoi = foto.get('alt', {})   # кадр → своя подпись: на страницах марок бывает снята сама камера, а не экран
+    alt = lambda n, f: svoi.get(f) or (f'{n} на {imya}' if slug and f.startswith(slug + '-') else chto[n])
     ks = (('/services/camera360', foto['kamera'], 'Камера заднего вида', 'Включили заднюю передачу – видите, что сзади', 'установка', 4500), ('/services/camera360', foto['360'], 'Камеры 360°', 'Вид на машину сверху, четыре камеры по кругу', 'установка с калибровкой', 25000),
           (sign, 'd-signalizaciya', 'Сигнализация с автозапуском', 'StarLine или Pandora, запуск с брелока или телефона', 'комплект с установкой', 27000), ('/services/dashcam', 'd-registrator', 'Видеорегистратор', 'Провод спрятан, запись на экране Teyes', 'установка', 2000))
     li = ''.join(f'<a class="tm-kz tm-c" href="{B}{u}"><div><h3>{n}</h3>{STRELKA}</div><img src="{B}{FOTO}{f}.webp" width="760" height="475" loading="lazy" decoding="async" alt="{e(alt(n, f))}"><p>{tip(t)}</p><span class="tm-pr"><small>{m}</small>от{NB}{S.rub(c)}</span></a>' for u, f, n, t, m, c in ks)

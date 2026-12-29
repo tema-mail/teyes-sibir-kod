@@ -129,7 +129,13 @@ def vse_teksty(boy):
     return out
 
 
+def est(u):
+    return (R / 'public' / u.strip('/') / 'index.html').exists()
+
+
 class Model:
+    slova = {}   # что ещё подставлять в тексты, кроме цен: страница марки добавляет число моделей (marki.py)
+
     def __init__(s, model, boy=False):
         s.boy = boy
         s.T = importlib.import_module('teksty_' + model)
@@ -144,7 +150,6 @@ class Model:
         s.im = lambda x: x if x.startswith(s.T.MARKA) else f'{s.T.MARKA} {x}'
         s.r = lambda zh, m: m if s.T.ROD == 'm' else zh
 
-        est = lambda u: (R / 'public' / u.strip('/') / 'index.html').exists()
         a = '/services/alarm_installation'
         sl = set(s.T.SLUG.split('-'))   # страницы сигнализаций бывают на две модели сразу: allion-premio, vitz-yaris, harrier-venza
         para = [f'{a}/{s.T.MS}/{d.name}' for d in sorted((R / 'public' / a.strip('/') / s.T.MS).glob('*/')) if 'cross' not in sl and (sl <= set(d.name.split('-')) or set(d.name.split('-')) <= sl)]
@@ -197,12 +202,41 @@ class Model:
 
     def podstavit(s, x, k):
         ts = s.po(k)
-        z = dict(min=rub(s.mini(k)), pk=rub(s.mini(k) + USTANOVKA), ust=rub(USTANOVKA), lux=rub(mini([t for t in s.ts if t['l'] == 'LUX ONE']) or 0))
+        z = dict(min=rub(s.mini(k)), pk=rub(s.mini(k) + USTANOVKA), ust=rub(USTANOVKA), lux=rub(mini([t for t in s.ts if t['l'] == 'LUX ONE']) or 0), **s.slova)
         if isinstance(x, str):
             return re.sub(r'\{(\w+)\}', lambda m: z[m[1]], x)
         if isinstance(x, dict):
             return {a: s.podstavit(b, k) for a, b in x.items()}
         return [s.podstavit(b, k) for b in x] if isinstance(x, list) else x
+
+    def kroshka_marki(s, polno, put):
+        """Страница марки собрана (marki.py) – крошка идёт через неё: Toyota / Harrier; нет – как раньше, Toyota Harrier."""
+        m = f'/services/installation_teyes/{s.T.MS}'
+        return [(s.T.MARKA, m), (s.T.IM, put)] if est(m) else [(polno, put)]
+
+    def kapsula(s, mn, mashiny, usil, prislat='год, фото панели с включённым зажиганием'):
+        """Пары «термин – факт» для справки «коротко»."""
+        return [('Цена', f'магнитола с рамкой от {rub(mn)}, вместе с установкой от {rub(mn + USTANOVKA)}'), ('Кто ставит', f'{aeo.BREND} – официальный дилер и сертифицированный сервис Teyes в Новосибирске'), ('Что даёт', 'замена штатной магнитолы, меню на русском, навигация, интернет, приложения и камеры'),
+                ('Для каких машин', mashiny),
+                ('Что прислать для подбора', prislat + (f', есть ли надпись {usil} на динамиках' if usil else '')),
+                ('Где и когда', f'{aeo.BREND}, {aeo.ADRES}; пн–пт с 11:00 до 19:00; +7 (995) 437-92-66')]
+
+    def stoimost(s, im, mn, usil):
+        st = [(f'от{NB}{rub(mn + USTANOVKA)}', f'Магнитола на {im} вместе с установкой'), (f'от{NB}{rub(mn)}', 'Магнитола Teyes с рамкой'), (f'от{NB}{rub(USTANOVKA)}', 'Установка магнитолы')]
+        return V.tri(st) + f'<p class="tm-n">{tip(f"Камеры, {f'адаптер под {usil}' if usil else 'адаптеры'} и сложную проводку считаем отдельно. Сумму называем до приезда, по фото панели.")}</p>'
+
+    def prizyvy(s):
+        return (V.cta('Не нужно гадать, какая Teyes вам подойдёт', f'Оставьте заявку: менеджер объяснит разницу между моделями именно для {s.r("вашей", "вашего")} {getattr(s.T, "IMR", s.T.IM)} и под ваши задачи.', 'Оставить заявку'),
+                V.cta('Узнайте точную стоимость под ваше авто', 'Скажите год и комплектацию. Посчитаем магнитолу, рамку и установку одной суммой.', 'Узнать точную стоимость'))
+
+    def obshchie_voprosy(s, k, im, ru):
+        """Три вопроса, которые есть на каждой странице: цены линеек, дилер, где поставить. ru – машина по-русски."""
+        mn = s.mini(k)
+        ceny = ', '.join(f'{imya_l(l)} – от {rub(c)}' for l, c in s.ceny(k).items() if l != 'CC2')
+        shir = '' if 'CC4 12,3' in s.ceny(k) else ' Цену Teyes CC4 12,3″ уточним по фото панели.'
+        return [dict(q=f'Какие модели Teyes есть на {im} и сколько они стоят?', a=f'Вместе с рамкой: {ceny}.{shir} Установка – от {rub(USTANOVKA)}. Разницу между ними покажем на включённых экранах в шоуруме.'),
+                dict(q='Teyes Sibir – официальный дилер Teyes в Новосибирске?', a='Да. У нас сертификат авторизованного партнёра Teyes: продаём магнитолы, устанавливаем и обслуживаем по гарантии. Сертификат есть на этой странице, оригинал покажем в магазине.'),
+                dict(q=f'Где в Новосибирске поставить магнитолу на {v_kogo(ru)}?', a=f'В {aeo.BREND}, на улице Сухарной, 35, корпус 13. Магнитола Teyes с рамкой на эту машину стоит от {rub(mn)}, вместе с установкой – от {rub(mn + USTANOVKA)}. Пришлите год и фото панели, назовём точную сумму до приезда.')]
 
     def stranica(s, k):
         p, ts, ku = s.podstavit(s.T.STR[k], k), s.po(k), s.kuz.get(k)
@@ -210,17 +244,11 @@ class Model:
         imya, IM, polno = s.im(ku['imya'] if k else s.T.IM), s.T.IM, s.im(s.T.IM)
         p['vash'] = (s.r('вашу ', 'ваш ') + IM, s.r('вашей ', 'вашего ') + getattr(s.T, 'IMR', IM))
         p['imya'] = f'Установка магнитолы Teyes на {imya}'
-        p['kroshki'] = [('Главная', '/'), ('Установка магнитол в Новосибирске', '/services/installation_teyes'), (polno, s.T.K if k else None)] + ([(ku['imya'], None)] if k else [])
+        p['kroshki'] = [('Главная', '/'), ('Установка магнитол в Новосибирске', '/services/installation_teyes'), *s.kroshka_marki(polno, s.T.K if k else None)] + ([(ku['imya'], None)] if k else [])
         mn, usil = s.mini(k), s.usil(k)
-        fk = [('Цена', f'магнитола с рамкой от {rub(mn)}, вместе с установкой от {rub(mn + USTANOVKA)}'), ('Кто ставит', f'{aeo.BREND} – официальный дилер и сертифицированный сервис Teyes в Новосибирске'), ('Что даёт', 'замена штатной магнитолы, меню на русском, навигация, интернет, приложения и камеры'),
-              ('Для каких машин', ku['gody'] + ' годов' if k else ', '.join(f'{x["imya"]} ({x["gody"]})' for x in s.T.KUZOVA)),
-              ('Что прислать для подбора', 'год, фото панели с включённым зажиганием' + (f', есть ли надпись {usil} на динамиках' if usil else '')),
-              ('Где и когда', f'{aeo.BREND}, {aeo.ADRES}; пн–пт с 11:00 до 19:00; +7 (995) 437-92-66')]
+        fk = s.kapsula(mn, ku['gody'] + ' годов' if k else ', '.join(f'{x["imya"]} ({x["gody"]})' for x in s.T.KUZOVA), usil)
         im = ku['imya'] if k else IM
-        st = [(f'от{NB}{rub(mn + USTANOVKA)}', f'Магнитола на {im} вместе с установкой'), (f'от{NB}{rub(mn)}', 'Магнитола Teyes с рамкой'), (f'от{NB}{rub(USTANOVKA)}', 'Установка магнитолы')]
-        cta1 = V.cta('Не нужно гадать, какая Teyes вам подойдёт', f'Оставьте заявку: менеджер объяснит разницу между моделями именно для {s.r("вашей", "вашего")} {getattr(s.T, "IMR", IM)} и под ваши задачи.', 'Оставить заявку')
-        cta2 = V.cta('Узнайте точную стоимость под ваше авто', 'Скажите год и комплектацию. Посчитаем магнитолу, рамку и установку одной суммой.', 'Узнать точную стоимость')
-        nt = f'<p class="tm-n">{tip(f"Камеры, {f'адаптер под {usil}' if usil else 'адаптеры'} и сложную проводку считаем отдельно. Сумму называем до приезда, по фото панели.")}</p>'
+        cta1, cta2 = s.prizyvy()
         zr = BL.zamena(imya, s.T.ZAMENA[k]) + BL.rusifikaciya(imya, s.T.RUS[k]) + BL.diler(s.r('вашу ', 'ваш ') + IM)
         vyb = V.sec('mg-vybor', p['vybor']['zag'], V.dva(p['vybor']['kart']), p['vybor']['vstup']) if p.get('vybor') else ''
         if s.odin:
@@ -235,11 +263,9 @@ class Model:
                 + V.sec('mg-lin', f'Какие Teyes ставим на {IM}', s.linejki('') + cta1, 'Цена – за магнитолу вместе с рамкой, без установки.') \
                 + V.sec('mg-svod', 'Цены по кузовам', s.svod(), 'Магнитола вместе с рамкой, без установки.') \
                 + ''.join(V.sec(f'{s.T.SLUG}-{x["id"]}', x.get('yakor_zag', f'Магнитола на {x["imya"]} ({x["gody"]})'), tablica(s.po(x['id']), s.T) if s.po(x['id']) else '', x['yakor']) for x in s.T.KUZOVA if x.get('yakor'))
-        ceny = ', '.join(f'{imya_l(l)} – от {rub(c)}' for l, c in s.ceny(k).items() if l != 'CC2')
-        shir = '' if 'CC4 12,3' in s.ceny(k) else ' Цену Teyes CC4 12,3″ уточним по фото панели.'
-        p['faq'] = p['faq'] + [dict(q=f'Какие модели Teyes есть на {im} и сколько они стоят?', a=f'Вместе с рамкой: {ceny}.{shir} Установка – от {rub(USTANOVKA)}. Разницу между ними покажем на включённых экранах в шоуруме.'), dict(q='Teyes Sibir – официальный дилер Teyes в Новосибирске?', a='Да. У нас сертификат авторизованного партнёра Teyes: продаём магнитолы, устанавливаем и обслуживаем по гарантии. Сертификат есть на этой странице, оригинал покажем в магазине.'), dict(q=f'Где в Новосибирске поставить магнитолу на {v_kogo(imya.replace(polno, s.T.RU))}?', a=f'В {aeo.BREND}, на улице Сухарной, 35, корпус 13. Магнитола Teyes с рамкой на эту машину стоит от {rub(mn)}, вместе с установкой – от {rub(mn + USTANOVKA)}. Пришлите год и фото панели, назовём точную сумму до приезда.')]
+        p['faq'] = p['faq'] + s.obshchie_voprosy(k, im, imya.replace(polno, s.T.RU))
         chips = [(f'Все магнитолы для {s.T.MARKA}', s.magazin)] + [x for x in [getattr(s.T, 'STATYA', None)] if x] + [(f'Сигнализация на {IM}', s.sign), ('Все наши работы', '/works')] + (s.sosedi if not k else [])
-        verh = [V.hero(p, p['geroy'], p.get('geroy_alt', f'Магнитола Teyes в салоне {imya}'), BL.fakty(mn + USTANOVKA)), V.sec('mg-cena', 'Сколько стоит с установкой', V.tri(st) + nt), sred,
+        verh = [V.hero(p, p['geroy'], p.get('geroy_alt', f'Магнитола Teyes в салоне {imya}'), BL.fakty(mn + USTANOVKA)), V.sec('mg-cena', 'Сколько стоит с установкой', s.stoimost(im, mn, usil)), sred,
                 V.sec('mg-raboty', f'Сделали {BL.RABOT}: посмотрите работы на ' + (p.get('raboty_na') or (IM if p.get('raboty_obshchie') or not k else im)), V.raboty(p['raboty']) + BL.raboty_niz(s.T.MARKA, s.works), 'Живые фото из нашего цеха. В каждой работе – что стояло, что поставили и как подключили.'), cta2,
                 BL.otzyvy(p['put'], s.boy), BL.pochemu(IM),
                 V.sec('mg-vazhno', p['vazhno_zag'], V.dva(p['vazhno'])), V.ustanovka(*getattr(s.T, 'USTANOVKA', ('c55-kamera', 'Проверка камеры заднего вида на экране Teyes в Toyota Camry'))),
@@ -347,25 +373,32 @@ def chernovik(s, k, K, shr):
     return s
 
 
+def gotovaya(M, k, chasti, st):
+    """Страница целиком: тело, разметка, каркас сайта, общие стили."""
+    p, telo = M.stranica(k)
+    telo = re.sub(r'\b(CC3|CC4|' + '|'.join(map(re.escape, {M.T.IM.split()[-1], M.T.RU.split()[-1]})) + r') (\d{1,3}|Pro|2K|[A-ZА-Я]{1,2}\d*)\b', lambda m: m[1] + NB + m[2], telo)   # номер кузова не отрываем от модели
+    s = list_(*chasti, ne_rvat(telo), M.shema(p, k, telo), p)
+    return p, s.replace(STILI, '').replace('</head>', st + '</head>', 1)
+
+
+def podgotovka(boy, kuda, kartinki=True):
+    """Общее для всех страниц запуска: каркас живой страницы, картинки, шрифты образца, стили."""
+    src = (R / 'public/services/installation_teyes/index.html').read_text('utf-8') if boy else subprocess.run(['curl', '-sfL', SITE + '/services/installation_teyes/'], capture_output=True, text=True, check=True).stdout
+    kuda.mkdir(parents=True, exist_ok=True)
+    for f in (R / 'data/magnitoly/kartinki').glob('*.webp') if kartinki else ():
+        shutil.copy(f, kuda)
+    return karkas(src), '' if boy else shrifty(kuda), stili(boy)
+
+
 if __name__ == '__main__':
     modeli, rezhim = sys.argv[1].split(','), sys.argv[2]   # несколько моделей сразу – через запятую
     boy = rezhim == '--boy'
     out = None if boy else pathlib.Path(sys.argv[3]).expanduser()
-    src = (R / 'public/services/installation_teyes/index.html').read_text('utf-8') if boy else subprocess.run(['curl', '-sfL', SITE + '/services/installation_teyes/'], capture_output=True, text=True, check=True).stdout
-    chasti = karkas(src)
-    kuda = R / 'public' / FOTO.strip('/') if boy else out / 'foto'
-    kuda.mkdir(parents=True, exist_ok=True)
-    for f in (R / 'data/magnitoly/kartinki').glob('*.webp'):
-        shutil.copy(f, kuda)
-    shr = '' if boy else shrifty(kuda)
-    st = stili(boy)
+    chasti, shr, st = podgotovka(boy, R / 'public' / FOTO.strip('/') if boy else out / 'foto')
     for model in modeli:
         M = Model(model, boy)
         for k in M.T.STR:
-            p, telo = M.stranica(k)
-            telo = re.sub(r'\b(CC3|CC4|' + '|'.join(map(re.escape, {M.T.IM.split()[-1], M.T.RU.split()[-1]})) + r') (\d{1,3}|Pro|2K|[A-ZА-Я]{1,2}\d*)\b', lambda m: m[1] + NB + m[2], telo)   # номер кузова не отрываем от модели
-            s = list_(*chasti, ne_rvat(telo), M.shema(p, k, telo), p)
-            s = s.replace(STILI, '').replace('</head>', st + '</head>', 1)
+            p, s = gotovaya(M, k, chasti, st)
             f = R / 'public' / p['put'].strip('/') / 'index.html' if boy else out / model / k / 'index.html'
             f.parent.mkdir(parents=True, exist_ok=True)
             f.write_text(s if boy else chernovik(s, k, M.T.K, shr), 'utf-8')

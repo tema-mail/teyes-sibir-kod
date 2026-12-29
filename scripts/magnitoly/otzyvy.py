@@ -5,7 +5,7 @@ python3 scripts/magnitoly/otzyvy.py              – проверить базу
 python3 scripts/magnitoly/otzyvy.py --zanovo     – раздать всем заново
 python3 scripts/magnitoly/otzyvy.py --najti marka=Toyota uslugi=sig temy=garant   – найти отзывы для любой страницы
 
-Подбор: тот же кузов → та же модель → та же марка → без названной машины. Внутри – с фото и реже показанные, темы на странице разные.
+Подбор: тот же кузов → та же модель → та же марка → без названной машины. Странице марки (модель «*») – её машины, все разные. Внутри – с фото и реже показанные, темы на странице разные.
 Раздача лежит в data/magnitoly/otzyvy-stranicy.json: адрес страницы → номера отзывов.
 """
 import collections, importlib, json, pathlib, re, sys
@@ -45,6 +45,7 @@ def sleduyushchij(marka, model, kuzov, uzhe, raz, zanyaty, nabory=()):
         if len(uzhe) == N - 1 and frozenset([o['id']] + [u['id'] for u in uzhe]) in nabory:   # такой пятёрки на сайте ещё нет
             return False
         return (o not in uzhe and MAGNITOLA & set(o['uslugi']) and (o['kadr'] or not nado_foto) and not (y == 3 and semya > 1)
+                and not (model == '*' and o['model'] and o['model'] in [u['model'] for u in uzhe])
                 and not (y >= 5 and o['avto'] in [u['avto'] for u in uzhe]) and (o['id'] not in zanyaty or y == 0 and (kuzov or povtor < 2)))
 
     def ves(o):
@@ -54,10 +55,13 @@ def sleduyushchij(marka, model, kuzov, uzhe, raz, zanyaty, nabory=()):
 
 
 def stranicy():
-    """Модели и их страницы: сначала кузова, главная – последней."""
+    """Модели и их страницы: сначала кузова, главная – последней. Страницы марок (marka_*.py) – после всех моделей."""
     for f in sorted((R / 'scripts/magnitoly').glob('teksty_*.py')):
         T = importlib.import_module(f.stem)
         yield T.K, sorted(T.STR, key=lambda k: (not k, k)), T.MARKA, getattr(T, 'OTZYV_MODEL', T.IM)
+    for f in sorted((R / 'scripts/magnitoly').glob('marka_*.py')):
+        T = importlib.import_module(f.stem)
+        yield T.K, [''], T.MARKA, '*'
 
 
 def razdat(zanovo=False):
