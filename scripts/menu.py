@@ -71,6 +71,7 @@ SERVICES = [
     {"id": "cams", "title": "Камеры и мониторы", "href": None,
      "img": "assets/tild3835-3466-4735-b563-323832623664/work_06.webp",
      "groups": [("Обзор и запись", None, [("Круговой обзор 360°", "/services/camera360"),
+                                          ("Парктроники", "/services/parking-sensors"),
                                           ("Видеорегистраторы", "/services/dashcam")]),
                 ("Мониторы", None, [("Потолочные мониторы", "/services/ceiling-monitors"),
                                     ("Мониторы для задних пассажиров", "/services/rear-seat-monitors")])]},

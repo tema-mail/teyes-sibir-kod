@@ -401,6 +401,10 @@ window.TSB_MENU = {
          "href": "/teyes-sibir-kod/services/camera360/"
         },
         {
+         "name": "Парктроники",
+         "href": "/teyes-sibir-kod/services/parking-sensors/"
+        },
+        {
          "name": "Видеорегистраторы",
          "href": "/teyes-sibir-kod/services/dashcam/"
         }

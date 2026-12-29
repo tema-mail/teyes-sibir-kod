@@ -390,6 +390,7 @@ LLMS = """# TEYES Sibir
 ## Услуги
 - [Установка магнитол в Новосибирске](https://teyes-sibir.ru/services/installation_teyes)
 - [Камеры и круговой обзор 360°](https://teyes-sibir.ru/services/camera360)
+- [Установка парктроников](https://teyes-sibir.ru/services/parking-sensors)
 - [Сигнализации StarLine с автозапуском](https://teyes-sibir.ru/services/starline)
 - [Установка сигнализаций](https://teyes-sibir.ru/services/alarm_installation)
 - [Отопители и предпусковые подогреватели](https://teyes-sibir.ru/services/installation_of_heating_devices)
