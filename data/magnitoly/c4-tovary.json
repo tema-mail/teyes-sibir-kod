@@ -1,0 +1,41 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/citroen/teyes-cc3l-citroen-c4-2004-2014",
+   "imya": "Штатная магнитола Teyes CC3L Citroen C4 2004-2014",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f4230e6ab1ce7039.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/citroen/teyes-cc3l-citroen-c4-2-2013-2016",
+   "imya": "Штатная магнитола Teyes CC3L Citroen C4 2 2013-2016",
+   "cena": 28500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2d1927cc8708b2f1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/citroen/teyes-cc3-2k-citroen-c4-la-lc-c-triomphe-c-quatre-2004-2014",
+   "imya": "Штатная магнитола Teyes CC3 2K Citroen C4 LA LC C-Triomphe C-Quatre 2004 - 2014",
+   "cena": 41500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/00d333970011dc5e.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

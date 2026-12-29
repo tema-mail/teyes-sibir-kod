@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3l-f1-peugeot-407-1-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3L F1 Peugeot 407 1 2004 - 2011",
+   "cena": 32100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/638ff3804c33256c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3l-f2-peugeot-407-1-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3L F2 Peugeot 407 1 2004 - 2011",
+   "cena": 29300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6cb662fda4d47e78.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3-2k-f1-peugeot-407-1-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Peugeot 407 1 2004 - 2011",
+   "cena": 44800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/183a664fb18d03c9.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3-2k-f2-peugeot-407-1-2004-2011",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Peugeot 407 1 2004 - 2011",
+   "cena": 42000,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/139aa60692cd1508.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

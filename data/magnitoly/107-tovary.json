@@ -1,0 +1,65 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3l-peugeot-107-1-2005-2014",
+   "imya": "Штатная магнитола Teyes CC3L Peugeot 107 1 2005-2014",
+   "cena": 27900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d51ae904c5ebdfdf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3l-f1-peugeot-108-2014-2021",
+   "imya": "Штатная магнитола Teyes CC3L F1 Peugeot 108 2014 - 2021",
+   "cena": 31100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/83eacd84698f64db.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3l-f2-peugeot-108-2014-2021",
+   "imya": "Штатная магнитола Teyes CC3L F2 Peugeot 108 2014 - 2021",
+   "cena": 29400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7252c884343e734a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3-2k-peugeot-108-2014-2021",
+   "imya": "Штатная магнитола Teyes CC3 2K Peugeot 108 2014 - 2021",
+   "cena": 44400,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b60aaf4642bf9ce5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3-2k-peugeot-107-2005-2014",
+   "imya": "Штатная магнитола Teyes CC3 2K Peugeot 107 2005 - 2014",
+   "cena": 41200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/94a3097e9371ec5f.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/citroen/teyes-cc3l-citroen-berlingo-2-b9-2008-2019",
+   "imya": "Штатная магнитола Teyes CC3L Citroen Berlingo 2 B9 2008 - 2019",
+   "cena": 28700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/8c0f8cf508164def.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/citroen/teyes-cc3-2k-citroen-berlingo-2-b9-2008-2019",
+   "imya": "Штатная магнитола Teyes CC3 2K Citroen Berlingo 2 B9 2008 - 2019",
+   "cena": 41500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/add01bc2ae5e002a.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

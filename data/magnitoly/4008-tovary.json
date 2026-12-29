@@ -1,0 +1,41 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/peugeot/teyes-lux-one-peugeot-4008-5008-2016-2023",
+   "imya": "Штатная магнитола Teyes LUX ONE Peugeot 4008 5008 2016 - 2023",
+   "cena": 43500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/d16849fc66c4fec5.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc4-12-3-peugeot-4008-2016-2023",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Peugeot 4008 (2016-2023)",
+   "cena": 53950,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/be50326fe770cfab.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc4-pro-12-3-peugeot-4008-2016-2023",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Peugeot 4008 (2016-2023)",
+   "cena": 73800,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/4a29c7f5c3d4010f.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

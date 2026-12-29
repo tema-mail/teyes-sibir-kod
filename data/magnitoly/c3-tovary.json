@@ -1,0 +1,77 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/citroen/teyes-cc3l-citroen-c3-2022-2023",
+   "imya": "Штатная магнитола Teyes CC3L Citroen C3 2022 - 2023",
+   "cena": 28500,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/67f345edd98fe54a.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/citroen/teyes-cc3l-citroen-c3-xr-2010-2018",
+   "imya": "Штатная магнитола Teyes CC3L Citroen C3-XR 2010 - 2018",
+   "cena": 27200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/cb564d7fe21bb5fb.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/citroen/teyes-cc3l-citroen-c3-xr-2019-2020",
+   "imya": "Штатная магнитола Teyes CC3L Citroen C3-XR 2019 - 2020",
+   "cena": 27200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1827adcd15a1e956.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/citroen/teyes-cc3-2k-citroen-c3-2022-2023",
+   "imya": "Штатная магнитола Teyes CC3 2K Citroen C3 2022 - 2023",
+   "cena": 37000,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/522630c8d4d5c6be.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/citroen/teyes-cc3-2k-citroen-c3-xr-2010-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K Citroen C3-XR 2010 - 2018",
+   "cena": 41200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2d5d5e7d2012aa9c.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/citroen/teyes-cc3-2k-citroen-c3-xr-2019-2020",
+   "imya": "Штатная магнитола Teyes CC3 2K Citroen C3-XR 2019 - 2020",
+   "cena": 41200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/c85ba6fedb954211.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3l-peugeot-408-1-308-1-t7-2007-2020",
+   "imya": "Штатная магнитола Teyes CC3L Peugeot 408 1 308 1 T7 2007 - 2020",
+   "cena": 27200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7164e05fa75d04b1.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3l-peugeot-408-2014-2018",
+   "imya": "Штатная магнитола Teyes CC3L Peugeot 408 2014 - 2018",
+   "cena": 27200,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9807b8c58040bebd.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3-2k-peugeot-408-1-2012-2020",
+   "imya": "Штатная магнитола Teyes CC3 2K Peugeot 408 1 2012 - 2020",
+   "cena": 41600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/b38913db04b6bb12.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/peugeot/teyes-cc3-2k-peugeot-408-2014-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K Peugeot 408 2014 - 2018",
+   "cena": 36100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/6ef50786d05fc9ac.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}
