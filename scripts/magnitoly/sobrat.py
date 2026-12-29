@@ -378,7 +378,11 @@ def gotovaya(M, k, chasti, st):
     p, telo = M.stranica(k)
     telo = re.sub(r'\b(CC3|CC4|' + '|'.join(map(re.escape, {M.T.IM.split()[-1], M.T.RU.split()[-1]})) + r') (\d{1,3}|Pro|2K|[A-ZА-Я]{1,2}\d*)\b', lambda m: m[1] + NB + m[2], telo)   # номер кузова не отрываем от модели
     s = list_(*chasti, ne_rvat(telo), M.shema(p, k, telo), p)
-    return p, s.replace(STILI, '').replace('</head>', st + '</head>', 1)
+    s = s.replace(STILI, '').replace('</head>', st + '</head>', 1)
+    if M.boy:   # копии фото 480 и 800 px кладутся в public/, образцу они не нужны
+        from legkie import legkie
+        s = legkie(s)
+    return p, s
 
 
 def podgotovka(boy, kuda, kartinki=True):
