@@ -35,6 +35,8 @@ def gody(ku):
     if not g:
         return ku[0]['gody']
     a, b = min(re.findall(r'\d{4}', ' '.join(g))), max(re.findall(r'\d{4}', ' '.join(g)))
+    if any(x.startswith('до ') for x in g):   # «до 2020»: начало выпуска не названо
+        return f'до {b}'
     return f'с {a}' if any(x.startswith('с ') for x in g) else a if a == b else f'{a}–{b}'
 
 
