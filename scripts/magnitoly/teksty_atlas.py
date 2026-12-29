@@ -19,7 +19,7 @@ KUZOVA = [
 ]
 
 X7 = dict(put='/work/geely/ustanovka-teyes-cc3-2k-geely-emgrand-x7-novosibirsk', h='Geely Emgrand X7 2020 года: CC3 2K', p='Кроссовер той же марки. Экран стоит между высокими дефлекторами, а блок с кнопками RADIO и MEDIA и климат остались заводскими.', foto=[('atlas-emgrand-x7', 'Руль Geely в синей оплётке и Teyes CC3 2K в Emgrand X7', 'После')])
-CR = dict(h='Geely Coolray 2021 года: широкий CC4', p='Экран на 12 дюймов стоит над дефлекторами. На рабочий стол вывели скорость и давление в шинах, крутилки климата ниже не тронуты.', foto=[('atlas-coolray', 'Широкий экран Teyes CC4 в Geely Coolray, видно давление в шинах', 'После')])
+CR = dict(h='Geely Coolray 2021 года: широкий CC4', p='Экран на 12 дюймов стоит над дефлекторами. На рабочем столе скорость и музыка, крутилки климата ниже не тронуты.', foto=[('atlas-coolray', 'Широкий экран Teyes CC4 с музыкой и скоростью в Geely Coolray', 'После')])
 
 STR = {
     '': dict(
