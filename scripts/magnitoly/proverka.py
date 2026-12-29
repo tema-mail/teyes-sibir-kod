@@ -47,6 +47,8 @@ for f in sorted((papka / model).rglob('index.html')):
     vid = [x['name'] for x in next(x for x in ld if x['@type'] == 'FAQPage')['mainEntity']]
     if len(vid) != t.count('name="tm-faq"'):
         err.append(f'{n}: вопросы в разметке и на странице разошлись')
+if not ots:   # сборка упала – страниц нет, а «ошибок 0» выглядит как успех
+    sys.exit(f'{model}: собранных страниц нет в {papka}')
 kod = lambda u: (u, subprocess.run(['curl', '-sL', '-o', '/dev/null', '-m', '25', '-w', '%{http_code}', u], capture_output=True, text=True).stdout)
 with ThreadPoolExecutor(8) as p:
     err += [f'{c} {u}' for u, c in p.map(kod, sorted(vne - set(ceny))) if c != '200' and not (R / 'public' / u.replace(SITE, '').split('#')[0].strip('/') / 'index.html').exists()]
