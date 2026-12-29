@@ -4,7 +4,7 @@
   {
    "put": "/store/catalog/jeep/teyes-cc3l-jeep-grand-cherokee-2-1998-2004",
    "imya": "Штатная магнитола Teyes CC3L Jeep Grand Cherokee 2 1998-2004",
-   "cena": 28840,
+   "cena": 23950,
    "ot": false,
    "est": true,
    "pam": "4/32 ГБ",
@@ -16,7 +16,7 @@
   {
    "put": "/store/catalog/jeep/teyes-cc3l-jeep-grand-cherokee-2010-2013",
    "imya": "Штатная магнитола Teyes CC3L Jeep Grand Cherokee 2010-2013",
-   "cena": 29300,
+   "cena": 32600,
    "ot": false,
    "est": true,
    "pam": "4/32 ГБ",
@@ -52,7 +52,7 @@
   {
    "put": "/store/catalog/jeep/teyes-cc3-2k-jeep-grand-cherokee-ii-wj-1998-2004",
    "imya": "Штатная магнитола Teyes CC3 2K Jeep Grand Cherokee II WJ 1998 - 2004",
-   "cena": 39640,
+   "cena": 30900,
    "ot": true,
    "est": true,
    "pam": "4/32 или 6/128 ГБ",
@@ -64,7 +64,7 @@
   {
    "put": "/store/catalog/jeep/teyes-cc3-2k-jeep-grand-cherokee-wk2-2010-2013",
    "imya": "Штатная магнитола Teyes CC3 2K Jeep Grand Cherokee WK2 2010 - 2013",
-   "cena": 39900,
+   "cena": 31900,
    "ot": true,
    "est": true,
    "pam": "4/32 или 6/128 ГБ",
