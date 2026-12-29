@@ -1,0 +1,137 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-ford-ranger-2-2006-2011",
+   "imya": "Штатная магнитола Teyes CC3L Ford Ranger 2 2006-2011",
+   "cena": 22950,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ac0cd4df464d3212.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-f1-ford-ranger-3-2011-2015",
+   "imya": "Штатная магнитола Teyes CC3L F1 Ford Ranger 3 2011-2015",
+   "cena": 30700,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/956c6de8c8a20fea.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-ford-ranger-2011-2016",
+   "imya": "Штатная магнитола Teyes CC3L Ford Ranger 2011 - 2016",
+   "cena": 31300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/bb09c9aa7fed59b0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-a-ford-ranger-p703-2015-2022",
+   "imya": "Штатная магнитола Teyes CC3L A Ford Ranger P703 2015-2022",
+   "cena": 26900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/33485c019480d945.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-b-ford-ranger-p703-2015-2022",
+   "imya": "Штатная магнитола Teyes CC3L B Ford Ranger P703 2015-2022",
+   "cena": 26900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/13bd0025e063b171.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-c-ford-ranger-p703-2015-2022",
+   "imya": "Штатная магнитола Teyes CC3L C Ford Ranger P703 2015-2022",
+   "cena": 30100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/602b337d6deb2946.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-a-ford-ranger-p703-2015-2022",
+   "imya": "Штатная магнитола Teyes CC3 2K A Ford Ranger P703 2015 - 2022",
+   "cena": 38300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/535bbb19f85ff2e7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-b-ford-ranger-p703-2015-2022",
+   "imya": "Штатная магнитола Teyes CC3 2K B Ford Ranger P703 2015 - 2022",
+   "cena": 38300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/82bb625b479c39e7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-c-ford-ranger-p703-2015-2022",
+   "imya": "Штатная магнитола Teyes CC3 2K C Ford Ranger P703 2015 - 2022",
+   "cena": 40600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f4a8b3ca61ffb8a0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-ford-ranger-2011-2016",
+   "imya": "Штатная магнитола Teyes CC3 2K Ford Ranger 2011 - 2016",
+   "cena": 44100,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fba002ceedeb9246.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-f1-ford-ranger-3-2011-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Ford Ranger 3 2011 - 2015",
+   "cena": 43500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/10cf4ccf195d5fcf.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

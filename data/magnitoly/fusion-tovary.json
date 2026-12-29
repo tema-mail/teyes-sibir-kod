@@ -1,0 +1,101 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-ford-fusion-1-2005-2012",
+   "imya": "Штатная магнитола Teyes CC3L Ford Fusion 1 2005 - 2012",
+   "cena": 27400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/16e3c06489f2dd1e.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-ford-fusion-1-2005-2012",
+   "imya": "Штатная магнитола Teyes CC3 2K Ford Fusion 1 2005 - 2012",
+   "cena": 40200,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/705eabd51fe82287.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4l-ford-fusion-1-2005-2012-4-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Ford Fusion 1 2005-2012 - 4+64Gb",
+   "cena": 26750,
+   "ot": false,
+   "est": true,
+   "pam": "4/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/79ea232a09c2a454.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-ford-fusion-1-2005-2012-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4 Ford Fusion 1 2005-2012 - 6+64Gb",
+   "cena": 47690,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9b0f3fe3ae7f2675.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4l-ford-fusion-1-2005-2012-6-64gb",
+   "imya": "Штатная магнитола Teyes CC4L Ford Fusion 1 2005-2012 - 6+64Gb",
+   "cena": 30760,
+   "ot": false,
+   "est": true,
+   "pam": "6/64 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/79ea232a09c2a454.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-ford-fusion-1-2005-2012-12-256gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Ford Fusion 1 2005-2012 - 12+256Gb",
+   "cena": 70830,
+   "ot": false,
+   "est": true,
+   "pam": "12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1d90e3aec1aa3ba2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-ford-fusion-1-2005-2012-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Pro Ford Fusion 1 2005-2012 - 8+128Gb",
+   "cena": 57400,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/1d90e3aec1aa3ba2.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-ford-fusion-1-2005-2012-8-128gb",
+   "imya": "Штатная магнитола Teyes CC4 Ford Fusion 1 2005-2012 - 8+128Gb",
+   "cena": 53140,
+   "ot": false,
+   "est": true,
+   "pam": "8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9b0f3fe3ae7f2675.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

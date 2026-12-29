@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-f1-ford-s-max-2006-2015",
+   "imya": "Штатная магнитола Teyes CC3L F1 Ford S-MAX 2006-2015",
+   "cena": 28100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9caff6304089ba7f.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-f2-ford-s-max-2006-2015",
+   "imya": "Штатная магнитола Teyes CC3L F2 Ford S-MAX 2006-2015",
+   "cena": 30100,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/eac21a92b1dbbaae.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-f1-ford-s-max-s-max-1-2006-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K F1 Ford S-MAX S MAX 1 2006 - 2015",
+   "cena": 42800,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/2452551edfa2d5e6.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-f2-ford-s-max-s-max-1-2006-2015",
+   "imya": "Штатная магнитола Teyes CC3 2K F2 Ford S-MAX S MAX 1 2006 - 2015",
+   "cena": 40900,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/a05099a1b9f0f8a7.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

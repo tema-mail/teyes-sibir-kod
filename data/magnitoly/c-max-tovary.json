@@ -1,0 +1,53 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/ford/teyes-lux-one-ford-kuga-2-c-max-escape-3-2012-2019",
+   "imya": "Штатная магнитола Teyes Lux One Ford Kuga 2 C-MAX Escape 3 2012 - 2019",
+   "cena": 48300,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fe0007eb7931d5c7.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-ford-c-max-2003-2010",
+   "imya": "Штатная магнитола Teyes CC3L Ford C-MAX 2003 - 2010",
+   "cena": 30900,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/9d4a05909242a9c0.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-12-3-ford-c-max-2012-2019",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Ford C-MAX (2012-2019)",
+   "cena": 52850,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f4ac2ec98cf9fc11.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-12-3-ford-c-max-2012-2019",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Ford C-MAX (2012-2019)",
+   "cena": 73700,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/fa1eed65d6c3b46b.webp"
+   ],
+   "bez_ramki": false
+  }
+ ]
+}

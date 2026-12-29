@@ -1,0 +1,73 @@
+{
+ "snyato": "2026-12-29",
+ "tovary": [
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-ford-ecosport-2014-2018",
+   "imya": "Штатная магнитола Teyes CC3L Ford EcoSport 2014 - 2018",
+   "cena": 30300,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/f08e59e8e59e17f8.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3l-ford-ecosport-2017-2023",
+   "imya": "Штатная магнитола Teyes CC3L Ford EcoSport 2017 - 2023",
+   "cena": 28400,
+   "ot": false,
+   "est": true,
+   "pam": "4/32 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/aab0fa4b4433006d.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-ford-ecosport-eco-sport-2014-2018",
+   "imya": "Штатная магнитола Teyes CC3 2K Ford EcoSport Eco Sport 2014 - 2018",
+   "cena": 47500,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/7bc3b59032a249cf.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc3-2k-ford-ecosport-eco-sport-2017-2023",
+   "imya": "Штатная магнитола Teyes CC3 2K Ford EcoSport Eco Sport 2017 - 2023",
+   "cena": 45600,
+   "ot": true,
+   "est": true,
+   "pam": "4/32 или 6/128 ГБ",
+   "foto": [
+    "https://teyes-sibir.ru/img/p/ae32bf21d1b63e97.webp"
+   ],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-12-3-ford-ecosport-2014-2018",
+   "imya": "Штатная магнитола Teyes CC4 12.3\" Ford EcoSport (2014-2018)",
+   "cena": 54050,
+   "ot": true,
+   "est": true,
+   "pam": "6/64 или 8/128 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  },
+  {
+   "put": "/store/catalog/ford/teyes-cc4-pro-12-3-ford-ecosport-2014-2018",
+   "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Ford EcoSport (2014-2018)",
+   "cena": 74900,
+   "ot": true,
+   "est": true,
+   "pam": "8/128 или 12/256 ГБ",
+   "foto": [],
+   "bez_ramki": false
+  }
+ ]
+}
