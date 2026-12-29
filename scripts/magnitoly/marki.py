@@ -26,12 +26,14 @@ def modelej(n):
 
 def god(k):
     """Годы кузова; у «HR-V 1998–2006» они записаны в имени."""
-    return k['gody'] if re.search(r'\d{4}', k['gody']) else ''.join(re.findall(r'(?:с )?\d{4}(?:–\d{4})?', k['imya'])[:1])
+    return k['gody'] if re.search(r'\d{4}', k['gody']) else ''.join(re.findall(r'(?:с )?\d{4}(?:–\d{4})?', k['imya'])[:1]) or k['gody']   # «все годы»
 
 
 def gody(ku):
     """Кузова 2001–2006 и с 2024 → «2001–2006 … с 2024»: общий срок выпуска модели, как у её страницы."""
-    g = [god(x) for x in ku]
+    g = [x for x in map(god, ku) if re.search(r'\d{4}', x)]
+    if not g:
+        return ku[0]['gody']
     a, b = min(re.findall(r'\d{4}', ' '.join(g))), max(re.findall(r'\d{4}', ' '.join(g)))
     return f'с {a}' if any(x.startswith('с ') for x in g) else a if a == b else f'{a}–{b}'
 
@@ -83,8 +85,8 @@ class Marka(M.Model):
             t += '<h3 class="tm-n">Остальные модели</h3>' + V.tablica(['Модель', 'Кузова и годы', 'Готовые комплекты', 'Цена с рамкой'], [
                 f'<tr><th scope="row"><a href="{B}{m.T.K}/">{s.kratko(m)}</a></th><td data-l="Кузова и годы">{s.kuzova_strokoj(m, True)}</td><td data-l="Готовые комплекты">{skolko(m)}</td><td class="c" data-l="Цена с рамкой"><b>от{NB}{rub(m.mini(""))}</b></td></tr>' for m in ost], n=40)
         esche = [x['model'] for x in sorted(json.loads((s.modeli[0].dir / 'modeli-vse.json').read_text('utf-8'))['modeli'], key=lambda x: -x['nsk'])
-                 if x['marka'].lower().replace(' ', '') in (s.T.MS, s.T.MARKA.lower()) and x['kogda'] == 'партия 2' and (x['kompl'] or x['magnitol']) and x['model'] not in {m.T.IM for m in s.modeli} | getattr(s.T, 'UZHE', set())]   # UZHE – имя есть внутри страницы другой модели
-        esche = [getattr(s.T, 'IMENA2', {}).get(x, x) for x in esche]
+                 if x['marka'].lower().replace(' ', '') in (s.T.MS, s.T.MARKA.lower()) and x['kogda'] == 'партия 3' and (x['kompl'] or x['magnitol']) and x['model'] not in {m.T.IM for m in s.modeli} | getattr(s.T, 'UZHE', set())]   # UZHE – имя есть внутри страницы другой модели
+        esche = [getattr(s.T, 'IMENA2', {}).get(x, re.sub(r' / (.+)', r' (\1)', x)) for x in esche]
         t += f'<p class="tm-n">Ставим и на {", ".join(esche)}. Пришлите фото панели, назовём цену.</p>' if esche else ''
         return V.sec('mg-modeli', f'{s.r("Какая у вас", "Какой у вас")} {s.T.IM}: выберите модель', t, 'Внутри – ваш кузов, готовые комплекты и фото наших работ. Цена здесь за магнитолу вместе с рамкой.')
 
