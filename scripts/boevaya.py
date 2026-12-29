@@ -334,6 +334,7 @@ def main():
                 p = page_path(d, OUT)
                 fh.write(f'"~^(?!{re.escape(p)}/?$)/multimedia_teyes/[^/]+/{m.group(1)}-" "{p}";\n')
     foto_sborki.sdelat(OUT)   # лёгкие копии фото и srcset на всех страницах (Артём 29.12.2026)
+    foto_sborki.kartochki(OUT)
     # HTML – сжатым: index.html.gz, а index.html пустой (нужен try_files), отдаёт nginx gzip_static always + gunzip
     raw = gz = 0
     for f in OUT.rglob('*.html'):

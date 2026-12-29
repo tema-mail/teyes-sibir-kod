@@ -137,5 +137,19 @@ def sdelat(out):
     return bez
 
 
+def kartochki(out):
+    """Карточки работ – фон, а не <img>: srcset там нет, поэтому берём копию 800 px, если она есть. Полное фото сразу в style – брак."""
+    n = 0
+    for f in (out / 'works').rglob('*.html'):
+        s = f.read_text('utf-8', errors='surrogateescape')
+        for u in set(re.findall(r'data-original="(/assets/raboty/[^"]+)\.webp"', s)):
+            if (out / f'{u[1:]}-800.webp').is_file():
+                s, k = re.subn(f'data-original="{re.escape(u)}\\.webp"', f'data-original="{u}-800.webp"', s)
+                n += k
+        assert "background-image:url('/assets/raboty/" not in s, f'{f}: карточка грузит полное фото сразу'
+        f.write_text(s, 'utf-8', errors='surrogateescape')
+    print(f'карточек работ с лёгким фото: {n}')
+
+
 if __name__ == '__main__':
     sdelat(pathlib.Path(sys.argv[1]).resolve())

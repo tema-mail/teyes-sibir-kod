@@ -45,7 +45,7 @@ def razdel(f, raboty):
     for r in raboty:
         novoe = f'{B}{FOTO}{r.i}/{r.t["geroy"]}.webp'
         k = obrazec.replace(KOPIYA + foto[len(B):], KOPIYA + novoe[len(B):]).replace(foto, novoe).replace(url, f'{B}{r.put}/').replace(lid, f'99{r.i:06d}0001')
-        k = re.sub(r"background-image:url\('[^']*'\)", f"background-image:url('{novoe}')", k)
+        k = re.sub(r"background-image:url\('[^']*'\)", 'background-image:none', k)   # фото грузит скрипт Tilda при подходе; полное фото здесь тянуло все карточки сразу, 12 МБ
         k = k.replace(f'cardtitle{nom}_{rec}', f'cardtitle9{r.i}_{rec}').replace(f'cardbtn{nom}_{rec}', f'cardbtn9{r.i}_{rec}')
         k, c = re.subn(r'(class="t-card__link"[^>]*>)[^<]*(</a>)', lambda m: m[1] + e(r.t['h1']) + m[2], k)
         assert c == 1 and url not in k and foto not in k, (f, r.i)
