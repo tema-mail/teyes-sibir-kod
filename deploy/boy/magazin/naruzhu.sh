@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Боевой экземпляр – наружу: админка shop.teyes-sibir.ru, бот заказов, ночная копия базы. После deploy.sh; повтор безопасен.
-#   naruzhu.sh            – всё      naruzhu.sh admin | bot | kopiya | adres – одна часть
+#   naruzhu.sh            – всё      naruzhu.sh admin | bot | kopiya | adres | storozh – одна часть
 # Сайт teyes-sibir.ru не меняет: /api магазина на нём включает deploy/caddy-blok.sh.
 set -euo pipefail
 WHAT="${1:-vsyo}"
@@ -16,7 +16,7 @@ if nado admin; then
   ( cd "$ENGINE/apps/admin" && PUBLIC_SHOP_NAME="TEYES Sibir" PUBLIC_SHOP_SKIN=teyes PUBLIC_SHOP_PROMO=0 npm run build >/dev/null && cp -R dist/. "$ADM/" && rm -rf "$ADM/promo" )
   chmod -R a+rX "$ADM"
   "${SSH[@]}" "mkdir -p $DIR/admin-dist"
-  "${RS[@]}" --delete "$ADM/" "$HOST:$DIR/admin-dist/"
+  "${RS[@]}" --delete --exclude zdorovye.json "$ADM/" "$HOST:$DIR/admin-dist/"
   "${RS[@]}" "$HERE/compose.yml" "$HERE/../../stend/magazin"/{nginx.conf,setka.sh} "$HOST:$DIR/"
   "${SSH[@]}" "cd $DIR && docker compose up -d >/tmp/teyes-shop-up.log 2>&1 || { tail -5 /tmp/teyes-shop-up.log; exit 1; }
     docker ps --filter name=teyes-shop --format '  {{.Names}} {{.Status}}'"
@@ -56,4 +56,18 @@ if nado adres; then
 server { listen 80; listen [::]:80; server_name $ADMIN; location /.well-known/acme-challenge/ { return 404; } location / { return 301 https://$ADMIN\$request_uri; } }' > \$F
     if nginx -t 2>/dev/null; then systemctl reload nginx; else rm -f \$F; echo 'nginx: правило не принято, убрано' >&2; exit 1; fi"
   "$HERE/../../caddy-zamena.sh" teyes-shop < "$HERE/teyes-shop.caddy"
+fi
+
+if nado storozh; then
+  echo "· сторож: сводка здоровья на сервере, проверка и Ева – на claude-vps"
+  "${RS[@]}" "$HERE/zdorovye.sh" "$HOST:$DIR/"
+  "${SSH[@]}" "set -e; chown root:root $DIR/zdorovye.sh; chmod 700 $DIR/zdorovye.sh
+    printf '%s\n' '[Unit]' 'Description=Магазин TEYES: сводка здоровья для сторожа' '[Service]' 'Type=oneshot' 'TimeoutStartSec=2min' 'ExecStart=$DIR/zdorovye.sh' > /etc/systemd/system/teyes-shop-zdorovye.service
+    printf '%s\n' '[Unit]' 'Description=Магазин TEYES: сводка здоровья раз в 15 минут' '[Timer]' 'OnCalendar=*:0/15' 'Persistent=true' '[Install]' 'WantedBy=timers.target' > /etc/systemd/system/teyes-shop-zdorovye.timer
+    systemctl daemon-reload; systemctl enable --now teyes-shop-zdorovye.timer >/dev/null 2>&1; $DIR/zdorovye.sh"
+  ssh -o BatchMode=yes claude-vps "mkdir -p ~/teyes-shop-storozh ~/.config/systemd/user && cat > ~/teyes-shop-storozh/storozh.py" < "$HERE/storozh.py"
+  ssh -o BatchMode=yes claude-vps 'cd ~/.config/systemd/user
+    printf "%s\n" "[Unit]" "Description=Сторож магазина teyes-sibir.ru" "[Service]" "Type=oneshot" "ExecStart=/usr/bin/python3 %h/teyes-shop-storozh/storozh.py" "MemoryMax=100M" "TimeoutStartSec=10min" > teyes-shop-storozh.service
+    printf "%s\n" "[Unit]" "Description=Сторож магазина teyes-sibir.ru раз в 15 минут" "[Timer]" "OnCalendar=*:5/15" "RandomizedDelaySec=60" "[Install]" "WantedBy=timers.target" > teyes-shop-storozh.timer
+    systemctl --user daemon-reload; systemctl --user enable --now teyes-shop-storozh.timer >/dev/null 2>&1; python3 ~/teyes-shop-storozh/storozh.py'
 fi

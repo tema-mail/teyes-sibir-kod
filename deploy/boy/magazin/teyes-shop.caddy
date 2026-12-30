@@ -23,7 +23,7 @@ Disallow: /
 		-Server
 	}
 	# страницы – только с сессией сотрудника, без неё – на вход
-	@staff_only not path / /reset/* /_astro/* /api/admin/* /robots.txt
+	@staff_only not path / /reset/* /_astro/* /api/admin/* /robots.txt /zdorovye.json
 	forward_auth @staff_only teyes-shop-api:3000 {
 		uri /api/admin/me?
 		@anon status 401
