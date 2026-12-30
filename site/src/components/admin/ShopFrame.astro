@@ -1,0 +1,49 @@
+---
+// Разделы магазина внутри кабинета – перенос ShopFrame.astro админки ALEX KROWN: админка движка (shop.teyes-sibir.ru) во фрейме.
+// Вход один: кабинет выдаёт одноразовый билет (POST /api/shop/ticket, репо teyes-seo-admin, seo_admin/shop.py), фрейм
+// открывается уже со входом; пароль в браузер не попадает. Карточка заказа – /shop/orders/#номер, покупатель – /shop/clients/?id=номер.
+interface Props { path: 'orders' | 'customers' | 'friends'; title: string }
+const { path, title } = Astro.props;
+---
+<div class="shopframe" data-path={path}>
+  <p class="shopframe__st" role="status">Открываем раздел…</p>
+  <div class="shopframe__no" hidden><p></p><button type="button" class="btn primary">Повторить</button><a class="btn" href={`https://shop.teyes-sibir.ru/${path}/`} target="_blank" rel="noopener">Открыть отдельно</a></div>
+  <iframe title={`Магазин: ${title}`} hidden></iframe>
+</div>
+<script>
+  import { API_BASE } from '../../lib/cabinet';
+  const box = document.querySelector<HTMLElement>('.shopframe')!;
+  const frame = box.querySelector('iframe')!, wait = box.querySelector<HTMLElement>('.shopframe__st')!, no = box.querySelector<HTMLElement>('.shopframe__no')!;
+  const target = () => {
+    const id = new URLSearchParams(location.search).get('id') ?? '';
+    const ok = /^[1-9]\d{0,17}$/;
+    if (box.dataset.path === 'customers' && ok.test(id)) return `/customers/card/?id=${id}`;
+    if (box.dataset.path === 'orders' && ok.test(location.hash.slice(1))) return `/orders/${location.hash}`;
+    return `/${box.dataset.path}/`;
+  };
+  const fail = (text: string) => { wait.hidden = true; frame.hidden = true; no.hidden = false; no.querySelector('p')!.textContent = text; };
+  async function open() {
+    no.hidden = true; wait.hidden = false;
+    // запасной адрес кабинета – другой сайт для браузера: вход магазина во фрейме там не сохранится
+    if (!location.hostname.endsWith('teyes-sibir.ru')) return fail('Этот раздел открывается на основном адресе кабинета – admin.teyes-sibir.ru.');
+    try {
+      const r = await fetch(`${API_BASE}/api/shop/ticket`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ to: target() }) });
+      const body = await r.json().catch(() => null);
+      if (!r.ok) return fail(r.status === 403 ? 'Этот раздел доступен только владельцу.' : body?.error?.message ?? 'Раздел не открылся – попробуйте ещё раз.');
+      frame.onload = () => { wait.hidden = true; };
+      frame.hidden = false;
+      frame.src = body.url;
+    } catch { fail('Нет связи с сервером – проверьте интернет и повторите.'); }
+  }
+  no.querySelector('button')!.addEventListener('click', () => void open());
+  void open();
+</script>
+<style is:global>
+  .adm main:has(.shopframe){padding:0;max-width:none}
+  .shopframe{position:relative;height:calc(100dvh - var(--tnH,60px))}
+  .shopframe iframe{display:block;width:100%;height:100%;border:0}
+  .shopframe__st,.shopframe__no{position:absolute;left:0;right:0;top:25vh;margin:0;text-align:center;color:#6c7785;font-size:15px}
+  .shopframe__no{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:0 20px}
+  .shopframe__no p{flex:1 0 100%;margin:0 0 6px;color:#12161d}
+  @media(max-width:900px){.shopframe{height:calc(100dvh - var(--tnH,56px) - 88px - env(safe-area-inset-bottom))}}
+</style>

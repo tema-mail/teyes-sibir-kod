@@ -1,0 +1,15 @@
+---
+// «Заказы», «Клиенты», «Приведи друга» – админка магазина внутри кабинета (образец – admin/shop/* ALEX KROWN; без «Промокодов»:
+// Артём 30.12.2026 – «с кроуна не тяни промокоды только это раз»).
+import Admin from '../../../layouts/Admin.astro';
+import ShopFrame from '../../../components/admin/ShopFrame.astro';
+export function getStaticPaths() {
+  return [
+    { params: { tab: 'orders' }, props: { key: 'orders', path: 'orders', title: 'Заказы' } },
+    { params: { tab: 'clients' }, props: { key: 'clients', path: 'customers', title: 'Клиенты' } },
+    { params: { tab: 'friends' }, props: { key: 'friends', path: 'friends', title: 'Приведи друга' } },
+  ] as const;
+}
+const { key, path, title } = Astro.props;
+---
+<Admin title={title} active={key}><ShopFrame path={path} title={title} /></Admin>
