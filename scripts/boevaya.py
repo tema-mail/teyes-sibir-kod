@@ -46,6 +46,7 @@ JUNK = {
     '/work': '/works',
     # битые ссылки в текстах Tilda
     '/multimedia_teyes/nissan/x-trail': '/multimedia_teyes/nissan/nissan_xtrail',  # две одинаковые страницы X-Trail
+    '/store/closers': '/services/closers',  # раздел без товаров снят с сайта (Артём 30.12.2026); услуга осталась
     '/work/infinity': '/works/infiniti', '/teyes_cc3_2k_honda_accordl': '/teyes_cc3_2k_honda_accord', '/portfolio': '/works',
 }
 # Скрытая UTM (правило 30.10.2026, Артём 14.12: «UTM на все источники, чтобы понимать, откуда приходят люди»): на чужой
@@ -65,6 +66,9 @@ WORKS_ALIAS = {'landrover': 'land_rover'}
 # Общие строки шапки и подвала страниц Tilda (Артём 29.12.2026: выходим как официальный дилер Teyes). Правим при сборке, а не в тысяче файлов копии.
 OBSCHIE = (('Сайт находится в разработке.<br />Предложения', 'Предложения'),
            (">Официальный дилер бренда Teyes в Сибири</div>", '><a href="/certificates" style="color:inherit">Официальный дилер бренда Teyes в Сибири</a></div>'))
+
+# Пункты родного меню Tilda, снятые с сайта (Артём 30.12.2026): те же два раздела убраны из мега-меню (scripts/menu.py).
+SNYATO = re.compile(r'<li class="(?:t794__list_item|t-menusub__list-item)[^>]*>\s*<a\b[^>]*\bhref="/store/(?:closers|accessories)/?"[^>]*>[^<]*</a>\s*</li>')
 
 
 def low(p):
@@ -224,7 +228,7 @@ def main():
         if k.startswith('/work/') and k.count('/') == 2:
             drop(k)
 
-    pages, stat = [], {'metrika': 0, 'canonical': 0, 'links': 0, 'works': 0, 'obschie': 0}
+    pages, stat = [], {'metrika': 0, 'canonical': 0, 'links': 0, 'works': 0, 'obschie': 0, 'menu': 0}
     heads = {}  # адрес → (title, h1): дерево страниц для кабинета (derevo_stranits.py)
     for f in sorted(OUT.rglob('*')):
         if not f.is_file() or f.suffix not in TEXT:
@@ -251,6 +255,8 @@ def main():
             if 'rel="canonical"' not in new:
                 new = re.sub(r'</head>', f'<link rel="canonical" href="{SITE}{path if path == "/" else path}" /></head>', new, count=1)
                 stat['canonical'] += 1
+            new, n = SNYATO.subn('', new)
+            stat['menu'] += n
             before = new
             new = fix_links(new, red)
             stat['links'] += before != new
@@ -346,7 +352,7 @@ def main():
         f.write_bytes(b'')
     size = sum(f.stat().st_size for f in OUT.rglob('*') if f.is_file()) / 2**20
     print(f'страниц в sitemap {len(pages)}, 301 в карте {len(red)}, Метрика вставлена {stat["metrika"]}, canonical добавлен {stat["canonical"]},'
-          f' страниц с исправленными ссылками {stat["links"]}, разделов работ с новым title {stat["works"]}, общих строк шапки и подвала {stat["obschie"]},'
+          f' страниц с исправленными ссылками {stat["links"]}, разделов работ с новым title {stat["works"]}, общих строк шапки и подвала {stat["obschie"]}, снятых пунктов меню {stat["menu"]},'
           f' узлов в дереве кабинета {tree["узлов"]}')
     print(f'HTML {raw / 2**20:.0f} МБ → сжатым {gz / 2**20:.0f} МБ; вся боевая сборка {size:.0f} МБ')
 

@@ -51,6 +51,6 @@ test('на настоящих данных: каждый раздел товар
   const all = t.flatMap(slugsOf);
   assert.equal(new Set(all).size, all.length);
   for (const s of secs) assert.ok(all.includes(s.slug), s.slug);
-  for (const s of ['autosound', 'closers', 'signaling', 'action', 'camera_washers']) assert.ok(all.includes(s), s);
-  assert.equal(t.length, m.length);
+  for (const s of ['autosound', 'accessories', 'signaling', 'action', 'camera_washers']) assert.ok(all.includes(s), s);
+  assert.equal(t.find((n) => n.slug === 'accessories')?.key, '/store/accessories'); // снят с меню 30.12.2026, товары в админке остались
 });

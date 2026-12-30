@@ -35,7 +35,7 @@ export function catalogTree(menu: MenuSection[], data: DataSection[]): CatNode[]
   // марка из данных, которой нет в меню, – тоже в «Комплекты»; товары в корне комплектов (section 'catalog') – «Без марки»
   for (const d of rest) {
     if (d.slug === 'catalog') continue;
-    const n = leaf(d.slug === 'teyes' ? '/store/catalog_teyes' : `${KITS}/${d.slug}`, d.name, d.slug);
+    const n = leaf(d.slug === 'teyes' ? '/store/catalog_teyes' : d.country ? `${KITS}/${d.slug}` : `/store/${d.slug}`, d.name, d.slug);
     if (kits && d.country) kits.children!.push(n); else tree.push({ ...n, children: [] });
   }
   if (kits && rest.some((d) => d.slug === 'catalog')) kits.children!.push(leaf(`${KITS}#bez-marki`, 'Без марки', 'catalog'));

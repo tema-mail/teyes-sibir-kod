@@ -26,6 +26,8 @@ export function getStaticPaths() {
     if (s.href) paths.push({ params: { section: local(s.href).replace(/^store\/?/, '') || undefined } });
     s.groups?.forEach((g) => g.items.forEach((i) => paths.push({ params: { section: local(i.href).replace(/^store\//, '') } })));
   });
+  // Снят с меню 30.12.2026, страница и карточки остаются: они в поиске
+  paths.push({ params: { section: 'accessories' } });
   PARTS.forEach((x) => paths.push({ params: { section: x.path.replace(/^\/store\//, '') } }));
   const seen = new Set<string>();
   return paths.filter((p) => { const k = String(p.params.section); return seen.has(k) ? false : (seen.add(k), true); });
