@@ -8,7 +8,7 @@ export type CartItem = {
   variant: string; addons: string[]; price: number; qty: number;
 };
 
-const CART = 'tx_cart', FAV = 'tx_fav';
+const CART = 'tx_cart', FAV = 'tx_fav', COMPARE = 'tx_compare';
 const read = <T,>(name: string, fallback: T): T => {
   try { return JSON.parse(localStorage.getItem(name) || '') as T; } catch { return fallback; }
 };
@@ -17,6 +17,9 @@ const browser = typeof window !== 'undefined';
 
 export const cart = signal<CartItem[]>(browser ? read(CART, []) : []);
 export const favs = signal<string[]>(browser ? read(FAV, []) : []);
+/** Сравнение: id товаров, не больше COMPARE_MAX – больше четырёх колонок не помещается и на компьютере. */
+export const COMPARE_MAX = 4;
+export const compared = signal<string[]>(browser ? read(COMPARE, []) : []);
 /** Какая шторка открыта: корзина, избранное или ничего. */
 export const sheet = signal<'cart' | 'fav' | null>(null);
 export const toast = signal('');
@@ -28,6 +31,7 @@ if (browser) {
   window.addEventListener('storage', (e) => {
     if (e.key === CART) cart.value = read(CART, []);
     if (e.key === FAV) favs.value = read(FAV, []);
+    if (e.key === COMPARE) compared.value = read(COMPARE, []);
   });
 }
 
@@ -55,6 +59,16 @@ export function toggleFav(id: string) {
   write(FAV, favs.value);
   showToast(isFav(id) ? 'Добавлено в избранное' : 'Убрано из избранного');
 }
+
+export const isCompared = (id: string) => compared.value.includes(id);
+export function toggleCompare(id: string) {
+  const on = isCompared(id);
+  if (!on && compared.value.length >= COMPARE_MAX) return showToast(`В сравнении уже ${COMPARE_MAX} товара – уберите лишний`);
+  compared.value = on ? compared.value.filter((x) => x !== id) : [...compared.value, id];
+  write(COMPARE, compared.value);
+  showToast(on ? 'Убрано из сравнения' : 'Добавлено в сравнение');
+}
+export const clearCompare = () => { compared.value = []; write(COMPARE, []); };
 
 /** false при сборке и гидрации: корзина и избранное есть только в браузере, а Preact при гидрации не
  *  обновляет атрибуты (сердечко осталось бы пустым). Состояние из localStorage – после монтирования. */

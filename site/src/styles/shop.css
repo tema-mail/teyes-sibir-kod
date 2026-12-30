@@ -24,7 +24,9 @@
   border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.92); color: #c9cdd4; cursor: pointer;
 }
 .card__fav { position: absolute; right: 8px; top: 8px; }
+.card__cmp { top: 56px; }
 .card__fav.is-on, .buy__fav.is-on { color: var(--tx-sale); }
+.card__cmp.is-on { color: var(--tx-accent); }
 @media (min-width: 768px) { .card__title { font-size: 15px; } .card__body { padding: 16px; } }
 
 /* ---------- Страница товара ---------- */
@@ -120,6 +122,28 @@
 /* ---------- Корзина в шапке и шторка ---------- */
 .cartbtns { display: flex; gap: 8px; }
 .cartbtn { position: relative; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 12px; background: var(--tx-surface); color: var(--tx-ink); cursor: pointer; }
+.cartbtn { text-decoration: none; }
+/* Поиск в шапке */
+.hdr__actions, .hdr__mobile { align-items: center; }
+.srch--wide { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px 0 12px; border: 0; border-radius: 12px; background: var(--tx-surface); color: var(--tx-ink); font: inherit; font-size: 14px; white-space: nowrap; cursor: pointer; }
+.find { position: fixed; inset: 0; z-index: 10042; }
+.find__panel { position: absolute; left: 50%; top: 0; transform: translateX(-50%); width: min(720px, 100%); max-height: 100dvh; overflow-y: auto; background: var(--tx-bg); color: var(--tx-ink); border-radius: 0 0 20px 20px; padding: 12px 16px 20px; box-shadow: 0 24px 60px rgba(17, 24, 39, 0.25); }
+@media (min-width: 768px) { .find__panel { top: 72px; border-radius: 20px; max-height: calc(100dvh - 120px); padding: 16px 20px 24px; } }
+.find__form { display: flex; gap: 8px; align-items: center; border-bottom: 2px solid var(--tx-accent); }
+.find__form input { flex: 1; min-width: 0; min-height: 52px; border: 0; background: none; color: var(--tx-ink); font: inherit; font-size: 18px; }
+.find__form input:focus-visible { outline: none; }
+.find__form input::-webkit-search-cancel-button { display: none; }
+.find__out { display: grid; gap: 12px; padding-top: 14px; }
+.find__hint { margin: 0; color: var(--tx-muted); }
+.find__car { display: grid; gap: 2px; padding: 14px 16px; border-radius: 14px; background: var(--tx-surface); text-decoration: none; }
+.find__car b { font-size: 18px; }
+.find__car span, .find__all { color: #0077b3; }
+.find__list { margin: 0; padding: 0; list-style: none; }
+.find__list a { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 8px 4px; border-bottom: 1px solid var(--tx-line); text-decoration: none; }
+.find__list a:hover { color: #0077b3; }
+.find__list img { flex: none; width: 48px; height: 48px; object-fit: contain; border-radius: 8px; background: var(--tx-surface); }
+.find__list span { flex: 1; min-width: 0; font-size: 15px; line-height: 1.35; }
+.find__list b { white-space: nowrap; }
 .cartbtn__n { position: absolute; top: -4px; right: -4px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: var(--tx-grad); color: #fff; font-size: 12px; font-weight: 700; line-height: 20px; text-align: center; }
 .drawer { position: fixed; inset: 0; z-index: 10040; display: flex; justify-content: flex-end; }
 .drawer__shade { position: absolute; inset: 0; border: 0; background: rgba(17, 24, 39, 0.45); cursor: pointer; }

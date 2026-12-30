@@ -2,7 +2,7 @@
 // плюс всплывающее «Добавлено». Экземпляров два (телефон и компьютер); шторку и тост рисует только drawer.
 import { createPortal } from 'preact/compat';
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { cart, cartCount, cartTotal, sheet, toast, setQty, removeFromCart } from '../lib/store';
+import { compared, cart, cartCount, cartTotal, sheet, toast, setQty, removeFromCart } from '../lib/store';
 
 const rub = (n: number) => new Intl.NumberFormat('ru-RU').format(Math.round(n)) + ' ₽';
 // Tab не уходит из открытой шторки под неё
@@ -14,7 +14,7 @@ const trap = (e: KeyboardEvent, box: HTMLElement) => {
   else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
 };
 
-export default function Cart({ drawer = false, orderHref, favHref }: { drawer?: boolean; orderHref: string; favHref: string }) {
+export default function Cart({ drawer = false, orderHref, favHref, compareHref }: { drawer?: boolean; orderHref: string; favHref: string; compareHref: string }) {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   const box = useRef<HTMLDivElement>(null);
@@ -32,8 +32,15 @@ export default function Cart({ drawer = false, orderHref, favHref }: { drawer?: 
   }, [drawer, sheet.value]);
 
   const count = mounted ? cartCount.value : 0;
+  const cmp = mounted ? compared.value.length : 0;
   const buttons = (
     <div class="cartbtns">
+      {cmp > 0 && ( // значок появляется, когда есть что сравнивать: на телефоне в шапке тесно
+        <a class="cartbtn" href={compareHref} aria-label={`Сравнение, товаров: ${cmp}`}>
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10m7 10V4m7 16v-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+          <span class="cartbtn__n">{cmp}</span>
+        </a>
+      )}
       <a class="cartbtn" href={favHref} aria-label="Избранное">
         <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 5 6.5 5c2 0 3.3 1 4.1 2.2.1.1.3.1.4 0C11.8 6 13.1 5 15.1 5 18.6 5 20.7 8.4 19.2 11.8 17.1 16.4 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" /></svg>
       </a>

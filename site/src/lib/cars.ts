@@ -132,7 +132,7 @@ export function parseQuery(input: string, brands: CarBrand[], dict: Names): Quer
   const q: Query = { brand: -1, model: -1, year: 0, body: [], series: '', wide: false, rhd: false, memory: '', rest: [], guess: false };
   let s = ' ' + input.toLowerCase().replace(/ё/g, 'е') + ' ';
   const cut = (re: RegExp, f: (m: RegExpMatchArray) => void) => { const m = s.match(re); if (m) { f(m); s = s.replace(re, ' '); } };
-  cut(/(\d{1,2})\s*(?:\+|\/)\s*(\d{2,3})(?:\s*(?:gb|гб))?/, (m) => { if (Number(m[2]) >= 32) q.memory = `${m[1]}+${m[2]}`; });
+  cut(/(?<!\d)(2|3|4|6|8|12)\s*[+/]\s*(32|64|128|256)(?!\d)(?:\s*(?:gb|гб))?/, (m) => { q.memory = `${m[1]}+${m[2]}`; });
   cut(/12[.,']\s?3"?/, () => { q.wide = true; });
   cut(/(?:[cс][cс]\s?4\s?[lл]|[cс][cс]\s?4\s?(?:pro|про)|[cс][cс]\s?4|[cс][cс]\s?3\s?[lл]|[cс][cс]\s?3(?:\s?2[kк])?|lux\s?one|люкс\s?(?:one|ван|уан))(?![a-zа-я0-9])/, (m) => {
     const k = latin(m[0].replace(/\s/g, '').replace('про', 'pro'));

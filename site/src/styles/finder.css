@@ -1,0 +1,76 @@
+/* Подбор по авто и сравнение (30.12.2026) */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.bycar-page { padding-top: 20px; display: grid; gap: 20px; }
+.bycar-page > * { min-width: 0; }
+.bycar-page h1, .cmp-page h1 { font-size: clamp(28px, 4vw, 44px); }
+.bycar-page__lead { margin: 0; max-width: 60ch; color: var(--tx-muted); font-size: 17px; }
+.bycar-page__brands { margin-top: 32px; display: grid; gap: 14px; }
+.bycar-page__brands h2, .bycar h2 { font-size: clamp(20px, 2.6vw, 28px); }
+.bycar-page__brands ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.bycar { display: grid; gap: 14px; }
+.bycar > * { min-width: 0; }
+.bycar__form { display: flex; gap: 8px; padding: 6px; border: 2px solid var(--tx-accent); border-radius: 18px; background: var(--tx-bg); }
+.bycar__form input { flex: 1; min-width: 0; min-height: 52px; padding: 0 14px; border: 0; background: none; color: var(--tx-ink); font: inherit; font-size: 18px; }
+.bycar__form input:focus-visible { outline: none; }
+.bycar__form:focus-within { box-shadow: 0 0 0 4px rgba(0, 154, 231, 0.16); }
+.bycar__form .btn { min-height: 52px; border-radius: 13px; }
+.bycar__picks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.bycar__picks select:first-child { grid-column: 1 / -1; }
+.bycar__picks select, .bline__pick select { width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--tx-line); border-radius: 12px; background: var(--tx-bg); color: var(--tx-ink); font: inherit; font-size: 16px; }
+.bycar__picks select:disabled { color: var(--tx-muted); background: var(--tx-surface); }
+.bycar__ex { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: var(--tx-muted); font-size: 14px; }
+.bycar__out { display: grid; gap: 16px; }
+.bycar__out > * { min-width: 0; }
+.bycar__head { display: grid; gap: 4px; margin-top: 16px; }
+.bycar__head p, .bycar__msg { margin: 0; color: var(--tx-muted); }
+.bycar__head a { color: #0077b3; justify-self: start; min-height: 44px; display: inline-flex; align-items: center; }
+.bycar__models { display: flex; flex-wrap: wrap; gap: 8px; }
+.bycar__lines { display: grid; border-top: 1px solid var(--tx-line); }
+.bline { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 6px 14px; padding: 16px 0; border-bottom: 1px solid var(--tx-line); position: relative; }
+.bline.is-open { background: linear-gradient(90deg, rgba(0, 154, 231, 0.07), rgba(0, 154, 231, 0)); }
+.bline__img img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 12px; background: var(--tx-surface); }
+.bline__body { min-width: 0; display: grid; gap: 6px; align-content: start; }
+.bline h3 { font-size: 19px; }
+.bline h3 a { text-decoration: none; }
+.bline h3 a:hover { color: var(--tx-accent); }
+.bline__note { margin: 0; font-size: 14px; color: var(--tx-muted); }
+.bline__pick { display: grid; gap: 4px; font-size: 13px; color: var(--tx-muted); }
+.bline__buy { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.bline__buy b { font-size: 20px; }
+.bline__buy small { color: var(--tx-muted); }
+.bline__buy .btn { margin-left: auto; }
+.bline__cmp { min-height: 44px; padding: 0 4px; border: 0; background: none; color: #0077b3; font: inherit; font-size: 14px; cursor: pointer; }
+.bycar__none { display: grid; gap: 12px; justify-items: start; padding: 18px; border-radius: var(--tx-r); background: var(--tx-surface); }
+.bycar__none p { margin: 0; max-width: 62ch; }
+.bycar__goods { display: grid; gap: 14px; }
+@media (min-width: 768px) {
+  .bycar__picks { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .bycar__picks select:first-child { grid-column: auto; }
+  .bline { grid-template-columns: 120px minmax(0, 1fr) 190px; gap: 20px; align-items: center; padding: 18px 0; }
+  .bline__buy { grid-column: auto; flex-direction: column; align-items: stretch; text-align: right; }
+  .bline__buy .btn { margin-left: 0; }
+  .bline__pick { max-width: 440px; }
+}
+
+.cmp-page { padding-top: 20px; display: grid; gap: 20px; }
+.cmp-page > *, .cmp > * { min-width: 0; }
+.cmp { display: grid; gap: 14px; }
+.cmp__bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cmp__diff { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-right: auto; cursor: pointer; }
+.cmp__diff input { width: 20px; height: 20px; accent-color: var(--tx-accent); }
+.cmp__msg { margin: 0; color: var(--tx-muted); }
+.cmp__empty { display: grid; gap: 14px; justify-items: start; color: var(--tx-muted); }
+.cmp__empty p { margin: 0; }
+.cmp__scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.cmp table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: calc(110px + var(--cols) * 150px); table-layout: fixed; font-size: 14px; }
+.cmp th, .cmp td { padding: 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--tx-line); overflow-wrap: anywhere; }
+.cmp thead th { position: relative; font-weight: 400; }
+.cmp thead th:first-child, .cmp tbody th[scope='row'] { position: sticky; left: 0; z-index: 1; width: 110px; background: var(--tx-bg); color: var(--tx-muted); font-weight: 400; font-size: 13px; }
+.cmp thead a { display: grid; gap: 8px; text-decoration: none; line-height: 1.35; }
+.cmp thead img { width: 100%; max-width: 160px; aspect-ratio: 1; object-fit: contain; border-radius: 12px; background: var(--tx-surface); }
+.cmp thead b { display: block; margin-top: 6px; font-size: 17px; }
+.cmp__del { position: absolute; right: 2px; top: 2px; z-index: 1; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.92); color: var(--tx-ink); font-size: 22px; line-height: 1; cursor: pointer; }
+.cmp__group th { padding-top: 22px; font-family: var(--tx-display); font-size: 17px; font-weight: 400; color: var(--tx-ink); }
+.cmp__group span { position: sticky; left: 10px; }
+.cmp .is-diff td { font-weight: 700; }
+@media (min-width: 900px) { .cmp thead th:first-child, .cmp tbody th[scope='row'] { width: 200px; font-size: 14px; } .cmp table { font-size: 15px; } }
