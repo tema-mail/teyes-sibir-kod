@@ -1,0 +1,163 @@
+---
+// Сравнение серий Teyes (Артём 30.12.2026: таблица teyes.ru/parameter – текстом, дизайн их, внизу гайд; под поиск и нейросети).
+// Данные – data/series-table.ts, тексты – data/series-guide.ts, цены «от» – из каталога при сборке.
+import Base from '../layouts/Base.astro';
+import { TABLE, MODELS, CHECKED } from '../data/series-table';
+import { ANSWER, FAQ, PAIRS, PICKS } from '../data/series-guide';
+import logos from '../data/series-logos.json';
+import products from '../data/products.json';
+import { param, priceOf, valueOf } from '../lib/series';
+import { ORG_ID, ldScript } from '../lib/seo';
+import { u, rub, LIVE, SITE } from '../lib/site';
+import '../styles/series.css';
+const PATH = '/teyes-comparison';
+const TITLE = 'Сравнение магнитол Teyes: CC3L, CC4L, CC3 2K, CC4, CC4 Pro';
+const DESCR = 'Сравнение всех серий Teyes в одной таблице: процессор, память, экран, звук, камеры 360, навигация. Чем отличаются и какую выбрать – с ценами.';
+const all = products as any[];
+const cards = MODELS.map((m) => { const p = all.find((x) => x.id === m.id); return { ...m, href: p.path + '/', ...priceOf(all, m.match) }; });
+const card = (name: string) => cards.find((c) => c.name === name)!;
+const slug = (name: string) => name.toLowerCase().replace(/ /g, '-');
+const logo = (name: string) => (logos as Record<string, { viewBox: string; w: number; h: number; d: string }>)[name];
+const date = new Date(CHECKED).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(/\s?г\.$/, ' года');
+/** Число и единица не рвутся на концах строк. */
+const nb = (t: string) => t.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/(\d) (?=(?:ГГц|ГБ|МБ|нм|В|мА|камер|кадр|А·ч|GFLOPS|TOPS)(?![а-яa-z]))/gi, '$1\u00a0').replace(/(CC[34]L?) (?=Pro|2K)/g, '$1\u00a0').replace(/(^| )(\+|–) /g, '\u00a0$2 ').replace(/кадров\/с/g, 'кадров/\u2060с').replace(/(одно|двух)частотн/g, '$1\u00adчастотн');
+const questions = [...PAIRS.map((p) => [p.q, p.answer]), ...FAQ];
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Главная', '/'], ['Магазин', '/store'], ['Сравнение магнитол Teyes', PATH]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: LIVE + p })) },
+  { '@context': 'https://schema.org', '@type': 'WebPage', '@id': LIVE + PATH, name: TITLE, description: DESCR, inLanguage: 'ru', dateModified: CHECKED, about: { '@type': 'Brand', name: 'Teyes', alternateName: 'Тиайс' }, publisher: { '@id': ORG_ID },
+    mainEntity: { '@type': 'ItemList', name: 'Серии магнитол Teyes', numberOfItems: cards.length, itemListElement: PICKS.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: `Teyes ${p.model}`, url: LIVE + card(p.model).href.replace(/\/$/, '') })) } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: questions.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) },
+  { '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'Характеристики магнитол Teyes', hasDefinedTerm: TABLE.flatMap((g) => g.rows).map((r) => ({ '@type': 'DefinedTerm', name: r.name, description: r.what, url: `${LIVE}${PATH}#${r.id}` })) },
+];
+---
+<Base title={TITLE} description={DESCR} theme="dark" keywords="сравнение teyes, сравнение магнитол teyes, teyes cc4 отличия, teyes cc4 и cc4l отличия, какую магнитолу teyes выбрать, teyes характеристики">
+  <Fragment slot="head">{ld.map((x) => <script type="application/ld+json" set:html={ldScript(x)} />)}</Fragment>
+  <div class="srs">
+    <div class="wrap">
+      <ol class="crumbs"><li><a href={u('/')}>Главная</a></li><li><a href={u('/store/')}>Магазин</a></li></ol>
+      <h1>Сравнение магнитол Teyes</h1>
+      <p class="srs__answer">{nb(ANSWER)}</p>
+      <p class="srs__src">Характеристики – по таблице производителя Teyes, сверено {date}. Цены – из нашего магазина.</p>
+      <nav class="srs__nav" aria-label="На странице">
+        <a href="#table">Таблица</a><a href="#choose">Какую выбрать</a><a href="#pairs">Чем отличаются</a><a href="#guide">Что значат параметры</a><a href="#faq">Вопросы</a>
+      </nav>
+    </div>
+
+    <section id="table" class="srs__table" aria-labelledby="table-h">
+      <div class="wrap"><h2 id="table-h">Таблица характеристик всех серий Teyes</h2></div>
+      <div class="srs__bar wrap" data-bar hidden>
+        <div class="srs__chips" role="group" aria-label="Какие серии сравнить">{MODELS.map((m, i) => <button type="button" data-col={i} aria-pressed="true">{m.name}</button>)}</div>
+        <label class="srs__diff"><input type="checkbox" data-diff /> Только отличия</label>
+      </div>
+      <div class="spec-box">
+        <table class="spec" role="table">
+          <caption class="visually-hidden">Сравнение характеристик магнитол Teyes CC4 Pro, CC4, CC4L, CC3 2K, Lux One и CC3L</caption>
+          <thead role="rowgroup"><tr role="row">
+            <th scope="col" role="columnheader" class="spec__name">Модель</th>
+            {cards.map((m, i) => { const l = logo(m.name); return (
+              <th scope="col" role="columnheader" data-c={i} class={i > 2 ? 'm-off' : ''}><a href={u(m.href)}>
+                <svg viewBox={l.viewBox} width={l.w} height={l.h} aria-hidden="true"><path d={l.d} fill="currentColor" fill-rule="evenodd" /></svg><span class="visually-hidden">Teyes {m.name}</span>
+              </a></th>); })}
+          </tr></thead>
+          {TABLE.map((g) => (
+            <tbody role="rowgroup">
+              <tr role="row" class="spec__bar"><th scope="colgroup" role="columnheader" colspan={7}>{g.title}</th></tr>
+              {g.rows.map((r) => (
+                <tr role="row"><th scope="row" role="rowheader" class="spec__name"><a href={`#${r.id}`}>{r.name}</a></th>{r.v.map((v, i) => <td role="cell" data-c={i} class={i > 2 ? 'm-off' : ''}><span>{nb(v)}</span></td>)}</tr>
+              ))}
+            </tbody>
+          ))}
+          <tbody role="rowgroup">
+            <tr role="row" class="spec__bar"><th scope="colgroup" role="columnheader" colspan={7}>Цена в TEYES SIBIR</th></tr>
+            <tr role="row"><th scope="row" role="rowheader" class="spec__name">Комплект с рамкой под машину</th>{cards.map((m, i) => <td role="cell" data-c={i} class={i > 2 ? 'm-off' : ''}><span>от {rub(m.kit)}</span></td>)}</tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="wrap srs__note">Нажмите на название параметра – откроется объяснение. Цены при оплате наличными, установка отдельно.</p>
+    </section>
+
+    <section id="choose" class="wrap">
+      <h2>Какую магнитолу Teyes выбрать</h2>
+      <p class="srs__lead">Серии идут от доступной к старшей. Цена – за комплект с рамкой под машину, точная зависит от марки и года.</p>
+      <ul class="picks">
+        {PICKS.map((p) => { const m = card(p.model), l = logo(p.model); return (
+          <li id={slug(p.model)}>
+            <h3><svg viewBox={l.viewBox} width={l.w} height={l.h} aria-hidden="true"><path d={l.d} fill="currentColor" fill-rule="evenodd" /></svg><span class="visually-hidden">Teyes {p.model}</span></h3>
+            <p class="picks__who">{nb(p.who)}</p>
+            <dl><dt>Сильные стороны</dt><dd>{nb(p.plus)}</dd><dt>Чего нет</dt><dd>{nb(p.minus)}</dd></dl>
+            <p class="picks__price">от {rub(m.kit)}</p>
+            <a class="picks__go" href={u(m.href)}>О магнитоле Teyes {p.model}</a>
+          </li>); })}
+      </ul>
+      <div class="srs__cta"><p>Не каждая серия встаёт в каждую машину. Напишите марку, модель и год – покажем, что подходит именно вам.</p><a class="btn btn--accent" href={u('/contacts/')} data-lead>Подобрать под мою машину</a></div>
+    </section>
+
+    <section id="pairs" class="wrap">
+      <h2>Чем отличаются серии Teyes друг от друга</h2>
+      <div class="pairs">
+        {PAIRS.map((p) => (
+          <article id={p.id}>
+            <h3>{p.q}</h3>
+            <p>{nb(p.answer)}</p>
+            <table><thead><tr><th scope="col"><span class="visually-hidden">Параметр</span></th><th scope="col">{p.a}</th><th scope="col">{p.b}</th></tr></thead>
+              <tbody>{p.params.map((id) => <tr><th scope="row">{param(id).name}</th><td>{nb(valueOf(p.a, id))}</td><td>{nb(valueOf(p.b, id))}</td></tr>)}</tbody></table>
+            <p class="pairs__pick"><b>{p.a}</b> – {p.choose[0]}. <b>{p.b}</b> – {p.choose[1]}.</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section id="guide" class="wrap">
+      <h2>Что означают характеристики магнитолы Teyes</h2>
+      <p class="srs__lead">Простыми словами: что это за параметр, на что влияет и чем по нему отличаются серии.</p>
+      <div class="guide">
+        <nav class="guide__toc" aria-label="Разделы гайда">{TABLE.map((g) => <a href={`#g-${g.id}`}>{g.title}</a>)}</nav>
+        <div>
+          {TABLE.map((g) => (
+            <section id={`g-${g.id}`}>
+              <h3>{g.guide}</h3>
+              <dl>{g.rows.map((r) => (<div id={r.id}><dt>{r.name}</dt><dd><p>{nb(r.what)}</p><p class="guide__diff">{nb(r.diff)}</p></dd></div>))}</dl>
+            </section>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="wrap">
+      <h2>Вопросы о выборе магнитолы Teyes</h2>
+      <div class="srs__faq">{FAQ.map(([q, a]) => <details><summary><h3>{q}</h3></summary><p>{nb(a)}</p></details>)}</div>
+      <div class="srs__cta"><p>Пришлите фото панели – скажем, какая серия и рамка подойдут, и назовём цену с установкой. {SITE.name}, {SITE.address}, {SITE.hours}.</p>
+        <a class="btn btn--accent" href={u('/contacts/')} data-lead>Получить подбор</a></div>
+    </section>
+  </div>
+</Base>
+<script>
+  // Выбор серий и «Только отличия». Без скрипта таблица видна целиком. На телефоне – до трёх серий сразу.
+  const box = document.querySelector<HTMLElement>('.spec')!, bar = document.querySelector<HTMLElement>('[data-bar]')!;
+  const chips = [...bar.querySelectorAll<HTMLButtonElement>('[data-col]')], diff = bar.querySelector<HTMLInputElement>('[data-diff]')!;
+  const phone = matchMedia('(max-width: 899px)');
+  let on: number[] = [];
+  const draw = () => {
+    box.style.setProperty('--n', String(on.length));
+    box.querySelectorAll<HTMLElement>('[data-c]').forEach((c) => { c.classList.remove('m-off'); c.hidden = !on.includes(+c.dataset.c!); });
+    chips.forEach((c, i) => c.setAttribute('aria-pressed', String(on.includes(i))));
+    box.querySelectorAll('tbody').forEach((b) => {
+      let left = 0;
+      b.querySelectorAll<HTMLElement>('tr:not(.spec__bar)').forEach((r) => {
+        const v = [...r.querySelectorAll<HTMLElement>('td')].filter((_, i) => on.includes(i)).map((x) => x.textContent);
+        r.hidden = diff.checked && new Set(v).size < 2; if (!r.hidden) left++;
+      });
+      b.hidden = !left;
+    });
+    box.querySelectorAll<HTMLTableCellElement>('.spec__bar th').forEach((t) => { t.colSpan = on.length + 1; });
+  };
+  const reset = () => { on = phone.matches ? [0, 1, 2] : [0, 1, 2, 3, 4, 5]; draw(); };
+  chips.forEach((c, i) => c.addEventListener('click', () => {
+    if (on.includes(i)) { if (on.length > 2) on = on.filter((x) => x !== i); }
+    else on = (phone.matches && on.length > 2 ? on.slice(1) : on).concat(i);
+    draw();
+  }));
+  diff.addEventListener('change', draw);
+  phone.addEventListener('change', reset);
+  bar.hidden = false; reset();
+</script>
