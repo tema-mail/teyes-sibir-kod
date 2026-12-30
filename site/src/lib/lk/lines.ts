@@ -26,16 +26,32 @@ type Item = { id: string; variant: string; addons: string[]; paid?: string[]; qt
 /** Опция с доплатой? У корзин, собранных до появления поля paid, – по началу подписи: бесплатные только «Установка (…)» и «Бесплатная …». */
 const isPaid = (i: Item, label: string) => (i.paid ? i.paid.includes(label) : !/^(Установка|Бесплатн)/.test(label.trim()));
 
+/** Номера строк сервера для одной позиции: первый – товар с вариантом, дальше платные опции. */
+const idsOf = (i: Item) => [variantId(i.id, i.variant), ...i.addons.filter((a) => isPaid(i, a)).map(addonId)];
+
 /** Корзина → строки заказа: товар с вариантом и каждая платная опция – отдельно; одинаковые складываются. */
 export function engineLines(items: Item[]): EngineLine[] {
   const sum = new Map<string, number>();
-  const add = (productId: string, qty: number) => sum.set(productId, (sum.get(productId) ?? 0) + qty);
-  for (const i of items) {
-    add(variantId(i.id, i.variant), i.qty);
-    for (const a of i.addons) if (isPaid(i, a)) add(addonId(a), i.qty);
-  }
+  for (const i of items) for (const id of idsOf(i)) sum.set(id, (sum.get(id) ?? 0) + i.qty);
   return [...sum].map(([productId, qty]) => ({ productId, qty }));
 }
 
 /** Бесплатные опции словами – менеджеру в комментарий к заказу. */
 export const freeAddons = (items: Item[]) => [...new Set(items.flatMap((i) => i.addons.filter((a) => !isPaid(i, a))))];
+
+/** Позиции, которых в продаже больше нет – сам товар или его платная опция. */
+export const goneItems = <T extends Item>(items: T[], dropped: string[]): T[] => items.filter((i) => idsOf(i).some((id) => dropped.includes(id)));
+
+/** Цены позиций – как в каталоге сервера. Чего там нет – прежние. Ничего не изменилось – null. */
+export function reprice<T extends Item & { price: number }>(items: T[], prices: Map<string, number>): T[] | null {
+  let changed = false;
+  const next = items.map((i) => {
+    const ids = idsOf(i);
+    if (!ids.every((id) => prices.has(id))) return i;
+    const price = Math.round(ids.reduce((n, id) => n + prices.get(id)!, 0) * 100) / 100;
+    if (price === i.price) return i;
+    changed = true;
+    return { ...i, price };
+  });
+  return changed ? next : null;
+}

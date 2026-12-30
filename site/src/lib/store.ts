@@ -22,6 +22,8 @@ export const favs = signal<string[]>(browser ? read(FAV, []) : []);
 /** Сравнение: id товаров, не больше COMPARE_MAX – больше четырёх колонок не помещается и на компьютере. */
 export const COMPARE_MAX = 4;
 export const compared = signal<string[]>(browser ? read(COMPARE, []) : []);
+/** Больше 99 штук одной позиции сервер магазина не примет (MAX_QTY движка). */
+export const MAX_QTY = 99;
 /** Какая шторка открыта: корзина, избранное или ничего. */
 export const sheet = signal<'cart' | 'fav' | null>(null);
 export const toast = signal('');
@@ -46,14 +48,16 @@ export function addToCart(item: Omit<CartItem, 'key' | 'qty'>, qty = 1) {
   const key = lineKey(item.id, item.variant, item.addons);
   const items = cart.value.slice();
   const found = items.find((i) => i.key === key);
-  if (found) found.qty += qty; else items.push({ ...item, key, qty });
+  if (found) found.qty = Math.min(MAX_QTY, found.qty + qty); else items.push({ ...item, key, qty });
   saveCart(items);
   showToast('Добавлено в корзину');
 }
 export const setQty = (key: string, qty: number) =>
-  saveCart(qty > 0 ? cart.value.map((i) => (i.key === key ? { ...i, qty } : i)) : cart.value.filter((i) => i.key !== key));
+  saveCart(qty > 0 ? cart.value.map((i) => (i.key === key ? { ...i, qty: Math.min(MAX_QTY, qty) } : i)) : cart.value.filter((i) => i.key !== key));
 export const removeFromCart = (key: string) => saveCart(cart.value.filter((i) => i.key !== key));
 export const clearCart = () => saveCart([]);
+/** Позиции с ценами сервера магазина (lib/lk/checkout.ts). */
+export const replaceCart = (items: CartItem[]) => saveCart(items);
 
 export const isFav = (id: string) => favs.value.includes(id);
 export function toggleFav(id: string) {

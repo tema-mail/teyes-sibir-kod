@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { addonId, engineLines, freeAddons, variantId, variantText } from './lines.ts';
+import { addonId, engineLines, freeAddons, goneItems, reprice, variantId, variantText } from './lines.ts';
 import { choices, serverCatalog } from './server-catalog.ts';
 import { serverSettings } from './program.ts';
 
@@ -53,4 +53,16 @@ test('правила программы → настройки сервера', 
   assert.deepEqual(s.tiers.levels.map((l) => [l.minSpend, l.cashbackBp]), [['0', '300'], ['5000000', '500'], ['15000000', '700']]);
   assert.equal(s.orders.baseCashbackBp, '300');
   assert.deepEqual(s.referral, { enabled: true, invitee: { kind: 'code', promoCode: 'DRUG' }, inviter: { kind: 'percent', bp: '300' } });
+});
+
+test('сверка с сервером: пропавший товар или опция – позиция названа, цена – сервера', () => {
+  const a = { id: 'a', variant: '', addons: ['Камера', 'Бесплатная доставка'], paid: ['Камера'], qty: 2, price: 100 };
+  const b = { id: 'b', variant: 'Модель: X', addons: [], qty: 1, price: 50 };
+  const A = variantId('a', ''), B = variantId('b', 'Модель: X'), C = addonId('Камера');
+  assert.deepEqual(goneItems([a, b], [C]).map((i) => i.id), ['a']);
+  assert.deepEqual(goneItems([a, b], [B]).map((i) => i.id), ['b']);
+  assert.deepEqual(goneItems([a, b], []), []);
+  assert.equal(reprice([a, b], new Map([[A, 70], [C, 30], [B, 50]])), null);
+  assert.deepEqual(reprice([a, b], new Map([[A, 60], [C, 30], [B, 55]]))!.map((i) => i.price), [90, 55]);
+  assert.equal(reprice([a], new Map([[A, 60]])), null); // опции на сервере нет – цену не гадаем
 });

@@ -2,7 +2,7 @@
 // Суммы, скидки и баллы считает сервер. Логика отправки – с Doctor E (src/v1/islands/Order.tsx): один ключ на попытку,
 // поэтому повтор после обрыва связи вернёт тот же заказ, а не второй. Оплаты на сайте нет – её согласует менеджер.
 import { useEffect, useState } from 'preact/hooks';
-import { cart, cartTotal, clearCart, useMounted } from '../../lib/store';
+import { cart, cartTotal, clearCart, removeFromCart, useMounted } from '../../lib/store';
 import { leadFields } from '../../lib/attribution';
 import { phoneFull } from '../../lib/phone';
 import PhoneField from '../PhoneField';
@@ -12,8 +12,9 @@ import PromoField from './PromoField';
 import { engineLines, freeAddons } from '../../lib/lk/lines';
 import { earnFor, getShop, lkUrl, num, pointsWord, PROGRAM, pts, rub, snap } from '../../lib/lk/loyalty';
 import { checkFriend, friendCode, friendDiscount, friendOff, friendOn, setFriend } from '../../lib/lk/friend';
-import { dropPromo, promoCode, promoExtra, promoItemsDiscount, promoResult, recheckPromo } from '../../lib/lk/promo';
+import { dropPromo, promoBusy, promoCode, promoExtra, promoItemsDiscount, promoResult, recheckPromo } from '../../lib/lk/promo';
 import { setUsePointsChoice, usePointsChoice } from '../../lib/lk/points';
+import { attemptFor, checkCart, checked, dropAttempt, isRefusal, loadDraft, repriced, saveDraft } from '../../lib/lk/checkout';
 import type { QuoteView } from '../../vendor/shop-engine/shop-engine.js';
 
 const MEMO = 'tx-lead-contact'; // имя и телефон с прошлой заявки
@@ -26,9 +27,6 @@ const orderNo = (d = new Date()) => { const z = (n: number) => String(n).padStar
 /** Половинка эмодзи на конце обрезанной строки – ошибка базы: убираем. */
 const cut = (s: string, n: number) => s.trim().slice(0, n).replace(/[\uD800-\uDBFF]$/, '');
 const attribution = () => { const { 'Источник': source, 'Страница заявки': page, 'Страница входа': landing, ...marks } = leadFields(); return { source, page, landing, marks }; };
-/** Попытка оформления живёт, пока заказ не изменили. */
-let attempt: { sig: string; no: string; rnd: string } | null = null;
-
 type Done = { no: string; total: number; recount?: number; lk: boolean };
 
 export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: string; policyHref: string; phone: string }) {
@@ -42,15 +40,19 @@ export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: s
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState<Done | null>(null);
-  const [q, setQ] = useState<QuoteView | null>(null);
+  const [got, setGot] = useState<{ sig: string; view: QuoteView | null } | null>(null);
   const [qError, setQError] = useState('');
   const [again, setAgain] = useState(0);
 
   useEffect(() => {
     try {
       const m = JSON.parse(localStorage.getItem(MEMO) || '{}');
-      setName((v) => v || m.name || '');
-      setTel((v) => v || m.tel || '');
+      const d = loadDraft(); // страницу обновили посреди оформления – введённое на месте
+      setName((v) => v || d?.name || m.name || '');
+      setTel((v) => v || d?.tel || m.tel || '');
+      setEmail((v) => v || d?.email || '');
+      setCar((v) => v || d?.car || '');
+      if (d && WAYS.includes(d.way)) setWay(d.way);
       const last = JSON.parse(sessionStorage.getItem(LAST) || 'null');
       if (last?.no && !cart.value.length) setDone(last); else sessionStorage.removeItem(LAST);
     } catch { /* приватный режим */ }
@@ -78,16 +80,27 @@ export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: s
   const noPoints = !!promo && !promo.combineWithBonuses;
   useEffect(() => { if (noPoints && usePoints) setUsePointsChoice(false); }, [noPoints, usePoints]);
 
-  /* расчёт для вошедшего: сколько баллов спишется, сколько начислим, скидка друга */
+  /* цены и наличие – по каталогу сервера, и гостю тоже */
+  useEffect(() => { if (key && !done) void checkCart(); }, [key, !!done]);
+  const { state, gone, volumeRub } = checked.value;
+
+  /* расчёт для вошедшего: сколько баллов спишется, сколько начислим, скидки. Промокод – в расчёте: баллами платят долю
+     суммы после него. Неподходящий код не шлём – отказ уже показало поле промокода */
+  const ask = {
+    lines, usePoints: usePoints && !noPoints,
+    ...(promo ? { promoCode: promo.code } : friendCode.value && !promoCode.value ? { friendCode: friendCode.value } : {}),
+  };
+  const sigQ = JSON.stringify(ask);
   useEffect(() => {
-    if (!loggedIn || !lines.length || done) return setQ(null);
+    if (!loggedIn || !lines.length || done) return setGot(null);
     let live = true;
     getShop()
-      .then((s) => s.quote({ lines, usePoints, ...(friendCode.value && !promoCode.value ? { friendCode: friendCode.value } : {}) }))
-      .then((r) => live && (setQ(r), setQError('')))
-      .catch((e: unknown) => live && (setQ(null), setQError(e instanceof Error ? e.message : 'Кабинет не ответил')));
+      .then((s) => s.quote(ask))
+      .then((view) => live && (setGot({ sig: sigQ, view }), setQError('')))
+      .catch((e: unknown) => live && (setGot(null), setQError(e instanceof Error ? e.message : 'Кабинет не ответил')));
     return () => { live = false; };
-  }, [loggedIn, key, usePoints, !!done, friendCode.value, promoCode.value, again]);
+  }, [loggedIn, sigQ, !!done, again]);
+  const q = got?.view ?? null;
 
   const full = phoneFull(tel);
   useEffect(() => { promoExtra.value = full ? { phone: full.replace(/\D/g, '') } : {}; }, [full]);
@@ -97,7 +110,7 @@ export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: s
     <div class="order__done" role="status">
       <h2>Заказ № {done.no} принят</h2>
       <p>Сумма – <b>{rub(done.total)}</b>. Мы свяжемся с вами, чтобы подтвердить заказ, время и способ оплаты. Если удобнее – позвоните: <a href={`tel:${phone.replace(/[^\d+]/g, '')}`}>{phone}</a>.</p>
-      {done.recount !== undefined && <p class="field__err" role="alert">Сумма пересчитана: было {rub(done.recount)}. Цена или скидка изменилась, пока вы оформляли заказ. Не подходит – позвоните, заказ отменим.</p>}
+      {done.recount !== undefined && <p class="field__err" role="alert">Сумма пересчитана: было {rub(done.recount)}. Цена или скидка изменилась, пока вы оформляли заказ.{done.total > done.recount && ' Не подходит – позвоните, заказ отменим.'}</p>}
       {done.lk ? <a class="btn btn--accent" href={lkUrl('account/orders')}>Мои заказы</a> : (
         <p class="order__note">Зарегистрируйтесь на почту из заказа – {pts(PROGRAM.signupBonus)} на следующую покупку. <a href={lkUrl('account')}>Личный кабинет</a></p>
       )}
@@ -107,10 +120,11 @@ export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: s
   if (!items.length) return <div class="order__done"><p>Корзина пуста.</p><a class="btn btn--accent" href={storeHref}>Перейти в магазин</a></div>;
 
   /* промокод и код друга вместе сервер не принимает: выбран промокод – друга не считаем */
-  const friendRub = promo ? 0 : loggedIn ? (q?.friendRub ?? 0) : friendDiscount(cartTotal.value, cartTotal.value);
-  const base = loggedIn && q ? q.payRub + (promo ? (q.friendRub ?? 0) : 0) : cartTotal.value - friendRub;
-  const total = Math.max(0, base - promoItemsDiscount.value);
-  const earn = q && !promo ? q.earn : earnFor(total);
+  const goods = cartTotal.value - volumeRub;
+  const friendRub = promo ? 0 : loggedIn ? (q?.friendRub ?? 0) : friendDiscount(cartTotal.value, goods);
+  const promoRub = promo ? (q?.promoRub ?? promoItemsDiscount.value) : 0;
+  const total = loggedIn && q ? q.payRub : Math.max(0, goods - friendRub - promoRub);
+  const earn = q ? q.earn : earnFor(total);
 
   const submit = async (e: Event) => {
     e.preventDefault();
@@ -121,7 +135,9 @@ export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: s
     if (email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim())) er.email = 'Проверьте адрес почты';
     if (!agree) er.agree = 'Нужно согласие на обработку данных';
     /* сумма на экране обязана быть той, что посчитал сервер */
-    if (loggedIn && !q) { setAgain(again + 1); er.send = qError || 'Сумма ещё не посчитана – подождите секунду и нажмите ещё раз.'; }
+    if (gone.length) er.send = 'Часть товаров больше не продаётся – уберите их из заказа.';
+    else if (state === 'wait' || promoBusy.value || (promoCode.value && !pr)) er.send = 'Сверяем цены – подождите секунду и нажмите ещё раз.';
+    else if (loggedIn && (!q || got?.sig !== sigQ)) { setAgain(again + 1); er.send = qError || 'Сумма ещё не посчитана – подождите секунду и нажмите ещё раз.'; }
     setErrors(er);
     if (Object.keys(er).length) return;
     const code = promoCode.value || undefined;
@@ -138,9 +154,8 @@ export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: s
       name: cut(name, 100), phone: full, ...(email.trim() ? { email: email.trim() } : {}), city: 'Новосибирск',
       delivery: way, payment: 'По согласованию с менеджером', ...(comment ? { comment: cut(comment, 300) } : {}),
     };
-    const sig = JSON.stringify([lines, recipient, usePoints, code ?? '', friend ?? '', loggedIn]);
-    if (attempt?.sig !== sig) attempt = { sig, no: orderNo(), rnd: rnd() };
-    const a = attempt;
+    const a = attemptFor([lines, recipient, ask.usePoints, code ?? '', friend ?? '', loggedIn], () => ({ no: orderNo(), rnd: rnd() }));
+    saveDraft({ name, tel, email, car, way });
     const meta = { externalNum: a.no, attribution: attribution() };
     const codes = { ...(code ? { promoCode: code } : {}), ...(friend ? { friendCode: friend } : {}) };
     setBusy(true);
@@ -148,29 +163,34 @@ export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: s
     try {
       if (loggedIn) {
         const shop = await getShop();
-        const input = { lines, usePoints, meta, recipient, idempotencyKey: `ts:${a.no}:${a.rnd}`, ...codes };
+        const input = { lines, usePoints: ask.usePoints, meta, recipient, idempotencyKey: `ts:${a.no}:${a.rnd}`, ...codes };
         payRub = (await shop.placeOrder(input).catch((err: unknown) => { if (!isNetwork(err)) throw err; return shop.placeOrder(input); })).payRub;
       } else {
         const r = await fetch('/api/guest-orders', {
           method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json', 'idempotency-key': `guest:${a.no}:${a.rnd}` },
           body: JSON.stringify({ lines, meta, recipient, ...codes, consent: { pdn: true } }),
         });
-        const body = (await r.json().catch(() => null)) as { orderId?: string; payRub?: number; message?: string } | null;
+        const body = (await r.json().catch(() => null)) as { orderId?: string; payRub?: number; error?: string; message?: string } | null;
         if (!r.ok || !body?.orderId) {
-          if (r.status >= 400 && r.status < 500 && r.status !== 429) attempt = null; // эти данные не примут и при повторе
+          if (isRefusal(r.status, body?.error ?? '')) dropAttempt();
           throw new Error(r.status === 429 ? 'Слишком много попыток – подождите минуту' : (r.status < 500 && body?.message) || '');
         }
         payRub = body.payRub ?? total;
       }
     } catch (err) {
+      const { status, code: why } = err as { status?: number; code?: string };
+      if (status && isRefusal(status, why ?? '')) dropAttempt();
       const own = err instanceof Error && err.message && !isNetwork(err) && !(err instanceof TypeError);
       setErrors({ send: own ? (err as Error).message : `Не получилось отправить заказ – попробуйте ещё раз или позвоните: ${phone}. Корзина сохранена.` });
       setBusy(false);
       if (code) void recheckPromo();
+      void checkCart(); // отказ мог быть из-за цены или наличия – покажем, что именно
+      setAgain((n) => n + 1);
       return;
     }
-    attempt = null;
-    const ok: Done = { no: a.no, total: payRub, lk: loggedIn, ...(payRub - total >= 1 ? { recount: total } : {}) };
+    dropAttempt();
+    saveDraft(null);
+    const ok: Done = { no: a.no, total: payRub, lk: loggedIn, ...(Math.abs(payRub - total) >= 1 ? { recount: total } : {}) };
     try {
       localStorage.setItem(MEMO, JSON.stringify({ name: name.trim(), tel }));
       sessionStorage.setItem(LAST, JSON.stringify(ok));
@@ -189,6 +209,13 @@ export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: s
       <section class="order__items">
         <h2>Ваш заказ</h2>
         <OrderItems />
+        {repriced.value && <p class="order__note" role="status">Цены в корзине обновились: было {rub(repriced.value.was)}, стало {rub(repriced.value.now)}.</p>}
+        {gone.length > 0 && (
+          <div class="field__err" role="alert">
+            <p>Больше не продаётся: {gone.map((i) => [i.title, i.variant].filter(Boolean).join(', ')).join('; ')}. Выберите замену в каталоге или оформите заказ без этого.</p>
+            <button type="button" class="btn btn--ghost" onClick={() => gone.forEach((i) => removeFromCart(i.key))}>Убрать из заказа</button>
+          </div>
+        )}
         <div class="order__codes"><PromoField />{!promoCode.value && <FriendField />}</div>
         {loggedIn && q && q.maxPoints > 0 && !noPoints && (
           <label class="check order__points">
@@ -198,7 +225,8 @@ export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: s
         )}
         <dl class="order__sums">
           <div><dt>Товары</dt><dd>{rub(cartTotal.value)}</dd></div>
-          {promoItemsDiscount.value > 0 && <div><dt>Промокод</dt><dd>−{rub(promoItemsDiscount.value)}</dd></div>}
+          {volumeRub > 0 && <div><dt>Скидка за сумму заказа</dt><dd>−{rub(volumeRub)}</dd></div>}
+          {promoRub > 0 && <div><dt>Промокод</dt><dd>−{rub(promoRub)}</dd></div>}
           {friendRub > 0 && <div><dt>Скидка по коду друга</dt><dd>−{rub(friendRub)}</dd></div>}
           {!!q?.pointsUsed && <div><dt>Баллами</dt><dd>−{rub(q.pointsUsed)}</dd></div>}
         </dl>

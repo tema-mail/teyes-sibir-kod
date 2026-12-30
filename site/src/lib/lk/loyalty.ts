@@ -22,10 +22,16 @@ export const BASE_RATE = PROGRAM.levels[0]!.percent;
 export interface Snap { name: string | null; email: string | null; available: number; rate: number; level: string | null }
 const GUEST: Snap = { name: null, email: null, available: 0, rate: BASE_RATE, level: null };
 
+/** «Запомнить меня» снята: метка – cookie до закрытия браузера, как и сам вход на сервере, общая для всех вкладок.
+    Снимок короткого входа без неё не годится: чужому человеку за тем же компьютером имя и баллы не показываем. */
+const SHORT = 'tx-lk-short';
+const isShort = () => browser && document.cookie.split('; ').includes(`${SHORT}=1`);
+
 function loadSnap(): Snap {
   if (!browser) return GUEST;
   try {
-    const s = JSON.parse(localStorage.getItem(SNAP_KEY) || '') as Snap;
+    const s = JSON.parse(localStorage.getItem(SNAP_KEY) || '') as Snap & { short?: boolean };
+    if (s.short && !isShort()) { localStorage.removeItem(SNAP_KEY); return GUEST; }
     return typeof s.rate === 'number' ? s : GUEST;
   } catch { return GUEST; }
 }
@@ -52,14 +58,14 @@ export const days = (n: number) => { const a = n % 100, b = n % 10; return `${n}
 async function refresh(shop: ShopApi): Promise<void> {
   const a = await shop.account();
   snap.value = a ? { name: a.profile.name || null, email: a.profile.email, available: a.balance.available, rate: a.level.percent, level: a.level.title } : GUEST;
-  try { localStorage.setItem(SNAP_KEY, JSON.stringify(snap.value)); } catch { /* приватный режим – снимок до перезагрузки */ }
+  try { localStorage.setItem(SNAP_KEY, JSON.stringify({ ...snap.value, short: isShort() })); } catch { /* приватный режим – снимок до перезагрузки */ }
 }
 /** Перечитать снимок: баллы за регистрацию приходят через пару секунд после входа. */
 export const syncSnap = (shop: ShopApi) => refresh(shop).catch(() => undefined);
 
-/** «Запомнить меня» у входа: снята – сервер магазина ставит вход до закрытия браузера, а не на год. */
-let remember = true;
-export const setRemember = (on: boolean) => { remember = on; };
+/** «Запомнить меня» у входа: снята – сервер магазина ставит вход до закрытия браузера, а не на год. Смена пароля в
+    профиле тоже выдаёт новый вход: метка не даёт короткому стать годовым. */
+export const setRemember = (on: boolean) => { document.cookie = `${SHORT}=1; path=/; SameSite=Lax${on ? '; Max-Age=0' : ''}`; };
 
 let pending: Promise<ShopApi> | null = null;
 /** Клиент магазина – один на вкладку. Не открылся – ошибка с текстом для покупателя, следующий вызов пробует снова. */
@@ -70,7 +76,7 @@ export function getShop(): Promise<ShopApi> {
 async function open(): Promise<ShopApi> {
   let mod;
   try { mod = await import('../../vendor/shop-engine/shop-engine.js'); } catch { throw new Error('Кабинет не загрузился – проверьте интернет и обновите страницу.'); }
-  const shop = mod.createApiShop('', (url, init) => fetch(url, remember ? init : { ...init, headers: { ...(init?.headers as Record<string, string>), 'x-remember': '0' } }));
+  const shop = mod.createApiShop('', (url, init) => fetch(url, !isShort() ? init : { ...init, headers: { ...(init?.headers as Record<string, string>), 'x-remember': '0' } }));
   try { await refresh(shop); } catch { throw new Error('Кабинет сейчас не отвечает – обновите страницу через минуту.'); }
   shop.subscribe(() => void syncSnap(shop));
   return shop;

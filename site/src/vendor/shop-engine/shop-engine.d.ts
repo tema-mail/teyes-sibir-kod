@@ -98,6 +98,8 @@ export interface QuoteView {
     percent: number;
     /** Скидка по коду друга, ₽ (уже в payRub). Только путь Б с включённой программой «Приведи друга». */
     friendRub?: number;
+    /** Скидка по промокоду, ₽ (уже в payRub). Только путь Б, когда код передан в quote. */
+    promoRub?: number;
 }
 /** Код клиента и итоги «Приведи друга» – числами, без имён и заказов друзей. */
 export interface ReferralView {
@@ -110,6 +112,12 @@ export interface ReferralView {
     earned: number;
     /** Баллов придёт, когда оплаченные первые заказы друзей завершатся. */
     pending: number;
+    /** Условия программы сейчас; null – задано иначе (процентом, баллами). У старого сервера поля нет. */
+    terms?: {
+        friendRub: number | null;
+        minSubtotalRub: number;
+        inviterPercent: number | null;
+    };
 }
 /**
  * Подходит ли код друга. Отказ: unknown – нет такого кода, self – свой, already – другой код уже указан, not_new – не
@@ -188,11 +196,13 @@ export interface ShopApi {
      */
     /** points – сколько баллов списать (целое ≥ 0); без него при usePoints – максимум. Больше доступного и доли списания не спишется. Путь Б – так же, режет сервер. */
     /** friendCode (путь Б) – код друга из поля корзины; указан при регистрации – скидка в расчёте и без него. Не подходит – ошибка с текстом. */
+    /** promoCode (путь Б) – промокод: баллы считаются от суммы после его скидки. Вместе с friendCode – ошибка. */
     quote(input: {
         lines: Line[];
         usePoints: boolean;
         points?: number;
         friendCode?: string;
+        promoCode?: string;
     }): Promise<QuoteView | null>;
     /**
      * delivery службой требует recipient (имя и телефон получателя); payRub – с доставкой. Демо доставку не знает.
