@@ -1,0 +1,7 @@
+---
+// «Баллы и статусы» – правила бонусной программы (образец – admin/shop/loyalty ALEX KROWN).
+import Admin from '../../../layouts/Admin.astro';
+import BonusAdmin from '../../../islands/admin/BonusAdmin';
+import rules from '../../../data/loyalty.json';
+---
+<Admin title="Баллы и статусы" active="loyalty"><BonusAdmin client:load initial={rules} /></Admin>
