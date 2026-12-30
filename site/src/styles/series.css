@@ -10,6 +10,7 @@
 .srs__answer { max-width: 900px; margin: 0 auto 12px; font-size: 18px; line-height: 1.6; }
 .srs__src { max-width: 900px; margin: 0 auto 24px; font-size: 14px; color: var(--s-text); }
 .srs__lead { max-width: 760px; margin: 0 0 24px; color: var(--s-text); }
+.srs__lead a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .5); text-underline-offset: 4px; }
 .srs__note { margin-top: 16px; font-size: 14px; color: var(--s-text); }
 .srs__nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .srs__nav a, .srs__chips button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 10px; background: var(--s-name); color: #fff; text-decoration: none; border: 1px solid transparent; font: inherit; font-size: 15px; cursor: pointer; }
