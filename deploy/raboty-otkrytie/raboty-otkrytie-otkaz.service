@@ -1,0 +1,6 @@
+[Unit]
+Description=TEYES: сообщить Артёму, что автооткрытие работ упало (в том числе по памяти или времени)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/bin/eva-send.py "⚠ TEYES: автооткрытие работ не прошло. Подробности: journalctl --user -u raboty-otkrytie. Чинит чат проекта teyes-sibir-kod."

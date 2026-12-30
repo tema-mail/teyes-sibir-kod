@@ -116,4 +116,4 @@ if __name__ == '__main__':
         main()
     except Exception as x:
         soobshchit(f'⚠ TEYES, автооткрытие работ: {type(x).__name__}: {str(x)[:500]}. Чинит чат проекта teyes-sibir-kod.')
-        sys.exit(1)
+        sys.exit(3)   # 3 – уже сообщил сам; служба otkaz шлёт, только если процесс убит (память, время)

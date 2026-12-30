@@ -1,0 +1,9 @@
+[Unit]
+Description=TEYES: 10 работ в день, 14:00 НСК
+
+[Timer]
+OnCalendar=*-*-* 14:00:00 Asia/Novosibirsk
+Persistent=true
+
+[Install]
+WantedBy=timers.target

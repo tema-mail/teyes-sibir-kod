@@ -1,0 +1,13 @@
+[Unit]
+Description=TEYES: открыть 10 готовых работ в поиск (teyes-sibir-kod, scripts/raboty/otkrytie.py)
+OnFailure=raboty-otkrytie-otkaz.service
+
+[Service]
+Type=oneshot
+SuccessExitStatus=3
+WorkingDirectory=%h/raboty-otkrytie
+Environment=GIT_TERMINAL_PROMPT=0
+ExecStart=%h/tools/raboty-venv/bin/python scripts/raboty/otkrytie.py
+TimeoutStartSec=5400
+MemoryMax=1200M
+Nice=10
