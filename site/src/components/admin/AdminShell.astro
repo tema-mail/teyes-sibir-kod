@@ -1,0 +1,144 @@
+---
+// Каркас кабинета – перенос бокового меню админки ALEX KROWN (KrownShell.astro) в цвета сайта TEYES: Артём 30.12.2026 –
+// «по админке бери у Кроуна… по дизайну к сайту Тиайса приводи». Группы, жидкая подсветка, сворачивание с подсказками,
+// на телефоне – шторка и нижние кнопки. Вид – styles/admin-shell.css.
+// Всё лежит в ОДНОМ <nav class="topnav"> без вложенных nav, ссылки – ровно <a class="tab" href="…">, стили – только правилами
+// с .topnav (или @property --tn…, @keyframes tn…): этот блок сервер кабинета целиком вставляет в «Заявки», «Метрику» и
+// экраны SEO (репо teyes-seo-admin, seo_admin/shell.py) и сам отмечает открытый раздел. Поэтому и скрипт – внутри nav.
+import { u } from '../../lib/site';
+import { ADMIN_ROOT, adminHref } from '../../lib/cabinet';
+import { ALL_PRODUCTS } from '../../lib/catalog';
+import '../../styles/admin-shell.css';
+interface Props { active: string }
+const { active } = Astro.props;
+// сборка под корень (PUBLIC_BASE=/) – боевой сайт и кабинет admin.teyes-sibir.ru; иначе – копия на Pages
+const site = u('/') === '/' ? 'https://teyes-sibir.ru/' : new URL(u('/'), 'https://tema-mail.github.io').href;
+const IC: Record<string, string> = {
+  pages: '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>',
+  products: '<rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M7 9.5h5M7 12.5h8"/>',
+  leads: '<path d="M4 5h16v11H8l-4 4V5z"/>',
+  sales: '<path d="M3 12h4l3 7 4-14 3 7h4"/>',
+  orders: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+  clients: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2 .7 3.2 2.5 3.5 5.2"/>',
+  loyalty: '<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/>',
+  friends: '<path d="M4 10h16v10H4zM2.5 6.5h19V10h-19zM12 6.5V20"/><path d="M12 6.5C10 2 5.5 3 7 6.5M12 6.5c2-4.5 6.5-3.5 5 0"/>',
+  metrika: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  positions: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/>',
+  visibility: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  demand: '<path d="M4 19h16"/><path d="M5 15l5-5 3 3 6-7"/><path d="M15 6h4v4"/>',
+  recommendations: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+  menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+  key: '<circle cx="8" cy="15" r="4.5"/><path d="M11.5 11.5L20 3M16 7l3 3"/>',
+  site: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+};
+const svg = (k: string) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
+type It = [key: string, href: string, label: string, badge?: string];
+/** Разделы, которые живут на сервере кабинета (магазин, «Видимость», «Спрос и сбор»), – только там: в копии на Pages их нет. */
+const own = (items: It[]) => (ADMIN_ROOT ? items : []);
+const NAV: { t: string; items: It[] }[] = [
+  { t: 'Сайт', items: [
+    ['pages', '/admin/', 'Страницы'], ['products', '/admin/products/', 'Товары', String(ALL_PRODUCTS.length)],
+    ['leads', '/admin/leads/', 'Заявки'], ...own([['sales', '/admin/sales/', 'Продажи']]),
+  ] },
+  { t: 'Магазин', items: own([
+    ['orders', '/admin/shop/orders/', 'Заказы'], ['clients', '/admin/shop/clients/', 'Клиенты'],
+    ['loyalty', '/admin/shop/loyalty/', 'Баллы и статусы'], ['friends', '/admin/shop/friends/', 'Приведи друга'],
+  ]) },
+  { t: 'Статистика', items: [
+    ['metrika', '/admin/metrika/', 'Метрика'], ['positions', '/admin/positions/', 'Позиции'],
+    ...own([['visibility', '/visibility/', 'Видимость'], ['demand', '/demand/', 'Спрос и сбор']]),
+    ['recommendations', '/admin/recommendations/', 'Рекомендации'],
+  ] },
+];
+const QUICK: It[] = ADMIN_ROOT
+  ? [['leads', '/admin/leads/', 'Заявки'], ['sales', '/admin/sales/', 'Продажи'], ['orders', '/admin/shop/orders/', 'Заказы'], ['products', '/admin/products/', 'Товары']]
+  : [['pages', '/admin/', 'Страницы'], ['products', '/admin/products/', 'Товары'], ['leads', '/admin/leads/', 'Заявки'], ['metrika', '/admin/metrika/', 'Метрика']];
+const cls = (key: string) => (key === active ? 'tab on' : 'tab');
+---
+<nav class="topnav" aria-label="Разделы кабинета">
+  <script is:inline>try{document.documentElement.classList.toggle('mini',localStorage.getItem('tn_mini')==='1')}catch(e){}</script>
+  <div class="tn-side">
+    <a class="tn-brand" href={adminHref(ADMIN_ROOT ? '/admin/sales/' : '/admin/')}><span class="tn-mono">TS</span><span class="tn-word"><b>TEYES SIBIR</b><small>кабинет</small></span></a>
+    <div class="tn-list">
+      <span class="tn-ind" aria-hidden="true"></span>
+      {NAV.filter((g) => g.items.length).map((g) => (
+        <div class="tn-grp"><p class="tn-gt">{g.t}</p>{g.items.map(([k, h, t, n]) => <a class={cls(k)} href={adminHref(h)}><i set:html={svg(k)} /><span class="tn-t">{t}</span>{n && <span class="n">{n}</span>}</a>)}</div>
+      ))}
+    </div>
+    <div class="tn-foot">
+      <a class="tn-fb" href={site} target="_blank" rel="noopener"><i set:html={svg('site')} /><span class="tn-t">{site.replace(/^https?:\/\//, '').replace(/\/$/, '')}</span></a>
+      {ADMIN_ROOT && <a class="tn-fb" href="https://shop.teyes-sibir.ru/orders/" target="_blank" rel="noopener"><i set:html={svg('key')} /><span class="tn-t">Пароль и вход магазина</span></a>}
+      {/* в кабинете вход – окном браузера (HTTP Basic), выхода по кнопке у него нет; в копии на Pages – замок scripts/lock-admin.mjs */}
+      {!ADMIN_ROOT && <button type="button" class="tn-fb logout" onclick="try{sessionStorage.removeItem('tx_admin_auth');localStorage.removeItem('tx_admin_keep')}catch(e){};location.reload()"><i set:html={svg('key')} /><span class="tn-t">Выйти</span></button>}
+    </div>
+  </div>
+  <button class="tn-tg" type="button" data-tn="mini" aria-label="Свернуть меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg></button>
+  <span class="tn-tip" aria-hidden="true"></span>
+  <div class="tn-shade" data-tn="close"></div>
+  <div class="tn-top">
+    <button class="tn-burger" type="button" aria-label="Меню" data-tn="open"><span></span><span></span></button>
+    <p class="tn-crumb"><span></span><b></b></p>
+    <a class="tn-site" href={site} target="_blank" rel="noopener">Открыть сайт</a>
+  </div>
+  <div class="tn-bar">
+    <span class="tn-lq" aria-hidden="true"></span>
+    {QUICK.map(([k, h, t]) => <a class={cls(k)} href={adminHref(h)}><i set:html={svg(k)} /><span>{t}</span></a>)}
+    <button type="button" data-tn="open"><i set:html={svg('menu')} /><span>Меню</span></button>
+  </div>
+  <script is:inline>
+    (function () {
+      var d = document.documentElement, root = document.currentScript.parentNode, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var $ = function (s) { return root.querySelector(s); }, $$ = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+      var list = $('.tn-list'), ind = $('.tn-ind'), tip = $('.tn-tip'), on = $('.tn-list .tab.on');
+      $$('.tab.on').forEach(function (a) { a.setAttribute('aria-current', 'page'); });
+      // строка сверху: группа и раздел – по отмеченному пункту (на страницах сервера его отмечает shell.py)
+      if (on) { $('.tn-crumb span').textContent = on.parentNode.querySelector('.tn-gt').textContent + ' / '; $('.tn-crumb b').textContent = on.querySelector('.tn-t').textContent; }
+      // жидкая подсветка: передний край едет быстрее заднего (KrownShell.astro, flow)
+      var FAST = 'cubic-bezier(.45,0,.3,1.12)', SLOW = 'cubic-bezier(.65,0,.3,1.06)';
+      function flow(el, a, b, n1, n2, inst) {
+        var old = parseFloat(el.style.getPropertyValue(n1)), fwd = isNaN(old) || a > old;
+        el.style.transition = inst || reduce || isNaN(old) ? 'none' : '';
+        el.style.setProperty('--t1', fwd ? '.66s' : '.48s'); el.style.setProperty('--e1', fwd ? SLOW : FAST);
+        el.style.setProperty('--t2', fwd ? '.48s' : '.66s'); el.style.setProperty('--e2', fwd ? FAST : SLOW);
+        el.style.setProperty(n1, a + 'px'); el.style.setProperty(n2, b + 'px');
+        if (el.style.transition === 'none') { el.offsetWidth; el.style.transition = ''; }
+      }
+      function moveInd(a, inst) { if (a) flow(ind, a.offsetTop, a.offsetTop + a.offsetHeight, '--tn-it', '--tn-ib', inst); }
+      $$('.tn-list .tab,.tn-fb').forEach(function (a) {
+        a.addEventListener('mouseenter', function () {
+          if (a.classList.contains('tab')) moveInd(a);
+          if (!d.classList.contains('mini') || innerWidth <= 900) return;
+          var r = a.getBoundingClientRect(); tip.textContent = a.querySelector('.tn-t').textContent;
+          tip.style.setProperty('--x', (r.right + 14) + 'px'); tip.style.setProperty('--y', (r.top + r.height / 2 - 15) + 'px'); tip.classList.add('on');
+        });
+        a.addEventListener('mouseleave', function () { tip.classList.remove('on'); });
+      });
+      list.addEventListener('mouseleave', function () { moveInd(on); });
+      $$('.tn-gt,.tn-list .tab,.tn-foot').forEach(function (el, i) { el.style.setProperty('--n', i); }); // шторка: пункты въезжают по очереди
+      // нижние кнопки телефона: плашка перетекает к пункту
+      var bar = $('.tn-bar'), lq = $('.tn-lq'), btns = [].slice.call(bar.querySelectorAll(':scope > a,:scope > button')), cur = btns.findIndex(function (b) { return b.classList.contains('on'); });
+      function place(i, inst) { if (i < 0) return; var w = (bar.clientWidth - 14) / btns.length; flow(lq, 7 + w * i, 7 + w * (i + 1), '--tn-pl', '--tn-pr', inst); }
+      if (cur < 0) lq.style.opacity = 0;
+      btns.forEach(function (b, i) {
+        if (b.tagName !== 'A') return;
+        b.addEventListener('click', function (e) {
+          if (e.metaKey || e.ctrlKey || reduce || i === cur) return;
+          e.preventDefault(); btns.forEach(function (x) { x.classList.toggle('on', x === b); }); lq.style.opacity = ''; cur = i; place(i);
+          setTimeout(function () { location.href = b.href; }, 320);
+        });
+      });
+      root.addEventListener('click', function (e) {
+        var t = e.target.closest('[data-tn]'), a = t && t.dataset.tn; if (!a) return;
+        if (a === 'mini') {
+          var m = !d.classList.contains('mini'); d.classList.toggle('mini', m); tip.classList.remove('on');
+          t.setAttribute('aria-label', m ? 'Развернуть меню' : 'Свернуть меню'); try { localStorage.setItem('tn_mini', m ? '1' : '0'); } catch (x) {}
+          setTimeout(function () { moveInd(on); }, 420);
+        } else d.classList.toggle('drawer', a === 'open' && !d.classList.contains('drawer'));
+      });
+      addEventListener('keydown', function (e) { if (e.key === 'Escape') d.classList.remove('drawer'); });
+      addEventListener('pageshow', function (e) { if (e.persisted) location.reload(); }); // «назад»: плашка снова на своём пункте
+      var rz; addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { place(cur, true); moveInd(on, true); }, 80); });
+      requestAnimationFrame(function () { moveInd(on, true); place(cur, true); if (on && list.scrollHeight > list.clientHeight) on.scrollIntoView({ block: 'nearest' }); });
+    })();
+  </script>
+</nav>
