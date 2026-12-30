@@ -82,8 +82,8 @@ def diler(im):
     s = f'{B}{FOTO}s-sertifikat.webp'
     alt = 'Сертификат авторизованного партнёра Teyes в Новосибирске'
     return (f'<section class="tm-s tm-sf tm-c" id="mg-diler" aria-labelledby="mg-diler-h"><button type="button" aria-label="Открыть сертификат крупно" onclick="this.parentNode.querySelector(\'dialog\').showModal()"><img src="{s}" width="1000" height="1423" loading="lazy" decoding="async" alt="{alt}"></button>'
-            f'<div><h2 id="mg-diler-h">{tip("Официальный дилер и сертифицированный сервис Teyes в Новосибирске")}</h2><p>{tip("Teyes Sibir – официальный представитель Teyes в Новосибирске. По сертификату мы продаём магнитолы, ставим их и обслуживаем по гарантии.")}</p>'
-            + galki([('Официальный дилер', f'оригинальные Teyes и рамка под {im} в одном магазине'), ('Сертифицированный сервис', 'установка на Сухарной, 35, корпус 13'), ('Гарантийное обслуживание', 'с вопросом по магнитоле приезжаете туда же, где её ставили')])
+            f'<div><h2 id="mg-diler-h">{tip("Официальный дилер и сертифицированный сервис Teyes в Новосибирске")}</h2><p>{tip("Teyes Sibir – официальный представитель Teyes в Новосибирске. По сертификату мы продаём магнитолы, ставим их и обслуживаем по гарантии. Гарантия на магнитолы Teyes – 3 года.")}</p>'
+            + galki([('Официальный дилер', f'оригинальные Teyes и рамка под {im} в одном магазине'), ('Сертифицированный сервис', 'установка на Сухарной, 35, корпус 13'), ('Гарантия 3 года', 'на магнитолу Teyes; с вопросом приезжаете туда же, где её ставили')])
             + f'<button type="button" class="tm-l" onclick="this.closest(\'section\').querySelector(\'dialog\').showModal()">Посмотреть сертификат</button></div>'
             f'<dialog class="tm-dg" aria-label="Сертификат Teyes" onclick="if(event.target===this)this.close()"><button type="button" aria-label="Закрыть" onclick="this.parentNode.close()">×</button><img src="{s}" width="1000" height="1423" loading="lazy" decoding="async" alt="{alt}"></dialog></section>')
 
