@@ -6,7 +6,7 @@
 # Сборка сайта – на claude-vps (память мака мала): ~/tmp-teyes-stend/site/dist, собрана заранее.
 set -euo pipefail
 WHAT="${1:-vsyo}"
-HOST=firstvds-msk; BUILD=claude-vps; BDIR=tmp-teyes-stend/site/dist
+HOST=firstvds-msk; BUILD=claude-vps; BDIR="${BDIR:-tmp-teyes-stend/site/dist}"   # BDIR=… – сборка из другой папки
 DOMAIN=teyes.deford.ru; ADMIN="admin.$DOMAIN"; MAIL="mail.$DOMAIN"; DIR=/opt/shop-teyes
 HERE="$(cd "$(dirname "$0")" && pwd)"; REPO="$(cd "$HERE/../../.." && pwd)"
 ENGINE="$HOME/Sites/shop-modules-teyes"; STAND="$ENGINE/deploy/stand"

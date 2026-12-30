@@ -1,6 +1,7 @@
 ---
 // Личный кабинет покупателя: одна страница на вкладку, содержимое рисует остров после входа (данных в HTML нет).
 // Кабинета нет в сборке без сервера магазина (PUBLIC_LOYALTY) – тогда нет и этих страниц.
+import { PROMO } from '../../lib/flags';
 import Base from '../../layouts/Base.astro';
 import LkHome from '../../islands/lk/LkHome';
 import { LkOrders, LkPoints } from '../../islands/lk/LkOrders';
@@ -52,7 +53,7 @@ const p = PROGRAM, f = p.friend;
           <ul>
             <li>В кабинете есть ваш код и ссылка. Друг получает скидку {rub(f.discountRub)} на первый заказ{f.minSubtotalRub ? ` от ${rub(f.minSubtotalRub)}` : ''}.</li>
             <li>Вы получаете {num(f.inviterPercent)}% от этого заказа баллами – через {days(p.returnDays)} после того, как друг его получит.</li>
-            <li>Код друга не складывается с промокодом.</li>
+            {PROMO && <li>Код друга не складывается с промокодом.</li>}
           </ul>
         </>}
         <p><a class="btn btn--accent" href={u('/account/')}>Войти в кабинет</a></p>
