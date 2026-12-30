@@ -1,5 +1,6 @@
 // Подбор по авто: одна строка («крузак 200 2018 правый руль») или списки «марка – модель – год». Источник правды – текст:
 // списки его дописывают. Итог – не сорок похожих карточек, а линейки Teyes с ценой «от» и выбором рамки, руля и памяти.
+import type { ComponentChildren } from 'preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { find, yearsOf } from '../lib/find';
 import { carName, type Fit } from '../lib/cars';
@@ -13,7 +14,8 @@ const rub = (n: number) => new Intl.NumberFormat('ru-RU').format(Math.round(n)) 
 const EXAMPLES = ['Камри 70', 'Прадо 150', 'Солярис 2018', 'Рав 4 2015 правый руль', 'Кашкай j11', 'Веста'];
 const span = (f?: Fit) => (!f || f[2] === 0 ? '' : f[3] === 9999 ? `с ${f[2]}` : f[2] === f[3] ? `${f[2]}` : `${f[2]}–${f[3]}`);
 
-function LineRow({ line, car, fitOf, open }: { line: Line<Item>; car: string; fitOf: (i: Item) => Fit | undefined; open: boolean }) {
+/** Карточка серии: все одной высоты и строения – фото, название, чем хороша, комплектация, цена и кнопка внизу. */
+function LineCard({ line, car, fitOf, open }: { line: Line<Item>; car: string; fitOf: (i: Item) => Fit | undefined; open: boolean }) {
   const [id, setId] = useState(line.kits[0].id);
   const kit = line.kits.find((k) => k.id === id) || line.kits[0];
   const box = useRef<HTMLElement>(null);
@@ -26,47 +28,50 @@ function LineRow({ line, car, fitOf, open }: { line: Line<Item>; car: string; fi
     return years && y ? (v === 'Один вариант' ? y : `${y} · ${v}`) : v;
   };
   return (
-    <article class={`bline${open ? ' is-open' : ''}`} ref={box}>
-      <a class="bline__img" href={href(kit)} tabIndex={-1} aria-hidden="true">{kit.image && <img src={kit.image} alt="" width="220" height="220" loading="lazy" />}</a>
-      <div class="bline__body">
+    <article class={`bkit${open ? ' is-open' : ''}`} ref={box}>
+      <a class="bkit__img" href={href(kit)} tabIndex={-1} aria-hidden="true">{kit.image && <img src={kit.image} alt="" width="480" height="480" loading="lazy" />}</a>
+      <div class="bkit__body">
         <h3><a href={href(kit)}>{line.name}</a></h3>
-        {line.note && <p class="bline__note">{line.note}</p>}
-        {line.kits.length > 1 && (
-          <label class="bline__pick"><span>Комплектация</span>
-            <select value={kit.id} onChange={(e) => setId((e.target as HTMLSelectElement).value)}>
-              {line.kits.map((k) => <option value={k.id}>{label(k)} – {k.from ? 'от ' : ''}{rub(k.price)}</option>)}
-            </select>
-          </label>
-        )}
+        {line.note && <p class="bkit__note">{line.note}</p>}
       </div>
-      <div class="bline__buy">
-        <b>{kit.from ? 'от ' : ''}{rub(kit.price)}</b>
-        {kit.priceCard > 0 && <small>{rub(kit.priceCard)} без скидки</small>}
+      {line.kits.length > 1 ? (
+        <label class="bkit__pick"><span>Комплектация</span>
+          <select value={kit.id} onChange={(e) => setId((e.target as HTMLSelectElement).value)}>
+            {line.kits.map((k) => <option value={k.id}>{label(k)} – {k.from ? 'от ' : ''}{rub(k.price)}</option>)}
+          </select>
+        </label>
+      ) : <p class="bkit__pick"><span>Комплектация</span><b>{label(kit)}</b></p>}
+      <div class="bkit__buy">
+        <p class="bkit__price"><b>{kit.from ? 'от ' : ''}{rub(kit.price)}</b>{kit.priceCard > 0 && <small>{rub(kit.priceCard)} без скидки</small>}</p>
         {/* у товара с вариантами цену решает выбор на карточке – в корзину отсюда кладём только однозначный */}
         {kit.from ? <a class="btn btn--accent" href={href(kit)}>Выбрать</a>
           : <button type="button" class="btn btn--accent" onClick={() => addToCart({ id: kit.id, title: kit.title, path: kit.path, image: kit.image, variant: '', addons: [], price: kit.price })}>В корзину</button>}
-        <button type="button" class="bline__cmp" aria-pressed={on} onClick={() => toggleCompare(kit.id)}>{on ? 'В сравнении ✓' : 'Сравнить'}</button>
+        <button type="button" class="bkit__cmp" aria-pressed={on} onClick={() => toggleCompare(kit.id)}>{on ? 'В сравнении ✓' : 'Сравнить'}</button>
       </div>
       <span class="visually-hidden">{line.name} для {car}</span>
     </article>
   );
 }
 
-export default function ByCar() {
+/** Есть запрос – страница показывает только ответ (bycar.css, :root[data-bq]); метку до загрузки ставит скрипт страницы. */
+const mark = (q: string) => document.documentElement.toggleAttribute('data-bq', !!q.trim());
+
+/** children – крошки, H1 и лид первого экрана (из страницы: видны поиску без скрипта). */
+export default function ByCar({ children }: { children?: ComponentChildren }) {
   const [text, setText] = useState('');
   const [asked, setAsked] = useState('');
   const [line, setLine] = useState('');
   const [data, setData] = useState<Index | null>(null);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
-    const read = () => { const p = new URLSearchParams(location.search); const q = p.get('q') || ''; setText(q); setAsked(q); setLine(p.get('line') || ''); };
+    const read = () => { const p = new URLSearchParams(location.search); const q = p.get('q') || ''; setText(q); setAsked(q); setLine(p.get('line') || ''); mark(q); };
     read();
     loadIndex().then(setData, () => setFailed(true));
     addEventListener('popstate', read);
     return () => removeEventListener('popstate', read);
   }, []);
   const go = (q: string) => {
-    setText(q); setAsked(q); setLine('');
+    setText(q); setAsked(q); setLine(''); mark(q);
     history.pushState(null, '', q.trim() ? `?q=${encodeURIComponent(q.trim())}` : location.pathname);
   };
 
@@ -90,6 +95,8 @@ export default function ByCar() {
 
   return (
     <div class="bycar">
+      <section class="bhero"><div class="wrap bhero__in">
+      {children}
       <form class="bycar__form" role="search" onSubmit={(e) => { e.preventDefault(); go(text); }}>
         <input type="search" name="q" value={text} onInput={(e) => setText((e.target as HTMLInputElement).value)} autocomplete="off" enterkeyhint="search"
           placeholder="Крузак 200 2018" aria-label="Марка, модель и год" />
@@ -110,8 +117,9 @@ export default function ByCar() {
         </select>
       </div>
       {!asked.trim() && <div class="bycar__ex"><span>Попробуйте:</span>{EXAMPLES.map((x) => <button type="button" class="chip" onClick={() => go(x)}>{x}</button>)}</div>}
+      </div></section>
 
-      <div class="bycar__out" aria-live="polite">
+      <div class="wrap bycar__out" aria-live="polite">
         {failed && <p class="bycar__msg">Каталог не загрузился. Обновите страницу или позвоните – подберём по телефону.</p>}
         {!data && !failed && asked.trim() && <p class="bycar__msg">Подбираем…</p>}
 
@@ -128,7 +136,7 @@ export default function ByCar() {
         {car && car.model >= 0 && !car.year && years.length > 1 && lines.length > 0 && (
           <p class="bycar__msg">Укажите год выпуска выше – останутся только подходящие рамки.</p>
         )}
-        {lines.length > 0 && <div class="bycar__lines">{lines.map((l) => <LineRow key={`${asked}|${l.key}`} line={l} car={name} fitOf={fitOf} open={line === l.key} />)}</div>}
+        {lines.length > 0 && <div class="bycar__lines">{lines.map((l) => <LineCard key={`${asked}|${l.key}`} line={l} car={name} fitOf={fitOf} open={line === l.key} />)}</div>}
         {car && ((car.model >= 0 && !lines.length) || (car.model < 0 && !modelsIn.length)) && (
           <div class="bycar__none">
             <p>{car.year && years.length ? `На ${name} ${car.year} года готового комплекта в магазине нет. Есть на годы ${years[years.length - 1]}–${years[0]}.` : `Готового комплекта на ${name} в магазине нет.`} Пришлите фото панели – проверим рамку и назовём цену.</p>

@@ -1,24 +1,113 @@
 ---
 // Подбор магнитолы по марке, модели и году + результаты поиска (/store/by-car/?q=…). В индексе – одна эта страница:
 // ответы на запросы живут в адресе после «?», canonical у всех один. Под спрос по моделям – страницы /services/installation_teyes/.
+// Вид (Артём 30.12.2026, «красивее и ровнее»): тёмный первый экран с поиском, на него наезжает карточка марок,
+// ниже – серии, что мы делаем сами, аксессуары. При запросе всё, кроме ответа, убирается (стили – bycar.css).
 import Base from '../../layouts/Base.astro';
 import ByCar from '../../islands/ByCar';
 import cars from '../../data/cars.json';
-import { u } from '../../lib/site';
+import marks from '../../data/brand-logos.json';
+import logos from '../../data/series-logos.json';
+import products from '../../data/products.json';
+import { MODELS } from '../../data/series-table';
+import { PICKS } from '../../data/series-guide';
+import { priceOf } from '../../lib/series';
+import { ACCESSORY_GROUPS } from '../../lib/accessories';
+import { API_MODE, PROGRAM, lkUrl, pts } from '../../lib/lk/loyalty';
+import { img } from '../../lib/catalog';
+import { u, rub, SITE } from '../../lib/site';
 import '../../styles/shop.css';
-import '../../styles/finder.css';
+import '../../styles/bycar.css';
 const brands = (cars as { name: string; section: string; page: string }[]).filter((b) => b.section && b.page);
+const all = products as any[];
+const logo = (name: string) => (logos as Record<string, { viewBox: string; w: number; h: number; d: string }>)[name];
+// Серии – от простой к старшей, как в «Какую выбрать» на странице сравнения
+const series = PICKS.map((p) => {
+  const m = MODELS.find((x) => x.name === p.model)!;
+  const item = all.find((x) => x.id === m.id);
+  return { name: m.name, who: p.who, href: item.path + '/', image: img(item.images[0]), ...priceOf(all, m.match) };
+});
+const FACTS = [
+  ['Официальный дилер Teyes в Сибири', 'Сертификат дилера – на странице «Сертификаты».'],
+  ['Свой установочный центр', SITE.address.replace(/^г\. /, '')],
+  ['Рамку проверим по фото', 'Пришлите фото панели – скажем, какая рамка встанет, ещё до покупки.'],
+  ['Магнитола и установка в одном месте', 'Продаём и ставим сами: подбор, рамка и монтаж – у одной команды.'],
+];
 ---
 <Base title="Подбор магнитолы Teyes по авто – марка, модель, год | TEYES SIBIR"
   description="Напишите марку, модель и год – покажем, какие магнитолы Teyes подходят, с ценой и вариантами рамки. Установка в Новосибирске, проверим совместимость по фото панели.">
-  <div class="wrap bycar-page">
-    <ol class="crumbs"><li><a href={u('/')}>Главная</a></li><li><a href={u('/store/')}>Магазин</a></li></ol>
-    <h1>Подбор магнитолы Teyes по авто</h1>
-    <p class="bycar-page__lead">Напишите машину как привыкли – покажем все серии Teyes, которые на неё встают, с ценой и вариантами рамки. Не знаете, чем они отличаются? <a href={u('/teyes-comparison/')}>Сравнение серий Teyes</a></p>
-    <ByCar client:load />
-    <section class="bycar-page__brands">
-      <h2>Установка Teyes по маркам</h2>
-      <ul>{brands.map((b) => <li><a class="chip" href={u(b.page)}>{b.name}</a></li>)}</ul>
+  <script is:inline slot="head">if (/[?&]q=[^&]/.test(location.search)) document.documentElement.setAttribute('data-bq', '');</script>
+  <div class="bycar-page">
+    <ByCar client:load>
+      <img class="bhero__bg" src={u('/assets/magnitoly/s-shourum.webp')} alt="" width="800" height="600" fetchpriority="high" decoding="async" />
+      <ol class="crumbs"><li><a href={u('/')}>Главная</a></li><li><a href={u('/store/')}>Магазин</a></li></ol>
+      <h1>Подбор магнитолы Teyes по авто</h1>
+      <p class="bhero__lead">Напишите машину как привыкли – покажем все серии Teyes, которые на неё встают, с ценой и вариантами рамки.</p>
+    </ByCar>
+
+    <section class="wrap bidle bmarks" aria-labelledby="marks-h">
+      <div class="bcard">
+        <h2 id="marks-h">Выберите марку</h2>
+        <ul class="bmarks__list">
+          {Object.entries(marks as Record<string, string>).map(([name, d]) => (
+            <li><a href={u(`/store/by-car/?q=${encodeURIComponent(name)}`)}>
+              <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d={d} fill="currentColor" /></svg>
+              <span>{name}</span>
+            </a></li>
+          ))}
+        </ul>
+        <p class="bmarks__more">Другая марка? Напишите её в строке выше или выберите в списке «Марка».</p>
+      </div>
+    </section>
+
+    {API_MODE && (
+      <section class="wrap bidle">
+        <a class="bpts" href={lkUrl('account')}>
+          <b>{pts(PROGRAM.signupBonus)} за регистрацию</b>
+          <span>1 балл = 1 ₽. Баллами можно оплатить до {PROGRAM.maxRedeemPercent} % заказа.</span>
+          <i aria-hidden="true">→</i>
+        </a>
+      </section>
+    )}
+
+    <section class="wrap bidle bseries" aria-labelledby="series-h">
+      <header class="bhead">
+        <h2 id="series-h">Серии Teyes: какую выбрать</h2>
+        <a href={u('/teyes-comparison/')}>Сравнить все серии в таблице →</a>
+      </header>
+      <ul class="bseries__list">
+        {series.map((s) => { const l = logo(s.name); return (
+          <li><a class="bser" href={u(s.href)}>
+            <span class="bser__img"><img src={s.image} alt={`Магнитола Teyes ${s.name}`} width="480" height="480" loading="lazy" /></span>
+            <span class="bser__body">
+              <svg viewBox={l.viewBox} width={l.w} height={l.h} aria-hidden="true"><path d={l.d} fill="currentColor" fill-rule="evenodd" /></svg>
+              <span class="visually-hidden">Teyes {s.name}</span>
+              <span class="bser__who">{s.who}</span>
+              {s.base > 0 && <b>от {rub(s.base)}</b>}
+            </span>
+          </a></li>); })}
+      </ul>
+    </section>
+
+    <section class="wrap bfacts" aria-labelledby="facts-h">
+      <div class="bcard bcard--accent">
+        <h2 id="facts-h">Подберём и поставим в Новосибирске</h2>
+        <ul>{FACTS.map(([t, d]) => <li><b>{t}</b><span>{d}</span></li>)}</ul>
+        <a class="btn" href={u('/contacts/')} data-lead="Подбор магнитолы по фото панели" data-lead-title="Подберём магнитолу по фото панели" data-lead-form="Подбор по авто">Подобрать по фото</a>
+      </div>
+    </section>
+
+    <section class="wrap bidle bacc" aria-labelledby="acc-h">
+      <header class="bhead">
+        <h2 id="acc-h">Аксессуары Teyes</h2>
+        <a href={u('/store/accessories/')}>Все аксессуары →</a>
+      </header>
+      <ul class="bchips">{ACCESSORY_GROUPS.map((g) => <li><a class="chip" href={u(`/store/accessories/${g.slug}/`)}>{g.name}</a></li>)}</ul>
+    </section>
+
+    <section class="wrap bbrands" aria-labelledby="brands-h">
+      <h2 id="brands-h">Установка Teyes по маркам</h2>
+      <ul class="bchips">{brands.map((b) => <li><a class="chip" href={u(b.page)}>{b.name}</a></li>)}</ul>
     </section>
   </div>
 </Base>

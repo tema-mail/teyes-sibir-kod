@@ -1,5 +1,5 @@
 {
- "signupBonus": 1000,
+ "signupBonus": 500,
  "maxRedeemPercent": 30,
  "levels": [
   { "id": "start", "title": "Старт", "fromRub": 0, "percent": 3 },

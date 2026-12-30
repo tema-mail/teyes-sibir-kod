@@ -1,0 +1,133 @@
+/* Подбор по авто (/store/by-car/, остров ByCar). Вид 30.12.2026: тёмный первый экран с поиском, карточки со
+   скруглением 28 px, ровная сетка ответов. Пока запроса нет – .bidle; есть запрос (:root[data-bq], ставит ByCar) – только ответ. */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.bycar-page { --b-r: 28px; --b-dark: #05080f; display: grid; gap: 40px; }
+.bycar-page > * { min-width: 0; }
+.bycar-page h2 { font-size: clamp(22px, 2.8vw, 32px); }
+:root[data-bq] .bidle { display: none; }
+@media (min-width: 900px) { .bycar-page { gap: 64px; } }
+
+/* ---------- Первый экран ---------- */
+.bhero { position: relative; isolation: isolate; overflow: hidden; background: var(--b-dark); color: #fff; padding: 16px 0 92px; }
+.bhero__bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 82% 38%; }
+.bhero::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(5, 8, 15, 0.86) 0%, rgba(5, 8, 15, 0.72) 45%, rgba(5, 8, 15, 0.94) 100%); }
+.bhero__in { display: grid; gap: 14px; justify-items: center; text-align: center; }
+.bhero__in > * { min-width: 0; }
+.bhero astro-slot { display: contents; }
+.bhero .crumbs { justify-self: start; color: rgba(255, 255, 255, 0.66); }
+.bhero h1 { margin-top: 28px; max-width: 16ch; font-size: clamp(30px, 5.4vw, 58px); }
+.bhero__lead { margin: 0 0 10px; max-width: 54ch; color: rgba(255, 255, 255, 0.84); font-size: 17px; }
+.bycar__form { width: 100%; max-width: 760px; display: flex; gap: 6px; padding: 6px; border-radius: 999px; background: #fff; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.4); }
+.bycar__form:focus-within { box-shadow: 0 18px 50px rgba(0, 0, 0, 0.4), 0 0 0 4px rgba(0, 154, 231, 0.45); }
+.bycar__form input { flex: 1; min-width: 0; min-height: 52px; padding: 0 8px 0 18px; border: 0; border-radius: 999px; background: none; color: #232323; font: inherit; font-size: 17px; }
+.bycar__form input:focus-visible { outline: none; }
+.bycar__form .btn { min-height: 52px; padding: 0 20px; }
+.bycar__picks { width: 100%; max-width: 760px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.bycar__picks select:first-child { grid-column: 1 / -1; }
+.bycar__picks select { width: 100%; min-height: 48px; padding: 0 14px; border: 1px solid rgba(255, 255, 255, 0.26); border-radius: 14px; background: rgba(255, 255, 255, 0.1); color: #fff; font: inherit; font-size: 16px; }
+.bycar__picks select:disabled { color: rgba(255, 255, 255, 0.45); border-color: rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.04); }
+.bycar__picks option { color: #232323; background: #fff; }
+.bycar__ex { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 6px; color: rgba(255, 255, 255, 0.7); font-size: 14px; }
+.bhero .chip { border-color: rgba(255, 255, 255, 0.24); background: rgba(255, 255, 255, 0.08); color: #fff; }
+.bhero .chip:hover { border-color: #fff; }
+/* есть запрос: первый экран – только строка и списки */
+:root[data-bq] .bhero { padding-bottom: 28px; }
+:root[data-bq] .bhero h1 { margin-top: 12px; font-size: clamp(24px, 3.2vw, 34px); max-width: none; }
+:root[data-bq] .bhero__lead { display: none; }
+@media (min-width: 768px) {
+  .bhero { padding: 20px 0 120px; }
+  .bhero__lead { font-size: 19px; }
+  .bycar__form input { min-height: 60px; font-size: 19px; padding-left: 24px; }
+  .bycar__form .btn { min-height: 60px; padding: 0 32px; font-size: 16px; }
+  .bycar__picks { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .bycar__picks select:first-child { grid-column: auto; }
+}
+
+/* ---------- Карточки страницы ---------- */
+.bcard { padding: 22px 16px; border-radius: var(--b-r); background: var(--tx-bg); box-shadow: 0 20px 60px rgba(17, 24, 39, 0.12); display: grid; gap: 18px; }
+.bcard > * { min-width: 0; }
+.bmarks { margin-top: -92px; position: relative; z-index: 1; }
+.bmarks__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.bmarks__list a { height: 100%; min-height: 96px; display: grid; justify-items: center; align-content: center; gap: 8px; padding: 12px 4px; border: 1px solid var(--tx-line); border-radius: 18px; color: var(--tx-ink); text-decoration: none; font-size: 13px; font-weight: 700; text-align: center; transition: border-color 0.2s, color 0.2s, transform 0.2s; }
+.bmarks__list a:hover { border-color: var(--tx-accent); color: var(--tx-accent); transform: translateY(-2px); }
+.bmarks__list svg { width: 36px; height: 36px; }
+.bmarks__more { margin: 0; color: var(--tx-muted); font-size: 14px; }
+.bhead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; margin-bottom: 18px; }
+.bhead a, .bbrands a:not(.chip) { color: #0077b3; min-height: 44px; display: inline-flex; align-items: center; }
+.bpts { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; align-items: center; padding: 16px 20px; border-radius: 20px; background: var(--tx-surface); text-decoration: none; }
+.bpts b { font-family: var(--tx-display); font-weight: 400; font-size: 20px; }
+.bpts span { grid-column: 1; color: var(--tx-muted); font-size: 14px; }
+.bpts i { grid-column: 2; grid-row: 1 / 3; font-style: normal; font-size: 22px; color: var(--tx-accent); }
+.bseries__list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.bser { height: 100%; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 14px; align-items: center; padding: 12px; border: 1px solid var(--tx-line); border-radius: 22px; text-decoration: none; transition: border-color 0.2s, box-shadow 0.2s; }
+.bser:hover { border-color: var(--tx-accent); box-shadow: 0 12px 30px rgba(17, 24, 39, 0.08); }
+.bser__img { display: block; aspect-ratio: 1; border-radius: 14px; overflow: hidden; background: var(--tx-surface); }
+.bser__img img { width: 100%; height: 100%; object-fit: contain; }
+.bser__body { min-width: 0; display: grid; gap: 8px; justify-items: start; }
+.bser__body svg { height: 18px; width: auto; max-width: 100%; }
+.bser__who { color: var(--tx-muted); font-size: 14px; line-height: 1.4; }
+.bser__body b { font-size: 17px; }
+.bcard--accent { background: var(--tx-grad); color: #fff; box-shadow: none; padding: 28px 20px; gap: 22px; }
+.bcard--accent ul { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; }
+.bcard--accent li { display: grid; gap: 4px; padding-left: 16px; border-left: 2px solid rgba(255, 255, 255, 0.5); }
+.bcard--accent li b { font-size: 17px; }
+.bcard--accent li span { color: rgba(255, 255, 255, 0.88); font-size: 15px; }
+.bcard--accent .btn { justify-self: start; background: #fff; color: #232323; }
+.bcard--accent .btn:hover { filter: brightness(0.95); }
+.bchips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.bbrands { display: grid; gap: 14px; }
+@media (min-width: 640px) {
+  .bmarks__list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .bseries__list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .bcard--accent ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; }
+}
+@media (min-width: 1024px) {
+  .bcard { padding: 36px 40px; gap: 24px; }
+  .bmarks { margin-top: -124px; }
+  .bmarks__list { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .bmarks__list a { min-height: 112px; font-size: 14px; }
+  .bseries__list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .bser { grid-template-columns: minmax(0, 1fr); align-items: start; padding: 16px; gap: 16px; }
+  .bser__img { aspect-ratio: 4 / 3; }
+  .bcard--accent { padding: 44px 48px; }
+  .bcard--accent ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---------- Ответ на запрос ---------- */
+.bycar__out { display: grid; gap: 20px; }
+.bycar__out > * { min-width: 0; }
+.bycar__out:not(:empty) { padding-top: 28px; }
+.bycar__head { display: grid; gap: 4px; }
+.bycar__head h2 { font-size: clamp(24px, 3vw, 36px); }
+.bycar__head p, .bycar__msg { margin: 0; color: var(--tx-muted); }
+.bycar__head a { color: #0077b3; justify-self: start; min-height: 44px; display: inline-flex; align-items: center; }
+.bycar__models { display: flex; flex-wrap: wrap; gap: 8px; }
+.bycar__lines { display: grid; gap: 12px; }
+.bkit { min-width: 0; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px 14px; padding: 12px; border: 1px solid var(--tx-line); border-radius: 22px; background: var(--tx-bg); position: relative; transition: border-color 0.2s, box-shadow 0.2s; }
+.bkit:hover { box-shadow: 0 12px 30px rgba(17, 24, 39, 0.08); }
+.bkit.is-open { border-color: var(--tx-accent); box-shadow: 0 0 0 3px rgba(0, 154, 231, 0.14); }
+.bkit__img { display: block; aspect-ratio: 1; border-radius: 14px; overflow: hidden; background: var(--tx-surface); }
+.bkit__img img { width: 100%; height: 100%; object-fit: contain; }
+.bkit__body { min-width: 0; display: grid; gap: 6px; align-content: start; }
+.bkit h3 { font-size: 19px; }
+.bkit h3 a { text-decoration: none; }
+.bkit h3 a:hover { color: var(--tx-accent); }
+.bkit__note { margin: 0; font-size: 14px; line-height: 1.4; color: var(--tx-muted); }
+.bkit__pick { grid-column: 1 / -1; margin: 0; display: grid; gap: 4px; font-size: 13px; color: var(--tx-muted); }
+.bkit__pick select, .bkit__pick b { width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--tx-line); border-radius: 12px; background: var(--tx-bg); color: var(--tx-ink); font: inherit; font-size: 16px; }
+.bkit__pick b { display: flex; align-items: center; border-color: transparent; background: var(--tx-surface); font-weight: 400; font-size: 15px; }
+.bkit__buy { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 12px; align-items: center; }
+.bkit__price { grid-column: 1 / -1; margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+.bkit__price b { font-size: 22px; }
+.bkit__price small { color: var(--tx-muted); font-size: 13px; }
+.bkit__cmp { min-height: 48px; padding: 0 8px; border: 0; background: none; color: #0077b3; font: inherit; font-size: 14px; cursor: pointer; white-space: nowrap; }
+.bycar__none { display: grid; gap: 12px; justify-items: start; padding: 22px 20px; border-radius: 22px; background: var(--tx-surface); }
+.bycar__none p { margin: 0; max-width: 62ch; }
+.bycar__goods { display: grid; gap: 14px; }
+@media (min-width: 640px) {
+  .bycar__lines { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  /* карточка столбиком: строки выровнены по всему ряду – фото, название с фразой, комплектация, цена с кнопкой */
+  .bkit { grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; grid-row: span 4; gap: 14px; padding: 16px; }
+  .bkit__img { aspect-ratio: 4 / 3; }
+}
+@media (min-width: 1024px) { .bycar__lines { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }

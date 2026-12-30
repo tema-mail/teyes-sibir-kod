@@ -48,7 +48,7 @@ test('старая корзина без paid и бесплатные опции
 
 test('правила программы → настройки сервера', () => {
   const s = serverSettings(read('loyalty.json'));
-  assert.equal(s.bonus.signupBonus, '1000');
+  assert.equal(s.bonus.signupBonus, '500');
   assert.equal(s.bonus.maxRedeemBp, '3000');
   assert.deepEqual(s.tiers.levels.map((l) => [l.minSpend, l.cashbackBp]), [['0', '300'], ['5000000', '500'], ['15000000', '700']]);
   assert.equal(s.orders.baseCashbackBp, '300');
