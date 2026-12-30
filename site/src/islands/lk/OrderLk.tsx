@@ -81,7 +81,10 @@ export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: s
   useEffect(() => { if (noPoints && usePoints) setUsePointsChoice(false); }, [noPoints, usePoints]);
 
   /* цены и наличие – по каталогу сервера, и гостю тоже */
-  useEffect(() => { if (key && !done) void checkCart(); }, [key, !!done]);
+  useEffect(() => {
+    if (key && !done) void checkCart();
+    setErrors((e) => (e.send ? { ...e, send: '' } : e)); // корзину поправили – прежний отказ уже не про неё
+  }, [key, !!done]);
   const { state, gone, volumeRub } = checked.value;
 
   /* расчёт для вошедшего: сколько баллов спишется, сколько начислим, скидки. Промокод – в расчёте: баллами платят долю
