@@ -855,17 +855,37 @@ window.TSB_MENU = {
     },
     {
      "id": "cams",
-     "title": "Камеры Teyes",
+     "title": "Аксессуары Teyes",
      "img": "/teyes-sibir-kod/assets/menu/tild3565-3635-4463-a364-313063396337-f69df2bd-6e61-465b-a.webp",
-     "href": "/teyes-sibir-kod/store/camera/",
+     "href": "/teyes-sibir-kod/store/accessories/",
      "groups": [
       {
-       "name": "Камеры",
+       "name": "Аксессуары",
        "href": null,
        "items": [
         {
-         "name": "Камеры Teyes",
-         "href": "/teyes-sibir-kod/store/camera/"
+         "name": "Камеры заднего и переднего вида",
+         "href": "/teyes-sibir-kod/store/accessories/cameras/"
+        },
+        {
+         "name": "Камеры 360",
+         "href": "/teyes-sibir-kod/store/accessories/cameras-360/"
+        },
+        {
+         "name": "Парктроники",
+         "href": "/teyes-sibir-kod/store/accessories/parking-sensors/"
+        },
+        {
+         "name": "Видеорегистраторы",
+         "href": "/teyes-sibir-kod/store/accessories/dashcams/"
+        },
+        {
+         "name": "Микрофоны",
+         "href": "/teyes-sibir-kod/store/accessories/microphones/"
+        },
+        {
+         "name": "Датчики давления в шинах",
+         "href": "/teyes-sibir-kod/store/accessories/tire-pressure/"
         },
         {
          "name": "Омыватели камер",
@@ -874,7 +894,7 @@ window.TSB_MENU = {
        ]
       }
      ],
-     "meta": "2 раздела"
+     "meta": "7 разделов"
     },
     {
      "id": "audio",
@@ -892,7 +912,7 @@ window.TSB_MENU = {
      "id": "acc",
      "title": "Дополнительное оборудование",
      "img": "/teyes-sibir-kod/assets/menu/tild6330-6335-4232-b831-653131643233-12d48b74-acb8-47a1-a.webp",
-     "href": "/teyes-sibir-kod/store/accessories/"
+     "href": "/teyes-sibir-kod/store/extras/"
     },
     {
      "id": "alarm",
