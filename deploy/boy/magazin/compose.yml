@@ -58,6 +58,9 @@ services:
       RUSENDER_TOKEN_FILE: /run/secrets/rusender_token
       MAIL_FROM: lk@teyes-sibir.ru
       MAIL_FROM_NAME: TEYES Sibir
+    # Telegram с сервера в РФ закрыт: api.telegram.org:8443 → туннель на мосту сети caddy (как у приёмника заявок)
+    extra_hosts:
+      - "api.telegram.org:172.18.0.1"
     volumes:
       - ./secrets/api:/run/secrets:ro
     read_only: true
@@ -74,6 +77,26 @@ services:
     networks:
       - proxy
       - internal
+
+  # админка магазина (заказы, клиенты, «Приведи друга») – shop.teyes-sibir.ru, вход проверяют Caddy и API
+  teyes-shop-admin:
+    image: nginxinc/nginx-unprivileged:1.27-alpine
+    container_name: teyes-shop-admin
+    logging: *logging
+    restart: unless-stopped
+    volumes:
+      - ./admin-dist:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 32m
+    networks:
+      - proxy
 
 networks:
   # общий Caddy и выход наружу (RuSender, Telegram)
