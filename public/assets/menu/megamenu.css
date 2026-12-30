@@ -359,6 +359,7 @@
   .tsbm-panel .tsbm-start { grid-template-columns: 320px minmax(0, 1fr); }
   .tsbm-panel .tsbm-all__title { font-size: 34px; }
   .tsbm-panel .tsbm-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .tsbm-panel .tsbm-tiles:has(> :nth-child(6):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } /* шесть плиток – ровно 3 × 2 */
 }
 @media (prefers-reduced-motion: reduce) {
   .tsbm, .tsbm * { animation: none !important; transition: none !important; }

@@ -105,7 +105,7 @@ def check_behaviour(site):
 
 def shots(site, local):
     MENU_SHOTS.mkdir(parents=True, exist_ok=True)
-    for page, menu in (("", "services"), ("", "services:teyes"), ("store/closers/", "store"), ("store/closers/", "store:kits")):
+    for page, menu in (("", "services"), ("", "services:teyes"), ("store/autosound/", "store"), ("store/autosound/", "store:kits")):
         name = f"{(page.strip('/') or 'index').replace('/', '_')}-{menu.replace(':', '_')}"
         verify.chrome(f"{site}/{page}?menu={menu}", 1440, 900, MENU_SHOTS / f"{name}-1440.png")
         if local:  # телефон: страница во фрейме 390 px (окно headless Chrome не уже 500 px)
