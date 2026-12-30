@@ -85,6 +85,7 @@ SERVICES = [
      "img": "assets/tild6132-3362-4166-b536-633733323762/image.webp",
      "groups": [("Плёнки", None, [("Тонировка", "/tinting"), ("Бронирование плёнкой", "/protective_film")])]},
 ]
+# «Доводчики и электроприводы» и «Дополнительное оборудование» сняты с сайта 30.12.2026 (Артём: «не нужен сейчас», «пока их нет»).
 STORE_SECTIONS = [
     {"id": "teyes", "title": "Магнитолы Teyes", "href": "/store/catalog_teyes",
      "img": "assets/tild3539-6661-4439-b438-346434386535/184549ad-5ac1-4176-8.webp"},
@@ -100,10 +101,6 @@ STORE_SECTIONS = [
          ("Омыватели камер", "/store/camera_washers")])]},
     {"id": "audio", "title": "Автозвук", "href": "/store/autosound",
      "img": "assets/tild3433-3965-4665-b165-336639326431/6e70c1d9-a59e-40ad-8.webp"},
-    {"id": "closers", "title": "Доводчики и электроприводы", "href": "/store/closers",
-     "img": "assets/tild3834-3832-4238-b763-373366653339/c5cb099c-1ec7-46d4-9.webp"},
-    {"id": "acc", "title": "Дополнительное оборудование", "href": "/store/extras",
-     "img": "assets/tild6330-6335-4232-b831-653131643233/12d48b74-acb8-47a1-a.webp"},
     {"id": "alarm", "title": "Автосигнализации", "href": "/store/signaling",
      "img": "assets/tild3530-3033-4533-b863-306264363039/322c5411-a795-44ed-9.webp"},
     {"id": "sale", "title": "Акции и распродажи", "href": "/store/action",
@@ -129,7 +126,7 @@ class Menu:
 
     def link(self, path):
         """Путь сайта → адрес в копии; несуществующая страница – ошибка сборки меню."""
-        if path == "/store/extras" or path.startswith("/store/accessories/"):  # страницы на коде, в снимке Tilda их нет
+        if path.startswith("/store/accessories/"):  # страницы на коде, в снимке Tilda их нет
             return f"{build.BASE}{path}/"
         url = self.site.link(SITE + path)
         if not url.startswith(f"{build.BASE}/"):
