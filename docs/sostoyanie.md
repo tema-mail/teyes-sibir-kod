@@ -293,3 +293,8 @@
   Сигнализации по заказ-нарядам (апрель 2025 – декабрь 2026): 125 установок, 37 с кейсом, 20 похожи на машины из других кейсов, 68 без фото.
   Порядок боя: `zashchita-boy.py` запускать после коммита – отметка ставится на коммит, иначе хук не пустит push.
   Вопросы мастерам и таблицы для комментариев – https://tema-mail.github.io/razbory/teyes-raboty-125-f56bcde7/.
+- 30.12.2026 – **Артём: сравнение товаров, поиск, подбор по авто «умнее, чем у teyes.com.ru», полный ЛК (баллы за регистрацию, промокоды, статусы, рефералка), «Аксессуары Teyes» на месте «Камер», таблица teyes.ru/parameter текстом под SEO и AEO. «Это не в бой пока».** Сделано, стоит на стенде https://teyes.deford.ru/ (админка admin.teyes.deford.ru, письма mail.teyes.deford.ru). **В бой – только по слову Артёма.**
+  Ветка `magazin-poisk-lk` (папка ~/Sites/teyes-magazin) не запушена: репо публичный, а пуш в `main` – выкладка в бой. Движок – ~/Sites/shop-modules-teyes, ветка `teyes`. Стенд: сборка на claude-vps `~/tmp-teyes-stend/site` (`PUBLIC_BASE=/ PUBLIC_SITE_URL=https://teyes.deford.ru PUBLIC_LEADS_URL=/api/leads-stend PUBLIC_LOYALTY=api PUBLIC_STAND=1 npx astro build`), выкладка `deploy/stend/magazin/deploy.sh`, проверка `proverka.sh`.
+  Отдельные страницы под поиск магнитол не делаем: спрос закрыт моделями и марками, новые дали бы дубли.
+  **До боя:** числа программы от Артёма (сейчас заглушки), бот и чат для заказов магазина (заказ с кабинетом идёт мимо `/api/leads`), прокси `/api` движка в боевом nginx, почта для кодов, ежедневная копия базы. Без `PUBLIC_LOYALTY=api` сайт собирается без кабинета.
+  Не проверено: начисление баллов на 14-й день, доставка писем наружу. Отчёт: https://tema-mail.github.io/razbory/teyes-magazin-kabinet-92c73cb2/.

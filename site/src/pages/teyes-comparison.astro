@@ -20,7 +20,7 @@ const slug = (name: string) => name.toLowerCase().replace(/ /g, '-');
 const logo = (name: string) => (logos as Record<string, { viewBox: string; w: number; h: number; d: string }>)[name];
 const date = new Date(CHECKED).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(/\s?г\.$/, ' года');
 /** Число и единица не рвутся на концах строк. */
-const nb = (t: string) => t.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/(\d) (?=(?:ГГц|ГБ|МБ|нм|В|мА|камер|кадр|А·ч|GFLOPS|TOPS)(?![а-яa-z]))/gi, '$1\u00a0').replace(/(CC[34]L?) (?=Pro|2K)/g, '$1\u00a0').replace(/(^| )(\+|–) /g, '\u00a0$2 ');
+const nb = (t: string) => t.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/(\d) (?=(?:ГГц|ГБ|МБ|нм|В|мА|камер|кадр|А·ч|GFLOPS|TOPS)(?![а-яa-z]))/gi, '$1\u00a0').replace(/(CC[34]L?) (?=Pro|2K)/g, '$1\u00a0').replace(/(^| )(\+|–) /g, '\u00a0$2 ').replace(/кадров\/с/g, 'кадров/\u2060с').replace(/(одно|двух)частотн/g, '$1\u00adчастотн');
 const questions = [...PAIRS.map((p) => [p.q, p.answer]), ...FAQ];
 const ld = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Главная', '/'], ['Магазин', '/store'], ['Сравнение магнитол Teyes', PATH]].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: LIVE + p })) },
