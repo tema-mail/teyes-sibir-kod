@@ -59,7 +59,8 @@ echo "· база, миграции, API"
   docker compose up -d --wait shop-teyes-db >/dev/null 2>&1
   docker compose build shop-teyes-api >/tmp/shop-teyes-build.log 2>&1 || { tail -5 /tmp/shop-teyes-build.log; exit 1; }
   for s in migrate pgboss-install; do
-    docker compose run --rm --no-deps -v $DIR/secrets/migrate:/run/migrate:ro -e DATABASE_URL_FILE=/run/migrate/db_owner_url shop-teyes-api node apps/api/src/\$s.ts 2>/dev/null | tail -1
+    docker compose run --rm --no-deps -v $DIR/secrets/migrate:/run/migrate:ro -e DATABASE_URL_FILE=/run/migrate/db_owner_url shop-teyes-api node apps/api/src/\$s.ts >/tmp/shop-teyes-\$s.log 2>&1 || { echo \"\$s не прошёл\"; tail -5 /tmp/shop-teyes-\$s.log; exit 1; }
+    tail -1 /tmp/shop-teyes-\$s.log
   done
   sh setka.sh $DIR/server-data
   docker compose up -d --remove-orphans >/dev/null 2>&1

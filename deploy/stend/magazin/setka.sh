@@ -11,4 +11,5 @@ if [ ! -f .pravila ] || [ "${2:-}" = --pravila ]; then
   get referral | cli settings set referral >/dev/null
   touch .pravila; echo "  правила программы записаны"
 fi
-cli catalog import < "$SRC/catalog.json" | tail -1
+OUT="$(cli catalog import < "$SRC/catalog.json")" || { echo "каталог не загружен: $OUT" >&2; exit 1; }
+echo "$OUT" | tail -1
