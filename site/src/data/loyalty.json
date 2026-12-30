@@ -1,0 +1,13 @@
+{
+ "signupBonus": 1000,
+ "maxRedeemPercent": 30,
+ "levels": [
+  { "id": "start", "title": "Старт", "fromRub": 0, "percent": 3 },
+  { "id": "drive", "title": "Драйв", "fromRub": 50000, "percent": 5 },
+  { "id": "pro", "title": "Про", "fromRub": 150000, "percent": 7 }
+ ],
+ "paymentDays": 7,
+ "returnDays": 14,
+ "expireAfterDays": 365,
+ "friend": { "discountRub": 1000, "inviterPercent": 3, "minSubtotalRub": 0 }
+}

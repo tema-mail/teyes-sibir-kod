@@ -4,6 +4,8 @@ import { signal, computed } from '@preact/signals';
 import { useEffect, useState } from 'preact/hooks';
 
 export type CartItem = {
+  /** Опции с доплатой: на сервере магазина это отдельные товары (lib/lk/lines.ts). У корзин до 30.12.2026 поля нет. */
+  paid?: string[];
   key: string; id: string; title: string; path: string; image: string;
   variant: string; addons: string[]; price: number; qty: number;
 };

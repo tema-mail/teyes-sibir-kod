@@ -62,7 +62,7 @@ export default function ProductBuy(p: Props) {
   const nocash = edition?.priceCard || p.priceCard || 0;
   const variant = p.options.map((o) => `${o.title}: ${choice[o.title]}`).join(', ');
 
-  const add = () => addToCart({ id: p.id, title: p.title, path: p.path, image: p.image, variant, addons: extra, price: unit }, qty);
+  const add = () => addToCart({ id: p.id, title: p.title, path: p.path, image: p.image, variant, addons: extra, paid: p.addons.filter((a) => a.price > 0 && extra.includes(a.label)).map((a) => a.label), price: unit }, qty);
   // «Оформить заказ» после «В корзину» не удваивает позицию
   const order = () => { if (!cart.value.some((i) => i.key === lineKey(p.id, variant, extra))) add(); };
   const fav = mounted && isFav(p.id);
