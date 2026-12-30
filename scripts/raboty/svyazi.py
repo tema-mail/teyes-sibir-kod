@@ -3,12 +3,14 @@
 
 1. /works и /works/<марка> – карточки первыми, свежие сверху; вид карточки берётся у соседней на той же странице.
 2. /services/camera360, «Наши работы с круговым обзором» – работы, где главная услуга камеры 360.
+3. /works/alarm и блок «Наши работы» на страницах сигнализаций – signalizacii.py.
 Список работ – data/raboty/opublikovano.json (его пишет sborka.py --boy).
 """
 import html, json, pathlib, re, sys
 
 R = pathlib.Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(R / 'scripts/raboty')]
+import signalizacii
 from sborka import B, D, FOTO, RAZDEL, Rabota, otzyvy_stranicy
 
 PUB, e = R / 'public', html.escape
@@ -67,3 +69,4 @@ if __name__ == '__main__':
         razdel(PUB / 'works' / RAZDEL.get(m, m) / 'index.html', [r for r in vse if r.ms == m])
         print(m, sum(r.ms == m for r in vse))
     kamery([r for r in vse if r.t['gl'] == '360'])
+    signalizacii.vse(vse)

@@ -163,6 +163,18 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/honda/teyes-cc3l-honda-freed-2-2016-2020": {
+  "put": "/store/catalog/honda/teyes-cc3l-honda-freed-2-2016-2020",
+  "imya": "Штатная магнитола Teyes CC3L Honda Freed 2 2016 - 2020",
+  "cena": 28400,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/6775518249daa282.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/honda/teyes-cc3l-honda-n-wgn-2013-2019": {
   "put": "/store/catalog/honda/teyes-cc3l-honda-n-wgn-2013-2019",
   "imya": "Штатная магнитола Teyes CC3L Honda N-WGN 2013 -2019",
@@ -199,6 +211,18 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/honda/teyes-cc3l-honda-vezel-hr-v-2015-2017": {
+  "put": "/store/catalog/honda/teyes-cc3l-honda-vezel-hr-v-2015-2017",
+  "imya": "Штатная магнитола Teyes CC3L Honda Vezel HR - V 2015 - 2017",
+  "cena": 42350,
+  "ot": false,
+  "est": true,
+  "pam": "4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/43be4c3a89ff8503.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/honda/teyes-cc4-12-3-honda-fit-3-gp-gk-2013-2020": {
   "put": "/store/catalog/honda/teyes-cc4-12-3-honda-fit-3-gp-gk-2013-2020",
   "imya": "Штатная магнитола Teyes CC4 12.3\" Honda Fit 3 GP GK (2013-2020)",
@@ -231,6 +255,16 @@
   "foto": [],
   "bez_ramki": false
  },
+ "/store/catalog/honda/teyes-cc4-12-3-honda-vezel-1-2013-2021-type-b": {
+  "put": "/store/catalog/honda/teyes-cc4-12-3-honda-vezel-1-2013-2021-type-b",
+  "imya": "Штатная магнитола Teyes CC4 12.3\" Honda Vezel 1 (2013-2021) Тип-B",
+  "cena": 51950,
+  "ot": true,
+  "est": true,
+  "pam": "6/64 или 8/128 ГБ",
+  "foto": [],
+  "bez_ramki": false
+ },
  "/store/catalog/honda/teyes-cc4-honda-cr-v-4-2011-2018-6-64gb": {
   "put": "/store/catalog/honda/teyes-cc4-honda-cr-v-4-2011-2018-6-64gb",
   "imya": "Штатная магнитола Teyes CC4 Honda CR-V 4 2011-2018 - 6+64Gb",
@@ -243,6 +277,18 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/honda/teyes-cc4-honda-freed-1-2008-2016-6-64gb": {
+  "put": "/store/catalog/honda/teyes-cc4-honda-freed-1-2008-2016-6-64gb",
+  "imya": "Штатная магнитола Teyes CC4 Honda Freed 1 2008-2016 - 6+64Gb",
+  "cena": 47740,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/dec5a3a7e25cb4f2.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/honda/teyes-cc4-honda-stepwgn-spada-5-right-hand-drive-2015-2021-6-64gb": {
   "put": "/store/catalog/honda/teyes-cc4-honda-stepwgn-spada-5-right-hand-drive-2015-2021-6-64gb",
   "imya": "Штатная магнитола Teyes CC4 Honda Stepwgn Spada 5 Right hand drive 2015-2021 - 6+64Gb",
@@ -252,6 +298,18 @@
   "pam": "6/64 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/bc7e3150726cb28c.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/honda/teyes-cc4-pro-12-3-honda-fit-3-gp-gk-2013-2020": {
+  "put": "/store/catalog/honda/teyes-cc4-pro-12-3-honda-fit-3-gp-gk-2013-2020",
+  "imya": "Штатная магнитола Teyes CC4 Pro 12.3\" Honda Fit 3 GP GK (2013-2020)",
+  "cena": 70500,
+  "ot": true,
+  "est": true,
+  "pam": "8/128 или 12/256 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/91616bcf1528b22e.webp"
   ],
   "bez_ramki": false
  },
@@ -274,6 +332,30 @@
   "pam": "",
   "foto": [
    "https://teyes-sibir.ru/img/p/df85c502ef402ead.webp"
+  ],
+  "bez_ramki": true
+ },
+ "/store/catalog/honda/teyes-cc4-pro-honda-freed-1-right-hand-drive-1-din-2008-2016": {
+  "put": "/store/catalog/honda/teyes-cc4-pro-honda-freed-1-right-hand-drive-1-din-2008-2016",
+  "imya": "Штатная магнитола Teyes CC4 Pro Honda Freed 1 [Right hand drive] [1 Din] 2008-2016",
+  "cena": 55970,
+  "ot": true,
+  "est": true,
+  "pam": "",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/e654d03782f7f167.webp"
+  ],
+  "bez_ramki": true
+ },
+ "/store/catalog/honda/teyes-cc4-pro-honda-freed-2-2016-2020": {
+  "put": "/store/catalog/honda/teyes-cc4-pro-honda-freed-2-2016-2020",
+  "imya": "Штатная магнитола Teyes CC4 Pro Honda Freed 2 2016-2020",
+  "cena": 62690,
+  "ot": true,
+  "est": true,
+  "pam": "",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/cef7c81f1290f989.webp"
   ],
   "bez_ramki": true
  },
@@ -310,6 +392,42 @@
   "pam": "4/64 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/874ba1294c355e29.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/honda/teyes-cc4l-honda-crv-cr-v-4-rm-re-2011-2018-4-64gb": {
+  "put": "/store/catalog/honda/teyes-cc4l-honda-crv-cr-v-4-rm-re-2011-2018-4-64gb",
+  "imya": "Штатная магнитола Teyes CC4L Honda CRV CR-V 4 RM RE 2011-2018 - 4+64Gb",
+  "cena": 27740,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/874ba1294c355e29.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/honda/teyes-cc4l-honda-freed-1-2008-2016-4-64gb": {
+  "put": "/store/catalog/honda/teyes-cc4l-honda-freed-1-2008-2016-4-64gb",
+  "imya": "Штатная магнитола Teyes CC4L Honda Freed 1 2008-2016 - 4+64Gb",
+  "cena": 27040,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/f183e452089aad04.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/honda/teyes-cc4l-honda-freed-1-2008-2016-6-64gb": {
+  "put": "/store/catalog/honda/teyes-cc4l-honda-freed-1-2008-2016-6-64gb",
+  "imya": "Штатная магнитола Teyes CC4L Honda Freed 1 2008-2016 - 6+64Gb",
+  "cena": 30000,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/f183e452089aad04.webp"
   ],
   "bez_ramki": false
  },
@@ -397,6 +515,18 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/hyundai/teyes-cc4-hyundai-tucson-1-2004-2009-6-64gb": {
+  "put": "/store/catalog/hyundai/teyes-cc4-hyundai-tucson-1-2004-2009-6-64gb",
+  "imya": "Штатная магнитола Teyes CC4 Hyundai Tucson 1 2004 - 2009 - 6+64Gb",
+  "cena": 47700,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/08668b8e8ac04bff.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/hyundai/teyes-cc4-hyundai-tucson-2-lm-ix35-2009-2015-6-64gb": {
   "put": "/store/catalog/hyundai/teyes-cc4-hyundai-tucson-2-lm-ix35-2009-2015-6-64gb",
   "imya": "Штатная магнитола Teyes CC4 Hyundai Tucson 2 LM IX35 2009-2015 - 6+64Gb",
@@ -432,6 +562,30 @@
    "https://teyes-sibir.ru/img/p/60f4fe453c1a7959.webp"
   ],
   "bez_ramki": true
+ },
+ "/store/catalog/hyundai/teyes-cc4-pro-hyundai-tucson-1-2004-2009": {
+  "put": "/store/catalog/hyundai/teyes-cc4-pro-hyundai-tucson-1-2004-2009",
+  "imya": "Штатная магнитола Teyes CC4 Pro Hyundai Tucson 1 2004 - 2009",
+  "cena": 55920,
+  "ot": true,
+  "est": true,
+  "pam": "",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/e35e47c999982de3.webp"
+  ],
+  "bez_ramki": true
+ },
+ "/store/catalog/hyundai/teyes-cc4l-hyundai-santa-fe-2-2006-2012-4-64gb": {
+  "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-santa-fe-2-2006-2012-4-64gb",
+  "imya": "Штатная магнитола Teyes CC4L Hyundai Santa Fe 2 2006 - 2012 - 4+64Gb",
+  "cena": 27010,
+  "ot": false,
+  "est": true,
+  "pam": "4/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/0e32963a6ca532c5.webp"
+  ],
+  "bez_ramki": false
  },
  "/store/catalog/hyundai/teyes-cc4l-hyundai-santa-fe-3-2013-2016-4-64gb": {
   "put": "/store/catalog/hyundai/teyes-cc4l-hyundai-santa-fe-3-2013-2016-4-64gb",
@@ -1181,6 +1335,18 @@
   ],
   "bez_ramki": false
  },
+ "/store/catalog/toyota/teyes-cc3l-toyota-vitz-iii-xp130-2014-2019-rhd": {
+  "put": "/store/catalog/toyota/teyes-cc3l-toyota-vitz-iii-xp130-2014-2019-rhd",
+  "imya": "Штатная магнитола Teyes CC3L Toyota Vitz III XP130 (2014-2019) Правый руль",
+  "cena": 24800,
+  "ot": true,
+  "est": true,
+  "pam": "4/64 или 4/32 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/cefdb8588e29fe2b.webp"
+  ],
+  "bez_ramki": false
+ },
  "/store/catalog/toyota/teyes-cc4-12-3-toyota-corolla-12-e210-xp210-2018-2023-type-a": {
   "put": "/store/catalog/toyota/teyes-cc4-12-3-toyota-corolla-12-e210-xp210-2018-2023-type-a",
   "imya": "Штатная магнитола Teyes CC4 12.3\" Toyota Corolla 12 E210 XP210 (2018-2023) Тип-A",
@@ -1490,6 +1656,18 @@
   "pam": "6/64 или 8/128 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/cd7c05e87f974b12.webp"
+  ],
+  "bez_ramki": false
+ },
+ "/store/catalog/toyota/teyes-cc4-toyota-wish-2-ii-xe20-2009-2017-6-64gb": {
+  "put": "/store/catalog/toyota/teyes-cc4-toyota-wish-2-ii-xe20-2009-2017-6-64gb",
+  "imya": "Штатная магнитола Teyes CC4 Toyota Wish 2 II XE20 2009-2017 - 6+64Gb",
+  "cena": 47740,
+  "ot": false,
+  "est": true,
+  "pam": "6/64 ГБ",
+  "foto": [
+   "https://teyes-sibir.ru/img/p/acfd0f3c7123ba5e.webp"
   ],
   "bez_ramki": false
  },

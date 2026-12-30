@@ -35,7 +35,8 @@ FOTO = '/assets/raboty/'
 MASTER = 'alexey-master-priemshchik-teyes-sibir'   # общий кадр: data/raboty/kartinki → /assets/raboty/obshchee/
 MARKI = {'toyota': 'Toyota', 'kia': 'Kia', 'suzuki': 'Suzuki', 'nissan': 'Nissan', 'subaru': 'Subaru', 'honda': 'Honda', 'hyundai': 'Hyundai', 'infiniti': 'Infiniti', 'lada': 'Lada',
          'mazda': 'Mazda', 'skoda': 'Skoda', 'bmw': 'BMW', 'volkswagen': 'Volkswagen', 'renault': 'Renault', 'uaz': 'UAZ', 'daihatsu': 'Daihatsu',
-         'geely': 'Geely', 'audi': 'Audi', 'landrover': 'Land Rover', 'peugeot': 'Peugeot', 'lexus': 'Lexus', 'mitsubishi': 'Mitsubishi', 'mercedes': 'Mercedes-Benz', 'porsche': 'Porsche', 'jeep': 'Jeep'}
+         'geely': 'Geely', 'audi': 'Audi', 'landrover': 'Land Rover', 'peugeot': 'Peugeot', 'lexus': 'Lexus', 'mitsubishi': 'Mitsubishi', 'mercedes': 'Mercedes-Benz', 'porsche': 'Porsche', 'jeep': 'Jeep',
+         'volvo': 'Volvo', 'chevrolet': 'Chevrolet', 'gaz': 'ГАЗ', 'zeekr': 'Zeekr', 'changan': 'Changan', 'ford': 'Ford'}
 RAZDEL = {'landrover': 'land_rover'}   # раздел /works/<…>, где адрес не совпадает с маркой в адресе работы
 MES = 'январь февраль март апрель май июнь июль август сентябрь октябрь ноябрь декабрь'.split()
 CSS = """
@@ -76,6 +77,9 @@ FORMA = {k: {'Подберем штатную магнитолу по марке
     ('sign', 'Подберём сигнализацию по марке и году машины', 'Проверим, будет ли автозапуск, и посчитаем комплект с&nbsp;установкой одной суммой'),
     ('shum', 'Подберём шумоизоляцию под машину и бюджет', 'Посоветуем, с&nbsp;чего начать, и посчитаем материалы и работу одной суммой'),
     ('datchiki', 'Подберём парктроники по марке машины', 'Посоветуем датчики под ваш бампер и посчитаем их с&nbsp;установкой одной суммой'),
+    ('rus', 'Русифицируем машину: узнайте, что можно перевести', 'Проверим модель и версию системы и назовём сумму до приезда'),
+    ('kam', 'Подберём камеру заднего вида под машину', 'Проверим, покажет ли картинку ваша магнитола, и посчитаем камеру с&nbsp;установкой'),
+    ('videoreg', 'Подберём видеорегистратор под машину', 'Посоветуем модель и посчитаем её с&nbsp;установкой одной суммой'),
     ('park', 'Подберём камеру и парктроники по марке машины', 'Проверим, покажет ли картинку ваша магнитола, и посчитаем всё с&nbsp;установкой'))}
 NERAZRYV = re.compile(r'(камер[аыу]?|Prado|Cruiser|обзор[а]?|Vitara|Camry|Levorg|Hilux|Note) (?=\d)|(Kia) (?=Rio)', re.I)
 
@@ -234,7 +238,7 @@ class Rabota:
         p = dict(title=t['title'], desc=t['desc'], h1=t['h1'], lead=t['lead'], put=s.put, klyuchi=t['klyuchi'], geroy=t['geroy'], imya=us['imya'], data=t['data'],
                  kroshki=[('Главная', '/'), ('Работы', '/works'), *s.razdel(s.marka), (f'{t["im"]}: {mal(us["kor"])}', None)])
         p['faq'] = [dict(q=q, a=s.vstav(a)) for q, a in t['faq']]
-        chto0 = t.get('chto0') or {'sign': 'установка с автозапуском', '360': 'магнитола и 4 камеры, работа', 'zvuk': 'готовые решения', 'park': 'установка камеры', 'reg': 'установка регистратора'}.get(t['gl'], 'магнитола' if 'catalog_teyes' in str(t['cena'][0][1]) else 'комплект магнитолы')
+        chto0 = t.get('chto0') or {'sign': 'установка с автозапуском', '360': 'магнитола и 4 камеры, работа', 'zvuk': 'готовые решения', 'park': 'установка камеры', 'reg': 'установка регистратора', 'videoreg': 'установка регистратора', 'kam': 'установка камеры', 'rus': 'русский язык и приложения', 'knopki': 'кнопки и работа', 'mik': 'микрофон и работа'}.get(t['gl'], 'магнитола' if 'catalog_teyes' in str(t['cena'][0][1]) else 'комплект магнитолы')
         fk = (f'<div class="tm-fk"><a href="{B}{us["url"]}"><b>{us["kor"]}</b>главная услуга</a><a href="#rb-cena"><b>{c0}</b>{chto0}</a><span><b>{t["im"]}</b>{t["god"]}</span>'
               f'<a href="#rb-otzyvy"><b>{BL.OTZ["ploshchadki"][0]["ocenka"]} в{NB}2ГИС</b>{BL.OTZ["ploshchadki"][0]["ocenok"]}{NB}оценка</a></div>')
         kto = f'<p class="rb-kto"><span>Сделали: <b><time datetime="{t["data"]}">{data_slovom(t["data"])}</time></b></span><span>Кто: <a href="#rb-kompaniya">мастера {aeo.BREND}</a></span></p>'
@@ -262,7 +266,7 @@ class Rabota:
         cel = [x for x in cel if x[1]]
         verh = [hero, V.sec('rb-korotko', f'{us["kor"]} {"в" if t["gl"] == "zvuk" else "на"} {t["polno"]}: коротко', V.korotko(cel)), zad, s.shagi(), s.poyavilos(), s.master(), s.ceny_blok(), dva('rb-vazhno', t['vazhno']), s.otzyvy(), s.kompaniya(), s.svyaz()]
         sos = ''.join(f'<a class="tm-rb tm-c" href="{B}{x.put}"><div class="tm-ff"><figure>{x.img(x.t["geroy"])}</figure></div><div><h3>{tip(x.t["polno"] if x.t["im"] in x.t["polno"] else x.t["im"])}</h3><p>{tip(x.t["chto"])}</p><b>Смотреть работу →</b></div></a>' for x in sosedi)
-        chips = [(us['imya'].replace('Установка камер кругового обзора 360', 'Камеры 360: цены и как ставим'), us['url'])] + [x for x in t['dop'] if x[1] != us['url']] + [x for x in t['ssylki'] if x[1] not in s.zakrytye] + (s.razdel(f'Все работы на {s.marka}') or [('Все работы', '/works')])
+        chips = [(us['imya'].replace('Установка камер кругового обзора 360', 'Камеры 360: цены и как ставим'), us['url'])] + [x for x in t['dop'] if x[1] != us['url']] + [x for x in t['ssylki'] if x[1] not in s.zakrytye] + [('Все работы с сигнализациями', '/works/alarm')] * any(u.startswith('/services/alarm_installation') for u in (us['url'], *(x[1] for x in t['dop']))) + (s.razdel(f'Все работы на {s.marka}') or [('Все работы', '/works')])
         chips = list({u: (n, u) for n, u in reversed(chips)}.values())[::-1]
         niz = [V.faq(p['faq']), V.sec('rb-drugie', 'Ещё работы наших мастеров', f'<div class="tm-k tm-k--3">{sos}</div>' + V.ssylki(chips)), cta]
         blok = lambda x, st: f'<div class="tm" data-tm="rabota"{st}><div class="tm-w">{"".join(x)}</div></div>'
