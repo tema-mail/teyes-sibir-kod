@@ -3,7 +3,7 @@
 // поэтому повтор после обрыва связи вернёт тот же заказ, а не второй. Оплаты на сайте нет – её согласует менеджер.
 import { useEffect, useState } from 'preact/hooks';
 import { cart, cartTotal, clearCart, removeFromCart, useMounted } from '../../lib/store';
-import { leadFields } from '../../lib/attribution';
+import { leadFields, postLead as sendLead } from '../../lib/attribution';
 import { phoneFull } from '../../lib/phone';
 import PhoneField from '../PhoneField';
 import OrderItems from '../OrderItems';
@@ -193,6 +193,11 @@ export default function OrderLk({ storeHref, policyHref, phone }: { storeHref: s
     }
     dropAttempt();
     saveDraft(null);
+    /* копия – в раздел «Заявки» кабинета: там все обращения с каналом и этапом. Заказ уже принят движком, сообщение в чат шлёт
+       он же; приёмник по имени формы второй раз не пишет (seo_admin/leads.py, BEZ_CHATA). Копия не дошла – заказ не страдает */
+    void sendLead({ form: 'Заказ в магазине', name: cut(name, 100), phone: full, consent: agree, email: email.trim(),
+      comment: [`Заказ № ${a.no}`, comment].filter(Boolean).join('\n'), total: Math.round(payRub),
+      items: items.map((i) => ({ id: i.id, title: i.title, path: i.path, variant: i.variant, addons: i.addons, qty: i.qty, price: Math.round(i.price) })) });
     const ok: Done = { no: a.no, total: payRub, lk: loggedIn, ...(Math.abs(payRub - total) >= 1 ? { recount: total } : {}) };
     try {
       localStorage.setItem(MEMO, JSON.stringify({ name: name.trim(), tel }));
