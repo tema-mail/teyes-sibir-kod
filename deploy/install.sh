@@ -43,66 +43,10 @@ scp -q -i "$KEY" -o IdentitiesOnly=yes "$HERE/compose.yml" "$HERE/nginx.conf" "$
   docker exec teyes-sibir-web nginx -t 2>&1 | tail -1 && docker exec teyes-sibir-web nginx -s reload
   docker ps --filter name=teyes-sibir-web --format '{{.Names}} {{.Status}}'"
 
-# 3. Блок в общем Caddy – только при парных метках, с проверкой и откатом (как у avtoball)
-{
-  echo "# >>> teyes-sibir: teyes-sibir.ru – сайт на коде; блок ставит deploy/install.sh репозитория teyes-sibir-kod"
-  echo "# Проверочный адрес до переключения DNS, закрыт от поисковиков. Порт 80 у nginx ispmanager – сертификат через TLS-ALPN на 443."
-  echo "teyes.168.113.179.49.nip.io {"
-  echo "	tls {"
-  echo "		issuer acme {"
-  echo "			disable_http_challenge"
-  echo "		}"
-  echo "	}"
-  echo "	encode gzip zstd"
-  echo "	header X-Robots-Tag \"noindex, nofollow\""
-  echo "	reverse_proxy teyes-sibir-web:8080"
-  echo "}"
-  if [ "${DOMAIN:-1}" = 1 ]; then
-    echo "teyes-sibir.ru {"
-    echo "	tls {"
-    echo "		issuer acme {"
-    echo "			disable_http_challenge"
-    echo "		}"
-    echo "	}"
-    echo "	encode gzip zstd"
-    echo "	header {"
-    echo "		Strict-Transport-Security \"max-age=31536000\""
-    echo "		X-Content-Type-Options \"nosniff\""
-    echo "		Referrer-Policy \"strict-origin-when-cross-origin\""
-    echo "		-Server"
-    echo "	}"
-    echo "	reverse_proxy teyes-sibir-web:8080"
-    echo "}"
-    echo "# зеркала – кодом 301: Caddy по умолчанию отдаёт 308, его Яндекс не склеивает; http → https – у nginx сервера (порт 80)"
-    echo "www.teyes-sibir.ru {"
-    echo "	tls {"
-    echo "		issuer acme {"
-    echo "			disable_http_challenge"
-    echo "		}"
-    echo "	}"
-    echo "	redir https://teyes-sibir.ru{uri} 301"
-    echo "}"
-  fi
-  echo "# <<< teyes-sibir"
-} | "${SSH[@]}" '
-  set -e
-  F=/opt/caddy/Caddyfile   # bind-mount файла: пишем в тот же файл (cat >), inode не меняем
-  BAK=/opt/caddy/Caddyfile.bak-teyes-sibir-$(date +%Y%m%d%H%M%S)
-  cp "$F" "$BAK"
-  [ "$(grep -c "^# >>> teyes-sibir" "$F")" = "$(grep -c "^# <<< teyes-sibir" "$F")" ] || { echo "Caddy: метки без пары, файл не изменён" >&2; exit 1; }
-  awk "/^# >>> teyes-sibir/{skip=1} !skip{print} /^# <<< teyes-sibir/{skip=0}" "$F" > /tmp/Caddyfile.teyes
-  cat >> /tmp/Caddyfile.teyes
-  if docker exec -i caddy caddy validate --adapter caddyfile --config /dev/stdin < /tmp/Caddyfile.teyes >/tmp/caddy-validate-teyes.log 2>&1; then
-    cat /tmp/Caddyfile.teyes > "$F"
-    if docker exec caddy caddy reload --config /etc/caddy/Caddyfile --adapter caddyfile; then
-      echo "Caddy: блок teyes-sibir применён"
-    else
-      cat "$BAK" > "$F"; docker exec caddy caddy reload --config /etc/caddy/Caddyfile --adapter caddyfile || true
-      echo "Caddy: перезагрузка не прошла, прежний файл возвращён" >&2; exit 1
-    fi
-  else
-    echo "Caddy: проверка не прошла, файл не изменён" >&2; tail -5 /tmp/caddy-validate-teyes.log >&2; exit 1
-  fi'
+# 3. Блок в общем Caddy – deploy/teyes-sibir.caddy: замена по меткам, с проверкой и откатом. Только блок, без выкладки сайта:
+#    deploy/caddy-zamena.sh teyes-sibir < deploy/teyes-sibir.caddy
+if [ "${DOMAIN:-1}" = 1 ]; then cat "$HERE/teyes-sibir.caddy"
+else sed '/^teyes-sibir.ru {/,/^# <<< teyes-sibir$/{/^# <<<\ teyes-sibir$/!d;}' "$HERE/teyes-sibir.caddy"; fi | "$HERE/caddy-zamena.sh" teyes-sibir
 # 4. Порт 80 держит nginx сервера (ispmanager): без своего блока http://teyes-sibir.ru уходит на сайт по умолчанию
 # (проверено 14.12.2026 – вёл на permanentbogatyryova.ru). Свой блок: http → https://teyes-sibir.ru, кодом 301.
 if [ "${DOMAIN:-1}" = 1 ]; then

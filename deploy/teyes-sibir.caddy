@@ -1,0 +1,49 @@
+# >>> teyes-sibir: teyes-sibir.ru – сайт на коде; блок ставит deploy/install.sh репозитория teyes-sibir-kod
+# Проверочный адрес до переключения DNS, закрыт от поисковиков. Порт 80 у nginx ispmanager – сертификат через TLS-ALPN на 443.
+teyes.168.113.179.49.nip.io {
+	tls {
+		issuer acme {
+			disable_http_challenge
+		}
+	}
+	encode gzip zstd
+	header X-Robots-Tag "noindex, nofollow"
+	reverse_proxy teyes-sibir-web:8080
+}
+teyes-sibir.ru {
+	tls {
+		issuer acme {
+			disable_http_challenge
+		}
+	}
+	encode gzip zstd
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+	# магазин (кабинет покупателя, корзина, заказы) – боевой движок /opt/teyes-shop, ставит deploy/boy/magazin. Список узкий:
+	# /api/admin/* сюда не входит (админка – shop.teyes-sibir.ru), промокоды выключены (Артём 30.12.2026), код друга – referral
+	@magazin path /api/account /api/account/* /api/auth/* /api/cart/check /api/cart/quote /api/delivery/* /api/guest-orders /api/orders /api/orders/* /api/payments/available /api/rate /api/referral/check
+	handle @magazin {
+		header {
+			>Cache-Control "no-store"
+			X-Robots-Tag "noindex"
+		}
+		reverse_proxy teyes-shop-api:3000
+	}
+	handle {
+		reverse_proxy teyes-sibir-web:8080
+	}
+}
+# зеркала – кодом 301: Caddy по умолчанию отдаёт 308, его Яндекс не склеивает; http → https – у nginx сервера (порт 80)
+www.teyes-sibir.ru {
+	tls {
+		issuer acme {
+			disable_http_challenge
+		}
+	}
+	redir https://teyes-sibir.ru{uri} 301
+}
+# <<< teyes-sibir

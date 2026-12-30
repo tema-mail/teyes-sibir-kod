@@ -17,7 +17,7 @@ if nado admin; then
   chmod -R a+rX "$ADM"
   "${SSH[@]}" "mkdir -p $DIR/admin-dist"
   "${RS[@]}" --delete "$ADM/" "$HOST:$DIR/admin-dist/"
-  "${RS[@]}" "$HERE/compose.yml" "$HERE/../../stend/magazin/nginx.conf" "$HOST:$DIR/"
+  "${RS[@]}" "$HERE/compose.yml" "$HERE/../../stend/magazin"/{nginx.conf,setka.sh} "$HOST:$DIR/"
   "${SSH[@]}" "cd $DIR && docker compose up -d >/tmp/teyes-shop-up.log 2>&1 || { tail -5 /tmp/teyes-shop-up.log; exit 1; }
     docker ps --filter name=teyes-shop --format '  {{.Names}} {{.Status}}'"
 fi

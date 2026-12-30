@@ -29,6 +29,15 @@ flock -n 9 || { echo "выкладка уже идёт" >&2; exit 1; }
 FREE=$(df -Pm / | awk 'NR==2{print $4}')
 (( FREE >= 1000 )) || { echo "на сервере меньше 1 ГБ свободно – стоп" >&2; exit 1; }
 
+# Магазин (кабинет, корзина): каталог новой сборки – в боевой движок ДО переключения сайта, иначе на сайте уже новые цены,
+# а заказ считается по старым. Не загрузился – стоп, на сайте остаётся прошлая выкладка. Правила программы setka.sh пишет
+# только в первый раз, дальше их ведёт админка магазина. Нет incoming/magazin – сборка без кабинета, шаг пропускается.
+if [ -s "$IN/magazin/catalog.json" ]; then
+  [ -f /opt/teyes-shop/setka.sh ] || { echo "нет /opt/teyes-shop/setka.sh – deploy/boy/magazin/naruzhu.sh" >&2; exit 1; }
+  SHOP_DIR=/opt/teyes-shop SHOP_API=teyes-shop-api timeout 300 sh /opt/teyes-shop/setka.sh "$IN/magazin" </dev/null \
+    || { echo "каталог магазина не загружен – выкладка остановлена, на сайте прошлая версия" >&2; exit 1; }
+fi
+
 STAMP=$(date +%Y%m%d-%H%M%S)
 PREV=$(readlink "$REL/current" || true)
 # жёсткие ссылки: место занимают только изменённые файлы; rsync пишет новый файл рядом и переименовывает,
