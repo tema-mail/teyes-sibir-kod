@@ -6,7 +6,10 @@ import { signal } from '@preact/signals';
 import type { LoyaltyProgram, ShopApi } from '../../vendor/shop-engine/shop-engine.js';
 import program from '../../data/loyalty.json';
 
-export const PROGRAM: LoyaltyProgram & { friend?: { discountRub: number; inviterPercent: number; minSubtotalRub: number }; expireAfterDays?: number } = program;
+type Friend = { enabled?: boolean; discountRub: number; inviterPercent: number; minSubtotalRub: number };
+const friend: Friend = program.friend;
+/** Правила для текстов сайта; «Приведи друга» выключена в кабинете – её текстов нет. */
+export const PROGRAM: LoyaltyProgram & { friend?: Friend; expireAfterDays?: number } = { ...program, friend: friend.enabled === false ? undefined : friend };
 export const API_MODE = import.meta.env.PUBLIC_LOYALTY === 'api';
 /** Тестовый стенд: плашка в кабинете, письма – в перехватчик. */
 export const STAND = import.meta.env.PUBLIC_STAND === '1';

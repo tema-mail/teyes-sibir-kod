@@ -189,3 +189,4 @@ details.pcat details.pcat[open]>summary{background:#f7fbfe}
 .panel h2{margin:0 0 14px;font-size:16px;font-weight:600}
 .vt--rules{min-width:520px}.vt--rules td:last-child{width:1%}.vt--rules input:disabled{background:#f3f5f7;color:#6c7785}
 .panel .tw{border:0;border-radius:0}
+.panel .chk{display:flex;align-items:center;gap:8px;margin:0 0 14px;cursor:pointer}.panel .chk input{width:18px;height:18px;accent-color:#0076b8}

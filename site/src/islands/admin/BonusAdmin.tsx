@@ -53,7 +53,7 @@ export default function BonusAdmin({ initial }: { initial: Rules }) {
   const changed = JSON.stringify(rules) !== JSON.stringify(saved);
   const set = (patch: Partial<Draft>) => setD({ ...d, ...patch });
   const setLevel = (i: number, patch: Partial<DraftLevel>) => set({ levels: d.levels.map((l, j) => (j === i ? { ...l, ...patch } : l)) });
-  const field = (label: string, key: Exclude<keyof Draft, 'levels'>, hint?: string) => (
+  const field = (label: string, key: Exclude<keyof Draft, 'levels' | 'friendOn'>, hint?: string) => (
     <label class="f"><span>{label}{hint && <em>{hint}</em>}</span><input inputMode="decimal" value={d[key]} onInput={(e) => set({ [key]: val(e) })} /></label>
   );
 
@@ -61,7 +61,11 @@ export default function BonusAdmin({ initial }: { initial: Rules }) {
     if (!connected) return setConnect(true);
     setStatus({ kind: 'saving', text: 'Сохраняем…' });
     try {
-      const sha = await commit(async () => [{ path: PATH, text: rulesText(rules) }],
+      const sha = await commit(async (head) => {
+        // правила в ветке уже не те, что открыты здесь (правили с другого устройства) – чужую правку не затираем
+        if (JSON.stringify(await readJson<Rules>(PATH, head)) !== JSON.stringify(saved)) throw new Error('правила уже поменяли в другом окне – обновите страницу и повторите');
+        return [{ path: PATH, text: rulesText(rules) }];
+      },
         `Админка: правила баллов – до ${rules.maxRedeemPercent} % заказа, статусы ${rules.levels.map((l) => `${l.title} ${l.percent} %`).join(' / ')}`);
       setSaved(rules);
       setStatus({ kind: 'building', text: 'Сохранено. Сайт обновляется – обычно 3–5 минут', sha });
@@ -120,6 +124,7 @@ export default function BonusAdmin({ initial }: { initial: Rules }) {
 
       <section class="panel">
         <h2>Приведи друга</h2>
+        <label class="chk"><input type="checkbox" checked={d.friendOn} onChange={(e) => set({ friendOn: (e.target as HTMLInputElement).checked })} /> Программа включена</label>
         <div class="fgrid">
           {field('Скидка другу на первый заказ, ₽', 'friendRub')}
           {field('Баллы пригласившему, % от заказа друга', 'friendPercent')}

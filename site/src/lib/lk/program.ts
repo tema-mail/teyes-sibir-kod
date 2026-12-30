@@ -11,8 +11,8 @@ export interface Program {
   autoAdvanceDays?: number;
   /** Баллы сгорают через столько дней без покупок; нет или 0 – не сгорают. */
   expireAfterDays?: number;
-  /** «Приведи друга»: скидка другу в ₽ на первый заказ, процент пригласившему баллами. Нет – программа выключена. */
-  friend?: { discountRub: number; inviterPercent: number; minSubtotalRub: number };
+  /** «Приведи друга»: скидка другу в ₽ на первый заказ, процент пригласившему баллами. Нет или enabled: false – программа выключена. */
+  friend?: { enabled?: boolean; discountRub: number; inviterPercent: number; minSubtotalRub: number };
 }
 
 /** Промокод, которым сервер проводит скидку другу: заводит `shop-cli.ts referral discount <₽> <КОД>`, из поля «Промокод» он не действует. */
@@ -28,7 +28,7 @@ export function serverSettings(p: Program) {
   return {
     tiers: { levels: p.levels.map((l) => ({ id: l.id, title: l.title, minSpend: kop(l.fromRub), cashbackBp: bp(l.percent) })), period: { kind: 'all' } },
     bonus: { pointValue: '100', maxRedeemBp: bp(p.maxRedeemPercent), expireAfterDays: p.expireAfterDays ? p.expireAfterDays : null, signupBonus: String(p.signupBonus), subscribeBonus: '0' },
-    referral: p.friend ? { enabled: true, invitee: { kind: 'code', promoCode: FRIEND_PROMO }, inviter: { kind: 'percent', bp: bp(p.friend.inviterPercent) } } : null,
+    referral: p.friend ? { enabled: p.friend.enabled !== false, invitee: { kind: 'code', promoCode: FRIEND_PROMO }, inviter: { kind: 'percent', bp: bp(p.friend.inviterPercent) } } : null,
     orders: { paymentMinutes: p.paymentDays * 1440, returnDays: p.returnDays, baseCashbackBp: bp(p.levels[0].percent), paymentConfirmation: 'shop', ...(auto > 0 ? { autoAdvanceDays: auto } : {}) },
   };
 }

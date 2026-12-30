@@ -28,3 +28,17 @@ test('ошибки – словами, пустое поле – не ноль',
   const p = problems(toRules(d, rules)).join('|');
   for (const x of ['Баллы за регистрацию', 'Срок оплаты', 'Скидка другу', '«Про»: порог', 'Статус 2: нет названия']) assert.ok(p.includes(x), x);
 });
+test('пределы движка: то, что он отвергнет, форма не сохраняет', () => {
+  const bad = (patch: object) => problems(toRules({ ...toDraft(rules), ...patch }, rules)).length;
+  assert.equal(bad({ friendPercent: '0' }), 1);
+  assert.equal(bad({ friendPercent: '0,004' }), 1);
+  const [a, ...rest] = toDraft(rules).levels;
+  assert.equal(bad({ levels: [{ ...a!, title: 'С'.repeat(61) }, ...rest] }), 1);
+  assert.equal(bad({ levels: Array.from({ length: 21 }, (_, i) => ({ id: `l${i}`, title: `С${i}`, fromRub: String(i * 1000), percent: '1' })) }), 1);
+});
+test('«Приведи друга» выключается и включается обратно', () => {
+  const off = toRules({ ...toDraft(rules), friendOn: false }, rules);
+  assert.equal(serverSettings(off).referral!.enabled, false);
+  assert.equal(toDraft(off).friendOn, false);
+  assert.equal(rulesText(toRules({ ...toDraft(off), friendOn: true }, off)), file);
+});

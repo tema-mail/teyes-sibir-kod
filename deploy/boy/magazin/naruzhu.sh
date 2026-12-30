@@ -13,7 +13,7 @@ if nado admin; then
   echo "· админка магазина"
   [[ -z "$(git -C "$ENGINE" status --porcelain)" ]] || { echo "В $ENGINE незакоммиченные правки" >&2; exit 1; }
   ADM=$(mktemp -d); trap 'rm -rf "$ADM"' EXIT
-  ( cd "$ENGINE/apps/admin" && PUBLIC_SHOP_NAME="TEYES Sibir" PUBLIC_SHOP_SKIN=teyes PUBLIC_SHOP_PROMO=0 npm run build >/dev/null && cp -R dist/. "$ADM/" && rm -rf "$ADM/promo" )
+  ( cd "$ENGINE/apps/admin" && PUBLIC_SHOP_NAME="TEYES Sibir" PUBLIC_SHOP_SKIN=teyes PUBLIC_SHOP_PROMO=0 PUBLIC_SHOP_RULES=site npm run build >/dev/null && cp -R dist/. "$ADM/" && rm -rf "$ADM/promo" )
   chmod -R a+rX "$ADM"
   "${SSH[@]}" "mkdir -p $DIR/admin-dist"
   "${RS[@]}" --delete --exclude zdorovye.json "$ADM/" "$HOST:$DIR/admin-dist/"
