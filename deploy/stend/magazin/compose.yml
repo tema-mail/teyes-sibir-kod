@@ -94,10 +94,12 @@ services:
       STAFF_RECOVERY_KEY_FILE: /run/secrets/staff_recovery_key
       PUBLIC_ORIGIN: https://${TEYES_DOMAIN:?нет TEYES_DOMAIN в .env}
       PUBLIC_ADMIN_ORIGIN: https://admin.${TEYES_DOMAIN:?нет TEYES_DOMAIN в .env}
-      # письма (коды входа, заказы) – в свой перехватчик shop-teyes-mail: до отдельного слова покупателям ничего не уходит
-      MAIL_SINK: mailpit
+      # письма (коды входа, заказы): mailpit – свой перехватчик shop-teyes-mail, наружу ничего; rusender – настоящая отправка
+      # с lk@teyes-sibir.ru (кабинет RuSender TEYES, 100 писем в месяц). Что включено – MAIL_SINK в .env, пишет deploy.sh
+      MAIL_SINK: ${MAIL_SINK:-mailpit}
       MAILPIT_URL: http://shop-teyes-mail:8025
-      MAIL_FROM: lk@teyes.deford.ru
+      RUSENDER_TOKEN_FILE: /run/secrets/rusender_token
+      MAIL_FROM: lk@teyes-sibir.ru
       MAIL_FROM_NAME: TEYES Sibir
     volumes:
       - ./secrets/api:/run/secrets:ro

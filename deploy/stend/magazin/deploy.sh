@@ -16,6 +16,9 @@ for f in "$CRED" "$SVERH"; do [[ -s "$f" ]] || { echo "Нет $f" >&2; exit 1; }
 [[ -s "$OWN/admin-pass" ]] || { mkdir -p "$OWN"; ( umask 077; openssl rand -base64 18 | tr -d '/+=' > "$OWN/admin-pass" ); }
 USER_NAME="${$(<"$CRED")%%:*}"; PASS="${$(<"$CRED")#*:}"; A_PASS="$(<"$OWN/admin-pass")"
 S_LOGIN="$(sed -n 's/^логин: //p' "$SVERH")"; S_PASS="$(sed -n 's/^пароль: //p' "$SVERH")"
+# письма: mailpit – перехватчик стенда, rusender – настоящая отправка (ключ – $OWN/rusender-token, только право отправки)
+MAIL_SINK="${MAIL_SINK:-mailpit}"
+[[ "$MAIL_SINK" != rusender || -s "$OWN/rusender-token" ]] || { echo "Нет $OWN/rusender-token" >&2; exit 1; }
 OWNER_MAIL="owner@$DOMAIN"; S_MAIL="$S_LOGIN@deford.ru"
 FREE_KB=$("${SSH[@]}" "df -Pk / | awk 'NR==2{print \$4}'")
 (( FREE_KB > 3000000 )) || { echo "На сервере меньше 3 ГБ" >&2; exit 1; }
@@ -38,7 +41,7 @@ echo "· админка и движок"
 [[ -z "$(git -C "$ENGINE" status --porcelain)" ]] || { echo "В $ENGINE незакоммиченные правки" >&2; exit 1; }
 ( cd "$ENGINE/apps/admin" && PUBLIC_SHOP_NAME="TEYES Sibir" npm run build >/dev/null && cp -R dist/. "$ADM/" ); chmod -R a+rX "$ADM"
 SHA="$(git -C "$ENGINE" rev-parse --short=12 HEAD)"
-"${SSH[@]}" "printf 'TEYES_DOMAIN=%s\nAPP_VERSION=%s\n' $DOMAIN $SHA > $DIR/.env"
+"${SSH[@]}" "printf 'TEYES_DOMAIN=%s\nAPP_VERSION=%s\nMAIL_SINK=%s\n' $DOMAIN $SHA $MAIL_SINK > $DIR/.env"
 "${RS[@]}" --delete "$ADM/" "$HOST:$DIR/admin-dist/"
 "${RS[@]}" --delete --exclude node_modules --exclude '*.test.ts' --include 'package.json' --include 'package-lock.json' --include 'packages/***' \
   --include 'modules/***' --include 'apps/' --include 'apps/api/***' --exclude '*' "$ENGINE/" "$HOST:$DIR/app/"
@@ -51,8 +54,11 @@ SHA="$(git -C "$ENGINE" rev-parse --short=12 HEAD)"
   printf 'postgres://shop_app:%s@shop-teyes-db:5432/shop' \"\$(cat secrets/db/db_app_password)\" > secrets/api/db_app_url
   printf 'postgres://shop_owner:%s@shop-teyes-db:5432/shop' \"\$(cat secrets/db/db_owner_password)\" > secrets/migrate/db_owner_url
   chown 70:70 secrets/db/* pgdata && chmod 400 secrets/db/*
+  [ -e secrets/api/rusender_token ] || : > secrets/api/rusender_token
   chown 1000:1000 secrets/api/* secrets/migrate/* && chmod 400 secrets/api/* secrets/migrate/*
   chmod 700 secrets && chmod 755 secrets/db secrets/api secrets/migrate"
+
+[[ ! -s "$OWN/rusender-token" ]] || "${SSH[@]}" "umask 077; F=$DIR/secrets/api/rusender_token; cat > \$F.new && chown 1000:1000 \$F.new && chmod 400 \$F.new && mv \$F.new \$F" < "$OWN/rusender-token"
 
 echo "· база, миграции, API"
 "${SSH[@]}" "set -e; cd $DIR
