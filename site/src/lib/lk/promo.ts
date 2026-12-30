@@ -1,14 +1,15 @@
 import { signal, computed, effect } from '@preact/signals';
-import { cart } from './store';
+import { cart } from '../store';
+import { engineLines } from './lines';
 import { API_MODE } from './loyalty';
 
 /* Промокод в корзине (владелец 15.12.2026: «на всех товарах в корзине поле промокода, и оно действовало»).
    Скидку считает сервер магазина: здесь – только предпросмотр (POST /api/promo/check, цены и разделы – из каталога
    сервера) и код, который уйдёт в заказ. Итог заказа, лимиты и резерв кода – при оформлении, там же отказ текстом.
-   Код живёт между страницами (localStorage): ввели в корзине – он же в оформлении. Без сервера (демо на Pages) поля нет. */
+   Код живёт между страницами (localStorage): ввели в корзине – он же в оформлении. Без сервера магазина поля нет. Перенос с Doctor E. */
 
 export const PROMO_ON = API_MODE;
-const KEY = 'de_promo';
+const KEY = 'tx_promo';
 const isBrowser = typeof window !== 'undefined';
 
 export type PromoCheck =
@@ -49,7 +50,7 @@ function remember(code: string) {
 /* номер последней проверки: ответы приходят не по порядку (сменили корзину, потом телефон) – берём только свежий */
 let seq = 0;
 
-const linesOf = () => cart.value.map((i) => ({ productId: i.id, qty: i.qty }));
+const linesOf = () => engineLines(cart.value);
 
 /** Спросить сервер про код для текущей корзины. Сеть и сбой – ответ «не проверить», код не теряем. */
 export async function checkPromo(code: string, extra: { phone?: string; deliveryRub?: number } = promoExtra.peek()): Promise<PromoCheck> {

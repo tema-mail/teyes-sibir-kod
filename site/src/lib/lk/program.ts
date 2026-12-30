@@ -15,6 +15,8 @@ export interface Program {
   friend?: { discountRub: number; inviterPercent: number; minSubtotalRub: number };
 }
 
+/** Промокод, которым сервер проводит скидку другу: заводит `shop-cli.ts referral discount <₽> <КОД>`, из поля «Промокод» он не действует. */
+export const FRIEND_PROMO = 'DRUG';
 const bp = (percent: number) => String(Math.round(percent * 100));
 const kop = (rub: number) => String(Math.round(rub * 100));
 
@@ -26,6 +28,7 @@ export function serverSettings(p: Program) {
   return {
     tiers: { levels: p.levels.map((l) => ({ id: l.id, title: l.title, minSpend: kop(l.fromRub), cashbackBp: bp(l.percent) })), period: { kind: 'all' } },
     bonus: { pointValue: '100', maxRedeemBp: bp(p.maxRedeemPercent), expireAfterDays: p.expireAfterDays ? p.expireAfterDays : null, signupBonus: String(p.signupBonus), subscribeBonus: '0' },
-    orders: { paymentMinutes: p.paymentDays * 1440, returnDays: p.returnDays, baseCashbackBp: bp(p.levels[0].percent), paymentConfirmation: 'shop', ...(auto > 0 ? { autoAdvanceDays: auto } : {}), },
+    referral: p.friend ? { enabled: true, invitee: { kind: 'code', promoCode: FRIEND_PROMO }, inviter: { kind: 'percent', bp: bp(p.friend.inviterPercent) } } : null,
+    orders: { paymentMinutes: p.paymentDays * 1440, returnDays: p.returnDays, baseCashbackBp: bp(p.levels[0].percent), paymentConfirmation: 'shop', ...(auto > 0 ? { autoAdvanceDays: auto } : {}) },
   };
 }

@@ -82,6 +82,12 @@ const fonts = '<style>' + face('CenturyGothic', ASSET.century, 'woff', 400) +
   </footer>
   <Lead client:idle policyHref={u('/politica/')} phone={SITE.phone} />
   <script>import '../lib/attribution';</script>
+  <script>
+    // ссылка друга ?ref=КОД – запомнить код до заказа
+    import { API_MODE } from '../lib/lk/loyalty';
+    import { catchRef } from '../lib/lk/friend';
+    if (API_MODE) catchRef();
+  </script>
 </body>
 </html>
 

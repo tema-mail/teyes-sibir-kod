@@ -1,0 +1,62 @@
+---
+// Личный кабинет покупателя: одна страница на вкладку, содержимое рисует остров после входа (данных в HTML нет).
+// Кабинета нет в сборке без сервера магазина (PUBLIC_LOYALTY) – тогда нет и этих страниц.
+import Base from '../../layouts/Base.astro';
+import LkHome from '../../islands/lk/LkHome';
+import { LkOrders, LkPoints } from '../../islands/lk/LkOrders';
+import LkFriends from '../../islands/lk/LkFriends';
+import LkProfile from '../../islands/lk/LkProfile';
+import { API_MODE, days, num, PROGRAM, pts, rub } from '../../lib/lk/loyalty';
+import { u } from '../../lib/site';
+import '../../styles/lk.css';
+
+const TABS = { '': 'Личный кабинет', points: 'Мои баллы', friends: 'Приведи друга', orders: 'Мои заказы', profile: 'Профиль', program: 'Бонусная программа' };
+type Tab = keyof typeof TABS;
+export const getStaticPaths = () => (import.meta.env.PUBLIC_LOYALTY === 'api'
+  ? ['', 'points', 'friends', 'orders', 'profile', 'program'].map((tab) => ({ params: { tab: tab || undefined }, props: { tab } })) : []);
+const tab = Astro.props.tab as Tab;
+const title = TABS[tab];
+const p = PROGRAM, f = p.friend;
+---
+<Base title={`${title} | TEYES SIBIR`} description="Личный кабинет покупателя TEYES SIBIR: баллы, статус, заказы, приглашение друзей.">
+  <div class="wrap lk-page">
+    <ol class="crumbs"><li><a href={u('/')}>Главная</a></li>{tab ? <li><a href={u('/account/')}>Личный кабинет</a></li> : <li><a href={u('/store/')}>Магазин</a></li>}</ol>
+    <h1>{title}</h1>
+    {tab === '' && <LkHome client:only="preact" />}
+    {tab === 'points' && <LkPoints client:only="preact" />}
+    {tab === 'friends' && <LkFriends client:only="preact" />}
+    {tab === 'orders' && <LkOrders client:only="preact" />}
+    {tab === 'profile' && <LkProfile client:only="preact" />}
+    {tab === 'program' && API_MODE && (
+      <div class="lk-rules">
+        <p class="lk-rules__lead">За покупки в магазине TEYES SIBIR начисляем баллы: 1 балл = 1 ₽ на следующий заказ. За регистрацию – {pts(p.signupBonus)} сразу.</p>
+        <h2>Статусы</h2>
+        <table>
+          <thead><tr><th>Статус</th><th>Сумма покупок</th><th>Баллами с заказа</th></tr></thead>
+          <tbody>{p.levels.map((l) => <tr><td>{l.title}</td><td>{l.fromRub ? `от ${rub(l.fromRub)}` : 'с первого заказа'}</td><td>{l.percent}%</td></tr>)}</tbody>
+        </table>
+        <p>Статус считается по сумме полученных заказов за всё время.</p>
+        <h2>Начисление баллов</h2>
+        <ul>
+          <li>Баллы начисляем с суммы, оплаченной деньгами: скидки и списанные баллы в расчёт не входят.</li>
+          <li>Баллы за заказ становятся доступны через {days(p.returnDays)} после получения.</li>
+          {!!p.expireAfterDays && <li>Баллы действуют {days(p.expireAfterDays)}.</li>}
+        </ul>
+        <h2>Оплата баллами</h2>
+        <ul>
+          <li>Баллами можно оплатить до {p.maxRedeemPercent}% стоимости товаров в заказе.</li>
+          <li>Заказ отменён – списанные баллы возвращаются на счёт.</li>
+        </ul>
+        {f && <>
+          <h2>Приведи друга</h2>
+          <ul>
+            <li>В кабинете есть ваш код и ссылка. Друг получает скидку {rub(f.discountRub)} на первый заказ{f.minSubtotalRub ? ` от ${rub(f.minSubtotalRub)}` : ''}.</li>
+            <li>Вы получаете {num(f.inviterPercent)}% от этого заказа баллами – через {days(p.returnDays)} после того, как друг его получит.</li>
+            <li>Код друга не складывается с промокодом.</li>
+          </ul>
+        </>}
+        <p><a class="btn btn--accent" href={u('/account/')}>Войти в кабинет</a></p>
+      </div>
+    )}
+  </div>
+</Base>

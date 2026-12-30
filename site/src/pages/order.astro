@@ -2,13 +2,17 @@
 // Оформление заказа (как страница заказа milovini-samara): корзина + контакты → приёмник Tilda (форма «Cart»).
 import Base from '../layouts/Base.astro';
 import Order from '../islands/Order';
+import OrderLk from '../islands/lk/OrderLk';
+import { API_MODE } from '../lib/lk/loyalty';
+import '../styles/lk.css';
 import { u, SITE } from '../lib/site';
 ---
 <Base title="Оформление заказа | TEYES SIBIR" description="Оформление заказа в магазине TEYES SIBIR.">
   <div class="wrap orderpage">
     <ol class="crumbs"><li><a href={u('/')}>Главная</a></li><li><a href={u('/store/')}>Магазин</a></li></ol>
     <h1>Оформление заказа</h1>
-    <Order client:load storeHref={u('/store/')} policyHref={u('/politica/')} phone={SITE.phone} />
+    {API_MODE ? <OrderLk client:load storeHref={u('/store/')} policyHref={u('/politica/')} phone={SITE.phone} />
+      : <Order client:load storeHref={u('/store/')} policyHref={u('/politica/')} phone={SITE.phone} />}
   </div>
 </Base>
 

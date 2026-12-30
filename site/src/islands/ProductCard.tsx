@@ -1,5 +1,6 @@
 // Карточка товара в сетке (каталог, похожие, избранное): фото, метка, модель Teyes, название, цена, сердечко.
 import type { Card } from '../lib/catalog';
+import { API_MODE, BASE_RATE, earnFor, pts } from '../lib/lk/loyalty';
 import { compared, favs, isCompared, isFav, toggleCompare, toggleFav, useMounted } from '../lib/store';
 
 const rub = (n: number) => new Intl.NumberFormat('ru-RU').format(Math.round(n)) + ' ₽';
@@ -23,6 +24,7 @@ export default function ProductCard({ card, href }: { card: Card; href: string }
             <b>{card.from ? 'от ' : ''}{rub(card.price)}</b>
             {card.priceOld > card.price && <s>{rub(card.priceOld)}</s>}
             {card.priceCard > 0 && <small class="card__nocash">{rub(card.priceCard)} без скидки</small>}
+            {API_MODE && <small class="card__pts">+{pts(earnFor(card.price, mounted ? undefined : BASE_RATE))}</small>}
           </span>
         </span>
       </a>

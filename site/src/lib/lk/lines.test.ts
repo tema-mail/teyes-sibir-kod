@@ -52,4 +52,5 @@ test('правила программы → настройки сервера', 
   assert.equal(s.bonus.maxRedeemBp, '3000');
   assert.deepEqual(s.tiers.levels.map((l) => [l.minSpend, l.cashbackBp]), [['0', '300'], ['5000000', '500'], ['15000000', '700']]);
   assert.equal(s.orders.baseCashbackBp, '300');
+  assert.deepEqual(s.referral, { enabled: true, invitee: { kind: 'code', promoCode: 'DRUG' }, inviter: { kind: 'percent', bp: '300' } });
 });

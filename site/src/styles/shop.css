@@ -224,3 +224,11 @@
   .buy.is-pay .pbar__order { display: inline-flex; }
   .buy__fav--img { display: flex; position: absolute; top: 12px; right: 12px; z-index: 5; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15); }
 }
+
+/* ---------- Баллы на витрине и вход в кабинет (сборка с сервером магазина) ---------- */
+.card__pts { flex-basis: 100%; color: #0077b3; font-size: 12px; font-weight: 700; }
+.buy__pts { margin: 0; font-size: 14px; color: var(--tx-muted); }
+.buy__pts b { color: #0077b3; }
+.drawer__earn { margin: 0; font-size: 14px; color: #0077b3; }
+.cartbtn__dot { position: absolute; top: 6px; right: 6px; width: 9px; height: 9px; border: 2px solid var(--tx-surface); border-radius: 50%; background: var(--tx-ok); }
+@media (max-width: 479px) { .hdr .cartbtn--lk { display: none; } } /* телефон: в шапке тесно, кабинет – в окне корзины */

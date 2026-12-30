@@ -3,7 +3,7 @@ import { API_MODE } from './loyalty';
 
 /* «Код друга» – поле в корзине и оформлении. Код приходит ссылкой ?ref=КОД или вводится руками, живёт в браузере до
    заказа. Скидку считает сервер магазина (POST /api/referral/check и заказ); модуль выключен (404) – поля нет. */
-const KEY = 'de_friend';
+const KEY = 'tx_friend';
 const isBrowser = typeof window !== 'undefined';
 const clean = (s: string) => s.replace(/\s+/g, '').toUpperCase().slice(0, 32);
 const load = () => {
@@ -45,8 +45,8 @@ export async function checkFriend(code: string): Promise<string> {
     friendOn.value = true;
     if (!b.valid) return b.message || 'Такого кода нет';
     friendOff.value = { rub: b.discountRub, percent: b.discountPercent, min: b.minSubtotalRub };
-    const off = b.discountRub ? `${b.discountRub.toLocaleString('ru-RU')} р.` : b.discountPercent ? `${b.discountPercent} %` : '';
-    friendNote.value = off ? `Скидка ${off} на первый заказ${b.minSubtotalRub ? ` от ${b.minSubtotalRub.toLocaleString('ru-RU')} р.` : ''}` : 'Код принят';
+    const off = b.discountRub ? `${b.discountRub.toLocaleString('ru-RU')} ₽` : b.discountPercent ? `${b.discountPercent} %` : '';
+    friendNote.value = off ? `Скидка ${off} на первый заказ${b.minSubtotalRub ? ` от ${b.minSubtotalRub.toLocaleString('ru-RU')} ₽` : ''}` : 'Код принят';
     return '';
   } catch {
     return 'Не удалось проверить код – проверьте интернет';
@@ -58,7 +58,7 @@ export function askFriend() {
   if (!API_MODE || asked) return;
   asked = true;
   /* сервер ответил «кода нет» или «программа выключена» – код убираем: поля для «Убрать» тогда нет, а заказ с ним отклонят.
-     Не ответил (friendOn так и null) – код остаётся, перед заказом его проверят ещё раз (Order.tsx) */
+     Не ответил (friendOn так и null) – код остаётся, перед заказом его проверят ещё раз (OrderLk.tsx) */
   void checkFriend(friendCode.peek() || 'CHECK').then((e) => e && friendCode.peek() && friendOn.peek() !== null && setFriend(''));
 }
 /** Ссылка друга: ?ref=КОД */

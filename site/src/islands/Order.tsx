@@ -1,15 +1,15 @@
 // Оформление заказа: состав корзины (вариант, опции, количество), контакты, машина, согласие → в приёмник Tilda
 // формой «Cart» (как живая корзина teyes-sibir.ru). Онлайн-оплату и «Долями» проводит только Tilda – здесь их нет.
 import { useEffect, useState } from 'preact/hooks';
-import { cart, cartTotal, clearCart, setQty, removeFromCart } from '../lib/store';
+import { cart, cartTotal, clearCart } from '../lib/store';
 import { sendLead } from '../lib/forms';
 import { phoneFull } from '../lib/phone';
 import PhoneField from './PhoneField';
+import OrderItems from './OrderItems';
 
 const MEMO = 'tx-lead-contact'; // имя и телефон с прошлой заявки – как в окне записи (Lead.tsx)
 
 const rub = (n: number) => new Intl.NumberFormat('ru-RU').format(Math.round(n)) + ' ₽';
-const BASE = import.meta.env.BASE_URL.replace(/\/$/, ''); // в корзине адрес товара – как на сайте, без подпапки копии
 
 export default function Order({ storeHref, policyHref, phone }: { storeHref: string; policyHref: string; phone: string }) {
   const [ready, setReady] = useState(false);
@@ -65,27 +65,7 @@ export default function Order({ storeHref, policyHref, phone }: { storeHref: str
     <form class="order" onSubmit={submit} noValidate>
       <section class="order__items">
         <h2>Ваш заказ</h2>
-        <ul class="drawer__list">
-          {items.map((i) => (
-            <li class="line">
-              {i.image && <img src={i.image} alt="" width="72" height="72" loading="lazy" />}
-              <div class="line__body">
-                <p class="line__title"><a href={BASE + i.path + '/'}>{i.title}</a></p>
-                {i.variant && <p class="line__meta">{i.variant}</p>}
-                {i.addons.length > 0 && <p class="line__meta">+ {i.addons.join(', ')}</p>}
-                <div class="line__row">
-                  <div class="buy__qty" role="group" aria-label="Количество">
-                    <button type="button" aria-label="Меньше" onClick={() => setQty(i.key, i.qty - 1)}>−</button>
-                    <span>{i.qty}</span>
-                    <button type="button" aria-label="Больше" onClick={() => setQty(i.key, i.qty + 1)}>+</button>
-                  </div>
-                  <b>{rub(i.price * i.qty)}</b>
-                </div>
-              </div>
-              <button type="button" class="line__del" aria-label={`Убрать ${i.title}`} onClick={() => removeFromCart(i.key)}>×</button>
-            </li>
-          ))}
-        </ul>
+        <OrderItems />
         <p class="drawer__sum"><span>Итого</span><b>{rub(cartTotal.value)}</b></p>
       </section>
       <section class="order__form">

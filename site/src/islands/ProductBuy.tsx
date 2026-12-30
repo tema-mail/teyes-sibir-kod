@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { createPortal } from 'preact/compat';
 import type { Addon, Edition } from '../lib/catalog';
 import { addToCart, cart, isFav, lineKey, toggleFav, favs, sheet, useMounted } from '../lib/store';
+import { API_MODE, BASE_RATE, earnFor, lkUrl, pts } from '../lib/lk/loyalty';
 import PayBlock from './PayBlock';
 
 /** Новый вид карточки (блок цены PayBlock, телефон – две кнопки) – на всех товарах с 15.12; PUBLIC_PAY_BLOCK=0 – старый вид. */
@@ -128,6 +129,7 @@ export default function ProductBuy(p: Props) {
           )}
         </fieldset>
       )}
+      {API_MODE && <p class="buy__pts"><b>+{pts(earnFor(unit * qty, mounted ? undefined : BASE_RATE))}</b> на следующую покупку. <a href={lkUrl('account/program')}>Как это работает</a></p>}
       <div class="buy__row">
         <div class="buy__qty" role="group" aria-label="Количество">
           <button type="button" aria-label="Меньше" disabled={qty <= 1} onClick={() => setQty(qty - 1)}>−</button>

@@ -1,7 +1,6 @@
-import { PROGRAM } from '../loyalty';
+import { days, PROGRAM, rub } from '../../lib/lk/loyalty';
 import FriendCard, { useReferral } from './FriendCard';
-import { fmt } from '../store';
-import { LkShell } from './LkHome';
+import { LkShell } from './LkShell';
 
 /* Раздел кабинета «Друзья»: код, ссылка и счёт – FriendCard, ниже условия словами. Числа – из программы магазина
    (ответ /api/account/referral), поэтому меняются вместе с админкой; программа выключена – так и пишем. */
@@ -12,7 +11,7 @@ function Friends() {
     return (
       <section class="lk-card" role="alert">
         <p class="lk-muted">Не получилось загрузить программу. Проверьте интернет и попробуйте ещё раз.</p>
-        <p><button type="button" class="btn" onClick={again}>Повторить</button></p>
+        <p><button type="button" class="btn btn--ghost" onClick={again}>Повторить</button></p>
       </section>
     );
   if (!me) return <section class="lk-card"><p class="lk-muted">Сейчас программа «Приведи друга» не действует. Баллы за уже приглашённых друзей сохраняются.</p></section>;
@@ -24,8 +23,8 @@ function Friends() {
         <h2 class="lk-h3">Как это работает</h2>
         <ol class="lk-steps">
           <li><b>Отправьте другу ссылку или код</b>По ссылке код подставится сам, иначе друг введёт его при оформлении.</li>
-          <li><b>Друг покупает {t?.friendRub ? `на ${fmt(t.friendRub)} дешевле` : 'со скидкой'}</b>Скидка – на первый заказ{t?.minSubtotalRub ? ` от ${fmt(t.minSubtotalRub)}` : ''}.</li>
-          <li><b>Вы получаете {t?.inviterPercent ? `${String(t.inviterPercent).replace('.', ',')}% от покупки` : 'баллы с покупки'}</b>Баллами, через {PROGRAM.returnDays} дн. после того, как друг получит заказ.</li>
+          <li><b>Друг покупает {t?.friendRub ? `на ${rub(t.friendRub)} дешевле` : 'со скидкой'}</b>Скидка – на первый заказ{t?.minSubtotalRub ? ` от ${rub(t.minSubtotalRub)}` : ''}.</li>
+          <li><b>Вы получаете {t?.inviterPercent ? `${String(t.inviterPercent).replace('.', ',')}% от покупки` : 'баллы с покупки'}</b>Баллами, через {days(PROGRAM.returnDays)} после того, как друг получит заказ.</li>
         </ol>
       </section>
     </div>

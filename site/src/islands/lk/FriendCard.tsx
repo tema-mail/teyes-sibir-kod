@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { API_MODE, v1url as v1 } from '../loyalty';
+import { API_MODE, lkUrl } from '../../lib/lk/loyalty';
 
 /* «Приведи друга» в кабинете: свой код, ссылка и счёт приглашённых. Данные – GET /api/account/referral;
    программа выключена в магазине (404) или демо-сборка – карточки нет. Сбой связи – не «выключена»: так и говорим. */
@@ -31,7 +31,7 @@ export function FriendCardHome() {
 
 export default function FriendCard({ me, title }: { me: Mine; title: string }) {
   const [done, setDone] = useState('');
-  const link = `${location.origin}${v1('')}?ref=${encodeURIComponent(me.code)}`;
+  const link = `${location.origin}${lkUrl('store')}?ref=${encodeURIComponent(me.code)}`;
   const copy = async (text: string, what: string) => {
     try {
       await navigator.clipboard.writeText(text);
@@ -43,10 +43,10 @@ export default function FriendCard({ me, title }: { me: Mine; title: string }) {
   return (
     <section class="lk-card lk-ref lk-wide">
       <h2 class="lk-h3">{title}</h2>
-      <p class="lk-muted">Друг получает скидку на первый заказ, вы – баллы с его покупки после доставки.</p>
+      <p class="lk-muted">Друг получает скидку на первый заказ, вы – баллы с его покупки после получения заказа.</p>
       <p class="lk-ref__code"><b>{me.code}</b>
-        <button type="button" class="btn" onClick={() => void copy(me.code, 'Код скопирован')}>Скопировать код</button>
-        <button type="button" class="btn btn--solid" onClick={() => void copy(link, 'Ссылка скопирована – отправьте её другу')}>Скопировать ссылку</button></p>
+        <button type="button" class="btn btn--ghost" onClick={() => void copy(me.code, 'Код скопирован')}>Скопировать код</button>
+        <button type="button" class="btn btn--accent" onClick={() => void copy(link, 'Ссылка скопирована – отправьте её другу')}>Скопировать ссылку</button></p>
       {done && <p class="lk-ok" role="status">{done}</p>}
       <dl class="lk-ref__nums">
         <div><dt>Друзей по вашему коду</dt><dd>{me.invited}</dd></div>

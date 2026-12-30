@@ -5,7 +5,7 @@ import { signal } from '@preact/signals';
 import { PROGRAM } from './loyalty';
 import { promoCode, promoResult } from './promo';
 
-const KEY = 'de_use_points';
+const KEY = 'tx_use_points';
 const load = () => {
   try {
     return sessionStorage.getItem(KEY) === '1';
@@ -25,7 +25,7 @@ export function setUsePointsChoice(on: boolean) {
   } catch {}
 }
 
-/** Сколько баллов можно списать к сумме товаров: не больше баланса и доли программы (до 50 %). */
+/** Сколько баллов можно списать к сумме товаров: не больше баланса и доли программы (PROGRAM.maxRedeemPercent). */
 export const maxPointsFor = (itemsRub: number, available: number) =>
   Math.max(0, Math.min(available, Math.floor((itemsRub * PROGRAM.maxRedeemPercent) / 100)));
 
