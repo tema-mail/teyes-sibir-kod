@@ -35,7 +35,7 @@ export default function Catalog({ cards, hrefs, models }: { cards: Card[]; hrefs
           <div class="catalog__chips" role="group" aria-label="Модель магнитолы">
             <button type="button" class={`chip${model ? '' : ' is-on'}`} aria-pressed={!model} onClick={() => reset(() => setModel(''))}>Все</button>
             {models.map((m) => (
-              <button type="button" class={`chip${model === m ? ' is-on' : ''}`} aria-pressed={model === m} onClick={() => reset(() => setModel(m))}>Teyes {m}</button>
+              <button type="button" class={`chip${model === m ? ' is-on' : ''}`} aria-pressed={model === m} onClick={() => reset(() => setModel(m))}>{/^(CC|SPRO|TPRO|X1|Lux)/i.test(m) ? `Teyes ${m}` : m}</button>
             ))}
           </div>
         )}

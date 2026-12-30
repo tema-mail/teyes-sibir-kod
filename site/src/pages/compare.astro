@@ -2,16 +2,16 @@
 // Сравнение товаров (Артём 30.12.2026). Личная страница, как избранное: список – в браузере покупателя.
 import Base from '../layouts/Base.astro';
 import Compare, { type Series } from '../islands/Compare';
-import { COMPARE } from '../data/card-details';
-import { withCc3l } from '../lib/series';
+import { series as table } from '../lib/series';
 import { u } from '../lib/site';
 import '../styles/finder.css';
-const series: Series = withCc3l({ models: COMPARE.models.map((m) => m.match), groups: COMPARE.groups });
+const series: Series = table();
 ---
 <Base title="Сравнение товаров | TEYES SIBIR" description="Сравнение магнитол и аксессуаров Teyes: цена, экран, память, камеры, связь.">
   <div class="wrap cmp-page">
     <ol class="crumbs"><li><a href={u('/')}>Главная</a></li><li><a href={u('/store/')}>Магазин</a></li></ol>
     <h1>Сравнение</h1>
+    <p class="cmp-page__lead">Выбираете серию, а не конкретный комплект? <a href={u('/teyes-comparison/')}>Сравнение всех серий Teyes</a></p>
     <Compare client:load series={series} storeHref={u('/store/')} />
   </div>
 </Base>

@@ -41,7 +41,7 @@ export default function Cart({ drawer = false, orderHref, favHref, compareHref }
           <span class="cartbtn__n">{cmp}</span>
         </a>
       )}
-      <a class="cartbtn" href={favHref} aria-label="Избранное">
+      <a class="cartbtn cartbtn--fav" href={favHref} aria-label="Избранное">
         <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 5 6.5 5c2 0 3.3 1 4.1 2.2.1.1.3.1.4 0C11.8 6 13.1 5 15.1 5 18.6 5 20.7 8.4 19.2 11.8 17.1 16.4 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" /></svg>
       </a>
       <button type="button" class="cartbtn" aria-label={`Корзина, товаров: ${count}`} onClick={() => (sheet.value = 'cart')}>
@@ -63,6 +63,7 @@ export default function Cart({ drawer = false, orderHref, favHref, compareHref }
               <p class="drawer__title">Корзина</p>
               <button type="button" class="drawer__close" aria-label="Закрыть" onClick={() => (sheet.value = null)}>×</button>
             </div>
+            <p class="drawer__links"><a href={favHref}>Избранное</a><a href={compareHref}>Сравнение{cmp > 0 && ` (${cmp})`}</a></p>
             {items.length === 0 ? (
               <p class="drawer__empty">Корзина пуста. Добавьте магнитолу или комплект из каталога.</p>
             ) : (

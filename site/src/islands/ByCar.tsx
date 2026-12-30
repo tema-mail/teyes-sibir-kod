@@ -92,7 +92,7 @@ export default function ByCar() {
     <div class="bycar">
       <form class="bycar__form" role="search" onSubmit={(e) => { e.preventDefault(); go(text); }}>
         <input type="search" name="q" value={text} onInput={(e) => setText((e.target as HTMLInputElement).value)} autocomplete="off" enterkeyhint="search"
-          placeholder="Например, крузак 200 2018" aria-label="Марка, модель и год" />
+          placeholder="Крузак 200 2018" aria-label="Марка, модель и год" />
         <button class="btn btn--accent" type="submit">Подобрать</button>
       </form>
       <div class="bycar__picks">

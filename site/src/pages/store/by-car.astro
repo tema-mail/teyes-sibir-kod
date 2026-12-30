@@ -10,11 +10,11 @@ import '../../styles/finder.css';
 const brands = (cars as { name: string; section: string; page: string }[]).filter((b) => b.section && b.page);
 ---
 <Base title="Подбор магнитолы Teyes по авто – марка, модель, год | TEYES SIBIR"
-  description="Напишите марку, модель и год – покажем, какие магнитолы Teyes подходят, с ценой и вариантами рамки. Установка в Новосибирске, доставка по России.">
+  description="Напишите марку, модель и год – покажем, какие магнитолы Teyes подходят, с ценой и вариантами рамки. Установка в Новосибирске, проверим совместимость по фото панели.">
   <div class="wrap bycar-page">
     <ol class="crumbs"><li><a href={u('/')}>Главная</a></li><li><a href={u('/store/')}>Магазин</a></li></ol>
     <h1>Подбор магнитолы Teyes по авто</h1>
-    <p class="bycar-page__lead">Напишите машину как привыкли – покажем все серии Teyes, которые на неё встают, с ценой и вариантами рамки.</p>
+    <p class="bycar-page__lead">Напишите машину как привыкли – покажем все серии Teyes, которые на неё встают, с ценой и вариантами рамки. Не знаете, чем они отличаются? <a href={u('/teyes-comparison/')}>Сравнение серий Teyes</a></p>
     <ByCar client:load />
     <section class="bycar-page__brands">
       <h2>Установка Teyes по маркам</h2>

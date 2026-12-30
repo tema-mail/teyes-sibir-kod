@@ -104,7 +104,8 @@ export function sourceLine(): string {
 // Все заявки сайта – формы на коде и родные формы страниц-копий Tilda – уходят только сюда: кабинет admin.teyes-sibir.ru
 // сохраняет заявку в базе и шлёт в бот заявок @teyessibir_leads_bot. Tilda заявки не получает (14.12.2026).
 // Живёт в этом модуле, а не в forms.ts: страницы-копии Tilda грузят только его (/assets/lead-attribution.js), один файл.
-export const LEADS_API = 'https://admin.teyes-sibir.ru/api/leads';
+// PUBLIC_LEADS_URL – для стенда: сборка с ним не пишет в боевой приёмник и чат заявок. Без него – бой.
+export const LEADS_API: string = (import.meta as { env?: Record<string, string> }).env?.PUBLIC_LEADS_URL || 'https://admin.teyes-sibir.ru/api/leads';
 export type LeadItem = { id: string; title: string; path: string; variant: string; addons: string[]; qty: number; price: number };
 export type Lead = { form: string; name: string; phone: string; consent: boolean; email?: string; comment?: string; items?: LeadItem[]; total?: number };
 
