@@ -22,7 +22,8 @@ def overlay():
             if rel and ".." not in rel.split("/") and (PUBLIC / rel).is_file():
                 (PUBLIC / rel).unlink()
                 removed += 1
-    files = sorted(f.relative_to(DIST).as_posix() for f in DIST.rglob("*") if f.is_file())
+    files = sorted(f.relative_to(DIST).as_posix() for f in DIST.rglob("*") if f.is_file()
+                   and f.relative_to(DIST).parts[0] != "server")  # server/ – данные серверу магазина, репо публичный
     for rel in files:
         out = PUBLIC / rel
         out.parent.mkdir(parents=True, exist_ok=True)

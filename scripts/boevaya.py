@@ -127,6 +127,8 @@ ZAKRYTO = '<!--rabota-zakryta-->'  # метка ставится и снимае
 KADRY = {}
 RABOTY = set()  # адреса работ нового вида, вышедших в поиск (заполняет main)
 A_HREF = re.compile(r'(<a\b[^>]*?\bhref=)(["\'])(.*?)\2', re.S)
+# личное покупателя: не в карту сайта (в robots.txt – ниже, списком)
+LICHNOE = ('/order', '/favorites', '/thankpage', '/cart', '/compare', '/account')
 ROBOTS = re.compile(r'<meta\s+name=["\'](?:robots|googlebot)["\'][^>]*>\s*', re.I)
 
 
@@ -192,6 +194,7 @@ def main():
         if rel and '..' not in rel.split('/'):
             (OUT / rel).unlink(missing_ok=True)
     shutil.copytree(DIST, OUT, dirs_exist_ok=True)
+    shutil.rmtree(OUT / 'server', ignore_errors=True)  # каталог и правила для сервера магазина – не страницы сайта
     # модуль источника заявки по постоянному адресу: страницы Tilda грузят его из мега-меню (как scripts/overlay.py)
     chunks = sorted((DIST / '_astro').glob('attribution.*.js'))
     if len(chunks) != 1:
@@ -263,7 +266,7 @@ def main():
                 new = re.sub(r'<head\b[^>]*>', lambda m: m.group(0) + '<meta name="robots" content="noindex" />', new, count=1)
                 own = False
             # в карту – только канонические адреса (сверка 14.12: 74 дубля /store/catalog/<номер>-<марка> → /store/catalog/<марка>)
-            if own and not path.startswith(('/order', '/favorites', '/thankpage', '/cart')):
+            if own and not path.startswith(LICHNOE):
                 pages.append(path)
                 if 'data-tm="magnitoly"' in new:   # кадры наших работ – в карту сайта, для поиска по картинкам
                     KADRY[path] = list(dict.fromkeys(re.findall(r'<img src="/?(assets/magnitoly/(?!s-|o-|d-)[\w-]+\.webp)"', new)))
@@ -285,7 +288,7 @@ def main():
         (OUT / name).write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
                                 + ''.join(f'<url><loc>{html.escape(SITE + p)}</loc>' + ''.join(f'<image:image><image:loc>{SITE}/{i}</image:loc></image:image>' for i in KADRY.get(p, [])) + '</url>\n' for p in ps)  # lastmod не ставим: одна дата сборки у всех – поисковик перестаёт ей верить
                                 + '</urlset>\n', 'utf-8')
-    (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /order\nDisallow: /favorites\nDisallow: /thankpage\n'
+    (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /order\nDisallow: /favorites\nDisallow: /thankpage\nDisallow: /compare\nDisallow: /account\n'
                                     'Disallow: /*?\nAllow: /*.css\nAllow: /*.js\n\n'
                                     + ''.join(f'Sitemap: {SITE}/{n}\n' for n in ('sitemap.xml', 'sitemap-store.xml', 'sitemap-feeds.xml')), 'utf-8')
     (OUT / 'llms.txt').write_text(LLMS + llms_magnitoly(heads) + llms_signalizacii(heads) + llms_raboty(heads), 'utf-8')
