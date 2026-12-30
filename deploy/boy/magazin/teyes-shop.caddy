@@ -18,18 +18,22 @@ Disallow: /
 		X-Content-Type-Options "nosniff"
 		Referrer-Policy "no-referrer"
 		Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
-		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors https://admin.teyes-sibir.ru"
 		Cache-Control "no-store"
 		-Server
 	}
 	# страницы – только с сессией сотрудника, без неё – на вход
-	@staff_only not path / /reset/* /_astro/* /api/admin/* /robots.txt /zdorovye.json
+	@staff_only not path / /sso /reset/* /_astro/* /api/admin/* /robots.txt /zdorovye.json
 	forward_auth @staff_only teyes-shop-api:3000 {
 		uri /api/admin/me?
 		@anon status 401
 		handle_response @anon {
 			redir * /?next={http.request.uri_escaped} 302
 		}
+	}
+	# вход из кабинета admin.teyes-sibir.ru (разделы магазина открыты в нём рамкой): одноразовый билет меняет на сессию кабинет
+	handle /sso {
+		reverse_proxy teyes-seo-admin:8080
 	}
 	# из API – только служебная часть; кабинет покупателя живёт на teyes-sibir.ru
 	handle /api/admin/* {
@@ -38,7 +42,7 @@ Disallow: /
 	handle {
 		reverse_proxy teyes-shop-admin:8080
 	}
-	# запрос поиска клиентов (?q=) в журнал не пишется
+	# запрос поиска клиентов (?q=) и билет входа (?t=) в журнал не пишутся
 	log {
 		output stdout
 		format filter {
@@ -46,6 +50,7 @@ Disallow: /
 			fields {
 				request>uri query {
 					delete q
+					delete t
 				}
 			}
 		}
