@@ -1,0 +1,42 @@
+{
+ "id": 389,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4l-suzuki-ignis-2016-dashcam-cameras",
+ "marka_slug": "suzuki",
+ "marka": "Suzuki",
+ "model": "Ignis",
+ "god": "2016",
+ "hero": {
+  "foto": "suzuki-ignis-2016-teyes-cc4l-dashboard-dark-theme.webp",
+  "alt": "Салон Suzuki Ignis 2016 с правым рулём и экраном Teyes CC4L, тёмная тема"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "suzuki-ignis-2016-teyes-cc4l-dashboard-dark-theme.webp",
+    "alt": "Салон Suzuki Ignis 2016 с правым рулём и экраном Teyes CC4L, тёмная тема",
+    "podpis": ""
+   },
+   {
+    "file": "suzuki-ignis-2016-gold-front-view-in-workshop.webp",
+    "alt": "Золотистый Suzuki Ignis 2016 года в цехе Teyes Sibir",
+    "podpis": ""
+   },
+   {
+    "file": "suzuki-ignis-2016-teyes-cc4l-screen-between-vents.webp",
+    "alt": "Teyes CC4L между дефлекторами Suzuki Ignis, светлая тема экрана",
+    "podpis": ""
+   },
+   {
+    "file": "suzuki-ignis-2016-teyes-dashcam-behind-mirror.webp",
+    "alt": "Видеорегистратор Teyes на лобовом стекле Suzuki Ignis рядом с зеркалом",
+    "podpis": ""
+   },
+   {
+    "file": "suzuki-ignis-2016-rear-camera-on-tailgate.webp",
+    "alt": "Задняя камера под кромкой двери багажника Suzuki Ignis",
+    "podpis": ""
+   }
+  ]
+ }
+}

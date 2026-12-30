@@ -1,0 +1,37 @@
+{
+ "id": 382,
+ "sobral": "novye.py",
+ "slug": "teyes-cc3l-kia-sorento-2011",
+ "marka_slug": "kia",
+ "marka": "Kia",
+ "model": "Sorento",
+ "god": "2011",
+ "hero": {
+  "foto": "kia-sorento-2011-teyes-cc3l-dashboard.webp",
+  "alt": "Передняя панель Kia Sorento 2011 года с большим экраном Teyes CC3L"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "kia-sorento-2011-teyes-cc3l-dashboard.webp",
+    "alt": "Передняя панель Kia Sorento 2011 года с большим экраном Teyes CC3L",
+    "podpis": ""
+   },
+   {
+    "file": "kia-sorento-2011-dashboard-before.webp",
+    "alt": "Передняя панель Kia Sorento 2011 года до работы: маленький экран и отдельное табло над ним",
+    "podpis": ""
+   },
+   {
+    "file": "kia-sorento-2011-old-head-unit-console.webp",
+    "alt": "Консоль Kia Sorento 2011 года со старой магнитолой, табло и блоком климата",
+    "podpis": ""
+   },
+   {
+    "file": "kia-sorento-2011-teyes-cc3l-console.webp",
+    "alt": "Консоль Kia Sorento 2011 года с Teyes CC3L, под экраном аварийка и климат",
+    "podpis": ""
+   }
+  ]
+ }
+}

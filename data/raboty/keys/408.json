@@ -1,0 +1,37 @@
+{
+ "id": 408,
+ "sobral": "novye.py",
+ "slug": "starline-subaru-forester-2022",
+ "marka_slug": "subaru",
+ "marka": "Subaru",
+ "model": "Forester",
+ "god": "2022",
+ "hero": {
+  "foto": "subaru-forester-2022-starline-e97-front.webp",
+  "alt": "Белый Subaru Forester 2022 года с чёрной решёткой, под стеклом коробка StarLine E97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "subaru-forester-2022-starline-e97-front.webp",
+    "alt": "Белый Subaru Forester 2022 года с чёрной решёткой, под стеклом коробка StarLine E97",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-forester-2022-starline-e97-windshield.webp",
+    "alt": "Праворульный Subaru Forester с комплектом StarLine E97 у стекла",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-forester-2022-starline-e97-box.webp",
+    "alt": "Коробка StarLine E97 с брелоком и экраном на Subaru Forester",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-forester-2022-grille-headlight.webp",
+    "alt": "Чёрная решётка и фары Subaru Forester 2022 года",
+    "podpis": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": 419,
+ "sobral": "novye.py",
+ "slug": "teyes-cc3-toyota-isis-2013-rear-camera",
+ "marka_slug": "toyota",
+ "marka": "Toyota",
+ "model": "Isis",
+ "god": "2013",
+ "hero": {
+  "foto": "toyota-isis-teyes-cc3-driver-view.webp",
+  "alt": "Салон Toyota Isis 2013 года с экраном Teyes CC3 слева от руля"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "toyota-isis-teyes-cc3-driver-view.webp",
+    "alt": "Салон Toyota Isis 2013 года с экраном Teyes CC3 слева от руля",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-isis-rear-camera-picture-screen.webp",
+    "alt": "Картинка камеры заднего вида с разметкой на Teyes CC3 в Toyota Isis",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-isis-2013-black-front.webp",
+    "alt": "Чёрный Toyota Isis с дефлектором капота в цехе Teyes Sibir",
+    "podpis": ""
+   }
+  ]
+ }
+}

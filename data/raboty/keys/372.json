@@ -1,0 +1,37 @@
+{
+ "id": 372,
+ "sobral": "novye.py",
+ "slug": "starline-subaru-impreza-2020",
+ "marka_slug": "subaru",
+ "marka": "Subaru",
+ "model": "Impreza",
+ "god": "2020",
+ "hero": {
+  "foto": "subaru-impreza-2020-starline-e97-front.webp",
+  "alt": "Белая Subaru Impreza 2020 года на посту, под стеклом коробка StarLine E97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "subaru-impreza-2020-starline-e97-front.webp",
+    "alt": "Белая Subaru Impreza 2020 года на посту, под стеклом коробка StarLine E97",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-impreza-2020-starline-e97-windshield.webp",
+    "alt": "Праворульная Subaru Impreza с комплектом StarLine E97 у лобового стекла",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-impreza-2020-starline-e97-box.webp",
+    "alt": "Коробка StarLine E97 с брелоком и приложением на Subaru Impreza",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-impreza-2020-grille-emblem.webp",
+    "alt": "Капот, решётка и эмблема Subaru Impreza 2020 года",
+    "podpis": ""
+   }
+  ]
+ }
+}

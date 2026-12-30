@@ -1,0 +1,136 @@
+{
+ "id": 1287,
+ "slug": "head-unit-honda-fit",
+ "marka": "Honda",
+ "marka_slug": "honda",
+ "model": "Fit",
+ "kuzov": "GK",
+ "god": "2013–2020",
+ "ustroystvo": "мультимедиа Teyes",
+ "usluga": "multimedia",
+ "zapros": "установка магнитолы хонда фит",
+ "title": "Магнитола Teyes на Honda Fit GK – установка, Новосибирск",
+ "description": "Honda Fit GK с правым рулём: большой экран Teyes над блоком климата. На фото – рабочий стол Teyes, экран сбоку и салон. Цена установки от 4 500 ₽.",
+ "h1": "Honda Fit GK с правым рулём: экран Teyes над штатным блоком климата – как он стоит на панели",
+ "kroshka": "Магнитола Teyes на Honda Fit GK",
+ "hero": {
+  "title": "Мультимедиа Teyes на Honda Fit GK",
+  "text": "Правый руль, большой экран в центре панели, климат под ним.",
+  "foto": "honda-fit-teyes-screen-dashboard.webp",
+  "alt": "Экран мультимедиа Teyes с рабочим столом над блоком климата Honda Fit GK"
+ },
+ "otvet": "В августе 2026 года мастера TEYES Sibir в Новосибирске установили мультимедиа Teyes на Honda Fit третьего поколения (кузов GK, 2013–2020) с правым рулём. Большой экран Teyes стоит в центре панели, над штатным блоком климата, и выходит вперёд за край торпедо. На фото на экране рабочий стол Teyes на русском: музыка, карта, радио 89.10 FM и приложения. Ниже – пять фото работы на Honda Fit: машина в цехе, салон, экран сбоку и включённый экран.",
+ "knopka": "Подобрать Teyes для Honda Fit",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Honda Fit GK", "small": "правый руль"},
+  {"label": "Работа выполнена", "value": "август 2026"},
+  {"label": "Что поставили", "value": "Мультимедиа Teyes", "small": "большой экран в центре панели"},
+  {"label": "Фотографии", "value": "5 фото работы"}
+ ],
+ "zadacha": {
+  "h2": "Что заказали на Honda Fit GK",
+  "text": [
+   "На Honda Fit третьего поколения с правым рулём заказали установку мультимедиа Teyes. Белый Хонда Фит приехал в установочный центр TEYES Sibir на Сухарной в Новосибирске. Ниже – что видно на фото после установки."
+  ]
+ },
+ "sdelali": {
+  "h2": "Как мастера поставили экран Teyes на Honda Fit",
+  "shagi": [
+   {"title": "Установили большой экран Teyes в центре панели Honda Fit", "text": "Экран стоит над штатным блоком климата, слева от кнопки аварийки, центральные дефлекторы остались над ним."},
+   {"title": "Включили и показали рабочий стол Teyes", "text": "На фото экран Teyes на Honda Fit работает: рабочий стол на русском, радио 89.10 FM, карта и приложения."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что теперь на панели Honda Fit GK",
+  "punkty": [
+   {"title": "Большой экран Teyes в центре", "text": "На Honda Fit GK экран Teyes выходит вперёд за край торпедо, на фото сбоку видно, как он стоит над панелью."},
+   {"title": "Рабочий стол Teyes на русском", "text": "На экране Teyes в Honda Fit – часы, музыка, карта, радио и плитки «Видео», «Эквалайзер», «Файлы», «Teyes Yahu»."},
+   {"title": "Блок климата под экраном", "text": "Штатный блок климата Honda Fit остался под экраном Teyes, на фото на нём горят «23» и AUTO."},
+   {"title": "Отверстия RST и MIC на грани экрана", "text": "На боковой грани экрана Teyes на фото видны отверстия с подписями RST и MIC."}
+  ],
+  "most": "Как экран выглядит из салона и сбоку – на фото."
+ },
+ "foto": {
+  "h2": "Фото установки магнитолы Teyes на Honda Fit",
+  "kadry": [
+   {"file": "honda-fit-teyes-screen-dashboard.webp", "alt": "Включённый экран Teyes над блоком климата в салоне Honda Fit GK с правым рулём", "podpis": "Вид с места водителя: экран Teyes в центре панели, под ним блок климата, справа руль и приборы.", "wide": true},
+   {"file": "honda-fit-right-hand-drive-interior-teyes-screen.webp", "alt": "Салон Honda Fit GK с правым рулём и экраном Teyes в центре торпедо", "podpis": "Салон через открытую дверь: экран стоит в центре торпедо, между пассажирским местом и рулём."},
+   {"file": "honda-fit-teyes-screen-edge-dashboard.webp", "alt": "Край экрана Teyes над торпедо Honda Fit, вид со стороны пассажира", "podpis": "Край экрана вблизи: он выходит вперёд за панель торпедо.", "tall": true},
+   {"file": "honda-fit-teyes-screen-side-rst-mic.webp", "alt": "Боковая грань экрана Teyes с подписями RST и MIC в Honda Fit GK", "podpis": "Экран сбоку: на грани видны отверстия RST и MIC.", "tall": true},
+   {"file": "honda-fit-white-teyes-sibir-workshop.webp", "alt": "Белая Honda Fit GK в установочном центре TEYES Sibir в Новосибирске", "podpis": "Белая Honda Fit в цехе TEYES Sibir на Сухарной.", "tall": true}
+  ],
+  "most": "Перед заказом такой установки на свой Fit полезно прислать несколько фото."
+ },
+ "vazhno": {
+  "h2": "Что знать перед установкой магнитолы на Honda Fit GK",
+  "toc": "Что прислать",
+  "text": [
+   "На этой Honda Fit GK руль правый, экран Teyes стоит в центре панели, а блок климата остался под ним. Для подбора рамки и комплекта пришлите фото центральной панели Honda Fit целиком: штатную магнитолу и блок климата под ней.",
+   "Экран Teyes на этой Honda Fit выходит вперёд за край торпедо – это видно на фото сбоку. Если хотите увидеть, как это будет в вашей машине, пришлите фото салона с места водителя, менеджер покажет похожие работы из раздела [работы по Honda](https://teyes-sibir.ru/work/honda).",
+   "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену комплекта Teyes для Honda Fit назовёт менеджер. Цена на 17.11.2026."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы об установке магнитолы на Honda Fit",
+  "voprosy": [
+   {"q": "Можно ли поставить Teyes на Honda Fit с правым рулём?", "a": "Да. На этой Honda Fit GK с правым рулём экран Teyes стоит в центре панели, над штатным блоком климата, руль и приборы справа от него."},
+   {"q": "Останется ли блок климата на Honda Fit после установки Teyes?", "a": "В этой работе блок климата Honda Fit остался на месте, под экраном Teyes: на фото на нём горят «23» и AUTO. Что сохранится на вашей машине, мастер скажет по фото панели."},
+   {"q": "Сколько стоит установка магнитолы на Honda Fit?", "a": "Установка головного устройства в TEYES Sibir – [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену комплекта Teyes для Honda Fit назовёт менеджер. Цена на 17.11.2026."},
+   {"q": "Что прислать для подбора Teyes на Honda Fit?", "a": "Фото центральной панели Honda Fit целиком и год выпуска. По ним мастер подберёт комплект и назовёт цену установки."}
+  ]
+ },
+ "final": {
+  "h3": "Подберём Teyes для вашей Honda Fit",
+  "text": "Пришлите год выпуска и фото центральной панели с магнитолой и климатом. Менеджер назовёт комплект и цену установки.",
+  "knopka": "Узнать цену для своего Fit"
+ },
+ "rail": {
+  "h3": "Подберём Teyes для Honda Fit",
+  "text": "Пришлите год выпуска и фото центральной панели.",
+  "checks": ["Подберём комплект", "Назовём цену установки", "Покажем похожие работы"]
+ },
+ "ssylki_h2": "Каталог и работы по Honda",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/store/catalog/honda", "text": "Магнитолы Teyes для Honda", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/honda", "text": "Замена мультимедиа Honda", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/work/honda/ustanovka-teyes-cc3-2k-honda-fit-novosibirsk", "text": "Работа: Teyes CC3 2K на Honda Fit", "tip": "keys"},
+  {"href": "https://teyes-sibir.ru/work/honda/head-unit-honda-fit-1172", "text": "Работа: Android вместо штатной системы на Honda Fit", "tip": "sosed", "keys": 1172},
+  {"href": "https://teyes-sibir.ru/work/honda/teyes-cc4-honda-fit-2012", "text": "Работа: Teyes CC4 на Honda Fit", "tip": "sosed", "keys": 302},
+  {"href": "https://teyes-sibir.ru/work/honda", "text": "Все работы по Honda", "tip": "marka"}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "02",
+  "konec": "06",
+  "model_vin": "вашу Honda Fit",
+  "model_pred": "вашей Honda Fit",
+  "short": "Honda Fit",
+  "model_page": {"href": "https://teyes-sibir.ru/store/catalog/honda", "text": "магнитолы Teyes для Honda"}
+ },
+ "ld": {
+  "service_name": "Установка магнитолы Teyes на Honda Fit GK",
+  "service_type": "Установка мультимедиа Teyes",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "Записи мастера нет – подтвердить у мастера, что поставили (модель Teyes и размер экрана) и что ещё делали.",
+  "Год/кузов определён по фото: третье поколение Honda Fit (GK, 2013–2020) – фары с хромированной полосой к решётке, панель и приборы с тремя колодцами, папка «287_Honda Fit 3». Рестайлинг или нет – не определял.",
+  "Месяц «август 2026» – по дате альбома; на экране на фото дата «ВТ 18.07» – уточнить, когда была работа.",
+  "Кнопки руля (SOURCE, громкость) на фото есть, но работают ли они с Teyes – неизвестно, в тексте об этом нет.",
+  "Камера заднего вида, микрофон в салоне, штатная рамка – на фото не видны; ставили ли их – уточнить."
+ ],
+ "foto_otchet": [
+  {"src": "telegram_2588_AQADHh5rG1lpOEh8.jpg", "vzyat": true, "nomer": "zakryt", "lica": false, "chto": "белая Honda Fit спереди в цехе, номер под углом закрыт по четырём углам таблички"},
+  {"src": "telegram_2589_AQADHx5rG1lpOEh8.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "салон через дверь, правый руль, выключенный экран Teyes в центре панели"},
+  {"src": "telegram_2590_AQADIB5rG1lpOEh8.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "край экрана вблизи со стороны пассажира, в отражении другая машина без номера"},
+  {"src": "telegram_2591_AQADIR5rG1lpOEh8.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "экран сбоку, на грани подписи RST и MIC"},
+  {"src": "telegram_2592_AQADIx5rG1lpOEh8.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "включённый экран с рабочим столом Teyes, блок климата, руль и приборы – первый экран"}
+ ]
+}

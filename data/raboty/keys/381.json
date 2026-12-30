@@ -1,0 +1,32 @@
+{
+ "id": 381,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-chevrolet-equinox-2024",
+ "marka_slug": "chevrolet",
+ "marka": "Chevrolet",
+ "model": "Equinox",
+ "god": "2024",
+ "hero": {
+  "foto": "chevrolet-equinox-teyes-cc4-screen-after.webp",
+  "alt": "Магнитола Teyes CC4 на панели Chevrolet Equinox: рабочий стол с музыкой и временем в пути, по бокам дефлекторы"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "chevrolet-equinox-teyes-cc4-screen-after.webp",
+    "alt": "Магнитола Teyes CC4 на панели Chevrolet Equinox: рабочий стол с музыкой и временем в пути, по бокам дефлекторы",
+    "podpis": ""
+   },
+   {
+    "file": "chevrolet-equinox-stock-interior-before.webp",
+    "alt": "Салон Chevrolet Equinox до установки: руль с эмблемой Chevrolet и небольшой заводской экран",
+    "podpis": ""
+   },
+   {
+    "file": "chevrolet-equinox-stock-screen-buttons-before.webp",
+    "alt": "Заводской экран Chevrolet Equinox крупно: под ним клавиши домой, перемотка, громкость и BACK",
+    "podpis": ""
+   }
+  ]
+ }
+}

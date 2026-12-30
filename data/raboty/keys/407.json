@@ -1,0 +1,37 @@
+{
+ "id": 407,
+ "sobral": "novye.py",
+ "slug": "starline-s97-toyota-raize",
+ "marka_slug": "toyota",
+ "marka": "Toyota",
+ "model": "Raize",
+ "god": "",
+ "hero": {
+  "foto": "toyota-raize-starline-s97-front.webp",
+  "alt": "Бежевый Toyota Raize в сервисе, под стеклом коробка StarLine S97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "toyota-raize-starline-s97-front.webp",
+    "alt": "Бежевый Toyota Raize в сервисе, под стеклом коробка StarLine S97",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-raize-starline-s97-windshield.webp",
+    "alt": "Праворульный Toyota Raize с комплектом StarLine S97 у лобового стекла",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-raize-starline-s97-box.webp",
+    "alt": "Коробка StarLine S97 с меткой и приложением на Toyota Raize",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-raize-beige-headlight.webp",
+    "alt": "Фара бежевого Toyota Raize крупно",
+    "podpis": ""
+   }
+  ]
+ }
+}

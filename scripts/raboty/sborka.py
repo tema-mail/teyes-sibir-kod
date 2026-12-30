@@ -6,7 +6,8 @@ python3 scripts/raboty/sborka.py --chernovik ПАПКА [номера]   для 
 python3 scripts/raboty/sborka.py --zakryto 274 …      в public/, но закрыта от поиска: метка ZAKRYTO, нет в карте сайта и разделах; список – data/raboty/zakryto.json
 python3 scripts/raboty/sborka.py --boy 366 337 …      в public/ и в поиск – только после «да» Артёма; закрытую открывает этот же вызов, потом svyazi.py
 Партии текстов – teksty_*.py; PARTIYA=2a – взять из них только teksty_2a.py (пишут несколько человек сразу).
-Адрес и фото – из ~/Sites/teyes-keysy/out/<номер> (номера машин там уже закрыты). Отзывы страницы закреплены в data/raboty/otzyvy.json.
+Адрес и фото – из ~/Sites/teyes-keysy/out/<номер> (номера машин там уже закрыты); этой папки нет (claude-vps, otkrytie.py) –
+из data/raboty/keys/<номер>.json и public/assets/raboty/<номер>: копии кладёт сюда --zakryto и --boy на маке. Отзывы страницы закреплены в data/raboty/otzyvy.json.
 """
 import collections, datetime, html, importlib, json, os, pathlib, re, shutil, subprocess, sys
 from PIL import Image
@@ -117,7 +118,13 @@ def otzyvy_stranicy(zapis=True):
 
 
 def klyuch(i):
-    return json.loads((KEYS / str(i) / 'keys.json').read_text('utf-8'))
+    f = KEYS / str(i) / 'keys.json'
+    return json.loads((f if f.exists() else D / 'keys' / f'{i}.json').read_text('utf-8'))
+
+
+def kadr(i, f):
+    k = KEYS / str(i) / 'foto' / f'{f}.webp'
+    return k if k.exists() else R / 'public' / FOTO.strip('/') / str(i) / f'{f}.webp'
 
 
 class Rabota:
@@ -138,7 +145,7 @@ class Rabota:
         return [(podpis, u)] if (R / 'public' / u.strip('/') / 'index.html').exists() else []
 
     def razmer(s, f):
-        with Image.open(KEYS / str(s.i) / 'foto' / f'{f}.webp') as im:
+        with Image.open(kadr(s.i, f)) as im:
             return im.size
 
     def img(s, f, lazy=True):
@@ -383,7 +390,10 @@ if __name__ == '__main__':
         kuda = R / 'public' / FOTO.strip('/') / str(i) if boy else out / 'foto/r' / str(i)
         f.parent.mkdir(parents=True, exist_ok=True); kuda.mkdir(parents=True, exist_ok=True)
         for x in r.foto:
-            shutil.copy(KEYS / str(i) / 'foto' / f'{x}.webp', kuda)
+            if kadr(i, x).parent != kuda:
+                shutil.copy(kadr(i, x), kuda)
+        if boy and (KEYS / str(i) / 'keys.json').exists():
+            shutil.copy(KEYS / str(i) / 'keys.json', D / 'keys' / f'{i}.json')
         if zakr:
             s = s.replace('</head>', ZAKRYTO + '</head>', 1)
             assert s.count(ZAKRYTO) == 1

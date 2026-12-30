@@ -1,0 +1,42 @@
+{
+ "id": 369,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-honda-stepwgn-2020-dashcam",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Stepwgn",
+ "god": "2020",
+ "hero": {
+  "foto": "honda-stepwgn-dashcam-windshield.webp",
+  "alt": "Видеорегистратор на лобовом стекле Honda Stepwgn слева от кожуха датчиков и зеркала"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-stepwgn-dashcam-windshield.webp",
+    "alt": "Видеорегистратор на лобовом стекле Honda Stepwgn слева от кожуха датчиков и зеркала",
+    "podpis": ""
+   },
+   {
+    "file": "honda-stepwgn-teyes-cc4-driver-view.webp",
+    "alt": "Салон Honda Stepwgn с правым рулём: экран Teyes CC4 слева от руля, под ним сенсорный блок климата",
+    "podpis": ""
+   },
+   {
+    "file": "honda-stepwgn-teyes-cc4-screen-dashboard.webp",
+    "alt": "Экран Teyes CC4 с заставкой TeyesOS в глянцевой панели Honda Stepwgn",
+    "podpis": ""
+   },
+   {
+    "file": "honda-stepwgn-teyes-cc4-red-vents.webp",
+    "alt": "Teyes CC4 в Honda Stepwgn сбоку: красные вставки в дефлекторах и кнопка аварийки рядом с экраном",
+    "podpis": ""
+   },
+   {
+    "file": "honda-stepwgn-2020-white-workshop.webp",
+    "alt": "Белый Honda Stepwgn 2020 года в цехе Teyes Sibir",
+    "podpis": ""
+   }
+  ]
+ }
+}

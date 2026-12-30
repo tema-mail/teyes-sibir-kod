@@ -1,0 +1,37 @@
+{
+ "id": 375,
+ "sobral": "novye.py",
+ "slug": "starline-chevrolet-trailblazer-2020",
+ "marka_slug": "chevrolet",
+ "marka": "Chevrolet",
+ "model": "Trailblazer",
+ "god": "2020",
+ "hero": {
+  "foto": "chevrolet-trailblazer-2020-starline-s97-front.webp",
+  "alt": "Красный Chevrolet Trailblazer RS с чёрной крышей, под стеклом коробка StarLine S97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "chevrolet-trailblazer-2020-starline-s97-front.webp",
+    "alt": "Красный Chevrolet Trailblazer RS с чёрной крышей, под стеклом коробка StarLine S97",
+    "podpis": ""
+   },
+   {
+    "file": "chevrolet-trailblazer-2020-starline-s97-windshield.webp",
+    "alt": "Chevrolet Trailblazer 2020 года с комплектом StarLine S97 у лобового стекла",
+    "podpis": ""
+   },
+   {
+    "file": "chevrolet-trailblazer-2020-starline-s97-box.webp",
+    "alt": "Коробка StarLine S97 с меткой и приложением на Chevrolet Trailblazer",
+    "podpis": ""
+   },
+   {
+    "file": "chevrolet-trailblazer-2020-rs-grille.webp",
+    "alt": "Решётка Chevrolet Trailblazer с эмблемой и значком RS",
+    "podpis": ""
+   }
+  ]
+ }
+}

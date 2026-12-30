@@ -1,0 +1,32 @@
+{
+ "id": 374,
+ "sobral": "novye.py",
+ "slug": "starline-nissan-qashqai-2021",
+ "marka_slug": "nissan",
+ "marka": "Nissan",
+ "model": "Qashqai",
+ "god": "2021",
+ "hero": {
+  "foto": "nissan-qashqai-2021-starline-s97-front.webp",
+  "alt": "Белый Nissan Qashqai 2021 года в сервисе, под стеклом коробка StarLine S97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "nissan-qashqai-2021-starline-s97-front.webp",
+    "alt": "Белый Nissan Qashqai 2021 года в сервисе, под стеклом коробка StarLine S97",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-qashqai-2021-starline-s97-box-windshield.webp",
+    "alt": "Коробка StarLine S97 у лобового стекла Nissan Qashqai",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-qashqai-2021-led-headlight.webp",
+    "alt": "Диодная фара белого Nissan Qashqai 2021 года",
+    "podpis": ""
+   }
+  ]
+ }
+}

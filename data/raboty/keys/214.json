@@ -1,0 +1,128 @@
+{
+ "id": 214,
+ "slug": "teyes-cc4-toyota-allion",
+ "marka": "Toyota",
+ "marka_slug": "toyota",
+ "model": "Allion",
+ "kuzov": "T260",
+ "god": "",
+ "ustroystvo": "Teyes CC4",
+ "usluga": "multimedia",
+ "zapros": "teyes cc4 тойота аллион",
+ "title": "Teyes CC4 на Toyota Allion T260 – установка, Новосибирск",
+ "description": "Праворульный Toyota Allion T260 после рестайлинга: Teyes CC4 в рамке над блоком климата. На фото – экран с рабочим столом Teyes и машина в цехе.",
+ "h1": "Toyota Allion T260 с правым рулём: магнитола Teyes CC4 в рамке над климат-контролем",
+ "kroshka": "Teyes CC4 на Toyota Allion",
+ "hero": {
+  "title": "Teyes CC4 на Toyota Allion T260",
+  "text": "Серебристый Toyota Allion T260, мультимедиа Teyes CC4 над блоком климата.",
+  "foto": "toyota-allion-teyes-cc4-dashboard.webp",
+  "alt": "Экран Teyes CC4 над блоком климата в салоне Toyota Allion T260 с правым рулём"
+ },
+ "otvet": "В мае 2026 года мастера TEYES Sibir в Новосибирске установили на Toyota Allion T260 (Тойота Аллион, рестайлинг 2016–2021) мультимедиа Teyes CC4. Экран Teyes CC4 стоит в рамке в центре панели – под центральными дефлекторами и над блоком климат-контроля, руль у этого Toyota Allion правый. На фото работы на экране открыт рабочий стол Teyes на русском: плеер, скорость и пробег поездки, датчик G-sensor. Блок климата под экраном Toyota Allion остался на своём месте.",
+ "knopka": "Подобрать Teyes для Allion",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Toyota Allion T260", "small": "рестайлинг 2016–2021, правый руль"},
+  {"label": "Работа выполнена", "value": "май 2026 г."},
+  {"label": "Что поставили", "value": "Teyes CC4"},
+  {"label": "Фотографии", "value": "3 фото работы"}
+ ],
+ "zadacha": {
+  "h2": "Что заказал владелец Toyota Allion T260",
+  "text": ["Владелец серебристого Toyota Allion T260 с правым рулём заказал установку мультимедиа Teyes CC4. Ниже – что сделали мастера TEYES Sibir и как экран выглядит в салоне."]
+ },
+ "sdelali": {
+  "h2": "Как установили Teyes CC4 на Toyota Allion",
+  "shagi": [
+   {"title": "Поставили Teyes CC4 в рамку в центре панели Toyota Allion", "text": "Экран стоит под центральными дефлекторами и кнопкой аварийки, над блоком климат-контроля – на фото это видно с места водителя и сбоку."},
+   {"title": "Включили и показали рабочий стол Teyes", "text": "На фото работы экран Teyes CC4 уже работает: открыт рабочий стол на русском с плеером, показаниями поездки и датчиком G-sensor."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что теперь есть в Toyota Allion с Teyes CC4",
+  "punkty": [
+   {"title": "Экран Teyes CC4 на Android", "text": "В центре панели Toyota Allion, под дефлекторами. Магнитолы этой серии – в [каталоге Teyes для Toyota](https://teyes-sibir.ru/store/catalog/toyota)."},
+   {"title": "Рабочий стол на русском", "text": "На фото на экране Teyes CC4 – плеер с обложкой трека, скорость, пробег и время поездки, иконка машины и датчик G-sensor."},
+   {"title": "Блок климата на месте", "text": "Климат-контроль Toyota Allion с круглой ручкой и дисплеем стоит под экраном Teyes CC4, как на фото."}
+  ],
+  "most": "Как Teyes CC4 выглядит в салоне Toyota Allion – на фото."
+ },
+ "foto": {
+  "h2": "Фото Teyes CC4 в салоне Toyota Allion T260",
+  "kadry": [
+   {"file": "toyota-allion-teyes-cc4-dashboard.webp", "alt": "Teyes CC4 в центре панели Toyota Allion T260, вид с места водителя, правый руль", "podpis": "Вид с места водителя: экран Teyes CC4 стоит над блоком климата, справа – руль Toyota с кнопками.", "wide": true},
+   {"file": "toyota-allion-teyes-cc4-screen-side-view.webp", "alt": "Рабочий стол Teyes CC4 на русском в Toyota Allion, вид сбоку", "podpis": "Экран Teyes CC4 сбоку: рабочий стол с плеером и показаниями поездки, под ним климат-контроль."},
+   {"file": "toyota-allion-t260-silver-teyes-sibir.webp", "alt": "Серебристый Toyota Allion T260 в установочном центре TEYES Sibir в Новосибирске", "podpis": "Toyota Allion в цехе TEYES Sibir на Сухарной."}
+  ],
+  "most": "Перед заказом Teyes на свой Allion полезно знать про поколение и рамку."
+ },
+ "vazhno": {
+  "h2": "Что важно знать про Teyes на Toyota Allion перед заказом",
+  "toc": "Поколение Allion",
+  "text": [
+   "Toyota Allion выпускали в кузовах T240 и T260, и панель у них разная, поэтому рамка под Teyes CC4 подбирается по кузову. На этой работе – Toyota Allion T260 после рестайлинга: экран Teyes CC4 встал между центральными дефлекторами и блоком климат-контроля. Все варианты для марки – на странице [замены мультимедиа Toyota Allion](https://teyes-sibir.ru/multimedia_teyes/toyota/allion).",
+   "Для подбора Teyes на Toyota Allion пришлите год выпуска и фото центральной панели целиком – от дефлекторов до блока климата. По фото мастер TEYES Sibir определит кузов и назовёт рамку.",
+   "Другие работы TEYES Sibir на Toyota Allion прошлого кузова – в блоке ссылок внизу страницы."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы о Teyes CC4 на Toyota Allion",
+  "voprosy": [
+   {"q": "Можно ли поставить Teyes CC4 на Toyota Allion с правым рулём?", "a": "Да. На этом праворульном Toyota Allion T260 экран Teyes CC4 стоит в центре панели, под дефлекторами и над блоком климата. Рамку под ваш Allion мастер подберёт по кузову."},
+   {"q": "Сколько стоит установка Teyes CC4 на Toyota Allion?", "a": "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену комплекта Teyes CC4 для Toyota Allion назовёт менеджер. Цена на 17.11.2026."},
+   {"q": "Что прислать для подбора Teyes на Toyota Allion?", "a": "Год выпуска и фото центральной панели Toyota Allion от дефлекторов до климата. По ним мастер определит кузов T240 или T260 и подберёт рамку для Teyes CC4."},
+   {"q": "Останется ли климат-контроль Toyota Allion на месте после установки Teyes?", "a": "На этой работе – да: блок климата Toyota Allion T260 стоит под экраном Teyes CC4, как на фото. На вашей машине мастер скажет заранее, по фото панели."}
+  ]
+ },
+ "final": {
+  "h3": "Подберём Teyes для вашего Toyota Allion",
+  "text": "Пришлите год выпуска и фото центральной панели. Мастер определит кузов, назовёт рамку, комплект и цену установки.",
+  "knopka": "Узнать цену для своего Allion"
+ },
+ "rail": {
+  "h3": "Подберём Teyes для Toyota Allion",
+  "text": "Пришлите год выпуска и фото центральной панели.",
+  "checks": ["Определим кузов", "Назовём рамку и комплект", "Назовём цену установки"]
+ },
+ "ssylki_h2": "Каталог и работы по Toyota",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/store/catalog/toyota", "text": "Магнитолы Teyes для Toyota", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/toyota/allion", "text": "Замена мультимедиа Toyota Allion", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/work/toyota/teyes-cc3l-toyota-allion-t240", "text": "Работа: Teyes CC3L на Toyota Allion T240", "tip": "sosed", "keys": 179},
+  {"href": "https://teyes-sibir.ru/work/toyota/teyes-cc4-toyota-allion-2002", "text": "Работа: Teyes CC4 на Toyota Allion прошлого кузова", "tip": "sosed", "keys": 322},
+  {"href": "https://teyes-sibir.ru/work/toyota", "text": "Все работы по Toyota", "tip": "marka"}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "02",
+  "konec": "06",
+  "model_vin": "ваш Allion",
+  "model_pred": "вашем Allion",
+  "short": "Allion",
+  "model_page": {"href": "https://teyes-sibir.ru/multimedia_teyes/toyota", "text": "замена мультимедиа Toyota"}
+ },
+ "ld": {
+  "service_name": "Установка Teyes CC4 на Toyota Allion",
+  "service_type": "Установка мультимедиа Teyes",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "год/кузов определён по фото: решётка с крупной чёрной сеткой и своей эмблемой, узкие фары со светодиодной полосой, ПТФ в хромированной окантовке, панель с хромированными стойками у климата – Toyota Allion T260 после рестайлинга (2016–2021). Подтвердить у мастера.",
+  "В записи мастера только «Toyota Allion, Teyes CC4» – размер экрана и комплект (рамка, канбус) не названы, в тексте их нет.",
+  "Кнопки на руле, камера, микрофон и штатный звук не упомянуты в записи – в тексте про них нет. Работают ли кнопки руля с Teyes CC4?",
+  "Месяц работы – май 2026 по записи «05.26», а файлы фото датированы 19.07.2026. Какая дата верна?",
+  "Соседние работы №179 (Allion T240) и №322 (Allion 2002 года) – только в блоке ссылок: их адреса пока отвечают 404, ссылки в тексте убраны."
+ ],
+ "foto_otchet": [
+  {"src": "photo_2026-07-19_15.56.11.jpg", "vzyat": true, "nomer": "zakryt", "lica": false, "chto": "серебристый Allion спереди в цехе, номер под углом закрыт по четырём углам; машина на заднем плане без видимого номера"},
+  {"src": "photo_2026-07-19_15.56.13.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "экран Teyes CC4 сбоку, рабочий стол, климат под экраном"},
+  {"src": "photo_2026-07-19_15.56.14.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "вид с места водителя: экран Teyes CC4, климат, руль Toyota; таблички TEYES SIBIR на стене – не номера"}
+ ]
+}

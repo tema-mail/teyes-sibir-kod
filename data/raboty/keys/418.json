@@ -1,0 +1,47 @@
+{
+ "id": 418,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-pro-hyundai-tucson-2005",
+ "marka_slug": "hyundai",
+ "marka": "Hyundai",
+ "model": "Tucson",
+ "god": "2005",
+ "hero": {
+  "foto": "hyundai-tucson-2005-teyes-cc4-pro-dashboard.webp",
+  "alt": "Экран Teyes CC4 Pro в панели Hyundai Tucson 2005 между дефлекторами и климатом"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "hyundai-tucson-2005-teyes-cc4-pro-dashboard.webp",
+    "alt": "Экран Teyes CC4 Pro в панели Hyundai Tucson 2005 между дефлекторами и климатом",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-teyes-cc4-pro-screen.webp",
+    "alt": "Главный экран Teyes CC4 Pro в Hyundai Tucson 2005 с радио, скоростью и часами",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-climate-control-buttons.webp",
+    "alt": "Кнопки климата Hyundai Tucson 2005 под экраном Teyes CC4 Pro",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-jvc-radio-before.webp",
+    "alt": "Панель Hyundai Tucson 2005 с магнитолой JVC до замены",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-center-console-before.webp",
+    "alt": "Центральная консоль Hyundai Tucson 2005 до установки Teyes CC4 Pro",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-red-front-view.webp",
+    "alt": "Бордовый Hyundai Tucson 2005 в цехе Teyes Sibir, вид спереди",
+    "podpis": ""
+   }
+  ]
+ }
+}

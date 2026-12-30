@@ -1,0 +1,37 @@
+{
+ "id": 412,
+ "sobral": "novye.py",
+ "slug": "starline-audi-a3-2014",
+ "marka_slug": "audi",
+ "marka": "Audi",
+ "model": "A3",
+ "god": "2014",
+ "hero": {
+  "foto": "audi-a3-2014-starline-s97-front.webp",
+  "alt": "Белая Audi A3 2014 года в сервисе, под стеклом коробка StarLine S97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "audi-a3-2014-starline-s97-front.webp",
+    "alt": "Белая Audi A3 2014 года в сервисе, под стеклом коробка StarLine S97",
+    "podpis": ""
+   },
+   {
+    "file": "audi-a3-2014-starline-s97-windshield.webp",
+    "alt": "Праворульная Audi A3 с бежевым салоном и комплектом StarLine S97 у стекла",
+    "podpis": ""
+   },
+   {
+    "file": "audi-a3-2014-starline-s97-box.webp",
+    "alt": "Коробка StarLine S97 с меткой и приложением на Audi A3",
+    "podpis": ""
+   },
+   {
+    "file": "audi-a3-2014-headlight.webp",
+    "alt": "Фара белой Audi A3 2014 года крупно",
+    "podpis": ""
+   }
+  ]
+ }
+}

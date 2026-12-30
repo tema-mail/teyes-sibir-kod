@@ -1,0 +1,134 @@
+{
+ "id": 218,
+ "slug": "teyes-cc4-mazda-axela",
+ "marka": "Mazda",
+ "marka_slug": "mazda",
+ "model": "Axela",
+ "kuzov": "BM",
+ "god": "2016–2019",
+ "ustroystvo": "Teyes CC4",
+ "usluga": "multimedia",
+ "zapros": "магнитола мазда аксела",
+ "title": "Магнитола Teyes CC4 на Mazda Axela в Новосибирске",
+ "description": "Mazda Axela с правым рулём: Teyes CC4 стоит наверху торпедо на месте штатного экрана. На фото – рабочий стол Android и задняя камера.",
+ "h1": "Mazda Axela BM после рестайлинга: магнитола Teyes CC4 на штатном месте экрана над дефлекторами",
+ "kroshka": "Teyes CC4 на Mazda Axela",
+ "hero": {
+  "title": "Teyes CC4 на Mazda Axela",
+  "text": "Праворульная Mazda Axela третьего поколения, экран Teyes CC4 наверху торпедо.",
+  "foto": "mazda-axela-teyes-cc4-dashboard.webp",
+  "alt": "Экран Teyes CC4 наверху торпедо Mazda Axela с правым рулём"
+ },
+ "otvet": "В мае 2026 года мастера TEYES Sibir в Новосибирске поставили на Mazda Axela третьего поколения (BM, после рестайлинга, 2016–2019) мультимедиа Teyes CC4. Руль у этой Mazda Axela правый. Экран Teyes CC4 стоит отдельно наверху торпедо, над центральными дефлекторами – там, где у Axela штатный экран. На фото работы на Teyes CC4 открыт рабочий стол Android с картой и спидометром, а на втором кадре – картинка камеры заднего вида с линиями траектории.",
+ "knopka": "Подобрать Teyes для Axela",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Mazda Axela BM", "small": "рестайлинг, правый руль"},
+  {"label": "Работа выполнена", "value": "май 2026 г."},
+  {"label": "Что поставили", "value": "Teyes CC4"},
+  {"label": "Фотографии", "value": "5 фото работы"}
+ ],
+ "zadacha": {
+  "h2": "Что заказали для Mazda Axela",
+  "text": ["Для Mazda Axela заказали установку мультимедиа Teyes CC4. Ниже – что сделали мастера TEYES Sibir и как экран выглядит в салоне этой Mazda Axela."]
+ },
+ "sdelali": {
+  "h2": "Как поставили Teyes CC4 на Mazda Axela",
+  "shagi": [
+   {"title": "Установили Teyes CC4 на место штатного экрана Mazda Axela", "text": "Экран стоит отдельно наверху торпедо, над центральными дефлекторами и кнопкой аварийки. Корпус сзади входит в штатную нишу панели – это видно на фото со стороны лобового стекла."},
+   {"title": "Вывели на экран Teyes CC4 картинку камеры заднего вида", "text": "На фото работы на экране – вид назад с линиями траектории движения."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что теперь есть в Mazda Axela с Teyes CC4",
+  "punkty": [
+   {"title": "Экран Teyes CC4 на Android", "text": "Рабочий стол [Teyes CC4](https://teyes-sibir.ru/store/catalog/mazda) с картой, спидометром, радио и строкой быстрых кнопок внизу."},
+   {"title": "Картинка задней камеры", "text": "На экране Teyes CC4 видно, что сзади, и линии траектории для парковки."},
+   {"title": "Экран на штатном месте", "text": "Teyes CC4 стоит наверху торпедо Mazda Axela, как штатный экран, не закрывает дефлекторы."},
+   {"title": "Климат на своём месте", "text": "На фото блок климата Mazda Axela с кнопками DUAL и AUTO остался под дефлекторами, как был."}
+  ],
+  "most": "Как экран выглядит с разных сторон – на фото."
+ },
+ "foto": {
+  "h2": "Фото установки Teyes CC4 на Mazda Axela",
+  "kadry": [
+   {"file": "mazda-axela-teyes-cc4-dashboard.webp", "alt": "Teyes CC4 с рабочим столом Android на торпедо праворульной Mazda Axela", "podpis": "Вид с места водителя: экран Teyes CC4 наверху торпедо, на нём карта, спидометр и радио.", "wide": true},
+   {"file": "mazda-axela-teyes-cc4-rear-camera-screen.webp", "alt": "Картинка камеры заднего вида с линиями траектории на экране Teyes CC4 в Mazda Axela", "podpis": "На экране Teyes CC4 – вид с задней камеры и линии траектории."},
+   {"file": "mazda-axela-teyes-cc4-side-view.webp", "alt": "Экран Teyes CC4 сбоку в нише торпедо Mazda Axela", "podpis": "Экран сбоку: корпус Teyes CC4 сидит в штатной нише торпедо над дефлекторами."},
+   {"file": "mazda-axela-teyes-cc4-housing-back.webp", "alt": "Задняя часть корпуса Teyes CC4 со стороны лобового стекла Mazda Axela", "podpis": "Корпус Teyes CC4 сзади, со стороны лобового стекла: стоит в нише панели без зазоров."},
+   {"file": "mazda-axela-front-teyes-sibir.webp", "alt": "Тёмно-синяя Mazda Axela в установочном центре TEYES Sibir в Новосибирске", "podpis": "Тёмно-синяя Mazda Axela в установочном центре TEYES Sibir на Сухарной."}
+  ],
+  "most": "Перед заказом такой установки на свою Axela полезно знать про поколение и камеру."
+ },
+ "vazhno": {
+  "h2": "Что знать про магнитолу на Mazda Axela перед заказом",
+  "toc": "Поколение и камера",
+  "text": [
+   "На Mazda Axela третьего поколения (BM) штатный экран стоит отдельно наверху торпедо. На этой работе Teyes CC4 встал в то же место, над дефлекторами, так что панель Mazda Axela и блок климата остались прежними. Комплекты Teyes для Mazda – в [каталоге TEYES Sibir](https://teyes-sibir.ru/store/catalog/mazda), подбор под модель – на странице [магнитол Teyes для Mazda Axela](https://teyes-sibir.ru/multimedia_teyes/mazda/axela).",
+   "Для подбора Teyes на Mazda Axela пришлите год выпуска, фото торпедо со штатным экраном и скажите, есть ли в машине камера заднего вида. По этому мастер TEYES Sibir поймёт, какой комплект и рамка подойдут.",
+   "Если в Mazda Axela уже стоит камера заднего вида, скажите об этом при записи: на этой работе картинка камеры с линиями траектории выведена на экран Teyes CC4. Цену установки и комплекта мастер назовёт после подбора, все работы по марке – в разделе [работ по Mazda](https://teyes-sibir.ru/work/mazda)."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы о магнитоле Teyes на Mazda Axela",
+  "voprosy": [
+   {"q": "Можно ли поставить Teyes на Mazda Axela с правым рулём?", "a": "Да. На этой праворульной Mazda Axela третьего поколения мастера TEYES Sibir поставили Teyes CC4 на место штатного экрана наверху торпедо."},
+   {"q": "Куда ставят экран Teyes на Mazda Axela?", "a": "Наверх торпедо, над центральными дефлекторами – туда, где у Mazda Axela BM стоит штатный экран. На фото этой работы корпус Teyes CC4 сидит в штатной нише панели."},
+   {"q": "Будет ли картинка задней камеры на Teyes в Mazda Axela?", "a": "На этой Mazda Axela – да: на фото на экране Teyes CC4 видно вид назад с линиями траектории. Есть ли камера в вашей машине и какую подключить, мастер скажет при подборе."},
+   {"q": "Сколько стоит установка магнитолы на Mazda Axela?", "a": "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену комплекта Teyes CC4 для Mazda Axela назовёт менеджер. Цена на 17.11.2026."}
+  ]
+ },
+ "final": {
+  "h3": "Подберём Teyes для вашей Mazda Axela",
+  "text": "Пришлите год выпуска и фото торпедо со штатным экраном. Мастер назовёт комплект Teyes для Mazda Axela и цену установки.",
+  "knopka": "Узнать цену для своей Axela"
+ },
+ "rail": {
+  "h3": "Подберём Teyes для Mazda Axela",
+  "text": "Пришлите год выпуска и фото торпедо со штатным экраном.",
+  "checks": ["Определим поколение", "Назовём комплект", "Назовём цену установки"]
+ },
+ "ssylki_h2": "Каталог и работы по Mazda",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/mazda/axela", "text": "Магнитолы Teyes для Mazda Axela", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/store/catalog/mazda", "text": "Магнитолы Teyes для Mazda", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/mazda", "text": "Замена мультимедиа Mazda", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/work/mazda/teyes-cc4-mazda-mazda3-speakers", "text": "Работа: Teyes CC4 и акустика на Mazda 3", "tip": "sosed", "keys": 217},
+  {"href": "https://teyes-sibir.ru/work/mazda/head-unit-mazda-mazda3-rear-camera", "text": "Работа: магнитола и камера на Mazda 3", "tip": "sosed", "keys": 1288},
+  {"href": "https://teyes-sibir.ru/work/mazda", "text": "Все работы по Mazda", "tip": "marka"}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "02",
+  "konec": "06",
+  "model_vin": "вашу Axela",
+  "model_pred": "вашей Axela",
+  "short": "Axela",
+  "model_page": {"href": "https://teyes-sibir.ru/multimedia_teyes/mazda", "text": "замена мультимедиа Mazda"}
+ },
+ "ld": {
+  "service_name": "Установка магнитолы Teyes CC4 на Mazda Axela",
+  "service_type": "Установка мультимедиа Teyes",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "Год/кузов определён по фото: Mazda Axela третьего поколения BM после рестайлинга (2016–2019) – по решётке с горизонтальными планками и хромом под фарами, по рулю с кнопкой INFO. В записи года и кузова нет – подтвердить.",
+  "На фото на экране Teyes CC4 картинка задней камеры с линиями траектории. В записи камеры нет: она штатная или её ставили мы? Если ставили – добавить в текст.",
+  "В записи только «Mazda Axela, Teyes CC4» – размер экрана и комплект (рамка) не названы, в тексте их нет. Подтвердить, что это Teyes CC4, а не CC4 Pro или CC4L.",
+  "Кнопки руля, штатный звук, микрофон – ни в записи, ни на фото не подтверждены, в тексте про них нет.",
+  "Месяц работы – май 2026 (из даты записи «05.26»), а файлы фото датированы 19.07.2026 – проверить, верна ли дата."
+ ],
+ "foto_otchet": [
+  {"src": "photo_2026-07-19_15.57.31.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "торпедо, на экране Teyes картинка задней камеры; на экране белая машина сбоку, номера нет"},
+  {"src": "photo_2026-07-19_15.57.33.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "корпус Teyes сзади со стороны стекла; рамка детектора – вентиляционные прорези корпуса, не номер (--ne-nomer)"},
+  {"src": "photo_2026-07-19_15.57.35.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "экран сбоку в нише торпедо"},
+  {"src": "photo_2026-07-19_15.57.36.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "вид с места водителя, рабочий стол Teyes – первый экран"},
+  {"src": "photo_2026-07-19_15.57.38.jpg", "vzyat": true, "nomer": "zakryt", "lica": false, "chto": "Mazda Axela спереди в цехе, передний номер закрыт по четырём углам таблички; машины на фоне без видимых номеров"}
+ ]
+}

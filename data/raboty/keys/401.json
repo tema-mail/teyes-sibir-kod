@@ -1,0 +1,42 @@
+{
+ "id": 401,
+ "sobral": "novye.py",
+ "slug": "honda-vezel-2016-dashcam",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Vezel",
+ "god": "2016",
+ "hero": {
+  "foto": "honda-vezel-2016-dashcam-windshield-view.webp",
+  "alt": "Видеорегистратор у зеркала Honda Vezel 2016, вид с водительского места справа"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-vezel-2016-dashcam-windshield-view.webp",
+    "alt": "Видеорегистратор у зеркала Honda Vezel 2016, вид с водительского места справа",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-2016-dashcam-closeup.webp",
+    "alt": "Корпус видеорегистратора на лобовом стекле Honda Vezel 2016 крупным планом",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-2016-windshield-clear-view.webp",
+    "alt": "Чистое лобовое стекло Honda Vezel 2016 с видеорегистратором у зеркала, проводов не видно",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-2016-front-view.webp",
+    "alt": "Коричневая Honda Vezel 2016 в цехе Teyes Sibir, вид спереди",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-2016-headlight-grille.webp",
+    "alt": "Фара и решётка Honda Vezel 2016 крупным планом",
+    "podpis": ""
+   }
+  ]
+ }
+}

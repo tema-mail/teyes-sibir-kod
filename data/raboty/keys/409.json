@@ -1,0 +1,47 @@
+{
+ "id": 409,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-bmw-x6-2011-360-view",
+ "marka_slug": "bmw",
+ "marka": "BMW",
+ "model": "X6",
+ "god": "2011",
+ "hero": {
+  "foto": "bmw-x6-e71-teyes-cc4-interior.webp",
+  "alt": "Салон BMW X6 E71 с бежевой кожей и широким экраном Teyes CC4 над дефлекторами"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "bmw-x6-e71-teyes-cc4-interior.webp",
+    "alt": "Салон BMW X6 E71 с бежевой кожей и широким экраном Teyes CC4 над дефлекторами",
+    "podpis": ""
+   },
+   {
+    "file": "bmw-x6-e71-teyes-cc4-screen.webp",
+    "alt": "Экран Teyes CC4 в BMW X6 крупно: радио, навигация и датчик наклона, ниже климат и привод дисков",
+    "podpis": ""
+   },
+   {
+    "file": "bmw-x6-e71-front-camera-grille.webp",
+    "alt": "Передняя камера кругового обзора между рёбрами решётки BMW X6, рядом с эмблемой",
+    "podpis": ""
+   },
+   {
+    "file": "bmw-x6-e71-side-camera-closeup.webp",
+    "alt": "Боковая камера кругового обзора под зеркалом белого BMW X6",
+    "podpis": ""
+   },
+   {
+    "file": "bmw-x6-e71-rear-camera-tailgate.webp",
+    "alt": "Задняя камера BMW X6 в нише с подсветкой номера, номер закрыт",
+    "podpis": ""
+   },
+   {
+    "file": "bmw-x6-e71-white-front.webp",
+    "alt": "Белый BMW X6 E71 в сервисе Teyes Sibir, вид спереди",
+    "podpis": ""
+   }
+  ]
+ }
+}

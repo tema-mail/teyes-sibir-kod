@@ -1,0 +1,47 @@
+{
+ "id": 425,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-subaru-forester-2000-speakers",
+ "marka_slug": "subaru",
+ "marka": "Subaru",
+ "model": "Forester",
+ "god": "2000",
+ "hero": {
+  "foto": "subaru-forester-2000-teyes-cc4-on-dashboard-top.webp",
+  "alt": "Экран Teyes CC4 на торпедо Subaru Forester 2000 года, над дефлекторами"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "subaru-forester-2000-teyes-cc4-on-dashboard-top.webp",
+    "alt": "Экран Teyes CC4 на торпедо Subaru Forester 2000 года, над дефлекторами",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-forester-2000-black-front-view-in-workshop.webp",
+    "alt": "Чёрный Subaru Forester 2000 года в цехе Teyes Sibir",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-forester-2000-front-door-speaker-and-tweeter.webp",
+    "alt": "Дверь Subaru Forester без обшивки: динамик Black Hydra внизу и пищалка у ручки",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-forester-2000-tweeter-in-door-trim.webp",
+    "alt": "Пищалка в накладке двери Subaru Forester",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-forester-2000-pioneer-speaker-in-door.webp",
+    "alt": "Динамик Pioneer в двери Subaru Forester со снятой решёткой",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-forester-2000-teyes-cc4-driver-view.webp",
+    "alt": "Вид с места водителя Subaru Forester 2000: экран Teyes CC4 слева от руля",
+    "podpis": ""
+   }
+  ]
+ }
+}

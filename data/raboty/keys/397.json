@@ -1,0 +1,37 @@
+{
+ "id": 397,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-subaru-brz-2013-rear-camera-dashcam",
+ "marka_slug": "subaru",
+ "marka": "Subaru",
+ "model": "BRZ",
+ "god": "2013",
+ "hero": {
+  "foto": "subaru-brz-teyes-cc4-dashboard-manual-gearbox.webp",
+  "alt": "Салон Subaru BRZ с механикой и экраном Teyes CC4 в центре панели"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "subaru-brz-teyes-cc4-dashboard-manual-gearbox.webp",
+    "alt": "Салон Subaru BRZ с механикой и экраном Teyes CC4 в центре панели",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-brz-white-front-view-in-workshop.webp",
+    "alt": "Белое купе Subaru BRZ в цехе Teyes Sibir",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-brz-teyes-cc4-screen-and-gauges.webp",
+    "alt": "Экран Teyes CC4 в Subaru BRZ, справа на панели два круглых прибора",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-brz-rear-camera-above-license-plate.webp",
+    "alt": "Камера заднего вида над номером Subaru BRZ",
+    "podpis": ""
+   }
+  ]
+ }
+}

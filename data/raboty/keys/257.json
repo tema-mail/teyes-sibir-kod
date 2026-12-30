@@ -1,0 +1,136 @@
+{
+ "id": 257,
+ "slug": "teyes-lux-one-toyota-rav4-oem-camera",
+ "marka": "Toyota",
+ "marka_slug": "toyota",
+ "model": "RAV4",
+ "kuzov": "XA50",
+ "god": "",
+ "ustroystvo": "Teyes LUX ONE",
+ "usluga": "multimedia",
+ "zapros": "штатная камера рав 4 teyes",
+ "title": "Teyes LUX ONE и штатная камера Toyota RAV4, Новосибирск",
+ "description": "Toyota RAV4 XA50: поставили Teyes LUX ONE, подключили штатную камеру заднего вида и микрофон. На фото – картинка камеры с разметкой на новом экране.",
+ "h1": "Toyota RAV4 XA50: штатная камера заднего вида работает на экране Teyes LUX ONE, микрофон громкой связи на месте",
+ "kroshka": "Teyes LUX ONE и штатная камера RAV4",
+ "hero": {
+  "title": "Штатная камера Toyota RAV4 на экране Teyes LUX ONE",
+  "text": "Toyota RAV4 XA50: Teyes LUX ONE, подключение штатной камеры и микрофона.",
+  "foto": "toyota-rav4-teyes-lux-one-home-screen.webp",
+  "alt": "Широкий экран Teyes LUX ONE над дефлекторами Toyota RAV4 XA50, рабочий стол Android"
+ },
+ "otvet": "В июле 2026 года мастера TEYES Sibir в Новосибирске поставили на Toyota RAV4 пятого поколения (кузов XA50) мультимедиа Teyes LUX ONE, подключили к ней штатную камеру заднего вида и микрофон громкой связи. Широкий экран Teyes LUX ONE стоит над центральными дефлекторами и кнопкой аварийки, блок климата под ним остался прежним. На фото видно, что картинка штатной камеры Toyota RAV4 выходит на экран Teyes LUX ONE с цветной разметкой и подсказкой Toyota «Check surroundings for safety».",
+ "knopka": "Подобрать Teyes для RAV4",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Toyota RAV4 XA50"},
+  {"label": "Работа выполнена", "value": "июль 2026 г."},
+  {"label": "Что поставили", "value": "Teyes LUX ONE", "small": "штатная камера и микрофон"},
+  {"label": "Фотографии", "value": "4 фото работы"}
+ ],
+ "zadacha": {
+  "h2": "Что заказали для Toyota RAV4 XA50",
+  "text": [
+   "На Toyota RAV4 XA50 заказали три вещи: мультимедиа Teyes LUX ONE, подключение к ней штатной камеры заднего вида и микрофон громкой связи. Камера заднего вида в этом RAV4 штатная, новую не ставили. Ниже – что сделали мастера TEYES Sibir."
+  ]
+ },
+ "sdelali": {
+  "h2": "Как подключили штатную камеру RAV4 к Teyes LUX ONE",
+  "shagi": [
+   {"title": "Поставили Teyes LUX ONE над дефлекторами", "text": "Широкий экран Teyes LUX ONE стоит на торпедо Toyota RAV4 над центральными дефлекторами и кнопкой аварийки – так видно на фото."},
+   {"title": "Подключили штатную камеру заднего вида к Teyes LUX ONE", "text": "При заднем ходе картинка заводской камеры Toyota RAV4 выходит на экран Teyes LUX ONE с жёлтыми и красной линиями разметки."},
+   {"title": "Подключили микрофон громкой связи", "text": "Микрофон работает с Teyes LUX ONE для разговоров по телефону в Toyota RAV4."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что теперь есть в Toyota RAV4 с Teyes LUX ONE",
+  "punkty": [
+   {"title": "Штатная камера на новом экране", "text": "Картинка заводской камеры Toyota RAV4 с линиями разметки и подсказкой «Check surroundings for safety» на экране Teyes LUX ONE."},
+   {"title": "Рабочий стол Android", "text": "На фото на экране Teyes LUX ONE – Видео, Chrome, Эквалайзер, Файлы, Play Маркет, Настройки и виджет поездки."},
+   {"title": "Карта на всю ширину", "text": "Навигационная карта с пробками занимает весь широкий экран Teyes LUX ONE."},
+   {"title": "Микрофон громкой связи", "text": "Подключён к Teyes LUX ONE в Toyota RAV4."},
+   {"title": "Блок климата на своём месте", "text": "На фото пульт климата Toyota RAV4 под экраном остался заводским, с крутилками и кнопками обогрева."}
+  ],
+  "most": "Как это выглядит в салоне – на фото."
+ },
+ "foto": {
+  "h2": "Фото Teyes LUX ONE и штатной камеры на Toyota RAV4",
+  "kadry": [
+   {"file": "toyota-rav4-teyes-lux-one-home-screen.webp", "alt": "Teyes LUX ONE на торпедо Toyota RAV4 XA50, рабочий стол Android и блок климата", "podpis": "Экран Teyes LUX ONE над дефлекторами, на нём рабочий стол Android, ниже – заводской блок климата.", "wide": true},
+   {"file": "toyota-rav4-teyes-lux-one-oem-rear-camera.webp", "alt": "Картинка штатной камеры заднего вида Toyota RAV4 с разметкой на экране Teyes LUX ONE", "podpis": "Включён задний ход: на экране картинка штатной камеры с линиями разметки и подсказкой Toyota.", "tall": true},
+   {"file": "toyota-rav4-teyes-lux-one-navigation-map.webp", "alt": "Карта с пробками на широком экране Teyes LUX ONE в Toyota RAV4 XA50", "podpis": "Навигационная карта на всю ширину экрана, слева – панель быстрых кнопок Teyes."},
+   {"file": "toyota-rav4-white-teyes-sibir-workshop.webp", "alt": "Белый Toyota RAV4 XA50 в установочном центре TEYES Sibir в Новосибирске", "podpis": "Белый Toyota RAV4 в цехе TEYES Sibir на Сухарной."}
+  ],
+  "most": "Перед заказом такой установки на свой RAV4 полезно знать про камеру."
+ },
+ "vazhno": {
+  "h2": "Что знать про штатную камеру Toyota RAV4 перед установкой Teyes",
+  "toc": "Штатная камера",
+  "text": [
+   "Если на Toyota RAV4 XA50 уже стоит заводская камера заднего вида, покупать новую не обязательно: в этой работе мастера TEYES Sibir подключили штатную камеру к Teyes LUX ONE, и её картинка с разметкой выходит на новый экран. При заказе скажите, что камера в машине есть, – это учтут при подборе комплекта.",
+   "Для подбора пришлите фото центральной панели Toyota RAV4 и штатного экрана. На этом RAV4 широкий экран Teyes LUX ONE встал над дефлекторами и кнопкой аварийки, а блок климата под ним остался прежним. Комплекты для Toyota – в [каталоге магнитол Teyes для Toyota](https://teyes-sibir.ru/store/catalog/toyota).",
+   "Другие работы с Teyes LUX ONE на этой модели – [установка Teyes LUX ONE в Toyota RAV4](https://teyes-sibir.ru/work/toyota/ustanovka-teyes-lux-one-toyota-rav4-novosibirsk) и [Teyes LUX ONE и русификация панели Toyota RAV4](https://teyes-sibir.ru/work/toyota/ustanovka-teyes-lux-one-rusifikaciya-toyota-rav4-novosibirsk)."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы о штатной камере Toyota RAV4 и Teyes",
+  "voprosy": [
+   {"q": "Можно ли подключить штатную камеру Toyota RAV4 к магнитоле Teyes?", "a": "Да. На Toyota RAV4 XA50 мастера TEYES Sibir подключили заводскую камеру заднего вида к Teyes LUX ONE. На фото её картинка выходит на новый экран с линиями разметки и подсказкой Toyota «Check surroundings for safety»."},
+   {"q": "Нужно ли покупать новую камеру заднего вида для Teyes на RAV4?", "a": "Если на Toyota RAV4 есть заводская камера, её можно оставить. В этой работе новую камеру не ставили – к Teyes LUX ONE подключили штатную. Какой переходник нужен для вашей машины, мастер скажет при подборе."},
+   {"q": "Где на Toyota RAV4 XA50 стоит экран Teyes LUX ONE?", "a": "На торпедо над центральными дефлекторами и кнопкой аварийки. Блок климата Toyota RAV4 на фото остался под экраном на своём месте."},
+   {"q": "Сколько стоит установка Teyes на Toyota RAV4?", "a": "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цена на 17.11.2026. Цену комплекта Teyes LUX ONE для Toyota RAV4 назовёт менеджер."}
+  ]
+ },
+ "final": {
+  "h3": "Подключим Teyes к штатной камере вашего RAV4",
+  "text": "Пришлите фото центральной панели Toyota RAV4 и напишите, есть ли заводская камера заднего вида. Менеджер подберёт комплект Teyes и назовёт цену установки.",
+  "knopka": "Узнать цену для своего RAV4"
+ },
+ "rail": {
+  "h3": "Teyes для Toyota RAV4",
+  "text": "Пришлите фото центральной панели и напишите, есть ли штатная камера.",
+  "checks": ["Подберём комплект", "Сохраним штатную камеру", "Назовём цену установки"]
+ },
+ "ssylki_h2": "Каталог и работы по Toyota RAV4",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/store/catalog/toyota", "text": "Магнитолы Teyes для Toyota", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/toyota/rav4", "text": "Замена мультимедиа Toyota RAV4", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/work/toyota/ustanovka-teyes-lux-one-toyota-rav4-novosibirsk", "text": "Работа: Teyes LUX ONE в Toyota RAV4", "tip": "keys"},
+  {"href": "https://teyes-sibir.ru/work/toyota/ustanovka-teyes-lux-one-rusifikaciya-toyota-rav4-novosibirsk", "text": "Работа: Teyes LUX ONE и русификация панели RAV4", "tip": "keys"},
+  {"href": "https://teyes-sibir.ru/work/toyota/teyes-cc4-toyota-rav4-2007-rear-camera-dashcam", "text": "Работа: Teyes CC4, камера и микрофон на RAV4", "tip": "sosed", "keys": 317},
+  {"href": "https://teyes-sibir.ru/work/toyota", "text": "Все работы по Toyota", "tip": "marka"}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "08",
+  "konec": "06",
+  "model_vin": "ваш RAV4",
+  "model_pred": "вашем RAV4",
+  "short": "RAV4",
+  "model_page": {"href": "https://teyes-sibir.ru/multimedia_teyes/toyota", "text": "замена мультимедиа Toyota"}
+ },
+ "ld": {
+  "service_name": "Установка Teyes LUX ONE и подключение штатной камеры Toyota RAV4",
+  "service_type": "Установка мультимедиа Teyes",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "Кузов XA50 определён по фото: фары и решётка радиатора, панель с экраном над дефлекторами и кнопкой аварийки, блок климата с крутилками. Года нет в записи – в тексте только поколение.",
+  "Дата: в записи «07.26», на экране магнитолы на фото «ПН 06.07» – работа сделана 6 июля 2026? В тексте стоит «июль 2026».",
+  "«Микро» в записи понято как микрофон громкой связи. Где он стоит (штатное место, потолок, стойка), на фото не видно – в тексте место не названо.",
+  "Камера – заводская Toyota (на экране подсказка «Check surroundings for safety»)? Новую камеру не ставили – в тексте так.",
+  "Кнопки руля и штатный звук в записи не названы – в тексте про них нет."
+ ],
+ "foto_otchet": [
+  {"src": "001_photo_2026-07-19_20.48.53.jpg", "vzyat": true, "nomer": "zakryt", "lica": false, "chto": "белый RAV4 спереди в цехе; номер под углом закрыт по четырём углам вместе с рамкой дилера"},
+  {"src": "002_photo_2026-07-19_20.48.54.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "экран Teyes LUX ONE над дефлекторами, рабочий стол Android, блок климата – первый экран"},
+  {"src": "003_photo_2026-07-19_20.48.56.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "вертикальный кадр, картинка штатной камеры с разметкой на экране; на картинке камеры номеров не читается"},
+  {"src": "004_photo_2026-07-19_20.48.58.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "карта с пробками на всю ширину экрана, приборка и руль"}
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": 420,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-toyota-corolla-2000-rear-camera",
+ "marka_slug": "toyota",
+ "marka": "Toyota",
+ "model": "Corolla",
+ "god": "2000",
+ "hero": {
+  "foto": "toyota-corolla-rear-view-camera-trunk.webp",
+  "alt": "Камера заднего вида под эмблемой на крышке багажника Toyota Corolla"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "toyota-corolla-rear-view-camera-trunk.webp",
+    "alt": "Камера заднего вида под эмблемой на крышке багажника Toyota Corolla",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-corolla-teyes-cc4-cabin.webp",
+    "alt": "Салон Toyota Corolla 2000 года с правым рулём и экраном Teyes CC4",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-corolla-teyes-cc4-screen.webp",
+    "alt": "Teyes CC4 в рамке передней панели Toyota Corolla вблизи",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-corolla-2000-silver-front.webp",
+    "alt": "Серебристый седан Toyota Corolla 2000 года в цехе",
+    "podpis": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": 386,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-lexus-rx-2020",
+ "marka_slug": "lexus",
+ "marka": "Lexus",
+ "model": "RX",
+ "god": "2020",
+ "hero": {
+  "foto": "lexus-rx-350-2020-teyes-cc4-dashboard.webp",
+  "alt": "Салон Lexus RX 350 с широким экраном Teyes CC4 на торпедо"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "lexus-rx-350-2020-teyes-cc4-dashboard.webp",
+    "alt": "Салон Lexus RX 350 с широким экраном Teyes CC4 на торпедо",
+    "podpis": ""
+   },
+   {
+    "file": "lexus-rx-350-2020-factory-screen-before.webp",
+    "alt": "Заводской экран Lexus RX 350 до замены на Teyes",
+    "podpis": ""
+   },
+   {
+    "file": "lexus-rx-350-2020-teyes-cc4-home-screen.webp",
+    "alt": "Рабочий стол Teyes CC4 на Lexus RX 350, крупный план",
+    "podpis": ""
+   },
+   {
+    "file": "lexus-rx-350-2020-console-touchpad.webp",
+    "alt": "Центральная консоль Lexus RX 350: тачпад с кнопками MAP и MENU",
+    "podpis": ""
+   }
+  ]
+ }
+}

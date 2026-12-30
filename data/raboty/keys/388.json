@@ -1,0 +1,37 @@
+{
+ "id": 388,
+ "sobral": "novye.py",
+ "slug": "teyes-cc2-suzuki-swift-2017-rear-camera",
+ "marka_slug": "suzuki",
+ "marka": "Suzuki",
+ "model": "Swift",
+ "god": "2017",
+ "hero": {
+  "foto": "suzuki-swift-2017-teyes-cc2-rear-camera-on-screen.webp",
+  "alt": "Экран Teyes CC2 в праворульном Suzuki Swift 2017 с окном камеры заднего вида"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "suzuki-swift-2017-teyes-cc2-rear-camera-on-screen.webp",
+    "alt": "Экран Teyes CC2 в праворульном Suzuki Swift 2017 с окном камеры заднего вида",
+    "podpis": ""
+   },
+   {
+    "file": "suzuki-swift-2017-silver-front-view-in-workshop.webp",
+    "alt": "Серебристый Suzuki Swift 2017 года в цехе Teyes Sibir",
+    "podpis": ""
+   },
+   {
+    "file": "suzuki-swift-2017-teyes-cc2-apps-on-screen.webp",
+    "alt": "Список приложений на экране Teyes CC2 под круглыми дефлекторами Suzuki Swift",
+    "podpis": ""
+   },
+   {
+    "file": "suzuki-swift-2017-rear-camera-above-license-plate.webp",
+    "alt": "Камера заднего вида над номером Suzuki Swift",
+    "podpis": ""
+   }
+  ]
+ }
+}

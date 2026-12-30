@@ -1,0 +1,37 @@
+{
+ "id": 424,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-skoda-rapid-2015-rear-camera",
+ "marka_slug": "skoda",
+ "marka": "Skoda",
+ "model": "Rapid",
+ "god": "2015",
+ "hero": {
+  "foto": "skoda-rapid-2015-teyes-cc4-after.webp",
+  "alt": "Магнитола Teyes CC4 в консоли Skoda Rapid 2015 года: рабочий стол с машиной и радио, ниже три крутилки печки"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "skoda-rapid-2015-teyes-cc4-after.webp",
+    "alt": "Магнитола Teyes CC4 в консоли Skoda Rapid 2015 года: рабочий стол с машиной и радио, ниже три крутилки печки",
+    "podpis": ""
+   },
+   {
+    "file": "skoda-rapid-2015-stock-radio-before.webp",
+    "alt": "Заводская магнитола Skoda Rapid 2015 года с кнопками и пустой карман под ней",
+    "podpis": ""
+   },
+   {
+    "file": "skoda-rapid-2015-rear-camera-tailgate.webp",
+    "alt": "Камера заднего вида под кромкой крышки багажника Skoda Rapid, слева эмблема Skoda",
+    "podpis": ""
+   },
+   {
+    "file": "skoda-rapid-2015-white-front.webp",
+    "alt": "Белая Skoda Rapid 2015 года в сервисе Teyes Sibir, вид спереди",
+    "podpis": ""
+   }
+  ]
+ }
+}

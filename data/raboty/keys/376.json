@@ -1,0 +1,37 @@
+{
+ "id": 376,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-mitsubishi-pajero-2010",
+ "marka_slug": "mitsubishi",
+ "marka": "Mitsubishi",
+ "model": "Pajero",
+ "god": "2010",
+ "hero": {
+  "foto": "mitsubishi-pajero-2010-teyes-cc4-wide-screen-dashboard.webp",
+  "alt": "Широкий экран Teyes CC4 и новая панель в Mitsubishi Pajero 2010 года"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "mitsubishi-pajero-2010-teyes-cc4-wide-screen-dashboard.webp",
+    "alt": "Широкий экран Teyes CC4 и новая панель в Mitsubishi Pajero 2010 года",
+    "podpis": ""
+   },
+   {
+    "file": "mitsubishi-pajero-2010-dashboard-before.webp",
+    "alt": "Панель Mitsubishi Pajero до замены: старый экран на Android и штатный дисплей над ним",
+    "podpis": ""
+   },
+   {
+    "file": "mitsubishi-pajero-2010-teyes-cc4-new-panel.webp",
+    "alt": "Новая глянцевая панель Mitsubishi Pajero с экраном Teyes CC4 и рядом кнопок",
+    "podpis": ""
+   },
+   {
+    "file": "mitsubishi-pajero-2010-old-android-screen-before.webp",
+    "alt": "Старый экран на Android в центральной консоли Mitsubishi Pajero",
+    "podpis": ""
+   }
+  ]
+ }
+}

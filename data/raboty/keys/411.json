@@ -1,0 +1,37 @@
+{
+ "id": 411,
+ "sobral": "novye.py",
+ "slug": "starline-subaru-crosstrek-2023",
+ "marka_slug": "subaru",
+ "marka": "Subaru",
+ "model": "Crosstrek",
+ "god": "2023",
+ "hero": {
+  "foto": "subaru-crosstrek-2023-starline-s97-front.webp",
+  "alt": "Серо-голубой Subaru Crosstrek 2023 года в сервисе, под стеклом коробка StarLine S97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "subaru-crosstrek-2023-starline-s97-front.webp",
+    "alt": "Серо-голубой Subaru Crosstrek 2023 года в сервисе, под стеклом коробка StarLine S97",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-crosstrek-2023-starline-s97-windshield.webp",
+    "alt": "Праворульный Subaru Crosstrek с комплектом StarLine S97 у стекла",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-crosstrek-2023-starline-s97-box.webp",
+    "alt": "Коробка StarLine S97 с меткой и приложением на Subaru Crosstrek",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-crosstrek-2023-headlight.webp",
+    "alt": "Узкая диодная фара Subaru Crosstrek 2023 года",
+    "podpis": ""
+   }
+  ]
+ }
+}

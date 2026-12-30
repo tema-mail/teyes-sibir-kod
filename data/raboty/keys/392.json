@@ -1,0 +1,37 @@
+{
+ "id": 392,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-honda-cr-v-2008-rear-camera-dashcam",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "CR-V",
+ "god": "2008",
+ "hero": {
+  "foto": "honda-cr-v-teyes-cc4-dashboard.webp",
+  "alt": "Экран Teyes CC4 в панели Honda CR-V 2008 года с левым рулём"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-cr-v-teyes-cc4-dashboard.webp",
+    "alt": "Экран Teyes CC4 в панели Honda CR-V 2008 года с левым рулём",
+    "podpis": ""
+   },
+   {
+    "file": "honda-cr-v-rear-view-camera.webp",
+    "alt": "Камера заднего вида под эмблемой Honda на двери багажника CR-V",
+    "podpis": ""
+   },
+   {
+    "file": "honda-cr-v-teyes-dashcam-windshield.webp",
+    "alt": "Видеорегистратор Teyes за лобовым стеклом Honda CR-V, вид снаружи",
+    "podpis": ""
+   },
+   {
+    "file": "honda-cr-v-2008-black-front.webp",
+    "alt": "Чёрный Honda CR-V третьего поколения спереди, 2008 год",
+    "podpis": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": 404,
+ "sobral": "novye.py",
+ "slug": "starline-teyes-cc4-suzuki-jimny-2023",
+ "marka_slug": "suzuki",
+ "marka": "Suzuki",
+ "model": "Jimny",
+ "god": "2023",
+ "hero": {
+  "foto": "suzuki-jimny-2023-starline-s97-front.webp",
+  "alt": "Серый Suzuki Jimny 2023 года в сервисе, на капоте коробка StarLine S97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "suzuki-jimny-2023-starline-s97-front.webp",
+    "alt": "Серый Suzuki Jimny 2023 года в сервисе, на капоте коробка StarLine S97",
+    "podpis": ""
+   },
+   {
+    "file": "suzuki-jimny-2023-teyes-cc4-starline-s97-dashboard.webp",
+    "alt": "Панель Suzuki Jimny с магнитолой Teyes CC4 и коробкой StarLine S97 за рулём",
+    "podpis": ""
+   },
+   {
+    "file": "suzuki-jimny-2023-teyes-cc4-screen.webp",
+    "alt": "Экран Teyes CC4 над дефлекторами и ручками климата Suzuki Jimny",
+    "podpis": ""
+   },
+   {
+    "file": "suzuki-jimny-2023-starline-s97-box-hood.webp",
+    "alt": "Комплект StarLine S97 на капоте серого Suzuki Jimny",
+    "podpis": ""
+   }
+  ]
+ }
+}

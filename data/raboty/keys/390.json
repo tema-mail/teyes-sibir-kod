@@ -1,0 +1,32 @@
+{
+ "id": 390,
+ "sobral": "novye.py",
+ "slug": "teyes-cc3-2k-subaru-levorg-2015-rear-camera",
+ "marka_slug": "subaru",
+ "marka": "Subaru",
+ "model": "Levorg",
+ "god": "2015",
+ "hero": {
+  "foto": "subaru-levorg-teyes-cc3-2k-rear-camera-on-screen.webp",
+  "alt": "Экран Teyes CC3 2K в Subaru Levorg: на рабочем столе открыто окно камеры заднего вида"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "subaru-levorg-teyes-cc3-2k-rear-camera-on-screen.webp",
+    "alt": "Экран Teyes CC3 2K в Subaru Levorg: на рабочем столе открыто окно камеры заднего вида",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-levorg-white-front-view-in-workshop.webp",
+    "alt": "Белый Subaru Levorg в цехе Teyes Sibir, вид спереди",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-levorg-rear-camera-above-license-plate.webp",
+    "alt": "Камера заднего вида под чёрной планкой багажника Subaru Levorg",
+    "podpis": ""
+   }
+  ]
+ }
+}

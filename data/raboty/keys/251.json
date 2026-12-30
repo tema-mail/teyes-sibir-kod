@@ -1,0 +1,132 @@
+{
+ "id": 251,
+ "slug": "teyes-cc4l-subaru-outback",
+ "marka": "Subaru",
+ "marka_slug": "subaru",
+ "model": "Outback",
+ "kuzov": "BR",
+ "god": "",
+ "ustroystvo": "Teyes CC4L",
+ "usluga": "multimedia",
+ "zapros": "магнитола субару аутбек",
+ "title": "Магнитола Subaru Outback BR: Teyes CC4L, Новосибирск",
+ "description": "Subaru Outback BR: вместо штатной CD-магнитолы с маленьким дисплеем поставили Teyes CC4L. Фото до и после, климат-блок на месте.",
+ "h1": "Subaru Outback BR 2009–2014: штатную CD-магнитолу сменили на сенсорный экран Teyes CC4L",
+ "kroshka": "Teyes CC4L на Subaru Outback",
+ "hero": {
+  "title": "Teyes CC4L на Subaru Outback",
+  "text": "Subaru Outback BR, магнитола Teyes CC4L вместо штатной.",
+  "foto": "subaru-outback-teyes-cc4l-center-console.webp",
+  "alt": "Экран Teyes CC4L в центральной консоли Subaru Outback BR между дефлекторами"
+ },
+ "otvet": "В июне 2026 года мастера TEYES Sibir в Новосибирске поставили на Subaru Outback четвёртого поколения (кузов BR, 2009–2014) мультимедиа Teyes CC4L. До установки в центре панели стояла штатная магнитола Subaru с CD, рядом кнопок и маленьким дисплеем. Теперь на её месте, между центральными дефлекторами, – сенсорный экран Teyes CC4L в рамке под цвет панели. Блок климата под экраном остался прежним. Фото до и после – ниже.",
+ "knopka": "Подобрать Teyes для Outback",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Subaru Outback BR", "small": "2009–2014, год по фото"},
+  {"label": "Работа выполнена", "value": "Июнь 2026 г."},
+  {"label": "Что поставили", "value": "Teyes CC4L", "small": "вместо штатной магнитолы"},
+  {"label": "Фотографии", "value": "3 фото работы", "small": "до и после"}
+ ],
+ "zadacha": {
+  "h2": "Какая магнитола стояла в Subaru Outback до установки",
+  "text": [
+   "На Subaru Outback BR стояла штатная магнитола Subaru: щель CD, кнопки CD/AUX, FM, AM, шесть кнопок станций и небольшой дисплей между двумя ручками. Владелец заказал установку мультимедиа Teyes CC4L на её место."
+  ]
+ },
+ "sdelali": {
+  "h2": "Как мастера поставили Teyes CC4L на Subaru Outback",
+  "shagi": [
+   {"title": "Сняли штатную магнитолу Subaru Outback", "text": "На первом фото она ещё в панели, на следующих её место занял новый экран."},
+   {"title": "Установили Teyes CC4L в центр панели", "text": "Экран в рамке стоит между центральными дефлекторами, над нишей и блоком климата. На фото после установки на нём загрузочная заставка TEYES."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что теперь в салоне Subaru Outback с Teyes CC4L",
+  "punkty": [
+   {"title": "Сенсорный экран вместо кнопочной магнитолы", "text": "Экран Teyes CC4L занимает всю высоту между дефлекторами, слева у него столбик кнопок с подсветкой."},
+   {"title": "Рамка под цвет панели", "text": "На фото рамка экрана того же серого цвета, что и центральная консоль Subaru Outback."},
+   {"title": "Климат-блок на своём месте", "text": "Кнопки DUAL, AUTO, A/C, обогрев стёкол и аварийка под экраном не тронуты."},
+   {"title": "Верхний дисплей Subaru работает", "text": "На фото после установки на верхнем информационном дисплее над экраном горят цифры."}
+  ],
+  "most": "Как панель выглядела до и после – на трёх фото."
+ },
+ "foto": {
+  "h2": "Фото установки Teyes CC4L на Subaru Outback BR",
+  "kadry": [
+   {"file": "subaru-outback-teyes-cc4l-dashboard.webp", "alt": "Салон Subaru Outback BR с экраном Teyes CC4L вместо штатной магнитолы, вид с места водителя", "podpis": "Вид с места водителя после установки: экран Teyes CC4L в центре панели, руль в защитном чехле.", "wide": true},
+   {"file": "subaru-outback-shtatnaya-magnitola-do.webp", "alt": "Штатная CD-магнитола Subaru Outback BR до установки Teyes CC4L", "podpis": "До установки: штатная магнитола Subaru с CD, кнопками и маленьким дисплеем."},
+   {"file": "subaru-outback-teyes-cc4l-center-console.webp", "alt": "Teyes CC4L крупно в центральной консоли Subaru Outback над блоком климата", "podpis": "Экран Teyes CC4L с заставкой TEYES, ниже ниша и климат-блок Subaru.", "tall": true}
+  ],
+  "most": "Перед заказом такой установки на свой Outback полезно знать про поколение и рамку."
+ },
+ "vazhno": {
+  "h2": "Что знать про замену магнитолы на Subaru Outback",
+  "toc": "Поколение и рамка",
+  "text": [
+   "Рамка Teyes для Subaru Outback подбирается под поколение. Эта машина – Outback BR 2009–2014 годов: на фото характерная панель с высокими дефлекторами по бокам магнитолы, верхним информационным дисплеем и кнопкой ENGINE START STOP. У других поколений Outback панель другая, и рамка к ним не подойдёт.",
+   "Для подбора пришлите год выпуска и фото центральной панели целиком: магнитолу и климат-блок. По такому фото мастер TEYES Sibir определит поколение Subaru Outback, назовёт рамку и комплект Teyes. Комплекты для марки – в [каталоге Teyes для Subaru](https://teyes-sibir.ru/store/catalog/subaru).",
+   "Ещё одна работа на Subaru Outback – [Teyes CC3 2K на Subaru Outback 2007](https://teyes-sibir.ru/work/subaru/ustanovka-teyes-cc3-2k-subaru-outback-novosibirsk)."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы о магнитоле Teyes на Subaru Outback",
+  "voprosy": [
+   {"q": "Можно ли поставить Teyes на Subaru Outback со штатной CD-магнитолой?", "a": "Да. На этом Subaru Outback BR штатную магнитолу с CD и маленьким дисплеем заменили на Teyes CC4L. Экран стоит на её месте между центральными дефлекторами."},
+   {"q": "Остаётся ли климат-контроль на Subaru Outback после установки Teyes?", "a": "На этой работе – да: блок климата под экраном Teyes CC4L остался прежним, это видно на фото после установки. Что ещё сохранится на вашей машине, мастер скажет при подборе комплекта."},
+   {"q": "Какое фото прислать для подбора магнитолы на Subaru Outback?", "a": "Фото центральной панели целиком и год выпуска. По нему мастер определит поколение Subaru Outback и подберёт рамку Teyes."},
+   {"q": "Сколько стоит установка магнитолы на Subaru Outback?", "a": "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену комплекта Teyes CC4L для Subaru Outback назовёт менеджер. Цена на 17.11.2026."}
+  ]
+ },
+ "final": {
+  "h3": "Подберём Teyes для вашего Subaru Outback",
+  "text": "Пришлите год выпуска и фото центральной панели с магнитолой и климат-блоком. Мастер определит поколение, назовёт рамку, комплект и цену установки.",
+  "knopka": "Узнать цену для своего Outback"
+ },
+ "rail": {
+  "h3": "Подберём Teyes для Subaru Outback",
+  "text": "Пришлите год выпуска и фото центральной панели.",
+  "checks": ["Определим поколение", "Подберём рамку и комплект", "Назовём цену установки"]
+ },
+ "ssylki_h2": "Каталог и работы по Subaru",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/store/catalog/subaru", "text": "Магнитолы Teyes для Subaru", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/subaru/outback", "text": "Замена мультимедиа Subaru Outback", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/work/subaru/ustanovka-teyes-cc3-2k-subaru-outback-novosibirsk", "text": "Работа: Teyes CC3 2K на Subaru Outback 2007", "tip": "keys"},
+  {"href": "https://teyes-sibir.ru/work/subaru/teyes-cc4-subaru-forester-2022", "text": "Работа: Teyes CC4 на Subaru Forester 2022", "tip": "sosed", "keys": 361},
+  {"href": "https://teyes-sibir.ru/work/subaru/teyes-cc4-pro-12-inch-subaru-levorg-2018-rear-camera-dashcam", "text": "Работа: Teyes CC4 Pro 12″ на Subaru Levorg 2018", "tip": "sosed", "keys": 346},
+  {"href": "https://teyes-sibir.ru/work/subaru", "text": "Все работы по Subaru", "tip": "marka"}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "02",
+  "konec": "06",
+  "model_vin": "ваш Outback",
+  "model_pred": "вашем Outback",
+  "short": "Outback",
+  "model_page": {"href": "https://teyes-sibir.ru/multimedia_teyes/subaru/outback", "text": "замена мультимедиа Subaru Outback"}
+ },
+ "ld": {
+  "service_name": "Установка магнитолы Teyes CC4L на Subaru Outback",
+  "service_type": "Установка мультимедиа Teyes",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "Год/кузов определён по фото: Outback BR 2009–2014 – по форме центральной панели с высокими дефлекторами, верхнему информационному дисплею, штатной CD-магнитоле Subaru и климат-блоку с DUAL. Года в записи мастера нет.",
+  "Дата: в записи «06.26» (июнь 2026), а файлы фото из Telegram датированы 19.07.2026 – подтвердить месяц работы.",
+  "До установки под магнитолой была ниша с серебристой крышкой, после – открытая ниша без крышки. Это новая рамка комплекта или крышку сняли? В тексте об этом не сказано.",
+  "Диагональ экрана Teyes CC4L в записи не указана, в тексте её нет – назвать, если нужна.",
+  "Кнопки руля, камера, штатный звук и микрофон не упомянуты ни в записи, ни на фото – в тексте про них нет."
+ ],
+ "foto_otchet": [
+  {"src": "photo_2026-07-19_16.31.54.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "до: штатная CD-магнитола Subaru и климат-блок, руль в чехле TEYES SIBIR; номеров и лиц нет"},
+  {"src": "photo_2026-07-19_16.31.57.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "после, крупно: Teyes CC4L с заставкой TEYES в консоли, климат-блок, селектор АКПП; первый экран"},
+  {"src": "photo_2026-07-19_16.32.01.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "после, тот же ракурс, что и «до»: салон с экраном Teyes CC4L, руль в чехле"}
+ ]
+}

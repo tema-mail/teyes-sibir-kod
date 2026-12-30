@@ -1,0 +1,42 @@
+{
+ "id": 395,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-audi-q7-speakers-dashcam",
+ "marka_slug": "audi",
+ "marka": "Audi",
+ "model": "Q7",
+ "god": "2015",
+ "hero": {
+  "foto": "audi-q7-4l-teyes-cc4-dashboard.webp",
+  "alt": "Салон Audi Q7 4L с широким экраном Teyes CC4 над дефлекторами, ниже CD-чейнджер и климат"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "audi-q7-4l-teyes-cc4-dashboard.webp",
+    "alt": "Салон Audi Q7 4L с широким экраном Teyes CC4 над дефлекторами, ниже CD-чейнджер и климат",
+    "podpis": ""
+   },
+   {
+    "file": "audi-q7-4l-teyes-cc4-screen-side.webp",
+    "alt": "Экран Teyes CC4 в Audi Q7 сбоку: стоит вровень с козырьком панели",
+    "podpis": ""
+   },
+   {
+    "file": "audi-q7-4l-button-row-climate.webp",
+    "alt": "Ряд кнопок CHECK и VALET под экраном Teyes в Audi Q7, ниже чейнджер Audi и двухзонный климат",
+    "podpis": ""
+   },
+   {
+    "file": "audi-q7-4l-rear-camera-tailgate.webp",
+    "alt": "Камера заднего вида под хромированной кромкой двери багажника Audi Q7, выше кольца Audi",
+    "podpis": ""
+   },
+   {
+    "file": "audi-q7-4l-white-front.webp",
+    "alt": "Белый Audi Q7 первого поколения в сервисе Teyes Sibir, вид спереди",
+    "podpis": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": 391,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-toyota-land-cruiser-prado-150-2015-front-camera",
+ "marka_slug": "toyota",
+ "marka": "Toyota",
+ "model": "Land Cruiser Prado",
+ "god": "2015",
+ "hero": {
+  "foto": "toyota-land-cruiser-prado-150-2015-front-camera-grille.webp",
+  "alt": "Решётка белого Land Cruiser Prado 150 2015 года, под эмблемой Toyota стоит передняя камера"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "toyota-land-cruiser-prado-150-2015-front-camera-grille.webp",
+    "alt": "Решётка белого Land Cruiser Prado 150 2015 года, под эмблемой Toyota стоит передняя камера",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-land-cruiser-prado-150-2015-front-view.webp",
+    "alt": "Белый Toyota Land Cruiser Prado 150 2015 года спереди, номер закрыт",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-land-cruiser-prado-150-2015-front-camera-closeup.webp",
+    "alt": "Передняя камера в чёрной накладке на решётке Prado 150, крупный план",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-land-cruiser-prado-150-2015-teyes-cc4-console.webp",
+    "alt": "Экран Teyes CC4 в консоли Prado 150 2015 года: карта, радио и датчик ускорений",
+    "podpis": ""
+   }
+  ]
+ }
+}

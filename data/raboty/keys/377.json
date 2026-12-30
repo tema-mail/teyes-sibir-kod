@@ -1,0 +1,37 @@
+{
+ "id": 377,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-honda-shuttle-2016",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Shuttle",
+ "god": "2016",
+ "hero": {
+  "foto": "honda-shuttle-teyes-cc4-screen.webp",
+  "alt": "Экран Teyes CC4 с русским меню в панели Honda Shuttle 2016 года"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-shuttle-teyes-cc4-screen.webp",
+    "alt": "Экран Teyes CC4 с русским меню в панели Honda Shuttle 2016 года",
+    "podpis": ""
+   },
+   {
+    "file": "honda-shuttle-gathers-head-unit-before.webp",
+    "alt": "Японская магнитола Gathers в панели Honda Shuttle до замены",
+    "podpis": ""
+   },
+   {
+    "file": "honda-shuttle-teyes-cc4-dashboard.webp",
+    "alt": "Передняя панель Honda Shuttle с Teyes CC4, руль закрыт чехлом Teyes Sibir",
+    "podpis": ""
+   },
+   {
+    "file": "honda-shuttle-stock-dashboard-before.webp",
+    "alt": "Панель Honda Shuttle с правым рулём до работы: магнитола Gathers выключена",
+    "podpis": ""
+   }
+  ]
+ }
+}

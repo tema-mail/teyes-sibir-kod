@@ -1,0 +1,37 @@
+{
+ "id": 405,
+ "sobral": "novye.py",
+ "slug": "changan-qiyuan-q05-2026-russification",
+ "marka_slug": "changan",
+ "marka": "Changan",
+ "model": "Qiyuan Q05",
+ "god": "2026",
+ "hero": {
+  "foto": "changan-qiyuan-q05-2026-teyes-sibir-workshop.webp",
+  "alt": "Серый Changan Qiyuan Q05 2026 в цехе Teyes Sibir на русификации"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "changan-qiyuan-q05-2026-teyes-sibir-workshop.webp",
+    "alt": "Серый Changan Qiyuan Q05 2026 в цехе Teyes Sibir на русификации",
+    "podpis": ""
+   },
+   {
+    "file": "changan-qiyuan-q05-2026-front-closeup.webp",
+    "alt": "Передняя часть Changan Qiyuan Q05 2026 со световой полосой и эмблемой на капоте",
+    "podpis": ""
+   },
+   {
+    "file": "changan-qiyuan-q05-2026-windshield-interior.webp",
+    "alt": "Салон Changan Qiyuan Q05 2026 через лобовое стекло, руль слева",
+    "podpis": ""
+   },
+   {
+    "file": "changan-qiyuan-q05-2026-light-strip.webp",
+    "alt": "Световая полоса и бампер Changan Qiyuan Q05 2026 крупным планом",
+    "podpis": ""
+   }
+  ]
+ }
+}

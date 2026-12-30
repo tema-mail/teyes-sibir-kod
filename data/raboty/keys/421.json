@@ -1,0 +1,42 @@
+{
+ "id": 421,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4l-lada-niva-legend-bronto-2026",
+ "marka_slug": "lada",
+ "marka": "Lada",
+ "model": "Niva Legend",
+ "god": "2026",
+ "hero": {
+  "foto": "lada-niva-bronto-2026-teyes-cc4l-screen.webp",
+  "alt": "Экран Teyes CC4L под дефлекторами на панели Lada Niva Legend Bronto 2026 года"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "lada-niva-bronto-2026-teyes-cc4l-screen.webp",
+    "alt": "Экран Teyes CC4L под дефлекторами на панели Lada Niva Legend Bronto 2026 года",
+    "podpis": ""
+   },
+   {
+    "file": "lada-niva-bronto-2026-console-without-radio.webp",
+    "alt": "Консоль Lada Niva Legend Bronto 2026 года с завода без магнитолы",
+    "podpis": ""
+   },
+   {
+    "file": "lada-niva-bronto-2026-black-hydra-speaker.webp",
+    "alt": "Динамик Black Hydra в передней двери Lada Niva Legend Bronto",
+    "podpis": ""
+   },
+   {
+    "file": "lada-niva-bronto-2026-door-speaker-grille.webp",
+    "alt": "Передняя дверь Lada Niva Legend Bronto с решёткой нового динамика",
+    "podpis": ""
+   },
+   {
+    "file": "lada-niva-bronto-2026-front.webp",
+    "alt": "Lada Niva Legend Bronto 2026 года спереди у мастерской Teyes Sibir",
+    "podpis": ""
+   }
+  ]
+ }
+}

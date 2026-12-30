@@ -1,0 +1,32 @@
+{
+ "id": 416,
+ "sobral": "novye.py",
+ "slug": "honda-spike-2012-android-navigation",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Spike",
+ "god": "2012",
+ "hero": {
+  "foto": "honda-spike-android-navigation-dashboard.webp",
+  "alt": "Салон Honda Spike с правым рулём и андроид-магнитолой Teyes CC2, в нижнем ряду экрана стрелка навигации"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-spike-android-navigation-dashboard.webp",
+    "alt": "Салон Honda Spike с правым рулём и андроид-магнитолой Teyes CC2, в нижнем ряду экрана стрелка навигации",
+    "podpis": ""
+   },
+   {
+    "file": "honda-spike-steering-wheel-instruments.webp",
+    "alt": "Руль и приборы Honda Spike 2012 года",
+    "podpis": ""
+   },
+   {
+    "file": "honda-spike-black-minivan-front.webp",
+    "alt": "Чёрный минивэн Honda Spike, вид спереди слева",
+    "podpis": ""
+   }
+  ]
+ }
+}

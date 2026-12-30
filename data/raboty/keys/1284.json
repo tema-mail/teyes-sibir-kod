@@ -1,0 +1,134 @@
+{
+ "id": 1284,
+ "slug": "head-unit-toyota-prius",
+ "marka": "Toyota",
+ "marka_slug": "toyota",
+ "model": "Prius",
+ "kuzov": "XW50",
+ "god": "2015–2018",
+ "ustroystvo": "мультимедиа Teyes на Android",
+ "usluga": "multimedia",
+ "zapros": "установка магнитолы тойота приус",
+ "title": "Toyota Prius: Teyes вместо японской магнитолы, Новосибирск",
+ "description": "Праворульный Toyota Prius XW50: японскую магнитолу Mitsubishi Electric сменили на мультимедиа Teyes на Android. Фото до, во время и после установки.",
+ "h1": "Toyota Prius XW50 с правым рулём: японская магнитола Mitsubishi Electric уступила место экрану Teyes на Android",
+ "kroshka": "Магнитола Teyes на Toyota Prius",
+ "hero": {
+  "title": "Магнитола Teyes на Toyota Prius XW50",
+  "text": "Праворульный Prius: вместо японской магнитолы Mitsubishi Electric – экран Teyes на Android.",
+  "foto": "toyota-prius-xw50-teyes-android-screen-installed.webp",
+  "alt": "Экран мультимедиа Teyes на Android в центральной консоли праворульного Toyota Prius XW50"
+ },
+ "otvet": "В августе 2026 года мастера TEYES Sibir в Новосибирске сменили магнитолу на праворульном Toyota Prius XW50 (2015–2018). До работы в консоли Prius стояла японская 2DIN-магнитола Mitsubishi Electric с меню на японском. Теперь на её месте экран мультимедиа Teyes на Android: на фото открыт рабочий стол на русском с радио, навигацией, компасом и спидометром. Блок климата под экраном и белая консоль с селектором остались как были. Кадры до, во время и после установки – ниже.",
+ "knopka": "Подобрать Teyes для Prius",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Toyota Prius XW50", "small": "правый руль, 2015–2018"},
+  {"label": "Работа выполнена", "value": "Август 2026 г."},
+  {"label": "Что поставили", "value": "Мультимедиа Teyes", "small": "вместо японской магнитолы Mitsubishi Electric"},
+  {"label": "Фотографии", "value": "4 фото работы"}
+ ],
+ "zadacha": {
+  "h2": "Что стояло в Toyota Prius до установки Teyes",
+  "text": [
+   "До работы в центральной консоли праворульного Toyota Prius XW50 стояла японская 2DIN-магнитола Mitsubishi Electric. На фото у неё открыто меню на японском: цифровое ТВ, радио FM и AM, SD, USB, Bluetooth Audio. На Toyota Prius (Тойота Приус) заказали замену этой магнитолы на мультимедиа Teyes."
+  ]
+ },
+ "sdelali": {
+  "h2": "Как меняли магнитолу на Toyota Prius XW50",
+  "shagi": [
+   {"title": "Сняли японскую магнитолу Mitsubishi Electric", "text": "На фото Toyota Prius без магнитолы: видны металлический каркас консоли и проводка, которая шла к старому блоку."},
+   {"title": "Подключили блок Teyes", "text": "На кадре корпус Teyes с логотипом и жгуты проводов с подписанными разъёмами – их подключают к проводке Prius."},
+   {"title": "Поставили экран Teyes в консоль Prius", "text": "Экран стоит над блоком климата, под центральными дефлекторами. Слева от экрана – кнопки с подсветкой."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что теперь на экране Teyes в Toyota Prius",
+  "punkty": [
+   {"title": "Android-экран на русском", "text": "На фото открыт рабочий стол Teyes: радио, карта, компас со скоростью и координатами, часы и напряжение бортовой сети."},
+   {"title": "Радио", "text": "В виджете на экране Teyes играет новосибирская станция."},
+   {"title": "Навигация", "text": "На рабочем столе Teyes есть кнопка «Открыть навигацию»."},
+   {"title": "Климат на своём месте", "text": "Кнопки климата Prius под экраном и белая консоль с селектором на фото после установки – те же, что до."}
+  ],
+  "most": "Как выглядела консоль Prius до, во время и после – на фото."
+ },
+ "foto": {
+  "h2": "Фото установки магнитолы Teyes на Toyota Prius",
+  "kadry": [
+   {"file": "toyota-prius-xw50-teyes-android-screen-installed.webp", "alt": "Мультимедиа Teyes на Android с рабочим столом на русском в Toyota Prius XW50 с правым рулём", "podpis": "После установки: экран Teyes в консоли Prius, на нём радио, навигация и компас.", "wide": true},
+   {"file": "toyota-prius-xw50-stock-japanese-head-unit-before.webp", "alt": "Японская магнитола Mitsubishi Electric с меню на японском в Toyota Prius XW50 до замены на Teyes", "podpis": "До замены: японская магнитола Mitsubishi Electric, меню на японском."},
+   {"file": "toyota-prius-xw50-dashboard-removed-old-wiring.webp", "alt": "Консоль Toyota Prius XW50 без магнитолы, каркас и проводка старого блока", "podpis": "Магнитолу сняли: видны каркас консоли и проводка старого блока.", "tall": true},
+   {"file": "toyota-prius-xw50-teyes-unit-wiring-harness.webp", "alt": "Корпус мультимедиа Teyes и жгуты проводов перед установкой в Toyota Prius XW50", "podpis": "Блок Teyes и его жгуты с подписанными разъёмами перед установкой в консоль.", "tall": true}
+  ],
+  "most": "Перед заказом магнитолы на свой Prius стоит знать пару вещей."
+ },
+ "vazhno": {
+  "h2": "Что знать перед заменой магнитолы на Toyota Prius XW50",
+  "toc": "Перед заказом",
+  "text": [
+   "Многие Toyota Prius XW50 из Японии приезжают с японской магнитолой: на этом Prius стояла Mitsubishi Electric с меню на японском. Мастеру TEYES Sibir для подбора Teyes нужно знать, что стоит у вас, – пришлите фото магнитолы и консоли целиком.",
+   "В этой работе экран Teyes встал на место старой 2DIN-магнитолы, над блоком климата Toyota Prius, а климат остался под ним на прежнем месте. Комплекты Teyes под Toyota – в [каталоге магнитол для Toyota](https://teyes-sibir.ru/store/catalog/toyota), страница модели – [замена мультимедиа Toyota Prius](https://teyes-sibir.ru/multimedia_teyes/toyota/prius).",
+   "Пока подбираете, посмотрите [все работы TEYES Sibir по Toyota](https://teyes-sibir.ru/work/toyota): там другие модели марки с экранами Teyes."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы о магнитоле Teyes на Toyota Prius",
+  "voprosy": [
+   {"q": "Можно ли поставить Teyes на Toyota Prius XW50 с правым рулём?", "a": "Да. На этом праворульном Toyota Prius XW50 мастера TEYES Sibir поставили экран Teyes на место японской магнитолы Mitsubishi Electric. Экран стоит над блоком климата, под центральными дефлекторами."},
+   {"q": "Сколько стоит установка магнитолы на Toyota Prius?", "a": "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену комплекта Teyes для Toyota Prius назовёт менеджер. Цена на 17.11.2026."},
+   {"q": "Что прислать для подбора магнитолы на Toyota Prius?", "a": "Фото магнитолы и консоли целиком и год выпуска Prius. По фото мастер увидит, что стоит сейчас, – на этой машине была японская Mitsubishi Electric."},
+   {"q": "Будет ли меню на русском на Toyota Prius после замены японской магнитолы?", "a": "Да. На фото этого Toyota Prius после установки рабочий стол Teyes на русском: радио, навигация, компас."}
+  ]
+ },
+ "final": {
+  "h3": "Подберём Teyes для вашего Toyota Prius",
+  "text": "Пришлите год выпуска и фото магнитолы с консолью. Менеджер назовёт подходящий комплект Teyes и цену установки.",
+  "knopka": "Узнать цену для своего Prius"
+ },
+ "rail": {
+  "h3": "Teyes для Toyota Prius",
+  "text": "Пришлите год выпуска и фото магнитолы с консолью.",
+  "checks": ["Подберём комплект", "Назовём цену установки", "Запишем на удобный день"]
+ },
+ "ssylki_h2": "Каталог и работы по Toyota",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/store/catalog/toyota", "text": "Магнитолы Teyes для Toyota", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/toyota/prius", "text": "Замена мультимедиа Toyota Prius", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/work/toyota", "text": "Все работы по Toyota", "tip": "marka"},
+  {"href": "https://teyes-sibir.ru/work/toyota/teyes-cc2-7-inch-toyota-prius-custom-fit", "text": "Работа: Teyes CC2 7 дюймов на Toyota Prius", "tip": "sosed", "keys": 248},
+  {"href": "https://teyes-sibir.ru/work/toyota/head-unit-toyota-passo", "text": "Работа: магнитола на Toyota Passo", "tip": "sosed", "keys": 1265}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "10",
+  "konec": "06",
+  "model_vin": "ваш Prius",
+  "model_pred": "вашем Prius",
+  "short": "Prius",
+  "model_page": {"href": "https://teyes-sibir.ru/multimedia_teyes/toyota/prius", "text": "замена мультимедиа Toyota Prius"}
+ },
+ "ld": {
+  "service_name": "Установка магнитолы Teyes на Toyota Prius XW50",
+  "service_type": "Установка мультимедиа Teyes",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "Записи мастера нет – подтвердить у мастера, что поставили (модель устройства) и что ещё делали. На этикетке блока на кадре читается похоже на «4+64 | CC4L», но нечётко – модель в текст не ставил.",
+  "Год/кузов определён по фото: Prius четвёртого поколения XW50 до рестайлинга (белая вставка консоли с селектором, форма панели и руля), правый руль; в папке Диска – «Toyota Prius 2016». Подтвердить.",
+  "Японская магнитола Mitsubishi Electric – штатная дилерская или ставилась позже? В тексте названа «японской магнитолой», не «штатной».",
+  "Кнопки руля, камера, микрофон и звук не видны на фото после установки – в тексте про них ничего нет. Сохранились ли кнопки руля?",
+  "Месяц работы (август 2026) взят по дате альбома – сверить."
+ ],
+ "foto_otchet": [
+  {"src": "telegram_2568_AQADxxVrG5L-4Et8.jpg", "vzyat": true, "nomer": "zakryt", "lica": false, "chto": "до: японская магнитола Mitsubishi Electric в консоли; номер красного RAV4 за стеклом закрыт; рамка детектора на экране магнитолы – не номер (--ne-nomer); мастер на заднем плане спиной, лица не видно"},
+  {"src": "telegram_2569_AQADyBVrG5L-4Et8.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "консоль без магнитолы, каркас и проводка старого блока; рамка детектора – дисплей на торпедо, не номер (--ne-nomer)"},
+  {"src": "telegram_2570_AQADyRVrG5L-4Et8.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "корпус Teyes с логотипом и жгуты перед установкой; в кадре руки и колено мастера, лица нет"},
+  {"src": "telegram_2571_AQADyhVrG5L-4Et8.jpg", "vzyat": true, "nomer": "zakryt", "lica": false, "chto": "после: экран Teyes на Android в консоли, рабочий стол на русском; номер красного RAV4 закрыт; на подвеске зеркала иконка – изображение, не человек"}
+ ]
+}

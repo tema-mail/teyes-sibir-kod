@@ -1,0 +1,37 @@
+{
+ "id": 423,
+ "sobral": "novye.py",
+ "slug": "teyes-cc3l-toyota-sienta-2021",
+ "marka_slug": "toyota",
+ "marka": "Toyota",
+ "model": "Sienta",
+ "god": "2021",
+ "hero": {
+  "foto": "toyota-sienta-teyes-cc3l-dashboard.webp",
+  "alt": "Экран Teyes CC3L в панели Toyota Sienta 2021 года, под ним аварийка и рычаг коробки"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "toyota-sienta-teyes-cc3l-dashboard.webp",
+    "alt": "Экран Teyes CC3L в панели Toyota Sienta 2021 года, под ним аварийка и рычаг коробки",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-sienta-teyes-cc3l-menu.webp",
+    "alt": "Меню Teyes CC3L на русском: часы, компас, Play Маркет, Chrome и эквалайзер",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-sienta-climate-knob-shifter.webp",
+    "alt": "Круглый блок климата и рычаг коробки Toyota Sienta",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-sienta-2021-blue-front.webp",
+    "alt": "Синяя Toyota Sienta 2021 года в цехе Teyes Sibir",
+    "podpis": ""
+   }
+  ]
+ }
+}

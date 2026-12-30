@@ -1,0 +1,37 @@
+{
+ "id": 393,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-toyota-roomy-2021",
+ "marka_slug": "toyota",
+ "marka": "Toyota",
+ "model": "Roomy",
+ "god": "2021",
+ "hero": {
+  "foto": "toyota-roomy-teyes-cc4-radio.webp",
+  "alt": "Teyes CC4 в Toyota Roomy 2021 года: радио на экране, ниже рычаг коробки и климат"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "toyota-roomy-teyes-cc4-radio.webp",
+    "alt": "Teyes CC4 в Toyota Roomy 2021 года: радио на экране, ниже рычаг коробки и климат",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-roomy-microphone-pillar.webp",
+    "alt": "Круглый микрофон громкой связи в стойке салона Toyota Roomy",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-roomy-two-screens.webp",
+    "alt": "Заводской дисплей Toyota Roomy над экраном Teyes CC4",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-roomy-2021-white-front.webp",
+    "alt": "Белый Toyota Roomy 2021 года в цехе Teyes Sibir",
+    "podpis": ""
+   }
+  ]
+ }
+}
