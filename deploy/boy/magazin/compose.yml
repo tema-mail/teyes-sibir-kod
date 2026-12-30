@@ -1,0 +1,85 @@
+# Боевой экземпляр магазина TEYES Sibir – кабинет покупателя и заказы teyes-sibir.ru (Артём 30.12.2026: «ЛК в бой вводи»).
+# Своя база, свои секреты, APP_ENV=prod. Со стендом /opt/shop-teyes не делит ничего: образ API здесь не собирается,
+# deploy.sh ставит метку teyes-shop-api:<коммит движка> на образ, проверенный на стенде. Порты наружу не публикуются;
+# сайт и админку к API подключает общий Caddy (сеть caddy) отдельным шагом. Переменные – .env рядом, его пишет deploy.sh.
+name: teyes-shop
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "20m"
+    max-file: "10"
+services:
+  teyes-shop-db:
+    image: postgres:18-alpine
+    container_name: teyes-shop-db
+    logging: *logging
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: shop
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_super_password
+    command: ["postgres", "-c", "shared_buffers=64MB", "-c", "max_connections=20", "-c", "log_min_duration_statement=1000"]
+    volumes:
+      - ./pgdata:/var/lib/postgresql
+      - ./db-init.sh:/docker-entrypoint-initdb.d/10-roles.sh:ro
+      - ./db-init.sql:/opt/db-init/db-init.sql:ro
+      - ./secrets/db:/run/secrets:ro
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 256m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d shop"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks:
+      - internal
+
+  teyes-shop-api:
+    image: teyes-shop-api:${APP_VERSION:?нет APP_VERSION в .env}
+    container_name: teyes-shop-api
+    logging: *logging
+    restart: unless-stopped
+    environment:
+      APP_ENV: prod
+      SHOP_ID: teyes
+      APP_VERSION: ${APP_VERSION:?нет APP_VERSION в .env}
+      PORT: "3000"
+      DATABASE_URL_FILE: /run/secrets/db_app_url
+      SECRETS_KEY_FILE: /run/secrets/secrets_key
+      EMAIL_HMAC_KEY_FILE: /run/secrets/email_hmac_key
+      LOGIN_CODE_KEY_FILE: /run/secrets/login_code_key
+      STAFF_TOTP_KEY_FILE: /run/secrets/staff_totp_key
+      STAFF_RECOVERY_KEY_FILE: /run/secrets/staff_recovery_key
+      PUBLIC_ORIGIN: https://teyes-sibir.ru
+      PUBLIC_ADMIN_ORIGIN: https://${SHOP_ADMIN_DOMAIN:?нет SHOP_ADMIN_DOMAIN в .env}
+      # письма (коды входа, заказы) – RuSender с lk@teyes-sibir.ru; перехватчик в боевом режиме движок не примет
+      MAIL_SINK: rusender
+      RUSENDER_TOKEN_FILE: /run/secrets/rusender_token
+      MAIL_FROM: lk@teyes-sibir.ru
+      MAIL_FROM_NAME: TEYES Sibir
+    volumes:
+      - ./secrets/api:/run/secrets:ro
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 256m
+    depends_on:
+      teyes-shop-db:
+        condition: service_healthy
+    networks:
+      - proxy
+      - internal
+
+networks:
+  # общий Caddy и выход наружу (RuSender, Telegram)
+  proxy:
+    external: true
+    name: caddy
+  internal:
+    name: teyes-shop-internal
+    internal: true
