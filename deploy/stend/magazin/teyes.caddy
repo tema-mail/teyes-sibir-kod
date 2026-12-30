@@ -1,0 +1,129 @@
+# >>> shop-teyes: TEYES Sibir, стенд (__DOMAIN__) – блок добавляет teyes-sibir-kod/deploy/stend/magazin/deploy.sh, руками не править
+__DOMAIN__ {
+	# порт 80 сервера держит nginx (301 на https) – сертификат только через TLS-ALPN на 443
+	tls {
+		issuer acme {
+			disable_http_challenge
+		}
+	}
+	encode zstd gzip
+
+	handle /robots.txt {
+		respond "User-agent: *
+Disallow: /
+" 200
+	}
+
+	@private not path /robots.txt
+	basic_auth @private {
+		__USER__ __HASH__
+		__SUPER__
+	}
+
+	redir / /store/ 302
+
+	@hashed path /_astro/*
+	header @hashed {
+		>Cache-Control "public, max-age=31536000, immutable"
+		match status 200 304
+	}
+	header {
+		>Cache-Control "no-cache"
+		match header Content-Type text/html*
+	}
+	header {
+		X-Robots-Tag "noindex, nofollow, noarchive, nosnippet"
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+		Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; frame-src 'self' https:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+		-Server
+	}
+
+	# формы заявок: на стенде никуда не уходят – ни в приёмник, ни в чат
+	handle /api/leads-stend {
+		header Content-Type application/json
+		respond `{"ok":true,"stand":true}` 200
+	}
+	handle /api/* {
+		reverse_proxy shop-teyes-api:3000
+	}
+	handle {
+		reverse_proxy shop-teyes-web:8080
+	}
+	log {
+		output stdout
+		format console
+	}
+}
+admin.__DOMAIN__ {
+	tls {
+		issuer acme {
+			disable_http_challenge
+		}
+	}
+	encode gzip zstd
+	handle /robots.txt {
+		respond "User-agent: *
+Disallow: /
+" 200
+	}
+	header {
+		X-Robots-Tag "noindex, nofollow, noarchive, nosnippet"
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "no-referrer"
+		Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+		Cache-Control "no-store"
+		-Server
+	}
+	# страницы – только с сессией сотрудника, без неё – на вход
+	@staff_only not path / /reset/* /_astro/* /api/admin/* /robots.txt
+	forward_auth @staff_only shop-teyes-api:3000 {
+		uri /api/admin/me?
+		@anon status 401
+		handle_response @anon {
+			redir * /?next={http.request.uri_escaped} 302
+		}
+	}
+	handle /api/admin/* {
+		reverse_proxy shop-teyes-api:3000
+	}
+	handle {
+		reverse_proxy shop-teyes-admin:8080
+	}
+	# запрос поиска клиентов (?q=) в журнал не пишется
+	log {
+		output stdout
+		format filter {
+			wrap console
+			fields {
+				request>uri query {
+					delete q
+				}
+			}
+		}
+	}
+}
+# письма стенда (коды входа, заказы) – чтобы проверить кабинет без настоящей почты
+mail.__DOMAIN__ {
+	tls {
+		issuer acme {
+			disable_http_challenge
+		}
+	}
+	basic_auth {
+		__USER__ __HASH__
+		__SUPER__
+	}
+	header {
+		X-Robots-Tag "noindex, nofollow, noarchive, nosnippet"
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+	reverse_proxy shop-teyes-mail:8025
+}
+# <<< shop-teyes
