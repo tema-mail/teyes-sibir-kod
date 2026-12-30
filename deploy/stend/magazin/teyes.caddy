@@ -42,7 +42,7 @@ Disallow: /
 
 	# внутри handle – чтобы переброс шёл после пароля, а не до него
 	handle / {
-		redir /store/ 302
+		redir * /store/ 302
 	}
 	# формы заявок: на стенде никуда не уходят – ни в приёмник, ни в чат
 	handle /api/leads-stend {
