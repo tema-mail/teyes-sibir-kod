@@ -5,7 +5,8 @@
 // товары – site/src/data (все товары магазина).
 import Base from '../../layouts/Base.astro';
 import Catalog from '../../islands/Catalog';
-import { SECTIONS, PARTS, bySection, byPart, toCard, models, sectionName, sectionHref } from '../../lib/catalog';
+import { PRODUCTS, SECTIONS, PARTS, bySection, byPart, toCard, models, sectionName, sectionHref } from '../../lib/catalog';
+import { ACCESSORY_GROUPS, accessories, extras } from '../../lib/accessories';
 import { sectionSeo, ldScript } from '../../lib/seo';
 import { u } from '../../lib/site';
 import menu from '../../../../data/menu.json';
@@ -27,6 +28,8 @@ export function getStaticPaths() {
     s.groups?.forEach((g) => g.items.forEach((i) => paths.push({ params: { section: local(i.href).replace(/^store\//, '') } })));
   });
   PARTS.forEach((x) => paths.push({ params: { section: x.path.replace(/^\/store\//, '') } }));
+  // «Камеры» и «Омыватели камер» ушли из меню в «Аксессуары Teyes» – страницы остаются: на них ведут поиск и 301
+  ['camera', 'camera_washers'].forEach((section) => paths.push({ params: { section } }));
   const seen = new Set<string>();
   return paths.filter((p) => { const k = String(p.params.section); return seen.has(k) ? false : (seen.add(k), true); });
 }
@@ -35,23 +38,27 @@ const section = Astro.params.section || '';
 const kits = store.sections.find((s) => s.id === 'kits')!;
 const part = PARTS.find((x) => x.path === '/store/' + section);
 const slug = part ? '' : section === 'catalog_teyes' ? 'teyes' : section === 'catalog' ? 'catalog' : section === 'camera' ? 'camera' : section === 'accessories' ? 'accessories' : section.startsWith('catalog/') ? section.slice(8) : '';
+const group = ACCESSORY_GROUPS.find((g) => 'accessories/' + g.slug === section);
 const sec = store.sections.find((s) => s.href && strip(s.href) === 'store/' + section);
 const info = SECTIONS.find((s) => s.slug === slug);
 // Подраздел без своей плитки (например, омыватели камер внутри «Камер») – название из групп меню
 const sub = store.sections.flatMap((s) => s.groups || []).flatMap((g) => g.items).find((i) => strip(i.href) === 'store/' + section);
-const title = !section ? 'Магазин' : part ? part.title : slug ? sectionName(slug) : sec?.title || sub?.name || section;
-const cards = part ? byPart(part.uid).map(toCard) : slug ? bySection(slug).map(toCard) : [];
+const title = !section ? 'Магазин' : group ? group.name : section === 'camera_washers' ? 'Омыватели камер' : part ? part.title : slug ? sectionName(slug) : sec?.title || sub?.name || section;
+const isAcc = slug === 'accessories';
+const goods = isAcc || group ? accessories(PRODUCTS, group?.slug) : section === 'extras' ? extras(PRODUCTS) : null;
+const cards = goods ? goods.map(toCard) : part ? byPart(part.uid).map(toCard) : slug ? bySection(slug).map(toCard) : [];
 const hrefs = Object.fromEntries(cards.map((c) => [c.id, u(c.path + '/')]));
 const h1 = !section ? 'Магазин TEYES SIBIR' : section.startsWith('catalog/') ? `Штатные магнитолы Teyes ${title}`
-  : slug === 'accessories' ? 'Аксессуары для магнитол Teyes' : title;
+  : isAcc ? 'Аксессуары Teyes' : group ? `${group.name} Teyes` : title;
 // Служебная страница Tilda /store/catalog/<uid>-<марка> повторяет раздел марки – canonical на раздел (SEO, 10.11.2026)
 const twin = part && SECTIONS.find((x) => x.name.toLowerCase() === part.title.toLowerCase());
 const crumbList = [{ name: 'Главная', path: '/' }, ...(section ? [{ name: 'Магазин', path: '/store/' }] : []),
-  ...(section.startsWith('catalog/') ? [{ name: 'Комплекты Teyes', path: '/store/catalog/' }] : [])];
+  ...(section.startsWith('catalog/') ? [{ name: 'Комплекты Teyes', path: '/store/catalog/' }] : []),
+  ...(group ? [{ name: 'Аксессуары Teyes', path: '/store/accessories/' }] : [])];
 const seo = sectionSeo({ h1, brand: section.startsWith('catalog/') ? title : '', cards, crumbs: crumbList, path: '/store/' + (section ? section + '/' : ''),
-  lead: !section ? store.all.text : '', models: models(cards, slug === 'accessories'), accessories: slug === 'accessories' });
+  lead: !section ? store.all.text : '', models: models(cards, !!goods), accessories: isAcc });
 ---
-<Base title={seo.title} description={seo.description} keywords={seo.keywords} canonical={twin ? sectionHref(twin.slug) : ''}>
+<Base title={seo.title} description={seo.description} keywords={seo.keywords} canonical={twin ? sectionHref(twin.slug) : section === 'camera' ? '/store/accessories/cameras-360/' : ''}>
   {seo.ld.map((x) => <script type="application/ld+json" set:html={ldScript(x)} />)}
   <div class="wrap shop">
     <ol class="crumbs">
@@ -83,12 +90,12 @@ const seo = sectionSeo({ h1, brand: section.startsWith('catalog/') ? title : '',
       </div>
     )}
 
-    {(slug || part) && cards.length > 0 && (
+    {cards.length > 0 && (
       <>
-        {info && info.total > info.count && (
+        {info && !goods && info.total > info.count && (
           <p class="shop__sample">На копии сайта – пример: {info.count === 1 ? '1 товар' : `${info.count} товара`} из {info.total} в этой категории.</p>
         )}
-        <Catalog client:load cards={cards} hrefs={hrefs} models={models(cards, slug === 'accessories')} />
+        <Catalog client:load cards={cards} hrefs={hrefs} models={models(cards, !!goods)} />
       </>
     )}
 

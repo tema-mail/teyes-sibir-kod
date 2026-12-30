@@ -90,14 +90,19 @@ STORE_SECTIONS = [
      "img": "assets/tild3539-6661-4439-b438-346434386535/184549ad-5ac1-4176-8.webp"},
     {"id": "kits", "title": "Комплекты Teyes", "href": "/store/catalog", "brands": "/store/catalog/",
      "img": "assets/tild3631-3161-4233-b566-626262383765/Group_1171274811.webp"},
-    {"id": "cams", "title": "Камеры Teyes", "href": "/store/camera",
+    # На месте «Камер» (Артём 30.12.2026); состав и подразделы – site/src/lib/accessories.ts
+    {"id": "cams", "title": "Аксессуары Teyes", "href": "/store/accessories",
      "img": "assets/tild3565-3635-4463-a364-313063396337/f69df2bd-6e61-465b-a.webp",
-     "groups": [("Камеры", None, [("Камеры Teyes", "/store/camera"), ("Омыватели камер", "/store/camera_washers")])]},
+     "groups": [("Аксессуары", None, [
+         ("Камеры заднего и переднего вида", "/store/accessories/cameras"), ("Камеры 360", "/store/accessories/cameras-360"),
+         ("Парктроники", "/store/accessories/parking-sensors"), ("Видеорегистраторы", "/store/accessories/dashcams"),
+         ("Микрофоны", "/store/accessories/microphones"), ("Датчики давления в шинах", "/store/accessories/tire-pressure"),
+         ("Омыватели камер", "/store/camera_washers")])]},
     {"id": "audio", "title": "Автозвук", "href": "/store/autosound",
      "img": "assets/tild3433-3965-4665-b165-336639326431/6e70c1d9-a59e-40ad-8.webp"},
     {"id": "closers", "title": "Доводчики и электроприводы", "href": "/store/closers",
      "img": "assets/tild3834-3832-4238-b763-373366653339/c5cb099c-1ec7-46d4-9.webp"},
-    {"id": "acc", "title": "Дополнительное оборудование", "href": "/store/accessories",
+    {"id": "acc", "title": "Дополнительное оборудование", "href": "/store/extras",
      "img": "assets/tild6330-6335-4232-b831-653131643233/12d48b74-acb8-47a1-a.webp"},
     {"id": "alarm", "title": "Автосигнализации", "href": "/store/signaling",
      "img": "assets/tild3530-3033-4533-b863-306264363039/322c5411-a795-44ed-9.webp"},
@@ -124,6 +129,8 @@ class Menu:
 
     def link(self, path):
         """Путь сайта → адрес в копии; несуществующая страница – ошибка сборки меню."""
+        if path == "/store/extras" or path.startswith("/store/accessories/"):  # страницы на коде, в снимке Tilda их нет
+            return f"{build.BASE}{path}/"
         url = self.site.link(SITE + path)
         if not url.startswith(f"{build.BASE}/"):
             self.missing.append(path)

@@ -50,7 +50,7 @@ export const sectionHref = (slug: string) =>
     : slug === 'accessories' ? '/store/accessories/' : `/store/catalog/${slug}/`;
 
 export const sectionName = (slug: string) =>
-  slug === 'teyes' ? 'Магнитолы Teyes' : slug === 'catalog' ? 'Комплекты Teyes' : slug === 'camera' ? 'Камеры' : SECTIONS.find((s) => s.slug === slug)?.name || slug;
+  slug === 'teyes' ? 'Магнитолы Teyes' : slug === 'catalog' ? 'Комплекты Teyes' : slug === 'camera' ? 'Камеры' : slug === 'accessories' ? 'Аксессуары Teyes' : SECTIONS.find((s) => s.slug === slug)?.name || slug;
 
 /** Скидка есть, если старая цена выше текущей у товара или у любого варианта – тогда бейдж «Скидка» сам. */
 export const onSale = (p: Product) => p.priceOld > p.price || p.editions.some((e) => e.priceOld > (e.price || p.price));
