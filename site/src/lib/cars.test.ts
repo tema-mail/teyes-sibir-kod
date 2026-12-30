@@ -1,11 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { isKit } from './sections.ts';
 import { carName, fitsOf, kitsFor, modelByBody, names, parseQuery, type CarBrand, type Kit } from './cars.ts';
 
 const read = (f: string) => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
 const B: CarBrand[] = read('cars.json');
-const KITS: Kit[] = read('products.json').filter((p: any) => !['accessories', 'teyes', 'camera'].includes(p.section))
+const KITS: Kit[] = read('products.json').filter((p: any) => isKit(p.section))
   .map((p: any) => ({ title: p.title, section: p.section, model: p.model, fits: fitsOf(p.title, B, p.section) }));
 const D = names(B);
 const ask = (s: string) => modelByBody(KITS, parseQuery(s, B, D), B);

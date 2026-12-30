@@ -3,10 +3,11 @@
 import { PRODUCTS, sectionName, type Product } from '../../lib/catalog';
 import { serverCatalog } from '../../lib/lk/server-catalog';
 import { serverSettings } from '../../lib/lk/program';
+import { isKit, modelLabel } from '../../lib/sections';
 import program from '../../data/loyalty.json';
 
 /** Метки для промокодов «только на раздел»: раздел магазина и серия магнитолы. */
-const groupsOf = (p: Product) => [['teyes', 'camera', 'accessories'].includes(p.section) ? sectionName(p.section) : 'Комплекты Teyes', ...(p.model ? [`Teyes ${p.model}`] : [])];
+const groupsOf = (p: Product) => [isKit(p.section) ? 'Комплекты Teyes' : sectionName(p.section), ...(p.model ? [modelLabel(p.path, p.model)] : [])];
 const FILES: Record<string, () => unknown> = {
   catalog: () => serverCatalog(PRODUCTS, groupsOf),
   loyalty: () => ({ ...serverSettings(program), friendDiscountRub: program.friend.discountRub }),

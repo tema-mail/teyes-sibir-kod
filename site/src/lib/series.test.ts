@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { isKit } from './sections.ts';
 import { MODELS, TABLE } from '../data/series-table.ts';
 import { ANSWER, FAQ, PAIRS, PICKS } from '../data/series-guide.ts';
 import { param, priceOf, series, valueOf } from './series.ts';
@@ -39,7 +40,7 @@ test('ответы для поиска: 140–420 знаков, строки п�
 test('у каждой серии есть карточка, цена и комплекты; у каждой магнитолы каталога серия есть в таблице', () => {
   MODELS.forEach((m) => { const p = priceOf(all, m.match); assert.ok(p.base > 0 && p.kit > 0 && p.kits > 0, m.name); assert.ok(all.some((x: any) => x.id === m.id && x.section === 'teyes'), m.name); });
   const known = series().models.map((m) => m.toLowerCase());
-  const lost = new Set(all.filter((p: any) => !['accessories', 'camera', 'teyes'].includes(p.section) && !known.includes(p.model.toLowerCase())).map((p: any) => p.model));
+  const lost = new Set(all.filter((p: any) => isKit(p.section) && !known.includes(p.model.toLowerCase())).map((p: any) => p.model));
   assert.deepEqual([...lost], []);
 });
 

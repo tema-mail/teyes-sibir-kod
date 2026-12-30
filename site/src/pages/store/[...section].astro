@@ -5,6 +5,7 @@
 // товары – site/src/data (все товары магазина).
 import Base from '../../layouts/Base.astro';
 import Catalog from '../../islands/Catalog';
+import ProductCard from '../../islands/ProductCard';
 import { PRODUCTS, SECTIONS, PARTS, bySection, byPart, toCard, models, sectionName, sectionHref } from '../../lib/catalog';
 import { ACCESSORY_GROUPS, accessories, extras } from '../../lib/accessories';
 import { sectionSeo, ldScript } from '../../lib/seo';
@@ -37,7 +38,7 @@ export function getStaticPaths() {
 const section = Astro.params.section || '';
 const kits = store.sections.find((s) => s.id === 'kits')!;
 const part = PARTS.find((x) => x.path === '/store/' + section);
-const slug = part ? '' : section === 'catalog_teyes' ? 'teyes' : section === 'catalog' ? 'catalog' : section === 'camera' ? 'camera' : section === 'accessories' ? 'accessories' : section.startsWith('catalog/') ? section.slice(8) : '';
+const slug = part ? '' : section === 'catalog_teyes' ? 'teyes' : section === 'catalog' ? 'catalog' : ['camera', 'accessories', 'signaling'].includes(section) ? section : section.startsWith('catalog/') ? section.slice(8) : '';
 const group = ACCESSORY_GROUPS.find((g) => 'accessories/' + g.slug === section);
 const sec = store.sections.find((s) => s.href && strip(s.href) === 'store/' + section);
 const info = SECTIONS.find((s) => s.slug === slug);
@@ -45,18 +46,19 @@ const info = SECTIONS.find((s) => s.slug === slug);
 const sub = store.sections.flatMap((s) => s.groups || []).flatMap((g) => g.items).find((i) => strip(i.href) === 'store/' + section);
 const title = !section ? 'Магазин' : group ? group.name : section === 'camera_washers' ? 'Омыватели камер' : part ? part.title : slug ? sectionName(slug) : sec?.title || sub?.name || section;
 const isAcc = slug === 'accessories';
+const alarms = slug === 'signaling';
 const goods = isAcc || group ? accessories(PRODUCTS, group?.slug) : section === 'extras' ? extras(PRODUCTS) : null;
 const cards = goods ? goods.map(toCard) : part ? byPart(part.uid).map(toCard) : slug ? bySection(slug).map(toCard) : [];
 const hrefs = Object.fromEntries(cards.map((c) => [c.id, u(c.path + '/')]));
 const h1 = !section ? 'Магазин TEYES SIBIR' : section.startsWith('catalog/') ? `Штатные магнитолы Teyes ${title}`
-  : isAcc ? 'Аксессуары Teyes' : group ? `${group.name} Teyes` : title;
+  : alarms ? 'Сигнализации StarLine с автозапуском' : isAcc ? 'Аксессуары Teyes' : group ? `${group.name} Teyes` : title;
 // Служебная страница Tilda /store/catalog/<uid>-<марка> повторяет раздел марки – canonical на раздел (SEO, 10.11.2026)
 const twin = part && SECTIONS.find((x) => x.name.toLowerCase() === part.title.toLowerCase());
 const crumbList = [{ name: 'Главная', path: '/' }, ...(section ? [{ name: 'Магазин', path: '/store/' }] : []),
   ...(section.startsWith('catalog/') ? [{ name: 'Комплекты Teyes', path: '/store/catalog/' }] : []),
   ...(group ? [{ name: 'Аксессуары Teyes', path: '/store/accessories/' }] : [])];
 const seo = sectionSeo({ h1, brand: section.startsWith('catalog/') ? title : '', cards, crumbs: crumbList, path: '/store/' + (section ? section + '/' : ''),
-  lead: !section ? store.all.text : '', models: models(cards, !!goods), accessories: isAcc });
+  lead: !section ? store.all.text : alarms ? 'Сигнализации StarLine 97 с автозапуском: управление с брелока, телефона и GPS. Четыре комплекта от 18 150 ₽, установка в Новосибирске, Сухарная 35.' : '', models: models(cards, !!goods), accessories: isAcc });
 ---
 <Base title={seo.title} description={seo.description} keywords={seo.keywords} canonical={twin ? sectionHref(twin.slug) : section === 'camera' ? '/store/accessories/cameras-360/' : ''}>
   {seo.ld.map((x) => <script type="application/ld+json" set:html={ldScript(x)} />)}
@@ -90,7 +92,14 @@ const seo = sectionSeo({ h1, brand: section.startsWith('catalog/') ? title : '',
       </div>
     )}
 
-    {cards.length > 0 && (
+    {alarms && (
+      <>
+        <p class="shop__lead">Автозапуск и прогрев есть во всех комплектах. Выберите, чем управлять: брелоком, телефоном или и тем и другим. Цена – за комплект, установку считаем под вашу машину.</p>
+        <div class="grid">{cards.map((c) => <ProductCard client:visible card={c} href={hrefs[c.id]} />)}</div>
+      </>
+    )}
+
+    {cards.length > 0 && !alarms && (
       <>
         {info && !goods && info.total > info.count && (
           <p class="shop__sample">На копии сайта – пример: {info.count === 1 ? '1 товар' : `${info.count} товара`} из {info.total} в этой категории.</p>
@@ -101,7 +110,7 @@ const seo = sectionSeo({ h1, brand: section.startsWith('catalog/') ? title : '',
 
     {section === 'signaling' && (
       <a class="tile shop__starline" href={u('/starline/')}>
-        <span class="tile__title">Каталог сигнализаций StarLine</span>
+        <span class="tile__title">Все сигнализации StarLine</span>
         <span class="tile__meta">Охранные комплексы, фильтр по функциям, сравнение и комплектации</span>
       </a>
     )}

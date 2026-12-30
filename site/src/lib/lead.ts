@@ -1,8 +1,10 @@
 // Окно записи под карточку товара (Артём 15.12.2026: «уникализировать под каждую страницу… не запрашивай, а подтягивай»):
 // машина – из названия товара, заголовок окна – модель и машина. Машину нашли – в окне её не спрашиваем.
 
+import { GOODS } from './sections.ts';
+
 /** Разделы без машины в названии: магнитолы Teyes, комплекты, аксессуары, камеры – там машину спросим. */
-const UNIVERSAL = ['teyes', 'catalog', 'accessories', 'camera'];
+const UNIVERSAL = ['teyes', 'catalog', ...GOODS];
 /** Годы выпуска в названии: «2010 - 2017», «(1996-2001)», «2023». Модель Peugeot 2008/3008 годом не считается: год – 19xx/20xx
  * с диапазоном или последний в названии. */
 const YEARS = /\s+\(?(?:19|20)\d{2}\s*-|\s+\(?(?:19|20)\d{2}\)?(?!.*\b(?:19|20)\d{2}\b)/;
@@ -26,5 +28,5 @@ export function carShort(car: string): string {
 export function leadTitle(title: string, model: string, car: string): string {
   const m = model.replace(/К/g, 'K').trim();
   if (car) return `Установка ${m ? `Teyes ${m}` : 'магнитолы'} на ${carShort(car)}`;
-  return /^teyes/i.test(title) ? `Установка ${title}` : `Установка: ${title.charAt(0).toLowerCase()}${title.slice(1)}`;
+  return /^(teyes|starline)/i.test(title) ? `Установка ${title}` : `Установка: ${title.charAt(0).toLowerCase()}${title.slice(1)}`;
 }

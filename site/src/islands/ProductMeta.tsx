@@ -1,7 +1,7 @@
 // Строка под хлебными крошками: серия, к сравнению, в избранное, поделиться.
 import { compared, favs, isCompared, isFav, showToast, toggleCompare, toggleFav, useMounted } from '../lib/store';
 
-export default function ProductMeta({ id, model, title, compare }: { id: string; model: string; title: string; compare: boolean }) {
+export default function ProductMeta({ id, model, title, compare, label = 'Серия' }: { id: string; model: string; title: string; compare: boolean; label?: string }) {
   favs.value; // подписка на избранное
   compared.value;
   const mounted = useMounted();
@@ -15,7 +15,7 @@ export default function ProductMeta({ id, model, title, compare }: { id: string;
   };
   return (
     <div class="pmeta">
-      {model && <span>Серия: <b>{model}</b></span>}
+      {model && <span>{label}: <b>{model}</b></span>}
       {compare && <a href="#compare">Чем отличаются серии</a>}
       <button type="button" class={cmp ? 'is-on' : ''} aria-pressed={cmp} onClick={() => toggleCompare(id)}>
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 20V10m7 10V4m7 16v-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>

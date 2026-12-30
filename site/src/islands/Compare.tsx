@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { carName } from '../lib/cars';
 import { isWide, variantOf } from '../lib/kits';
+import { isGoods } from '../lib/sections';
 import { href, loadIndex, type Index, type Item } from '../lib/index-file';
 import { COMPARE_MAX, clearCompare, compared, showToast, toggleCompare } from '../lib/store';
 
@@ -12,7 +13,7 @@ type Row = { name: string; cells: string[] };
 
 /** Группы строк для выбранных товаров; нет данных – «–», пустых строк не показываем. */
 export function rowsFor(items: Item[], data: Pick<Index, 'brands' | 'specs'>, series: Series): { title: string; rows: Row[] }[] {
-  const col = (i: Item) => (i.section === 'accessories' || i.section === 'camera' ? -1 : series.models.findIndex((m) => m.toLowerCase() === i.model.toLowerCase()));
+  const col = (i: Item) => (isGoods(i.section) ? -1 : series.models.findIndex((m) => m.toLowerCase() === i.model.toLowerCase()));
   const kit = (i: Item) => i.fits.length > 0;
   const main: Row[] = [
     { name: 'Серия', cells: items.map((i) => (col(i) >= 0 ? `Teyes ${i.model}` : i.model)) },

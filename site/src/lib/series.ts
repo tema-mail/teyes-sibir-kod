@@ -1,4 +1,5 @@
 // Таблица серий Teyes (data/series-table.ts) для личного сравнения и страницы /teyes-comparison/.
+import { isKit } from './sections.ts';
 import { MODELS, TABLE, type Param } from '../data/series-table.ts';
 type Series = { models: string[]; groups: { title: string; rows: string[][] }[] };
 
@@ -22,6 +23,6 @@ const low = (p: P) => Math.min(...(p.editions.length ? p.editions.map((e) => e.p
 /** Цены серии «от»: магнитола с базовыми проводами и комплект с рамкой под машину; kits – сколько комплектов в каталоге. */
 export function priceOf(all: P[], match: string) {
   const same = all.filter((p) => p.model.toLowerCase() === match.toLowerCase().replace('к', p.section === BASE_KIT ? 'k' : 'к'));
-  const base = same.filter((p) => p.section === BASE_KIT).map(low), kits = same.filter((p) => !['teyes', 'accessories', 'camera'].includes(p.section)).map(low);
+  const base = same.filter((p) => p.section === BASE_KIT).map(low), kits = same.filter((p) => isKit(p.section)).map(low);
   return { base: base.length ? Math.min(...base) : 0, kit: kits.length ? Math.min(...kits) : 0, kits: kits.length };
 }

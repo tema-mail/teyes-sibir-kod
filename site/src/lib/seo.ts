@@ -4,6 +4,7 @@
 // «проверим совместимость по фото панели» (card-details.ts PERKS). Гарантии, цены установки и сроков в данных нет –
 // в шаблоны не ставим, пока владелец не даст факт.
 import { minPrice, img, sectionHref, sectionName, type Product } from './catalog';
+import { isGoods, isKit } from './sections';
 import { u, BASE, LIVE, SITE, ASSET } from './site';
 
 /** Полные адреса файлов там, где они реально лежат: на копии (GitHub Pages) или на своём домене. */
@@ -44,7 +45,7 @@ const MEMORY_SUFFIX = /\s+-\s+\d+\+\d+\s*Gb$/i;
 const carKey = (car: string) => car.replace(/\([^)]*\)|\[[^\]]*\]|\d{4}\s*[-–]\s*\d{4}|\d{4}\+?|Тип-[AB]|\b[FB]\d\b/g, ' ')
   .replace(/\s+/g, ' ').trim().toLowerCase();
 
-type Kind = 'head' | 'frame' | 'service' | 'accessory';
+type Kind = 'head' | 'frame' | 'service' | 'accessory' | 'alarm';
 /** Подписки и мелочь, которую не «ставят в боксе»: для них в тексте – подсказка по совместимости, без установки. */
 const NO_INSTALL = /hanna|система охраны|защитное стекло|карта памяти|маты .*калибровки/i;
 
@@ -55,6 +56,7 @@ const MODEL_ONLY = new RegExp(HEAD_UNIT.source.replace(' (.+)$', '\\s*$'), 'i');
 const MEMORY_PREFIX = /^(\d+\s*\/\s*\d+)\s+/;
 
 function parse(p: Product) {
+  if (p.section === 'signaling') return { kind: 'alarm' as Kind, name: p.title, model: '', car: '' };
   if (p.section !== 'accessories' && MODEL_ONLY.test(p.title.replace(MEMORY_SUFFIX, '').trim())) {
     const model = p.title.replace(/^Штатн(?:ая|ые) (?:магнитола|мультимедиа) /i, '').replace(MEMORY_SUFFIX, '').trim();
     return { kind: 'head' as Kind, name: `Штатная магнитола ${model}`, model, car: '' };
@@ -90,7 +92,7 @@ function prices(p: Product) {
 /** Видимые крошки карточки – они же BreadcrumbList. */
 export function crumbs(p: Product) {
   const list = [{ name: 'Главная', path: '/' }, { name: 'Магазин', path: '/store/' }];
-  if (!['teyes', 'catalog', 'camera', 'accessories'].includes(p.section)) list.push({ name: 'Комплекты Teyes', path: '/store/catalog/' });
+  if (isKit(p.section) && p.section !== 'catalog') list.push({ name: 'Комплекты Teyes', path: '/store/catalog/' });
   list.push({ name: sectionName(p.section), path: sectionHref(p.section) });
   return list;
 }
@@ -107,6 +109,7 @@ export function productSeo(p: Product) {
   // Ответ первым: что, на какую машину, цена, что сделаем дальше
   const tail = x.kind === 'head' ? `Совместимость проверим по фото панели, установка в Новосибирске – ${ADDRESS}.`
     : x.kind === 'frame' ? `Подберём по фото панели и поставим вместе с магнитолой Teyes в Новосибирске, ${ADDRESS}.`
+    : x.kind === 'alarm' ? `Установим в Новосибирске, ${ADDRESS}. Стоимость установки считаем под вашу машину.`
     : x.kind === 'accessory' ? `Подскажем по совместимости и поставим с магнитолой Teyes в Новосибирске, ${ADDRESS}.`
     : 'Подскажем по совместимости с вашей магнитолой Teyes в Telegram и MAX.';
   const generated = fit([
@@ -124,6 +127,7 @@ export function productSeo(p: Product) {
   const car = carKey(x.car);
   const brand = car.split(' ')[0] || '';
   const mdl = x.model.toLowerCase();
+  const alarm = p.title.replace(/^сигнализация | с автозапуском$/gi, '').toLowerCase();
   // Варианты как в keywords карточек Tilda (тиайс, мультимедиа teyes для …) и фразы Вебмастера (сверка 13.12.2026)
   const keywords = (x.kind === 'head' && !car ? [`штатная магнитола ${mdl}`, `штатная автомагнитола ${mdl}`, `купить ${mdl} в новосибирске`,
       `${mdl} цена новосибирск`, `${mdl} характеристики`, `магнитола ${mdl.replace(/^teyes/, 'тиайс')}`, 'teyes sibir новосибирск купить']
@@ -131,6 +135,7 @@ export function productSeo(p: Product) {
       `магнитола тиайс для ${car}`, `мультимедиа teyes для ${car}`, `штатная автомагнитола ${mdl}`, `купить магнитолу teyes ${car} в новосибирске`,
       `установка магнитолы ${brand} новосибирск`]
     : x.kind === 'frame' ? [`рамка ${car}`, `переходная рамка ${car}`, `рамка для магнитолы ${car}`, 'рамка teyes новосибирск']
+    : x.kind === 'alarm' ? [alarm, `сигнализация ${alarm}`, `${alarm} цена`, `купить ${alarm} в новосибирске`, `установка ${alarm} новосибирск`, `${alarm.replace('starline', 'старлайн')} с автозапуском`]
     : [p.title.toLowerCase().split(/[,(]/)[0].trim(), `${p.model.toLowerCase()} teyes`, `${p.model.toLowerCase()} teyes купить новосибирск`])
     .filter((k, i, a) => k.replace(/\s+/g, '') && a.indexOf(k) === i).join(', ');
 
@@ -144,15 +149,15 @@ export function productSeo(p: Product) {
   const ld = [
     {
       '@context': 'https://schema.org', '@type': 'Product', '@id': LIVE + p.path + '#product', name: p.title, description,
-      sku: src?.sku || p.id, image: p.images.map((i) => ORIGIN + img(i)), brand: { '@type': 'Brand', name: 'Teyes' },
-      ...(p.model ? { category: p.section === 'accessories' ? p.model : 'Штатные магнитолы' } : {}), offers,
+      sku: src?.sku || p.id, image: p.images.map((i) => ORIGIN + img(i)), brand: { '@type': 'Brand', name: x.kind === 'alarm' ? 'StarLine' : 'Teyes' },
+      ...(p.model ? { category: x.kind === 'alarm' ? 'Автосигнализации' : p.section === 'accessories' ? p.model : 'Штатные магнитолы' } : {}), offers,
     },
     {
       '@context': 'https://schema.org', '@type': 'BreadcrumbList',
       itemListElement: [...crumbs(p), { name: p.title, path: p.path }].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: LIVE + c.path })),
     },
   ];
-  return { title, description, lead, keywords, ld, image: p.images[0] ? ORIGIN + img(p.images[0]) : '', isHeadUnit: x.kind === 'head' || (p.section !== 'accessories' && !!p.model) };
+  return { title, description, lead, keywords, ld, image: p.images[0] ? ORIGIN + img(p.images[0]) : '', isHeadUnit: x.kind === 'head' || (!isGoods(p.section) && !!p.model) };
 }
 
 /** Организация – один раз на каждой странице (Base.astro); товары ссылаются на неё через seller. */

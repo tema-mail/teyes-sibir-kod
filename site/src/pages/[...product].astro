@@ -7,11 +7,12 @@ import { carFromTitle, leadTitle as leadTitleOf } from '../lib/lead';
 import ProductCard from '../islands/ProductCard';
 import Viewed from '../islands/Viewed';
 import ProductMeta from '../islands/ProductMeta';
-import { PERKS, DETAILS, COMPARE } from '../data/card-details';
+import { PERKS, PERKS_ALARM, DETAILS, COMPARE } from '../data/card-details';
 // Вкладки карточек Tilda (кроме «Доставка» и «Характеристики»): scripts/tilda_opisanie.py, решение Артёма 13.12.2026
 import TILDA_TABS from '../data/tilda-opisanie.json';
 import { PRODUCTS, videoList, img, similar, toCard, type Product } from '../lib/catalog';
 import { u, SITE, ASSET } from '../lib/site';
+import { isGoods } from '../lib/sections';
 import { productSeo, crumbs, ldScript } from '../lib/seo';
 import '../styles/shop.css';
 import '../styles/product-card.css';
@@ -21,6 +22,7 @@ export function getStaticPaths() {
 }
 const { p } = Astro.props as { p: Product };
 const others = similar(p);
+const alarm = p.section === 'signaling';
 // Описания Tilda: из разметки там только p, strong, h3, ul, li, br без атрибутов (у 840 товаров). Всё экранируем,
 // затем возвращаем ровно эти теги без атрибутов; сущности (&quot;, &nbsp;) сначала раскрываем – иначе задвоятся.
 const ENT: Record<string, string> = { quot: '"', nbsp: ' ', amp: '&', lt: '<', gt: '>', apos: "'", '#39': "'" };
@@ -52,7 +54,7 @@ const leadTitle = leadTitleOf(p.title, p.model || '', car);
     <ol class="crumbs">
       {crumbs(p).map((c) => <li><a href={u(c.path)}>{c.name}</a></li>)}
     </ol>
-    <ProductMeta client:idle id={p.id} model={p.model} title={p.title} compare={!!details} />
+    <ProductMeta client:idle id={p.id} model={p.model} title={p.title} compare={!!details} label={alarm ? 'Управление' : undefined} />
     <div class="product__main">
       <div class="gallery">
         <div class="gallery__track" id="gallery">
@@ -75,7 +77,7 @@ const leadTitle = leadTitleOf(p.title, p.model || '', car);
       <div class="product__info">
         {mark && <span class={`product__mark${mark === 'SALE' ? ' is-sale' : ''}`}>{mark === 'SALE' ? 'Скидка' : 'Новинка'}</span>}
         <h1>{p.title}</h1>
-        {!PAY && p.model && p.section !== 'accessories' && <p class="product__model">Модель магнитолы: <b>Teyes {p.model}</b></p>}
+        {!PAY && p.model && !isGoods(p.section) && <p class="product__model">Модель магнитолы: <b>Teyes {p.model}</b></p>}
         {!PAY && <p class="product__descr">{seo.lead}</p>}
         <ProductBuy client:load id={p.id} title={p.title} path={p.path} image={img(p.images[0])} price={p.price} priceOld={p.priceOld} priceCard={p.priceCard}
           options={p.options} editions={p.editions} addons={p.addons} orderHref={u('/order/')} leadHref={u('/contacts/')}
@@ -89,7 +91,7 @@ const leadTitle = leadTitleOf(p.title, p.model || '', car);
     </div>
 
     <section class="pperks" aria-label="Почему у нас">
-      {PERKS.map((x) => <article><h2>{x.title}</h2><p>{x.text}</p><a href={perkHref(x.href)}>{x.link} →</a></article>)}
+      {(alarm ? PERKS_ALARM : PERKS).map((x) => <article><h2>{x.title}</h2><p>{x.text}</p><a href={perkHref(x.href)}>{x.link} →</a></article>)}
     </section>
 
     {details ? (

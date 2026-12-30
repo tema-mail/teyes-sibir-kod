@@ -26,6 +26,7 @@ test('раздел и занятый адрес', () => {
   assert.equal(sectionPrefix('toyota'), '/store/catalog/toyota');
   assert.equal(sectionPrefix('teyes'), '/store/catalog_teyes');
   assert.equal(sectionPrefix('accessories'), '/store/accessories');
+  assert.equal(sectionPrefix('signaling'), '/store/signaling');
   const taken = new Set(['/store/catalog/kia/teyes-cc3l-kia-rio']);
   assert.equal(productPath('/store/catalog/kia', 'Штатная магнитола Teyes CC3L Kia Rio', taken), '/store/catalog/kia/teyes-cc3l-kia-rio-2');
 });

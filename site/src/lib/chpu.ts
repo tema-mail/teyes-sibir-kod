@@ -71,7 +71,7 @@ export function productSlug(title: string): string {
 /** Раздел карточки в адресе по разделу админки: марка → /store/catalog/<марка>, teyes → /store/catalog_teyes. */
 export function sectionPrefix(section: string): string {
   return section === 'teyes' ? '/store/catalog_teyes' : section === 'catalog' ? '/store/catalog'
-    : section === 'accessories' ? '/store/accessories' : section === 'camera' ? '/store/camera' : `/store/catalog/${section}`;
+    : section === 'accessories' ? '/store/accessories' : section === 'camera' ? '/store/camera' : section === 'signaling' ? '/store/signaling' : `/store/catalog/${section}`;
 }
 
 /** Полный адрес; занятый адрес (другой товар с тем же именем в разделе) получает -2, -3… */

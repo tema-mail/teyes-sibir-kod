@@ -2,12 +2,13 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { carName, fitsOf, type CarBrand } from './cars.ts';
+import { isKit } from './sections.ts';
 import { find, yearsOf } from './find.ts';
 
 const read = (f: string) => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
 const B: CarBrand[] = read('cars.json');
 const ALL = read('products.json').map((p: any) => ({ id: p.id, title: p.title, section: p.section, model: p.model, price: p.price,
-  fits: ['accessories', 'teyes', 'camera'].includes(p.section) ? [] : fitsOf(p.title, B, p.section) }));
+  fits: isKit(p.section) ? fitsOf(p.title, B, p.section) : [] }));
 const ask = (s: string) => find(ALL, B, s) as any;
 
 test('аксессуары находятся словами покупателя', () => {
