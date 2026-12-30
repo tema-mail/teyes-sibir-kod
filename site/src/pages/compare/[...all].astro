@@ -1,10 +1,13 @@
 ---
 // Сравнение товаров (Артём 30.12.2026). Личная страница, как избранное: список – в браузере покупателя.
-import Base from '../layouts/Base.astro';
-import Compare, { type Series } from '../islands/Compare';
-import { series as table } from '../lib/series';
-import { u } from '../lib/site';
-import '../styles/finder.css';
+import Base from '../../layouts/Base.astro';
+import Compare, { type Series } from '../../islands/Compare';
+import { series as table } from '../../lib/series';
+import { u } from '../../lib/site';
+import { POISK } from '../../lib/flags';
+import '../../styles/finder.css';
+// страницы нет в сборке без PUBLIC_POISK (lib/flags.ts)
+export const getStaticPaths = () => (POISK ? [{ params: { all: undefined } }] : []);
 const series: Series = table();
 ---
 <Base title="Сравнение товаров | TEYES SIBIR" description="Сравнение магнитол и аксессуаров Teyes: цена, экран, память, камеры, связь.">

@@ -6,7 +6,8 @@ python3 scripts/raboty/sborka.py --chernovik ПАПКА [номера]   для 
 python3 scripts/raboty/sborka.py --zakryto 274 …      в public/, но закрыта от поиска: метка ZAKRYTO, нет в карте сайта и разделах; список – data/raboty/zakryto.json
 python3 scripts/raboty/sborka.py --boy 366 337 …      в public/ и в поиск – только после «да» Артёма; закрытую открывает этот же вызов, потом svyazi.py
 Партии текстов – teksty_*.py; PARTIYA=2a – взять из них только teksty_2a.py (пишут несколько человек сразу).
-Адрес и фото – из ~/Sites/teyes-keysy/out/<номер> (номера машин там уже закрыты). Отзывы страницы закреплены в data/raboty/otzyvy.json.
+Адрес и фото – из ~/Sites/teyes-keysy/out/<номер> (номера машин там уже закрыты); этой папки нет (claude-vps, otkrytie.py) –
+из data/raboty/keys/<номер>.json и public/assets/raboty/<номер>: копии кладёт сюда --zakryto и --boy на маке. Отзывы страницы закреплены в data/raboty/otzyvy.json.
 """
 import collections, datetime, html, importlib, json, os, pathlib, re, shutil, subprocess, sys
 from PIL import Image
@@ -117,7 +118,13 @@ def otzyvy_stranicy(zapis=True):
 
 
 def klyuch(i):
-    return json.loads((KEYS / str(i) / 'keys.json').read_text('utf-8'))
+    f = KEYS / str(i) / 'keys.json'
+    return json.loads((f if f.exists() else D / 'keys' / f'{i}.json').read_text('utf-8'))
+
+
+def kadr(i, f):
+    k = KEYS / str(i) / 'foto' / f'{f}.webp'
+    return k if k.exists() else R / 'public' / FOTO.strip('/') / str(i) / f'{f}.webp'
 
 
 class Rabota:
@@ -138,7 +145,7 @@ class Rabota:
         return [(podpis, u)] if (R / 'public' / u.strip('/') / 'index.html').exists() else []
 
     def razmer(s, f):
-        with Image.open(KEYS / str(s.i) / 'foto' / f'{f}.webp') as im:
+        with Image.open(kadr(s.i, f)) as im:
             return im.size
 
     def img(s, f, lazy=True):
@@ -221,7 +228,7 @@ class Rabota:
 
     def kompaniya(s):
         ph = (('s-ceh', 'Цех Teyes Sibir на Сухарной'), ('s-sertifikat', 'Сертификат официального дилера Teyes'), ('s-magazin', 'Магазин Teyes Sibir: камеры, магнитолы, сертификаты'), ('s-vyveska', 'Вывеска установочного центра Teyes Sibir'))
-        p = (('Официальный дилер Teyes', 'По сертификату продаём, ставим и обслуживаем по гарантии.'), ('Больше 1000 машин', 'Работы с фото лежат на сайте, эта – одна из них.'), ('Сумму знаете до приезда', s.sl['summa']),
+        p = (('Официальный дилер Teyes', 'По сертификату продаём, ставим и обслуживаем по гарантии. Гарантия на магнитолы Teyes – 3 года.'), ('Больше 1000 машин', 'Работы с фото лежат на сайте, эта – одна из них.'), ('Сумму знаете до приезда', s.sl['summa']),
              ('Можно посмотреть вживую', 'В шоуруме включены разные экраны Teyes.'), ('Показываем при выдаче', 'Объясняем меню и режимы, потом отвечаем в Telegram и MAX.'), ('Удобно платить', 'Карта, наличные, Долями или Сплит. Компаниям – договор и акты.'))
         t = f'{aeo.BREND} – магазин и установочный центр в Новосибирске, на Сухарной, 35, корпус 13. ' + USLUGI[s.t['gl']]['pro']
         return (f'<section class="tm-s rb-o" id="rb-kompaniya" aria-labelledby="rb-o-h"><h2 id="rb-o-h">{tip("Кто делал: установочный центр " + aeo.BREND)}</h2><p class="rb-op">{tip(t)}</p><div class="tm-ph">'
@@ -383,7 +390,10 @@ if __name__ == '__main__':
         kuda = R / 'public' / FOTO.strip('/') / str(i) if boy else out / 'foto/r' / str(i)
         f.parent.mkdir(parents=True, exist_ok=True); kuda.mkdir(parents=True, exist_ok=True)
         for x in r.foto:
-            shutil.copy(KEYS / str(i) / 'foto' / f'{x}.webp', kuda)
+            if kadr(i, x).parent != kuda:
+                shutil.copy(kadr(i, x), kuda)
+        if boy and (KEYS / str(i) / 'keys.json').exists():
+            shutil.copy(KEYS / str(i) / 'keys.json', D / 'keys' / f'{i}.json')
         if zakr:
             s = s.replace('</head>', ZAKRYTO + '</head>', 1)
             assert s.count(ZAKRYTO) == 1

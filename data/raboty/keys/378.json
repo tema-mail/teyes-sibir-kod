@@ -1,0 +1,37 @@
+{
+ "id": 378,
+ "sobral": "novye.py",
+ "slug": "pandora-mercedes-e-class-w212-2011",
+ "marka_slug": "mercedes",
+ "marka": "Mercedes-Benz",
+ "model": "E-Class",
+ "god": "2011",
+ "hero": {
+  "foto": "mercedes-e-class-w212-2011-pandora-vx-4g-front.webp",
+  "alt": "Белый Mercedes E-Class W212 с чёрной крышей, под стеклом коробка Pandora"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "mercedes-e-class-w212-2011-pandora-vx-4g-front.webp",
+    "alt": "Белый Mercedes E-Class W212 с чёрной крышей, под стеклом коробка Pandora",
+    "podpis": ""
+   },
+   {
+    "file": "mercedes-e-class-w212-2011-pandora-vx-4g-windshield.webp",
+    "alt": "Праворульный Mercedes E-Class W212 с комплектом Pandora VX 4G GPS у стекла",
+    "podpis": ""
+   },
+   {
+    "file": "mercedes-e-class-w212-2011-pandora-vx-4g-gps-box.webp",
+    "alt": "Коробка охранной системы Pandora VX 4G GPS на Mercedes E-Class",
+    "podpis": ""
+   },
+   {
+    "file": "mercedes-e-class-w212-2011-star-hood-grille.webp",
+    "alt": "Звезда на капоте и решётка Mercedes E-Class W212",
+    "podpis": ""
+   }
+  ]
+ }
+}

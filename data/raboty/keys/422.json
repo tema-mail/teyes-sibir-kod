@@ -1,0 +1,37 @@
+{
+ "id": 422,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-honda-vezel-2017",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Vezel",
+ "god": "2017",
+ "hero": {
+  "foto": "honda-vezel-2017-teyes-cc4-dashboard.webp",
+  "alt": "Teyes CC4 в салоне Honda Vezel 2017 с правым рулём: меню приложений на экране, сенсорный климат под ним, кнопки на руле"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-vezel-2017-teyes-cc4-dashboard.webp",
+    "alt": "Teyes CC4 в салоне Honda Vezel 2017 с правым рулём: меню приложений на экране, сенсорный климат под ним, кнопки на руле",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-2017-teyes-cc4-app-icons.webp",
+    "alt": "Меню приложений Teyes CC4 в Honda Vezel 2017 крупно: 2ГИС, VK Музыка, Навигатор, Я.Музыка, RuStore",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-2017-teyes-cc4-apps-screen.webp",
+    "alt": "Рабочий стол Teyes CC4 в Honda Vezel 2017: радио, скорость, компас и строка значков внизу",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-2017-black-front-view.webp",
+    "alt": "Чёрный Honda Vezel 2017 в цехе Teyes Sibir, номер закрыт",
+    "podpis": ""
+   }
+  ]
+ }
+}

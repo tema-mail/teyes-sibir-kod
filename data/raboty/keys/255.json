@@ -1,0 +1,133 @@
+{
+ "id": 255,
+ "slug": "teyes-cc4l-honda-freed",
+ "marka": "Honda",
+ "marka_slug": "honda",
+ "model": "Freed",
+ "kuzov": "1-е поколение",
+ "god": "",
+ "ustroystvo": "Teyes CC4L",
+ "usluga": "multimedia",
+ "zapros": "teyes cc4l хонда фрид",
+ "title": "Teyes CC4L на Honda Freed первого поколения, Новосибирск",
+ "description": "Honda Freed 1G с правым рулём: вместо штатной навигации Internavi поставили Teyes CC4L. Фото до и после, аварийка переехала под экран.",
+ "h1": "Honda Freed первого поколения: штатную Internavi сменил экран Teyes CC4L – фото до и после",
+ "kroshka": "Teyes CC4L на Honda Freed",
+ "hero": {
+  "title": "Teyes CC4L на Honda Freed 1G",
+  "text": "Праворульный Honda Freed первого поколения, Teyes CC4L вместо штатной навигации Internavi.",
+  "foto": "honda-freed-teyes-cc4l-ekran-v-ramke.webp",
+  "alt": "Экран Teyes CC4L в новой рамке на панели Honda Freed первого поколения"
+ },
+ "otvet": "В июле 2026 года мастера TEYES Sibir в Новосибирске установили на Honda Freed первого поколения (Хонда Фрид, правый руль) мультимедиа Teyes CC4L. До установки в центре панели стояла штатная навигация Honda Internavi. Теперь там экран Teyes CC4L в новой рамке: на фото на нём рабочий стол Teyes со скоростью, компасом и плеером. Кнопка аварийной сигнализации стоит в рамке под экраном, дефлекторы и блок климата Honda Freed остались на своих местах.",
+ "knopka": "Подобрать Teyes для Freed",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Honda Freed", "small": "первое поколение, правый руль"},
+  {"label": "Работа выполнена", "value": "июль 2026 г."},
+  {"label": "Что поставили", "value": "Teyes CC4L", "small": "вместо штатной Internavi"},
+  {"label": "Фотографии", "value": "2 фото: до и после"}
+ ],
+ "zadacha": {
+  "h2": "Что стояло на Honda Freed до установки Teyes CC4L",
+  "text": [
+   "На Honda Freed первого поколения стояла штатная навигация Honda Internavi Premium Club: небольшой экран с кнопками справа, подписи на кнопках под экраном – японские, как видно на фото. Над экраном – кнопка аварийной сигнализации.",
+   "Владелец Honda Freed заказал установку мультимедиа Teyes CC4L на место штатной навигации."
+  ]
+ },
+ "sdelali": {
+  "h2": "Как поставили Teyes CC4L на Honda Freed 1G",
+  "shagi": [
+   {"title": "Сняли штатную навигацию Internavi", "text": "На её месте в центре панели Honda Freed теперь стоит экран Teyes CC4L."},
+   {"title": "Установили Teyes CC4L в новой рамке", "text": "Рамка серебристая, по цвету как окантовка дефлекторов. Кнопка аварийной сигнализации стоит в рамке под экраном."},
+   {"title": "Включили Teyes CC4L после установки", "text": "На фото экран работает: рабочий стол Teyes, плеер, спидометр, компас, высота и координаты."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что получил владелец Honda Freed с Teyes CC4L",
+  "punkty": [
+   {"title": "Экран Teyes CC4L вместо Internavi", "text": "Мультимедиа на Android с меню на русском: на фото подписи «Музыка», «Открыть навигацию», «Компас»."},
+   {"title": "Рабочий стол с поездкой и компасом", "text": "На экране Teyes CC4L видны время в пути, пробег, скорость, компас, высота и координаты."},
+   {"title": "Аварийка под рукой", "text": "Кнопка аварийной сигнализации Honda Freed стоит в новой рамке под экраном."},
+   {"title": "Панель без лишних переделок", "text": "Дефлекторы по бокам экрана и блок климата с кнопками A/C и AUTO на фото остались на своих местах."}
+  ],
+  "most": "Как панель Honda Freed выглядела до и после – на двух фото."
+ },
+ "foto": {
+  "h2": "Фото Honda Freed до и после установки Teyes CC4L",
+  "kadry": [
+   {"file": "honda-freed-shtatnaya-magnitola-internavi-do.webp", "alt": "Штатная навигация Honda Internavi на панели Honda Freed первого поколения до установки Teyes CC4L", "podpis": "До установки: в центре панели штатная навигация Honda Internavi, над ней кнопка аварийки, руль закрыт чехлом TEYES Sibir.", "wide": true},
+   {"file": "honda-freed-teyes-cc4l-ekran-v-ramke.webp", "alt": "Teyes CC4L с рабочим столом Android в рамке на Honda Freed 1G, аварийка под экраном", "podpis": "После: экран Teyes CC4L в новой рамке, под ним кнопка аварийки, ниже штатный блок климата.", "tall": true}
+  ],
+  "most": "Перед заказом Teyes на свой Freed полезно знать про рамку и поколение."
+ },
+ "vazhno": {
+  "h2": "Что знать про Teyes CC4L на Honda Freed первого поколения",
+  "toc": "Рамка и поколение",
+  "text": [
+   "Под Honda Freed первого поколения Teyes ставят в рамке под эту панель: на фото видно, что после установки кнопка аварийной сигнализации переехала из-над экрана под него. Рамки для Honda Freed разных поколений отличаются, поэтому мастер подбирает комплект по поколению машины.",
+   "Для подбора Teyes на Honda Freed пришлите фото центральной панели целиком, с экраном и кнопками, и год выпуска. На этом Freed стояла штатная Internavi с японскими подписями – если у вас такая же, напишите об этом. Комплекты Teyes под Honda – в [каталоге](https://teyes-sibir.ru/store/catalog/honda) и на странице [Teyes для Honda Freed](https://teyes-sibir.ru/multimedia_teyes/honda/freed).",
+   "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes), цену комплекта Teyes CC4L для Honda Freed назовёт менеджер. Цена на 17.11.2026."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы о Teyes на Honda Freed",
+  "voprosy": [
+   {"q": "Можно ли поставить Teyes CC4L на Honda Freed первого поколения?", "a": "Да. В TEYES Sibir в Новосибирске Teyes CC4L поставили на праворульный Honda Freed первого поколения вместо штатной навигации Internavi. Экран стоит в новой рамке в центре панели."},
+   {"q": "Куда переезжает кнопка аварийки на Honda Freed после установки Teyes?", "a": "На этом Honda Freed кнопка аварийной сигнализации стоит в рамке под экраном Teyes CC4L. До установки она была над штатным экраном Internavi."},
+   {"q": "Сколько стоит установка Teyes на Honda Freed?", "a": "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену комплекта Teyes CC4L для Honda Freed назовёт менеджер. Цена на 17.11.2026."},
+   {"q": "Что прислать, чтобы подобрать Teyes на Honda Freed?", "a": "Фото центральной панели Honda Freed целиком и год выпуска. По ним мастер определит поколение и рамку."}
+  ]
+ },
+ "final": {
+  "h3": "Подберём Teyes для вашего Honda Freed",
+  "text": "Пришлите год выпуска и фото центральной панели Honda Freed. Мастер определит поколение, подберёт рамку и комплект Teyes, назовёт цену установки.",
+  "knopka": "Узнать цену для своего Freed"
+ },
+ "rail": {
+  "h3": "Teyes для Honda Freed",
+  "text": "Пришлите год выпуска и фото центральной панели.",
+  "checks": ["Определим поколение", "Подберём рамку и комплект", "Назовём цену установки"]
+ },
+ "ssylki_h2": "Каталог и работы по Honda",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/store/catalog/honda", "text": "Магнитолы Teyes для Honda", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/honda/freed", "text": "Teyes для Honda Freed", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/work/honda/ustanovka-teyes-cc3-2k-honda-freed-novosibirsk", "text": "Работа: Teyes CC3 2K на Honda Freed", "tip": "keys"},
+  {"href": "https://teyes-sibir.ru/work/honda/teyes-cc4-honda-freed-dashcam", "text": "Работа: Teyes CC4 и видеорегистратор на Honda Freed", "tip": "sosed", "keys": 235},
+  {"href": "https://teyes-sibir.ru/work/honda/head-unit-honda-fit", "text": "Работа: магнитола на Honda Fit", "tip": "sosed", "keys": 1287},
+  {"href": "https://teyes-sibir.ru/work/honda", "text": "Все работы по Honda", "tip": "marka"}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "02",
+  "konec": "06",
+  "model_vin": "ваш Freed",
+  "model_pred": "вашем Freed",
+  "short": "Freed",
+  "model_page": {"href": "https://teyes-sibir.ru/multimedia_teyes/honda/freed", "text": "мультимедиа Teyes для Honda Freed"}
+ },
+ "ld": {
+  "service_name": "Установка Teyes CC4L на Honda Freed",
+  "service_type": "Установка мультимедиа Teyes",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "Поколение взято из записи («Honda Freed 1G»), года нет – в тексте год не назван. Правый руль, панель и рамка – по фото.",
+  "Рамка серебристая и аварийка под экраном – это из комплекта Teyes CC4L для Freed или рамку дорабатывали? В тексте только то, что видно.",
+  "Штатная Internavi Premium Club и японские подписи на кнопках – по фото «до». Сохранились ли кнопки руля, камера, штатный звук – в записи нет, в тексте не упомянуто.",
+  "В нише под экраном на фото «после» лежит упаковка сим-карты – ставили ли сим-карту в Teyes CC4L? В тексте не упомянуто.",
+  "Модель Teyes CC4L по экрану не читается – подтвердить по записи мастера.",
+  "Дата: в записи только «07.26», кадры сняты 19.07.2026 – в тексте «июль 2026»."
+ ],
+ "foto_otchet": [
+  {"src": "photo_2026-07-19_16.38.24.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "до: штатная Internavi в центре панели, руль в чехле TEYES Sibir; рамка детектора – логотип SIBIR на чехле руля, не номер (--ne-nomer)"},
+  {"src": "photo_2026-07-19_16.38.34.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "после: Teyes CC4L в рамке, аварийка под экраном, климат; на экране мелкая обложка альбома в плеере, внизу носок обуви – лица нет"}
+ ]
+}

@@ -175,7 +175,7 @@ function Login({ shop }: { shop: ShopApi }) {
         <button type="button" class={error ? 'btn' : 'lk-link'} disabled={busy || wait > 0} onClick={() => void guard(() => sendCode(sent, true))}>
           {wait > 0 ? `Отправить код ещё раз – через ${wait} с` : 'Отправить код ещё раз'}
         </button>
-        <p class="lk-muted">Письма нет? Проверьте «Спам». Код действует 10 минут.</p>
+        <p class="lk-muted">Письма нет? Посмотрите в папках «Рассылки» и «Спам». Код действует 10 минут.</p>
         <button type="button" class="lk-link" onClick={() => { setSent(null); setNote(''); setError(''); }}>Другая почта</button>
       </form>
     );

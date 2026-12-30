@@ -1,0 +1,62 @@
+{
+ "id": 370,
+ "sobral": "novye.py",
+ "slug": "toyota-tundra-2017-speakers-soundproofing",
+ "marka_slug": "toyota",
+ "marka": "Toyota",
+ "model": "Tundra",
+ "god": "2017",
+ "hero": {
+  "foto": "toyota-tundra-2017-front-door-speaker-installed.webp",
+  "alt": "Новый динамик в передней двери Toyota Tundra 2017 поверх шумоизоляции"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "toyota-tundra-2017-front-door-speaker-installed.webp",
+    "alt": "Новый динамик в передней двери Toyota Tundra 2017 поверх шумоизоляции",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-tundra-2017-front-door-bare-metal.webp",
+    "alt": "Передняя дверь Toyota Tundra 2017 без обшивки, голый металл",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-tundra-2017-front-door-first-layer.webp",
+    "alt": "Первый слой шумоизоляции внутри передней двери Toyota Tundra 2017",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-tundra-2017-front-door-second-layer.webp",
+    "alt": "Второй слой Шумoff Комфорт внутри передней двери Toyota Tundra 2017",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-tundra-2017-rear-door-bare-metal.webp",
+    "alt": "Задняя дверь Toyota Tundra 2017 без обшивки до работы",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-tundra-2017-rear-door-first-layer.webp",
+    "alt": "Первый слой шумоизоляции внутри задней двери Toyota Tundra 2017",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-tundra-2017-rear-door-second-layer.webp",
+    "alt": "Задняя дверь Toyota Tundra 2017 со вторым слоем и круглым динамиком",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-tundra-2017-rear-door-speaker-installed.webp",
+    "alt": "Задняя дверь Toyota Tundra 2017: динамик на месте, отверстия закрыты",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-tundra-2017-door-trim-back-side.webp",
+    "alt": "Обшивка двери Toyota Tundra 2017 с изнанки, на ней рельефный мягкий слой",
+    "podpis": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "id": 213,
+ "slug": "teyes-cc4-subaru-forester",
+ "marka": "Subaru",
+ "marka_slug": "subaru",
+ "model": "Forester",
+ "kuzov": "SJ",
+ "god": "",
+ "ustroystvo": "Teyes CC4",
+ "usluga": "multimedia",
+ "zapros": "teyes cc4 субару форестер",
+ "title": "Замена магнитолы на Teyes CC4: Subaru Forester, Новосибирск",
+ "description": "Subaru Forester SJ: вместо старой магнитолы на Android с кнопками поставили Teyes CC4. Фото до и после, блок климата под экраном на месте.",
+ "h1": "Subaru Forester SJ: Teyes CC4 вместо магнитолы на Android с кнопками и щелью для диска – фото до и после",
+ "kroshka": "Teyes CC4 на Subaru Forester SJ",
+ "hero": {
+  "title": "Teyes CC4 на Subaru Forester SJ",
+  "text": "Subaru Forester четвёртого поколения: старую магнитолу с кнопками сменили на Teyes CC4.",
+  "foto": "subaru-forester-teyes-cc4-center-console.webp",
+  "alt": "Экран Teyes CC4 в центральной консоли Subaru Forester SJ под дефлекторами"
+ },
+ "otvet": "В мае 2026 года мастера TEYES Sibir в Новосибирске поставили на Subaru Forester четвёртого поколения (кузов SJ, 2012–2018) мультимедиа Teyes CC4. До установки в консоли Subaru Forester стояла магнитола на Android с физическими кнопками EJECT, RADIO, NAVI, DVD и щелью для диска. Теперь на её месте – сенсорный экран Teyes CC4 без кнопок по бокам: на фото открыт рабочий стол с радио, навигацией и G-сенсором. Блок климата под экраном и верхний дисплей Subaru над дефлекторами остались на своих местах.",
+ "knopka": "Подобрать Teyes для Forester",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Subaru Forester SJ", "small": "2012–2018, поколение по фото"},
+  {"label": "Работа выполнена", "value": "май 2026 г."},
+  {"label": "Что поставили", "value": "Teyes CC4", "small": "вместо магнитолы на Android"},
+  {"label": "Фотографии", "value": "4 фото: до и после"}
+ ],
+ "zadacha": {
+  "h2": "Что стояло в Subaru Forester SJ до установки Teyes CC4",
+  "text": [
+   "До установки в центральной консоли Subaru Forester SJ стояла магнитола на Android: небольшой экран, по бокам кнопки EJECT, HOME, BACK, MENU, RADIO, MUSIC, NAVI, DVD, сверху щель для диска и две ручки. Так выглядела консоль Forester на фото до работы.",
+   "Владелец Subaru Forester заказал установку мультимедиа Teyes CC4 на место этой магнитолы."
+  ]
+ },
+ "sdelali": {
+  "h2": "Как мастера поставили Teyes CC4 на Subaru Forester",
+  "shagi": [
+   {"title": "Сняли магнитолу на Android с кнопками", "text": "Старого блока с кнопками и щелью для диска на фото после работы нет."},
+   {"title": "Установили Teyes CC4 в центральную консоль Subaru Forester", "text": "Экран Teyes CC4 стоит между центральными дефлекторами и блоком климата, в той же нише консоли."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что теперь в консоли Subaru Forester с Teyes CC4",
+  "punkty": [
+   {"title": "Сенсорный экран Teyes CC4 во всю нишу", "text": "Экран [Teyes CC4](https://teyes-sibir.ru/store/catalog/subaru) занял место старой магнитолы, кнопок по бокам больше нет."},
+   {"title": "Рабочий стол Teyes на русском", "text": "На фото открыты радио 102.6 FM, кнопка «Открыть навигацию», счётчик поездки и G-сенсор."},
+   {"title": "Климат Subaru под экраном", "text": "Три ручки климата с кнопками MODE и DUAL на фото после установки стоят на прежнем месте."},
+   {"title": "Верхний дисплей Subaru над дефлекторами", "text": "На фото после установки он светится и показывает запас хода и расход."}
+  ],
+  "most": "Как изменилась консоль Forester – на фото до и после."
+ },
+ "foto": {
+  "h2": "Фото Subaru Forester SJ до и после установки Teyes CC4",
+  "kadry": [
+   {"file": "subaru-forester-teyes-cc4-driver-view.webp", "alt": "Салон Subaru Forester SJ с экраном Teyes CC4 в центральной консоли, вид с места водителя", "podpis": "После: экран Teyes CC4 в центральной консоли, руль закрыт чехлом TEYES Sibir.", "wide": true},
+   {"file": "subaru-forester-dashboard-before.webp", "alt": "Салон Subaru Forester SJ до установки Teyes CC4: магнитола на Android с кнопками", "podpis": "До: в консоли магнитола на Android с кнопками по бокам, на экране заставка загрузки."},
+   {"file": "subaru-forester-teyes-cc4-center-console.webp", "alt": "Teyes CC4 крупно в консоли Subaru Forester: рабочий стол с радио и навигацией над блоком климата", "podpis": "После: рабочий стол Teyes CC4 с радио, навигацией и G-сенсором, ниже – климат Subaru.", "tall": true},
+   {"file": "subaru-forester-old-android-head-unit-before.webp", "alt": "Старая магнитола на Android с кнопками DVD и NAVI в консоли Subaru Forester SJ до замены на Teyes CC4", "podpis": "До: магнитола с кнопками EJECT, RADIO, NAVI, DVD и щелью для диска.", "tall": true}
+  ],
+  "most": "Перед заказом Teyes на свой Forester полезно знать, что прислать для подбора."
+ },
+ "vazhno": {
+  "h2": "Что важно знать перед установкой Teyes CC4 на Subaru Forester SJ",
+  "toc": "Подбор рамки",
+  "text": [
+   "У Subaru Forester разных поколений разная центральная консоль, поэтому рамка и комплект Teyes для Forester подбираются по кузову. На этом Subaru Forester SJ экран стоит в нише между центральными дефлекторами и блоком климата, а над дефлекторами есть отдельный штатный дисплей Subaru.",
+   "Если в вашем Subaru Forester уже стоит нештатная магнитола, как на фото до работы, для подбора Teyes пришлите фото консоли и год выпуска. По фото мастер увидит, какая панель стоит в машине. Комплекты Teyes для Subaru – на странице [Teyes для Subaru Forester](https://teyes-sibir.ru/multimedia_teyes/subaru/forester).",
+   "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену комплекта Teyes CC4 для Subaru Forester назовёт менеджер. Цена на 17.11.2026."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы о Teyes CC4 на Subaru Forester",
+  "voprosy": [
+   {"q": "Можно ли поставить Teyes CC4 на Subaru Forester вместо старой магнитолы на Android?", "a": "Да. На этом Subaru Forester SJ мастера TEYES Sibir сняли магнитолу на Android с кнопками и щелью для диска и поставили Teyes CC4 в ту же нишу консоли."},
+   {"q": "Останется ли блок климата Subaru Forester на месте после установки Teyes?", "a": "На этом Subaru Forester SJ – да. На фото после установки три ручки климата с кнопками MODE и DUAL стоят под экраном Teyes CC4, как и раньше."},
+   {"q": "Сколько стоит установка Teyes CC4 на Subaru Forester?", "a": "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену комплекта Teyes CC4 для Subaru Forester назовёт менеджер. Цена на 17.11.2026."},
+   {"q": "Что прислать, чтобы подобрать Teyes на Subaru Forester?", "a": "Год выпуска и фото центральной консоли. По ним мастер определит кузов Subaru Forester и подберёт рамку и комплект Teyes."}
+  ]
+ },
+ "final": {
+  "h3": "Подберём Teyes для вашего Subaru Forester",
+  "text": "Пришлите год выпуска и фото центральной консоли. Мастер определит кузов Forester, назовёт комплект Teyes и цену установки.",
+  "knopka": "Узнать цену для своего Forester"
+ },
+ "rail": {
+  "h3": "Подберём Teyes для Subaru Forester",
+  "text": "Пришлите год выпуска и фото консоли.",
+  "checks": ["Определим кузов", "Назовём комплект", "Назовём цену установки"]
+ },
+ "ssylki_h2": "Каталог и работы по Subaru Forester",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/store/catalog/subaru", "text": "Магнитолы Teyes для Subaru", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/subaru/forester", "text": "Teyes для Subaru Forester", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/work/subaru/ustanovka-teyes-cc3-2k-subaru-forester-sh-novosibirsk", "text": "Работа: Teyes CC3 2K на Subaru Forester SH", "tip": "keys"},
+  {"href": "https://teyes-sibir.ru/work/subaru/teyes-cc4-subaru-forester-2022", "text": "Работа: Teyes CC4 на Subaru Forester 2022", "tip": "sosed", "keys": 361},
+  {"href": "https://teyes-sibir.ru/work/subaru/teyes-cc4-pro-subaru-forester-2021", "text": "Работа: Teyes CC4 Pro на Subaru Forester 2021", "tip": "sosed", "keys": 175},
+  {"href": "https://teyes-sibir.ru/work/subaru", "text": "Все работы по Subaru", "tip": "marka"}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "02",
+  "konec": "06",
+  "model_vin": "ваш Forester",
+  "model_pred": "вашем Forester",
+  "short": "Forester",
+  "model_page": {"href": "https://teyes-sibir.ru/multimedia_teyes/subaru", "text": "замена мультимедиа Subaru"}
+ },
+ "ld": {
+  "service_name": "Установка Teyes CC4 на Subaru Forester SJ",
+  "service_type": "Установка мультимедиа Teyes",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "Год/кузов определён по фото: верхний штатный дисплей над дефлекторами, кнопка ENGINE START STOP, блок климата из трёх ручек с MODE и DUAL, аварийка между дефлекторами – Forester SJ, 2012–2018. В записи мастера года нет.",
+  "Прежняя магнитола на Android с кнопками EJECT/DVD – нештатная (ставили до нас) или это была дилерская? В тексте названа просто «магнитола на Android».",
+  "Размер экрана Teyes CC4 и комплект (рамка, канбус) в записи не названы – в тексте их нет. Уточнить, если нужно добавить.",
+  "Кнопки руля, камера заднего вида и микрофон в записи не упомянуты и на фото не видны – в тексте про них нет.",
+  "Фото из выгрузки Telegram датированы 19.07.2026, а работа в записи – 05.26. Месяц работы в тексте – май 2026, сверить."
+ ],
+ "foto_otchet": [
+  {"src": "photo_2026-07-19_15.55.21.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "после: салон с места водителя, экран Teyes CC4 в консоли, руль в чехле TEYES Sibir; номеров нет"},
+  {"src": "photo_2026-07-19_15.55.22.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "после: консоль крупно, рабочий стол Teyes CC4, климат – кадр первого экрана"},
+  {"src": "до1.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "до: старая магнитола на Android с кнопками крупно; слева рука и нога человека в кадре, лица нет"},
+  {"src": "до2.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "до: салон с места водителя, старая магнитола с заставкой Android, руль в чехле; ракурс как у кадра «после»"}
+ ]
+}

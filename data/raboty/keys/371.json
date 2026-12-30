@@ -1,0 +1,32 @@
+{
+ "id": 371,
+ "sobral": "novye.py",
+ "slug": "starline-s97-honda-n-wgn-2014",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "N-WGN",
+ "god": "2014",
+ "hero": {
+  "foto": "honda-n-wgn-2014-starline-s97-front.webp",
+  "alt": "Чёрная Honda N-WGN 2014 года в сервисе, на капоте у стекла коробка StarLine S97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-n-wgn-2014-starline-s97-front.webp",
+    "alt": "Чёрная Honda N-WGN 2014 года в сервисе, на капоте у стекла коробка StarLine S97",
+    "podpis": ""
+   },
+   {
+    "file": "honda-n-wgn-2014-starline-s97-box-hood.webp",
+    "alt": "Коробка сигнализации StarLine S97 на капоте Honda N-WGN у водительской стороны",
+    "podpis": ""
+   },
+   {
+    "file": "honda-n-wgn-2014-headlight-grille.webp",
+    "alt": "Фара и хромированная решётка Honda N-WGN 2014 года",
+    "podpis": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+---
+// Серия Teyes CC3 (Артём 30.12.2026). Раньше адрес отдавал 404, а «teyes cc3» ищут 1 021 раз в месяц в Новосибирске.
+// Тексты – data/cc3-line.ts, характеристики – таблица сравнения, цены «от» – из каталога при сборке.
+import Base from '../../../layouts/Base.astro';
+import { PICKS, PAIRS } from '../../../data/series-guide';
+import { MODELS, CHECKED } from '../../../data/series-table';
+import { ANSWER, DESCR, FAQ, INSIDE, INSTEAD, LINE, PATH, TITLE } from '../../../data/cc3-line';
+import products from '../../../data/products.json';
+import { param, priceOf, valueOf } from '../../../lib/series';
+import { ORG_ID, ldScript } from '../../../lib/seo';
+import { u, rub, LIVE, SITE } from '../../../lib/site';
+import '../../../styles/series.css';
+const all = products as any[];
+const nb = (t: string) => t.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/(\d) (?=(?:ГГц|ГБ|МБ|нм|камер|года)(?![а-яa-z]))/gi, '$1\u00a0').replace(/(CC[34]L?) (?=Pro|2K)/g, '$1\u00a0').replace(/(^| )(–) /g, '\u00a0$2 ');
+const kit = (series: string) => priceOf(all, MODELS.find((m) => m.name === series)!.match);
+const cards = LINE.map((c) => { const p = all.find((x) => x.id === c.id); const pick = PICKS.find((x) => x.model === c.series)!; return { ...c, href: p.path + '/', price: p.price as number, kit: kit(c.series).kit, pick }; });
+const instead = INSTEAD.map((id) => PAIRS.find((p) => p.id === id)!);
+const price = (name: string) => cards.find((c) => c.name === name)!;
+const money: [string, string] = ['Сколько стоит Teyes CC3?', `Teyes CC3L стоит от ${rub(price('Teyes CC3L').price)}, CC3 2K – от ${rub(price('Teyes CC3 2K').price)}, CC3 2K с экраном 13" – от ${rub(price('Teyes CC3 2K 13"').price)}. Это цена магнитолы с базовыми проводами. Комплект с рамкой и проводкой под машину: CC3L от ${rub(price('Teyes CC3L').kit)}, CC3 2K от ${rub(price('Teyes CC3 2K').kit)}. Цену установки называем по марке и году до приезда.`];
+const questions: [string, string][] = [FAQ[0], money, ...FAQ.slice(1)];
+const crumbs: [string, string][] = [['Главная', '/'], ['Магазин', '/store'], ['Магнитолы Teyes', '/store/catalog_teyes'], ['Teyes CC3', PATH]];
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: LIVE + p })) },
+  { '@context': 'https://schema.org', '@type': 'WebPage', '@id': LIVE + PATH, name: TITLE, description: DESCR, inLanguage: 'ru', dateModified: CHECKED, about: { '@type': 'Brand', name: 'Teyes', alternateName: 'Тиайс' }, publisher: { '@id': ORG_ID },
+    mainEntity: { '@type': 'ItemList', name: 'Магнитолы серии Teyes CC3', numberOfItems: cards.length, itemListElement: cards.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: LIVE + c.href.replace(/\/$/, '') })) } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [[INSIDE.q, INSIDE.answer], ...instead.map((p) => [p.q, p.answer]), ...questions].map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) },
+];
+---
+<Base title={TITLE} description={DESCR} theme="dark" keywords="teyes cc3, тиайс cc3, teyes cc3 2k, teyes cc3l, магнитола teyes cc3 купить, teyes cc3 новосибирск">
+  <Fragment slot="head">{ld.map((x) => <script type="application/ld+json" set:html={ldScript(x)} />)}</Fragment>
+  <div class="srs">
+    <div class="wrap">
+      <ol class="crumbs">{crumbs.slice(0, -1).map(([name, p]) => <li><a href={u(p === '/' ? p : p + '/')}>{name}</a></li>)}</ol>
+      <h1>Магнитолы Teyes CC3</h1>
+      <p class="srs__answer">{nb(ANSWER)}</p>
+      <p class="srs__src">Характеристики – по таблице производителя Teyes. Цены – из нашего магазина.</p>
+      <nav class="srs__nav" aria-label="На странице">
+        <a href="#line">Что есть в продаже</a><a href="#inside">CC3 2K или CC3L</a><a href="#instead">Что взять вместо</a><a href="#faq">Вопросы</a>
+      </nav>
+    </div>
+
+    <section id="line" class="wrap">
+      <h2>Какие магнитолы Teyes CC3 есть в продаже</h2>
+      <p class="srs__lead">Цена – за магнитолу с базовыми проводами. Рамку и проводку подбираем под марку и год машины.</p>
+      <ul class="picks">
+        {cards.map((c) => (
+          <li>
+            <h3>{c.name}</h3>
+            <p class="picks__who">{nb(c.note || c.pick.who)}</p>
+            <dl><dt>Сильные стороны</dt><dd>{nb(c.pick.plus)}</dd><dt>Чего нет</dt><dd>{nb(c.pick.minus)}</dd></dl>
+            <p class="picks__price">от {rub(c.price)}</p>
+            <a class="picks__go" href={u(c.href)}>О магнитоле {c.name}</a>
+          </li>))}
+      </ul>
+      <div class="srs__cta"><p>Не каждая магнитола встаёт в каждую машину. Напишите марку, модель и год – покажем, что подходит именно вам.</p><a class="btn btn--accent" href={u('/contacts/')} data-lead>Подобрать под мою машину</a></div>
+    </section>
+
+    <section id="inside" class="wrap">
+      <h2>{INSIDE.q}</h2>
+      <div class="pairs">
+        <article>
+          <p>{nb(INSIDE.answer)}</p>
+          <table><thead><tr><th scope="col"><span class="visually-hidden">Параметр</span></th><th scope="col">CC3 2K</th><th scope="col">CC3L</th></tr></thead>
+            <tbody>{INSIDE.params.map((id) => <tr><th scope="row">{param(id).name}</th><td>{nb(valueOf('CC3 2K', id))}</td><td>{nb(valueOf('CC3L', id))}</td></tr>)}</tbody></table>
+          <p class="pairs__pick"><b>CC3 2K</b> – {INSIDE.choose[0]}. <b>CC3L</b> – {INSIDE.choose[1]}.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="instead" class="wrap">
+      <h2>Что взять вместо Teyes CC3: CC4L и CC4</h2>
+      <p class="srs__lead">Серия CC4 новее: Teyes OS на базе Android 14 и охрана на стоянке. Все шесть серий в одной таблице – на странице <a href={u('/teyes-comparison/')}>сравнения магнитол Teyes</a>.</p>
+      <div class="pairs">
+        {instead.map((p) => (
+          <article id={p.id}>
+            <h3>{p.q}</h3>
+            <p>{nb(p.answer)}</p>
+            <table><thead><tr><th scope="col"><span class="visually-hidden">Параметр</span></th><th scope="col">{p.a}</th><th scope="col">{p.b}</th></tr></thead>
+              <tbody>{p.params.map((id) => <tr><th scope="row">{param(id).name}</th><td>{nb(valueOf(p.a, id))}</td><td>{nb(valueOf(p.b, id))}</td></tr>)}</tbody></table>
+            <p class="pairs__pick"><b>{p.a}</b> – {p.choose[0]}. <b>{p.b}</b> – {p.choose[1]}.</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section id="faq" class="wrap">
+      <h2>Вопросы о магнитолах Teyes CC3</h2>
+      <div class="srs__faq">{questions.map(([q, a]) => <details><summary><h3>{q}</h3></summary><p>{nb(a)}</p></details>)}</div>
+      <div class="srs__cta"><p>Пришлите фото панели – скажем, какая магнитола и рамка подойдут, и назовём цену с установкой. {SITE.name}, {SITE.address}, {SITE.hours}.</p>
+        <a class="btn btn--accent" href={u('/contacts/')} data-lead>Получить подбор</a></div>
+    </section>
+  </div>
+</Base>

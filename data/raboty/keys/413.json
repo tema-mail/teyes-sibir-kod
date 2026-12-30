@@ -1,0 +1,32 @@
+{
+ "id": 413,
+ "sobral": "novye.py",
+ "slug": "starline-s97-honda-fit-2023",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Fit",
+ "god": "2023",
+ "hero": {
+  "foto": "honda-fit-2023-starline-s97-front.webp",
+  "alt": "Чёрный Honda Fit 2023 года в сервисе, на капоте коробка StarLine S97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-fit-2023-starline-s97-front.webp",
+    "alt": "Чёрный Honda Fit 2023 года в сервисе, на капоте коробка StarLine S97",
+    "podpis": ""
+   },
+   {
+    "file": "honda-fit-2023-starline-s97-box-key-hood.webp",
+    "alt": "Коробка StarLine S97 и ключ на капоте Honda Fit",
+    "podpis": ""
+   },
+   {
+    "file": "honda-fit-2023-led-headlight.webp",
+    "alt": "Светящаяся диодная фара Honda Fit 2023 года",
+    "podpis": ""
+   }
+  ]
+ }
+}

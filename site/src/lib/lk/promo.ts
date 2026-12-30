@@ -1,6 +1,7 @@
 import { signal, computed, effect } from '@preact/signals';
 import { cart } from '../store';
 import { engineLines } from './lines';
+import { PROMO } from '../flags';
 import { API_MODE } from './loyalty';
 
 /* Промокод в корзине (владелец 15.12.2026: «на всех товарах в корзине поле промокода, и оно действовало»).
@@ -8,7 +9,7 @@ import { API_MODE } from './loyalty';
    сервера) и код, который уйдёт в заказ. Итог заказа, лимиты и резерв кода – при оформлении, там же отказ текстом.
    Код живёт между страницами (localStorage): ввели в корзине – он же в оформлении. Без сервера магазина поля нет. Перенос с Doctor E. */
 
-export const PROMO_ON = API_MODE;
+export const PROMO_ON = API_MODE && PROMO;
 const KEY = 'tx_promo';
 const isBrowser = typeof window !== 'undefined';
 

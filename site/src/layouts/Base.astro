@@ -6,6 +6,7 @@ import Header from '../components/Header.astro';
 import Cart from '../islands/Cart';
 import Lead from '../islands/Lead';
 import Search from '../islands/Search';
+import { POISK } from '../lib/flags';
 import '../styles/shop.css';
 import { u, LIVE, NOINDEX, SITE, ASSET, FOOTER } from '../lib/site';
 import { ORIGIN, orgLd, ldScript } from '../lib/seo';
@@ -50,8 +51,8 @@ const fonts = '<style>' + face('CenturyGothic', ASSET.century, 'woff', 400) +
 </head>
 <body>
   <Header current={current} dark={dark}>
-    <Fragment slot="actions"><Search client:idle resultsHref={u('/store/by-car/')} /><Cart client:idle orderHref={u('/order/')} favHref={u('/favorites/')} compareHref={u('/compare/')} /></Fragment>
-    <Fragment slot="actions-wide"><Search client:idle wide resultsHref={u('/store/by-car/')} /><Cart client:idle drawer orderHref={u('/order/')} favHref={u('/favorites/')} compareHref={u('/compare/')} /></Fragment>
+    <Fragment slot="actions">{POISK && <Search client:idle resultsHref={u('/store/by-car/')} />}<Cart client:idle orderHref={u('/order/')} favHref={u('/favorites/')} compareHref={u('/compare/')} /></Fragment>
+    <Fragment slot="actions-wide">{POISK && <Search client:idle wide resultsHref={u('/store/by-car/')} />}<Cart client:idle drawer orderHref={u('/order/')} favHref={u('/favorites/')} compareHref={u('/compare/')} /></Fragment>
   </Header>
   <main><slot /></main>
   <footer class="ftr">

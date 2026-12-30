@@ -1,0 +1,135 @@
+{
+ "id": 196,
+ "slug": "widemedia-honda-stream",
+ "marka": "Honda",
+ "marka_slug": "honda",
+ "model": "Stream",
+ "kuzov": "второе поколение",
+ "god": "",
+ "ustroystvo": "Widemedia",
+ "usluga": "multimedia",
+ "zapros": "магнитола хонда стрим",
+ "title": "Магнитола Widemedia на Honda Stream – Новосибирск",
+ "description": "Honda Stream с правым рулём: вместо 2DIN Panasonic Strada поставили широкий экран Widemedia на Android. Фото до и после установки, цена.",
+ "h1": "Honda Stream второго поколения: широкий экран Widemedia на Android вместо магнитолы Panasonic Strada",
+ "kroshka": "Widemedia на Honda Stream",
+ "hero": {
+  "title": "Widemedia на Honda Stream",
+  "text": "Honda Stream с правым рулём: Android-экран Widemedia на месте 2DIN Panasonic Strada.",
+  "foto": "honda-stream-widemedia-android-screen.webp",
+  "alt": "Экран Widemedia на Android в центральной консоли Honda Stream с правым рулём"
+ },
+ "otvet": "В апреле 2026 года мастера TEYES Sibir в Новосибирске поставили на Honda Stream второго поколения (2006–2014) мультимедиа Widemedia. Раньше в центральной консоли этого Honda Stream стояла двухдиновая магнитола Panasonic Strada. Теперь на её месте – широкий сенсорный экран Widemedia на Android с кнопками и крутилками в нижней части рамки. На фото на экране Widemedia открыт рабочий стол: часы, погода, FM-радио, Google Play и YouTube. Блок климата под экраном и аварийка рядом остались на своих местах.",
+ "knopka": "Подобрать магнитолу для Stream",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Honda Stream", "small": "второе поколение, правый руль"},
+  {"label": "Работа выполнена", "value": "апрель 2026"},
+  {"label": "Что поставили", "value": "Widemedia", "small": "мультимедиа на Android"},
+  {"label": "Фотографии", "value": "3 фото работы"}
+ ],
+ "zadacha": {
+  "h2": "Что стояло в Honda Stream до установки",
+  "text": [
+   "Владелец Honda Stream заказал установку мультимедиа Widemedia. До работы в центральной консоли Honda Stream стояла двухдиновая магнитола Panasonic Strada с экраном около 7 дюймов в переходной рамке – она видна на фото «до» ниже."
+  ]
+ },
+ "sdelali": {
+  "h2": "Как установили Widemedia на Honda Stream",
+  "shagi": [
+   {"title": "Сняли магнитолу Panasonic Strada из консоли Honda Stream", "text": "На фото «после» на её месте стоит новая рамка с экраном."},
+   {"title": "Установили мультимедиа Widemedia на место 2DIN", "text": "Широкий экран Widemedia занял всю верхнюю часть консоли Honda Stream – от левого края до решётки воздуховода. Под экраном на рамке – кнопки MENU, NAVI, BAND, MUSIC, PHONE и две крутилки: громкость и TUNE."},
+   {"title": "Включили и проверили Android на экране", "text": "На фото на экране Widemedia открыт рабочий стол: часы, виджет погоды, FM-радио на частоте 88.60, Google Play и YouTube."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что теперь есть в Honda Stream с Widemedia",
+  "punkty": [
+   {"title": "Широкий экран вместо 2DIN", "text": "Экран Widemedia на Android заметно больше прежней Panasonic Strada и стоит выше блока климата Honda Stream."},
+   {"title": "Android с приложениями", "text": "На рабочем столе – Google Play, YouTube, музыка, навигация и телефон."},
+   {"title": "FM-радио на экране", "text": "На фото радио играет на частоте 88.60."},
+   {"title": "Физические кнопки и крутилки", "text": "Под экраном – кнопки MENU, NAVI, BAND, MUSIC, PHONE, RST и регуляторы громкости и TUNE."},
+   {"title": "Климат и аварийка на месте", "text": "Блок климата Honda Stream с кнопками AUTO, A/C и OFF и кнопка аварийной сигнализации остались там же, где были."}
+  ],
+  "most": "Как выглядела консоль Honda Stream до и после – на фото."
+ },
+ "foto": {
+  "h2": "Фото установки Widemedia на Honda Stream",
+  "kadry": [
+   {"file": "honda-stream-widemedia-android-screen.webp", "alt": "Мультимедиа Widemedia на Android в консоли Honda Stream после установки", "podpis": "После: широкий экран Widemedia на месте прежней магнитолы, на экране рабочий стол Android с часами, погодой и радио.", "wide": true},
+   {"file": "honda-stream-panasonic-strada-before.webp", "alt": "Магнитола Panasonic Strada 2DIN в Honda Stream до установки Widemedia", "podpis": "До: в консоли Honda Stream стоит двухдиновая магнитола Panasonic Strada."},
+   {"file": "honda-stream-white-front-teyes-sibir.webp", "alt": "Белый Honda Stream второго поколения в цехе TEYES Sibir в Новосибирске", "podpis": "Белый Honda Stream в цехе TEYES Sibir на Сухарной, вместо номера – табличка TEYES SIBIR.", "tall": true}
+  ],
+  "most": "Перед заказом такой установки на свой Stream полезно знать про консоль и правый руль."
+ },
+ "vazhno": {
+  "h2": "Что важно знать про магнитолу на Honda Stream",
+  "toc": "Консоль Stream",
+  "text": [
+   "На Honda Stream второго поколения под магнитолой стоит блок климата, а справа от неё – кнопка аварийки и круглый воздуховод. На этой работе широкий экран Widemedia встал между ними и не перекрыл ни климат, ни аварийку – это видно на фото «после».",
+   "Honda Stream в Новосибирске часто приезжает с правым рулём и уже заменённой магнитолой, как эта Panasonic Strada. Для подбора рамки и экрана пришлите фото центральной консоли целиком и год выпуска. Варианты для модели собраны на странице [замены мультимедиа Honda Stream](https://teyes-sibir.ru/multimedia_teyes/honda/stream).",
+   "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену самой магнитолы для Honda Stream назовёт менеджер. Цена на 17.11.2026."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы о магнитоле на Honda Stream",
+  "voprosy": [
+   {"q": "Можно ли поставить большой экран на Honda Stream вместо 2DIN?", "a": "Да. На этом Honda Stream второго поколения мастера TEYES Sibir сняли двухдиновую Panasonic Strada и поставили широкий экран Widemedia на Android. Блок климата под экраном остался на месте."},
+   {"q": "Сколько стоит установка магнитолы на Honda Stream?", "a": "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes), цена на 17.11.2026. Цену самой магнитолы для Honda Stream назовёт менеджер."},
+   {"q": "Что прислать для подбора магнитолы на Honda Stream?", "a": "Фото центральной консоли Honda Stream целиком и год выпуска. По фото мастер увидит, что стоит сейчас и какая рамка подойдёт."},
+   {"q": "Можно ли поставить Teyes на Honda Stream?", "a": "Подбор Teyes для Honda Stream – в [каталоге Teyes для Honda](https://teyes-sibir.ru/store/catalog/honda). В этой работе на Honda Stream стоит Widemedia; какой комплект Teyes подойдёт к вашей консоли, скажет менеджер по фото."}
+  ]
+ },
+ "final": {
+  "h3": "Подберём магнитолу для вашего Honda Stream",
+  "text": "Пришлите фото центральной консоли и год выпуска Honda Stream. Менеджер подберёт рамку и экран и назовёт цену установки.",
+  "knopka": "Узнать цену для своего Stream"
+ },
+ "rail": {
+  "h3": "Магнитола для Honda Stream",
+  "text": "Пришлите фото консоли и год выпуска.",
+  "checks": ["Подберём рамку", "Подберём экран", "Назовём цену установки"]
+ },
+ "ssylki_h2": "Каталог и работы по Honda",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/store/catalog/honda", "text": "Магнитолы Teyes для Honda", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/honda", "text": "Замена мультимедиа Honda", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/honda/stream", "text": "Замена мультимедиа Honda Stream", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/work/honda/head-unit-honda-fit", "text": "Работа: магнитола на Honda Fit", "tip": "sosed", "keys": 1287},
+  {"href": "https://teyes-sibir.ru/work/honda/head-unit-honda-stepwgn-rear-monitor", "text": "Работа: магнитола на Honda Stepwgn", "tip": "sosed", "keys": 1282},
+  {"href": "https://teyes-sibir.ru/work/honda", "text": "Все работы по Honda", "tip": "marka"}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "02",
+  "konec": "06",
+  "model_vin": "ваш Honda Stream",
+  "model_pred": "вашем Honda Stream",
+  "short": "Honda Stream",
+  "model_page": {"href": "https://teyes-sibir.ru/multimedia_teyes/honda", "text": "замена мультимедиа Honda"}
+ },
+ "ld": {
+  "service_name": "Установка мультимедиа Widemedia на Honda Stream",
+  "service_type": "Установка мультимедиа",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "Магнитола не Teyes, а Widemedia – решить, публиковать ли страницу на сайте Teyes; призывы стоят про Teyes.",
+  "Год/кузов определён по фото: второе поколение Stream (2006–2014) – по форме фар, решётке с хромовой полосой и консоли с климатом под магнитолой; точного года нет.",
+  "Модель и размер экрана Widemedia в записи не названы – на странице просто «Widemedia», без дюймов.",
+  "До установки стояла Panasonic Strada (видно на фото) – её снимали мы, и отдали ли владельцу?",
+  "Камера, кнопки руля, микрофон в записи не названы и на фото не видны – в тексте их нет; если подключали, дописать.",
+  "Часы на экране Widemedia показывают 18.07.2022 – время не выставлено, на странице дата экрана не упоминается."
+ ],
+ "foto_otchet": [
+  {"src": "photo_2026-07-19_15.43.02.jpg", "vzyat": true, "nomer": "tablichka", "lica": false, "chto": "белый Honda Stream спереди в цехе, на номере табличка TEYES SIBIR; выглядывающий снизу край настоящего номера закрыт, номер чужой машины у левого края кадра закрыт"},
+  {"src": "photo_2026-07-19_15.43.06.jpg", "vzyat": true, "nomer": "zakryt", "lica": false, "chto": "до: Panasonic Strada 2DIN в консоли, руль в чехле TEYES SIBIR; номер белой машины за стеклом закрыт по четырём углам; рамки детектора на экране Strada и на чехле руля – не номера; в углу кадра колено в одежде, лица нет"},
+  {"src": "photo_2026-07-19_15.43.10.jpg", "vzyat": true, "nomer": "zakryt", "lica": false, "chto": "после: широкий экран Widemedia на Android, рабочий стол; номер чёрной машины за стеклом закрыт; рамки детектора на экране магнитолы и на заднем бампере серебристой машины (номера там нет) – не номера"}
+ ]
+}

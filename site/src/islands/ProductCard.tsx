@@ -1,6 +1,7 @@
 // Карточка товара в сетке (каталог, похожие, избранное): фото, метка, модель Teyes, название, цена, сердечко.
 import type { Card } from '../lib/catalog';
 import { API_MODE, BASE_RATE, earnFor, pts } from '../lib/lk/loyalty';
+import { POISK } from '../lib/flags';
 import { modelLabel } from '../lib/sections';
 import { compared, favs, isCompared, isFav, toggleCompare, toggleFav, useMounted } from '../lib/store';
 
@@ -33,10 +34,10 @@ export default function ProductCard({ card, href }: { card: Card; href: string }
         aria-label={on ? 'Убрать из избранного' : 'В избранное'} onClick={() => toggleFav(card.id)}>
         <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 5 6.5 5c2 0 3.3 1 4.1 2.2.1.1.3.1.4 0C11.8 6 13.1 5 15.1 5 18.6 5 20.7 8.4 19.2 11.8 17.1 16.4 12 21 12 21z" fill="currentColor" /></svg>
       </button>
-      <button type="button" class={`card__fav card__cmp${cmp ? ' is-on' : ''}`} aria-pressed={cmp}
+      {POISK && <button type="button" class={`card__fav card__cmp${cmp ? ' is-on' : ''}`} aria-pressed={cmp}
         aria-label={cmp ? 'Убрать из сравнения' : 'Сравнить'} onClick={() => toggleCompare(card.id)}>
         <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10m7 10V4m7 16v-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /></svg>
-      </button>
+      </button>}
     </article>
   );
 }

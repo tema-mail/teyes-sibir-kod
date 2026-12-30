@@ -1,0 +1,37 @@
+{
+ "id": 417,
+ "sobral": "novye.py",
+ "slug": "honda-spike-2012-head-unit-replacement",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Spike",
+ "god": "2012",
+ "hero": {
+  "foto": "honda-spike-teyes-cc2-parking-lines.webp",
+  "alt": "Teyes CC2 в Honda Spike: на экране вид сзади с цветными линиями разметки"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-spike-teyes-cc2-parking-lines.webp",
+    "alt": "Teyes CC2 в Honda Spike: на экране вид сзади с цветными линиями разметки",
+    "podpis": ""
+   },
+   {
+    "file": "honda-spike-teyes-cc2-screen-lines.webp",
+    "alt": "Рамка магнитолы Honda Spike вблизи, под экраном кнопка аварийной сигнализации",
+    "podpis": ""
+   },
+   {
+    "file": "honda-spike-air-vent-phone-holder.webp",
+    "alt": "Держатель телефона на дефлекторе Honda Spike рядом с экраном",
+    "podpis": ""
+   },
+   {
+    "file": "honda-spike-black-side-wheel.webp",
+    "alt": "Чёрный Honda Spike с литыми дисками, вид сбоку спереди",
+    "podpis": ""
+   }
+  ]
+ }
+}

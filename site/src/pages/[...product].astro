@@ -8,6 +8,7 @@ import ProductCard from '../islands/ProductCard';
 import Viewed from '../islands/Viewed';
 import ProductMeta from '../islands/ProductMeta';
 import { PERKS, PERKS_ALARM, DETAILS, COMPARE } from '../data/card-details';
+import { sGarantiey } from '../lib/garantiya';
 // Вкладки карточек Tilda (кроме «Доставка» и «Характеристики»): scripts/tilda_opisanie.py, решение Артёма 13.12.2026
 import TILDA_TABS from '../data/tilda-opisanie.json';
 import { PRODUCTS, videoList, img, similar, toCard, type Product } from '../lib/catalog';
@@ -30,6 +31,7 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const text = esc(p.text.replace(/&(quot|nbsp|amp|lt|gt|apos|#39);/g, (_, k) => ENT[k]))
   .replace(/&lt;(\/?)(p|strong|h3|ul|li|br)\s*\/?&gt;/gi, (_, sl, tag) => `<${sl}${tag.toLowerCase()}>`).replace(/\n/g, '<br>');
 const details = DETAILS[p.id];
+const chars = sGarantiey(p.model, p.characteristics, p.text);
 const tabs = ((TILDA_TABS as Record<string, [string, string][]>)[p.id] || []);
 const tabDescr = tabs.filter(([t]) => t.toLowerCase() === 'описание').map(([, h]) => h);
 const tabOther = tabs.filter(([t]) => t.toLowerCase() !== 'описание');
@@ -125,10 +127,10 @@ const leadTitle = leadTitleOf(p.title, p.model || '', car);
       </>
     ) : (
       <>
-    {p.characteristics.length > 0 && (
+    {chars.length > 0 && (
       <section class="product__block">
         <h2>Характеристики</h2>
-        <dl class="specs">{p.characteristics.map((c) => (<><dt>{c.title}</dt><dd>{c.value}</dd></>))}</dl>
+        <dl class="specs">{chars.map((c) => (<><dt>{c.title}</dt><dd>{c.value}</dd></>))}</dl>
       </section>
     )}
     {(p.text || tabDescr.length > 0 || PAY) && (

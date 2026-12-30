@@ -1,0 +1,37 @@
+{
+ "id": 383,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-honda-freed-2018",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Freed",
+ "god": "2018",
+ "hero": {
+  "foto": "honda-freed-2018-teyes-cc4-dashboard.webp",
+  "alt": "Широкий экран Teyes CC4 в салоне Honda Freed 2018 с правым рулём, меню столбиком слева, под экраном чёрная ниша"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-freed-2018-teyes-cc4-dashboard.webp",
+    "alt": "Широкий экран Teyes CC4 в салоне Honda Freed 2018 с правым рулём, меню столбиком слева, под экраном чёрная ниша",
+    "podpis": ""
+   },
+   {
+    "file": "honda-freed-2018-gathers-head-unit-before.webp",
+    "alt": "Салон Honda Freed 2018 до работы: штатная магнитола Gathers в рамке с широкими полями",
+    "podpis": ""
+   },
+   {
+    "file": "honda-freed-2018-teyes-cc4-wide-screen.webp",
+    "alt": "Широкий экран Teyes CC4 в Honda Freed 2018 прямо: плеер, навигация и датчик ускорения на одном рабочем столе",
+    "podpis": ""
+   },
+   {
+    "file": "honda-freed-2018-gathers-climate-close-up.webp",
+    "alt": "Штатная магнитола Gathers и блок климата Honda Freed 2018 крупно, до замены",
+    "podpis": ""
+   }
+  ]
+ }
+}

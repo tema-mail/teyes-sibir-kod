@@ -1,0 +1,37 @@
+{
+ "id": 400,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-subaru-xv-2018-rear-camera-dashcam",
+ "marka_slug": "subaru",
+ "marka": "Subaru",
+ "model": "XV",
+ "god": "2018",
+ "hero": {
+  "foto": "subaru-xv-2018-front-view-in-workshop.webp",
+  "alt": "Голубой Subaru XV 2018 года в цехе Teyes Sibir, вид спереди"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "subaru-xv-2018-front-view-in-workshop.webp",
+    "alt": "Голубой Subaru XV 2018 года в цехе Teyes Sibir, вид спереди",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-xv-2018-teyes-cc4-dashboard.webp",
+    "alt": "Экран Teyes CC4 в панели Subaru XV 2018, над ним штатный дисплей",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-xv-2018-dashcam-next-to-eyesight.webp",
+    "alt": "Видеорегистратор на лобовом стекле Subaru XV у зеркала, под кожухом камер EyeSight",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-xv-2018-rear-camera-under-emblem.webp",
+    "alt": "Камера заднего вида под эмблемой на двери багажника Subaru XV",
+    "podpis": ""
+   }
+  ]
+ }
+}

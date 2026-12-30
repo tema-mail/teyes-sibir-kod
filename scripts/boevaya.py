@@ -400,6 +400,8 @@ LLMS = """# TEYES Sibir
 
 Адрес: Новосибирск, ул. Сухарная, 35 к13, пом. 110. Телефон: +7 (995) 437-92-66. Telegram: @teyesnsk. Пн–пт 11:00–19:00.
 
+Гарантия на магнитолы Teyes – 3 года (официальная, обслуживаем сами по сертификату Teyes). Срок на установку и на сигнализации другой, условия – в заказ-наряде.
+
 ## Услуги
 - [Установка магнитол в Новосибирске](https://teyes-sibir.ru/services/installation_teyes)
 - [Камеры и круговой обзор 360°](https://teyes-sibir.ru/services/camera360)
@@ -417,6 +419,8 @@ LLMS = """# TEYES Sibir
 
 ## Подбор и работы
 - [Подбор Teyes по марке и модели](https://teyes-sibir.ru/multimedia_teyes)
+- [Сравнение магнитол Teyes: CC3L, CC4L, CC3 2K, CC4, CC4 Pro, Lux One](https://teyes-sibir.ru/teyes-comparison)
+- [Магнитолы Teyes CC3: CC3 2K и CC3L, цены и отличия](https://teyes-sibir.ru/store/catalog_teyes/teyes-cc3)
 - [Наши работы](https://teyes-sibir.ru/works)
 - [Магазин Teyes](https://teyes-sibir.ru/store/catalog_teyes)
 - [Сертификат официального представителя Teyes](https://teyes-sibir.ru/certificates)

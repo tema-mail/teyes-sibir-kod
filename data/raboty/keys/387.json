@@ -1,0 +1,42 @@
+{
+ "id": 387,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-pro-lexus-rx-2012-360-view",
+ "marka_slug": "lexus",
+ "marka": "Lexus",
+ "model": "RX",
+ "god": "2012",
+ "hero": {
+  "foto": "lexus-rx-350-2012-teyes-cc4-pro-screen.webp",
+  "alt": "Teyes CC4 Pro в салоне Lexus RX 350 2012 года"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "lexus-rx-350-2012-teyes-cc4-pro-screen.webp",
+    "alt": "Teyes CC4 Pro в салоне Lexus RX 350 2012 года",
+    "podpis": ""
+   },
+   {
+    "file": "lexus-rx-350-2012-front-camera-emblem.webp",
+    "alt": "Передняя камера обзора 360 в эмблеме на решётке Lexus RX 350",
+    "podpis": ""
+   },
+   {
+    "file": "lexus-rx-350-2012-side-camera-mirror.webp",
+    "alt": "Боковая камера 360 под зеркалом Lexus RX 350",
+    "podpis": ""
+   },
+   {
+    "file": "lexus-rx-350-2012-rear-camera-tailgate.webp",
+    "alt": "Задняя камера под хромированной накладкой багажника Lexus RX 350",
+    "podpis": ""
+   },
+   {
+    "file": "lexus-rx-350-2012-climate-menu-teyes.webp",
+    "alt": "Меню климата Lexus RX 350 на экране Teyes CC4 Pro",
+    "podpis": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+# Правила gitleaks по умолчанию + одно исключение: data-tilda-formskey – публичный атрибут форм в страницах, снятых с Tilda
+# (виден в HTML живого сайта, доступа ни к чему не даёт). Всё остальное проверяется как обычно.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Публичный атрибут форм Tilda в HTML страниц"
+regexTarget = "match"
+regexes = ['''^data-tilda-formskey="[0-9a-f]{32}"$''']

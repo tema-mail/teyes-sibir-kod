@@ -1,0 +1,37 @@
+{
+ "id": 414,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-bmw-x5-e70-2010",
+ "marka_slug": "bmw",
+ "marka": "BMW",
+ "model": "X5",
+ "god": "2010",
+ "hero": {
+  "foto": "bmw-x5-e70-2010-teyes-cc4-dashboard.webp",
+  "alt": "Широкий экран Teyes CC4 на верху панели BMW X5 E70 2010 года, ниже дефлекторы и климат"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "bmw-x5-e70-2010-teyes-cc4-dashboard.webp",
+    "alt": "Широкий экран Teyes CC4 на верху панели BMW X5 E70 2010 года, ниже дефлекторы и климат",
+    "podpis": ""
+   },
+   {
+    "file": "bmw-x5-e70-2010-teyes-cc4-screen-closeup.webp",
+    "alt": "Рабочий стол Teyes CC4 в BMW X5 E70 крупно: музыка, стрелка навигации, температура за бортом",
+    "podpis": ""
+   },
+   {
+    "file": "bmw-x5-e70-2010-climate-cd-console.webp",
+    "alt": "Консоль BMW X5 E70: заводской климат, щель для дисков и клавиши от 1 до 8",
+    "podpis": ""
+   },
+   {
+    "file": "bmw-x5-e70-2010-black-front.webp",
+    "alt": "Чёрный BMW X5 E70 2010 года в сервисе Teyes Sibir, номер закрыт",
+    "podpis": ""
+   }
+  ]
+ }
+}

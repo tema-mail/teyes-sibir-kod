@@ -1,0 +1,37 @@
+{
+ "id": 380,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4l-honda-freed-2011",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Freed",
+ "god": "2011",
+ "hero": {
+  "foto": "honda-freed-2011-teyes-cc4l-dashboard.webp",
+  "alt": "Салон Honda Freed 2011 с правым рулём: магнитола Teyes CC4L в серебристой рамке, кнопка аварийки под экраном, блок климата ниже"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-freed-2011-teyes-cc4l-dashboard.webp",
+    "alt": "Салон Honda Freed 2011 с правым рулём: магнитола Teyes CC4L в серебристой рамке, кнопка аварийки под экраном, блок климата ниже",
+    "podpis": ""
+   },
+   {
+    "file": "honda-freed-2011-dashboard-gathers-before.webp",
+    "alt": "Салон Honda Freed 2011 до работы: штатная магнитола Gathers в центре панели, кнопка аварийки над ней",
+    "podpis": ""
+   },
+   {
+    "file": "honda-freed-2011-gathers-head-unit-before.webp",
+    "alt": "Штатная магнитола Gathers в Honda Freed 2011 крупно: небольшой экран с рядом кнопок снизу и справа",
+    "podpis": ""
+   },
+   {
+    "file": "honda-freed-2011-teyes-cc4l-screen.webp",
+    "alt": "Экран Teyes CC4L в Honda Freed 2011 прямо: заставка TEYES, дефлекторы по бокам, аварийка на нижней кромке рамки",
+    "podpis": ""
+   }
+  ]
+ }
+}

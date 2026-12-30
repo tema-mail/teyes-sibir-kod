@@ -1,0 +1,37 @@
+{
+ "id": 385,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-pro-subaru-outback-2015",
+ "marka_slug": "subaru",
+ "marka": "Subaru",
+ "model": "Outback",
+ "god": "2015",
+ "hero": {
+  "foto": "subaru-outback-2015-teyes-cc4-pro-dashboard.webp",
+  "alt": "Teyes CC4 Pro в панели праворульного Subaru Outback 2015 года"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "subaru-outback-2015-teyes-cc4-pro-dashboard.webp",
+    "alt": "Teyes CC4 Pro в панели праворульного Subaru Outback 2015 года",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-outback-2015-carrozzeria-before.webp",
+    "alt": "Панель Subaru Outback до замены: магнитола Carrozzeria в широкой чёрной рамке",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-outback-2015-teyes-cc4-pro-center-console.webp",
+    "alt": "Панель Subaru Outback после замены: экран Teyes CC4 Pro над блоком климата",
+    "podpis": ""
+   },
+   {
+    "file": "subaru-outback-2015-dashboard-before.webp",
+    "alt": "Салон Subaru Outback 2015 с японской магнитолой до работы",
+    "podpis": ""
+   }
+  ]
+ }
+}

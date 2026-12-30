@@ -319,18 +319,6 @@
   ],
   "bez_ramki": false
  },
- "/store/catalog/honda/teyes-cc3l-honda-stepwgn-5-2015-2021": {
-  "put": "/store/catalog/honda/teyes-cc3l-honda-stepwgn-5-2015-2021",
-  "imya": "Штатная магнитола Teyes CC3L Honda Stepwgn 5 2015-2021",
-  "cena": 29200,
-  "ot": false,
-  "est": true,
-  "pam": "4/32 ГБ",
-  "foto": [
-   "https://teyes-sibir.ru/img/p/5c997bf9ed9f520b.webp"
-  ],
-  "bez_ramki": false
- },
  "/store/catalog/honda/teyes-cc3l-honda-stepwgn-6-2022": {
   "put": "/store/catalog/honda/teyes-cc3l-honda-stepwgn-6-2022",
   "imya": "Штатная магнитола Teyes CC3L Honda Stepwgn 6 2022",
@@ -352,18 +340,6 @@
   "pam": "4/32 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/fe23869a4ed77307.webp"
-  ],
-  "bez_ramki": false
- },
- "/store/catalog/honda/teyes-cc3l-honda-vezel-hr-v-2015-2017": {
-  "put": "/store/catalog/honda/teyes-cc3l-honda-vezel-hr-v-2015-2017",
-  "imya": "Штатная магнитола Teyes CC3L Honda Vezel HR - V 2015 - 2017",
-  "cena": 42350,
-  "ot": false,
-  "est": true,
-  "pam": "4/32 ГБ",
-  "foto": [
-   "https://teyes-sibir.ru/img/p/43be4c3a89ff8503.webp"
   ],
   "bez_ramki": false
  },
@@ -1914,18 +1890,6 @@
   "pam": "4/32 ГБ",
   "foto": [
    "https://teyes-sibir.ru/img/p/579a55ea25aff9ba.webp"
-  ],
-  "bez_ramki": false
- },
- "/store/catalog/toyota/teyes-cc3l-toyota-camry-8-xv70-2020-2023": {
-  "put": "/store/catalog/toyota/teyes-cc3l-toyota-camry-8-xv70-2020-2023",
-  "imya": "Штатная магнитола Teyes CC3L Toyota Camry 8 XV70 2020 - 2023",
-  "cena": 24800,
-  "ot": false,
-  "est": true,
-  "pam": "4/32 ГБ",
-  "foto": [
-   "https://teyes-sibir.ru/img/p/28ccb5320751b7cb.webp"
   ],
   "bez_ramki": false
  },

@@ -1,0 +1,133 @@
+{
+ "id": 1172,
+ "slug": "head-unit-honda-fit-1172",
+ "marka": "Honda",
+ "marka_slug": "honda",
+ "model": "Fit",
+ "kuzov": "GR",
+ "god": "с 2020",
+ "ustroystvo": "мультимедиа Teyes на Android",
+ "usluga": "multimedia",
+ "zapros": "андроид магнитола хонда фит",
+ "title": "Honda Fit GR: Teyes на Android вместо Eclipse, Новосибирск",
+ "description": "Honda Fit GR с правым рулём: японскую магнитолу Eclipse сменили на большой экран Teyes на Android. Фото до и после установки в Новосибирске.",
+ "h1": "Honda Fit GR (с 2020 года): Android-мультимедиа Teyes на месте японской магнитолы Eclipse – фото до и после",
+ "kroshka": "Android Teyes на Honda Fit GR",
+ "hero": {
+  "title": "Android Teyes на Honda Fit GR",
+  "text": "Honda Fit с правым рулём: вместо магнитолы Eclipse – большой экран Teyes.",
+  "foto": "honda-fit-teyes-screen-center-console.webp",
+  "alt": "Экран Teyes на Android в центральной консоли Honda Fit GR между дефлекторами"
+ },
+ "otvet": "В апреле 2026 года мастера TEYES Sibir в Новосибирске поставили на Honda Fit четвёртого поколения (кузов GR, выпуск с 2020 года) с правым рулём мультимедиа Teyes на Android. До установки в центре панели Honda Fit стояла японская магнитола Eclipse с небольшим экраном. Теперь на её месте, между центральными дефлекторами, – большой экран Teyes с рабочим столом Android: на фото открыты плеер, счётчик поездки и G-сенсор. Блок климата и кнопка аварийки под экраном Honda Fit остались на своих местах.",
+ "knopka": "Подобрать Teyes для Honda Fit",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Honda Fit GR", "small": "с 2020 года, правый руль"},
+  {"label": "Работа выполнена", "value": "апрель 2026"},
+  {"label": "Что поставили", "value": "Мультимедиа Teyes", "small": "на Android, вместо магнитолы Eclipse"},
+  {"label": "Фотографии", "value": "3 фото: до и после"}
+ ],
+ "zadacha": {
+  "h2": "Что стояло в Honda Fit GR до установки Teyes",
+  "text": [
+   "До установки в Honda Fit GR стояла японская магнитола Eclipse: небольшой экран в чёрной рамке в центре панели, над кнопкой аварийки, с японской наклейкой сверху. Владелец заказал замену на мультимедиа Teyes на Android – ниже, что получилось."
+  ]
+ },
+ "sdelali": {
+  "h2": "Как поменяли магнитолу Eclipse на Teyes в Honda Fit",
+  "shagi": [
+   {"title": "Сняли магнитолу Eclipse из центра панели Honda Fit", "text": "На фото «после» японской магнитолы Eclipse в машине уже нет."},
+   {"title": "Установили экран Teyes на её место", "text": "Экран Teyes стоит в центре панели Honda Fit, между дефлекторами и над кнопкой аварийки, и заметно больше прежнего экрана Eclipse."},
+   {"title": "Включили Teyes и показали рабочий стол Android", "text": "На фото экран Teyes работает: время, температура за бортом, напряжение бортовой сети, плеер и счётчик поездки."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что теперь на экране Teyes в Honda Fit",
+  "punkty": [
+   {"title": "Большой экран Teyes на Android", "text": "Стоит в центре панели Honda Fit GR, на месте японской магнитолы Eclipse."},
+   {"title": "Рабочий стол Teyes", "text": "На фото на экране Teyes – музыкальный плеер, счётчик поездки (время старта, километры, скорость, минуты в пути) и виджет G-сенсора."},
+   {"title": "Строка состояния", "text": "Сверху на экране Teyes видны время, температура за бортом, напряжение бортовой сети 12,5 В, значки Bluetooth и Wi-Fi."},
+   {"title": "Климат и кнопки Honda Fit на месте", "text": "Три ручки климата, кнопка аварийки и USB под экраном на фото «до» и «после» одинаковые."}
+  ],
+  "most": "Как Honda Fit выглядел до и после – на фото."
+ },
+ "foto": {
+  "h2": "Фото Honda Fit GR до и после установки Teyes",
+  "kadry": [
+   {"file": "honda-fit-eclipse-stock-head-unit-before.webp", "alt": "Японская магнитола Eclipse в центре панели Honda Fit GR до установки Teyes", "podpis": "До установки: в центре панели Honda Fit стоит магнитола Eclipse с небольшим экраном.", "wide": true},
+   {"file": "honda-fit-teyes-screen-dashboard.webp", "alt": "Панель Honda Fit GR с правым рулём и экраном Teyes на Android, вид от водительской двери", "podpis": "После: большой экран Teyes стоит на месте Eclipse, руль закрыт чехлом TEYES Sibir."},
+   {"file": "honda-fit-teyes-screen-center-console.webp", "alt": "Экран Teyes с плеером и G-сенсором над блоком климата Honda Fit GR", "podpis": "Экран Teyes крупно: рабочий стол Android, под ним блок климата Honda Fit без изменений.", "tall": true}
+  ],
+  "most": "Перед заказом такой замены на свой Fit полезно знать про поколение и штатную магнитолу."
+ },
+ "vazhno": {
+  "h2": "Что знать про Android-магнитолу на Honda Fit GR",
+  "toc": "Поколение и магнитола",
+  "text": [
+   "Honda Fit выпускают в нескольких поколениях, и панель у них разная. На этой машине – Honda Fit четвёртого поколения (GR, с 2020 года): дефлекторы и экран стоят одной полосой в центре панели, под ними кнопка аварийки и три круглые ручки климата. Комплект Teyes подбирают под панель конкретного поколения, поэтому сначала мастер определяет кузов – в [каталоге Teyes для Honda](https://teyes-sibir.ru/store/catalog/honda) рамки идут по поколениям.",
+   "В Honda Fit из Японии часто стоит не заводская, а японская магнитола, как Eclipse на этой машине. Для подбора Teyes на Honda Fit пришлите фото центральной панели целиком, фото экрана штатной магнитолы и год выпуска – этого хватит, чтобы назвать комплект.",
+   "Другая работа на этой модели – [Teyes CC3 2K на Honda Fit](https://teyes-sibir.ru/work/honda/ustanovka-teyes-cc3-2k-honda-fit-novosibirsk)."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы об Android-магнитоле на Honda Fit",
+  "voprosy": [
+   {"q": "Можно ли поставить андроид-магнитолу на Honda Fit вместо японской Eclipse?", "a": "Да. На этой Honda Fit GR с правым рулём мастера TEYES Sibir сняли магнитолу Eclipse и поставили на её место большой экран Teyes на Android. Экран стоит в центре панели, между дефлекторами."},
+   {"q": "Останется ли климат на месте после установки Teyes на Honda Fit?", "a": "На этой Honda Fit GR – да: три ручки климата, кнопка аварийки и USB под экраном на фото до и после одинаковые. Что останется на вашей машине, мастер скажет при подборе комплекта."},
+   {"q": "Что прислать для подбора Teyes на Honda Fit?", "a": "Фото центральной панели Honda Fit целиком, фото экрана штатной магнитолы и год выпуска. По ним мастер определит поколение Fit и подберёт комплект Teyes."},
+   {"q": "Сколько стоит установка андроид-магнитолы на Honda Fit?", "a": "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену комплекта Teyes для Honda Fit назовёт менеджер. Цена на 17.11.2026."}
+  ]
+ },
+ "final": {
+  "h3": "Подберём Teyes для вашей Honda Fit",
+  "text": "Пришлите фото центральной панели Honda Fit и экрана штатной магнитолы. Мастер определит поколение, назовёт комплект Teyes и цену установки.",
+  "knopka": "Узнать цену для своего Fit"
+ },
+ "rail": {
+  "h3": "Подберём Teyes для Honda Fit",
+  "text": "Пришлите фото центральной панели и штатной магнитолы.",
+  "checks": ["Определим поколение Fit", "Назовём комплект Teyes", "Назовём цену установки"]
+ },
+ "ssylki_h2": "Каталог и работы по Honda Fit",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/store/catalog/honda", "text": "Магнитолы Teyes для Honda", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/honda", "text": "Замена мультимедиа Honda", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/work/honda/ustanovka-teyes-cc3-2k-honda-fit-novosibirsk", "text": "Работа: Teyes CC3 2K на Honda Fit", "tip": "keys"},
+  {"href": "https://teyes-sibir.ru/work/honda/teyes-cc4-honda-fit-2012", "text": "Работа: Teyes CC4 на Honda Fit 2012", "tip": "sosed", "keys": 302},
+  {"href": "https://teyes-sibir.ru/work/honda/head-unit-honda-fit-1257", "text": "Работа: магнитола на Honda Fit", "tip": "sosed", "keys": 1257},
+  {"href": "https://teyes-sibir.ru/work/honda", "text": "Все работы по Honda", "tip": "marka"}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "02",
+  "konec": "06",
+  "model_vin": "ваш Fit",
+  "model_pred": "вашем Fit",
+  "short": "Fit",
+  "model_page": {"href": "https://teyes-sibir.ru/multimedia_teyes/honda", "text": "замена мультимедиа Honda"}
+ },
+ "ld": {
+  "service_name": "Установка Android-магнитолы Teyes на Honda Fit",
+  "service_type": "Установка мультимедиа Teyes",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "Записи мастера нет – подтвердить у мастера, что поставили (модель устройства Teyes и размер экрана) и что ещё делали.",
+  "Год/кузов определён по фото: Honda Fit 4-го поколения (GR, с 2020 года) – по панели с экраном и дефлекторами одной полосой, кнопке аварийки под экраном и трём круглым ручкам климата.",
+  "Месяц работы – апрель 2026 по дате альбома, а файлы фото названы 19.07.2026: какая дата верная?",
+  "От верха экрана Teyes к лобовому стеклу идёт серый провод (на экране есть кнопка DVR) – ставили ли видеорегистратор или GPS-антенну? В тексте про это нет.",
+  "Камера заднего вида, кнопки руля и микрофон на фото не видны – в тексте про них нет; если делали, дописать."
+ ],
+ "foto_otchet": [
+  {"src": "photo_2026-07-19_15.26.47.jpg", "vzyat": true, "nomer": "zakryt", "lica": false, "chto": "до: магнитола Eclipse в центре панели; номер машины за стеклом закрыт по табличке; рамка детектора на экране Eclipse – не номер; в кадре колени и обувь человека, лица нет"},
+  {"src": "photo_2026-07-19_15.26.49.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "после: панель с экраном Teyes от водительской двери; рамка детектора – экран Teyes, не номер; баннер TEYES SIBIR на стене цеха"},
+  {"src": "photo_2026-07-19_15.26.53.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "после: экран Teyes крупно над блоком климата, для первого экрана; рамка детектора – экран, не номер; слева в кадре нога в брюках, лица нет"}
+ ]
+}

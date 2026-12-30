@@ -1,0 +1,37 @@
+{
+ "id": 410,
+ "sobral": "novye.py",
+ "slug": "starline-nissan-x-trail-2019",
+ "marka_slug": "nissan",
+ "marka": "Nissan",
+ "model": "X-Trail",
+ "god": "2019",
+ "hero": {
+  "foto": "nissan-x-trail-2019-starline-s97-front.webp",
+  "alt": "Белый Nissan X-Trail в сервисе, под стеклом коробка StarLine S97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "nissan-x-trail-2019-starline-s97-front.webp",
+    "alt": "Белый Nissan X-Trail в сервисе, под стеклом коробка StarLine S97",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-x-trail-2019-starline-s97-box.webp",
+    "alt": "Комплект StarLine S97 на капоте Nissan X-Trail у водительской стойки",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-x-trail-2019-starline-s97-box-closeup.webp",
+    "alt": "Коробка StarLine S97 крупно у лобового стекла белого Nissan X-Trail",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-x-trail-2019-headlight.webp",
+    "alt": "Фара и передний бампер белого Nissan X-Trail",
+    "podpis": ""
+   }
+  ]
+ }
+}

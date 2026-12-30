@@ -1,0 +1,37 @@
+{
+ "id": 384,
+ "sobral": "novye.py",
+ "slug": "starline-toyota-avalon-2023",
+ "marka_slug": "toyota",
+ "marka": "Toyota",
+ "model": "Avalon",
+ "god": "2023",
+ "hero": {
+  "foto": "toyota-avalon-2023-starline-s97-front.webp",
+  "alt": "Чёрный Toyota Avalon 2023 года в сервисе, под стеклом коробка StarLine S97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "toyota-avalon-2023-starline-s97-front.webp",
+    "alt": "Чёрный Toyota Avalon 2023 года в сервисе, под стеклом коробка StarLine S97",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-avalon-2023-starline-s97-windshield.webp",
+    "alt": "Toyota Avalon с комплектом StarLine S97 на капоте у стекла",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-avalon-2023-starline-s97-box.webp",
+    "alt": "Коробка StarLine S97 с меткой и приложением на Toyota Avalon",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-avalon-2023-hybrid-emblem-grille.webp",
+    "alt": "Решётка Toyota Avalon 2023 года с синей гибридной эмблемой",
+    "podpis": ""
+   }
+  ]
+ }
+}

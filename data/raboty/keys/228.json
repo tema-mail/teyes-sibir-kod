@@ -1,0 +1,141 @@
+{
+ "id": 228,
+ "slug": "teyes-cc4-suzuki-solio-rear-camera",
+ "marka": "Suzuki",
+ "marka_slug": "suzuki",
+ "model": "Solio",
+ "kuzov": "",
+ "god": "",
+ "ustroystvo": "Teyes CC4",
+ "usluga": "multimedia",
+ "zapros": "магнитола сузуки солио",
+ "title": "Магнитола Teyes CC4 на Suzuki Solio в Новосибирске",
+ "description": "Suzuki Solio с правым рулём: вместо магнитолы Kenwood поставили Teyes CC4 и камеру заднего вида. На фото – экран в штатной рамке и картинка камеры.",
+ "h1": "Suzuki Solio с правым рулём: Teyes CC4 вместо магнитолы Kenwood и камера заднего вида",
+ "kroshka": "Teyes CC4 на Suzuki Solio",
+ "hero": {
+  "title": "Teyes CC4 на Suzuki Solio",
+  "text": "Suzuki Solio, магнитола Teyes CC4 и камера заднего вида.",
+  "foto": "suzuki-solio-teyes-cc4-salon.webp",
+  "alt": "Салон Suzuki Solio с правым рулём и экраном Teyes CC4 в центре панели"
+ },
+ "otvet": "В июне 2026 года мастера TEYES Sibir в Новосибирске поставили на Suzuki Solio с правым рулём магнитолу Teyes CC4 и камеру заднего вида. До установки в машине стояла японская магнитола Kenwood с меню на японском. Теперь в той же рамке посреди панели – экран Teyes CC4 с рабочим столом на русском: радио, компас и кнопка навигации. При включении задней передачи на экран Teyes CC4 выходит картинка камеры с цветными линиями разметки. Блок климата под экраном остался на месте – это видно на фото.",
+ "knopka": "Подобрать Teyes для Solio",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Suzuki Solio", "small": "правый руль"},
+  {"label": "Работа выполнена", "value": "июнь 2026 г."},
+  {"label": "Что поставили", "value": "Teyes CC4", "small": "и камеру заднего вида"},
+  {"label": "Фотографии", "value": "5 фото работы"}
+ ],
+ "zadacha": {
+  "h2": "Что заказали на Suzuki Solio",
+  "text": [
+   "На Suzuki Solio заказали две работы: поставить магнитолу Teyes CC4 и камеру заднего вида. До установки в центре панели Suzuki Solio стояла магнитола Kenwood с японским меню – на фото ниже она с заставкой Suzuki и надписью на японском."
+  ]
+ },
+ "sdelali": {
+  "h2": "Как ставили Teyes CC4 и камеру на Suzuki Solio",
+  "shagi": [
+   {"title": "Сняли магнитолу Kenwood и поставили Teyes CC4", "text": "Экран Teyes CC4 стоит на месте Kenwood посреди панели Suzuki Solio, рядом с кнопкой аварийки."},
+   {"title": "Поставили камеру заднего вида", "text": "Её картинка выходит на экран Teyes CC4 при включении задней передачи – на фото приборка показывает R."},
+   {"title": "Включили рабочий стол Teyes на русском", "text": "На фото на экране Teyes CC4 – радио 89.1 FM, скорость, компас, высота и кнопка «Открыть навигацию»."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что теперь есть в Suzuki Solio",
+  "punkty": [
+   {"title": "Экран Teyes CC4 вместо Kenwood", "text": "В штатной рамке Suzuki Solio, с меню на русском вместо японского."},
+   {"title": "Радио и компас на рабочем столе", "text": "Частота 89.1 FM, компас, высота и координаты – на главном экране [Teyes CC4](https://teyes-sibir.ru/store/catalog/suzuki)."},
+   {"title": "Картинка задней камеры", "text": "С цветными линиями разметки, на весь экран Teyes CC4."},
+   {"title": "Климат на своём месте", "text": "Блок климата Suzuki Solio под экраном – тот же, что был с Kenwood."}
+  ],
+  "most": "Как Suzuki Solio выглядел до и после установки – на фото."
+ },
+ "foto": {
+  "h2": "Фото установки Teyes CC4 на Suzuki Solio",
+  "kadry": [
+   {"file": "suzuki-solio-teyes-cc4-salon.webp", "alt": "Teyes CC4 в центре панели Suzuki Solio с правым рулём, рабочий стол на русском", "podpis": "Вид с места водителя: экран Teyes CC4 посреди панели, на нём радио, компас и кнопка навигации.", "wide": true},
+   {"file": "suzuki-solio-teyes-cc4-rear-camera-view.webp", "alt": "Картинка камеры заднего вида Suzuki Solio на экране Teyes CC4", "podpis": "Включена задняя передача: на экране Teyes CC4 картинка камеры с цветными линиями разметки."},
+   {"file": "suzuki-solio-teyes-cc4-dashboard-side.webp", "alt": "Экран Teyes CC4 в штатной рамке Suzuki Solio, вид сбоку", "podpis": "Teyes CC4 сбоку: экран стоит в рамке панели, справа кнопка аварийки и дефлектор."},
+   {"file": "suzuki-solio-kenwood-before.webp", "alt": "Магнитола Kenwood с японским меню в Suzuki Solio до установки Teyes", "podpis": "До установки: в Suzuki Solio стоит магнитола Kenwood с заставкой Suzuki и надписью на японском."},
+   {"file": "suzuki-solio-teyes-sibir-workshop.webp", "alt": "Бордовый Suzuki Solio в установочном центре TEYES Sibir в Новосибирске", "podpis": "Бордовый Suzuki Solio в цехе TEYES Sibir на Сухарной."}
+  ],
+  "most": "Перед заказом магнитолы на свой Solio полезно знать про рамку и поколение."
+ },
+ "vazhno": {
+  "h2": "Что знать про магнитолу на Suzuki Solio перед заказом",
+  "toc": "Рамка и руль",
+  "text": [
+   "Suzuki Solio на этих фото – с правым рулём, приборкой над рулём и вертикальным экраном посреди панели. В этой рамке до нас стояла японская магнитола Kenwood, теперь – экран Teyes CC4. Рамку и комплект Teyes для Suzuki Solio подбирают по поколению машины, поэтому мастеру нужен год выпуска.",
+   "Для подбора пришлите фото центральной панели Suzuki Solio с включённой магнитолой и год выпуска из ПТС. По фото видно, какая рамка стоит и что за магнитола в ней сейчас. Варианты для этой модели – на странице [мультимедиа Teyes для Suzuki Solio](https://teyes-sibir.ru/multimedia_teyes/suzuki/solio).",
+   "Если нужна и камера заднего вида, скажите об этом сразу: в этой работе на Suzuki Solio камеру поставили вместе с Teyes CC4, и её картинка выходит на тот же экран."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы о магнитоле Teyes на Suzuki Solio",
+  "voprosy": [
+   {"q": "Можно ли поставить Teyes CC4 на Suzuki Solio с правым рулём?", "a": "Да. На этом Suzuki Solio с правым рулём мастера TEYES Sibir поставили Teyes CC4 на место японской магнитолы Kenwood. Экран стоит в рамке посреди панели, блок климата под ним остался на месте."},
+   {"q": "Можно ли поставить камеру заднего вида на Suzuki Solio вместе с Teyes?", "a": "Да. В этой работе камеру заднего вида поставили вместе с Teyes CC4: при задней передаче её картинка с линиями разметки выходит на экран магнитолы."},
+   {"q": "Сколько стоит установка магнитолы и камеры на Suzuki Solio?", "a": "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes), установка камеры заднего вида – [от 4 500 ₽](https://teyes-sibir.ru/services/camera360). Цену комплекта Teyes CC4 для Suzuki Solio назовёт менеджер. Цена на 17.11.2026."},
+   {"q": "Что прислать, чтобы подобрать Teyes на Suzuki Solio?", "a": "Пришлите год выпуска и фото центральной панели Suzuki Solio с включённой магнитолой. По ним мастер подберёт рамку и комплект Teyes."}
+  ]
+ },
+ "final": {
+  "h3": "Подберём Teyes для вашего Suzuki Solio",
+  "text": "Пришлите год выпуска и фото центральной панели Suzuki Solio. Мастер подберёт рамку и комплект Teyes, назовёт цену установки магнитолы и камеры заднего вида.",
+  "knopka": "Узнать цену для своего Solio"
+ },
+ "rail": {
+  "h3": "Подберём Teyes для Suzuki Solio",
+  "text": "Пришлите год выпуска и фото центральной панели.",
+  "checks": ["Подберём рамку", "Назовём комплект", "Назовём цену установки"]
+ },
+ "ssylki_h2": "Каталог и работы по Suzuki",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/suzuki/solio", "text": "Мультимедиа Teyes для Suzuki Solio", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/store/catalog/suzuki", "text": "Магнитолы Teyes для Suzuki", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/services/camera360", "text": "Камеры и круговой обзор 360°", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/work/suzuki/head-unit-suzuki-sx4-rear-camera", "text": "Работа: магнитола и камера на Suzuki SX4", "tip": "sosed", "keys": 1271},
+  {"href": "https://teyes-sibir.ru/work/suzuki/teyes-cc4-suzuki-jimny-2024-rear-camera-side-camera-dashcam", "text": "Работа: Teyes CC4 на Suzuki Jimny 2024", "tip": "sosed", "keys": 312},
+  {"href": "https://teyes-sibir.ru/work/suzuki", "text": "Все работы по Suzuki", "tip": "marka"}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "02",
+  "konec": "06",
+  "model_vin": "ваш Solio",
+  "model_pred": "вашем Solio",
+  "short": "Solio",
+  "model_page": {"href": "https://teyes-sibir.ru/multimedia_teyes/suzuki", "text": "замена мультимедиа Suzuki"}
+ },
+ "ld": {
+  "service_name": "Установка магнитолы Teyes CC4 и камеры заднего вида на Suzuki Solio",
+  "service_type": "Установка мультимедиа Teyes",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"},
+  {"chto": "Установка камеры заднего вида", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/camera360", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "Года и кузова нет в записи. По фото (приборка в козырьке над рулём, крупная хромированная решётка) похоже на Solio четвёртого поколения с 2020 года – в текст не вынесено, подтвердить и при желании дописать.",
+  "Прежняя магнитола Kenwood видна на кадрах «до» – её сняли мы и отдали владельцу? В тексте сказано только «стояла Kenwood», про судьбу не пишем.",
+  "На кадре сбоку у рулевой колонки виден провод с маленьким выносным микрофоном – в записи микрофона нет, в текст не вынесен. Ставили ли микрофон?",
+  "Кадр камеры на двери багажника не взят: номер занимает почти полкадра, закрыть его табличкой нельзя без серого пятна на половину фото. Место камеры (над номером, под хромированной накладкой) в текст не вынесено.",
+  "Сохранились ли кнопки руля и штатный звук – ни в записи, ни на фото нет, в тексте не упомянуты.",
+  "Дата работы – только месяц (06.26), полной даты в записи нет."
+ ],
+ "foto_otchet": [
+  {"src": "photo_2026-07-19_16.15.14.jpg", "vzyat": false, "nomer": "zakryt", "lica": false, "chto": "камера заднего вида над задним номером крупно; номер занимает ~40 % кадра, скрипт отказал закрывать (рамка слишком большая) – кадр не взят"},
+  {"src": "photo_2026-07-19_16.15.16.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "экран Teyes CC4 сбоку в рамке; рамка детектора – экран магнитолы, номера нет (--ne-nomer)"},
+  {"src": "photo_2026-07-19_16.15.54.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "вид с места водителя, рабочий стол Teyes – кадр первого экрана"},
+  {"src": "photo_2026-07-19_16.15.55.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "картинка задней камеры на экране; на экране машина сбоку, номера не видно"},
+  {"src": "photo_2026-07-19_16.15.57.jpg", "vzyat": false, "nomer": "net", "lica": false, "chto": "до установки, Kenwood с Bluetooth Audio – дубль ракурса 16.15.58; рамка детектора – экран магнитолы"},
+  {"src": "photo_2026-07-19_16.15.58.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "до установки, Kenwood с заставкой Suzuki; рамка детектора – экран магнитолы, номера нет (--ne-nomer)"},
+  {"src": "photo_2026-07-19_16.16.02.jpg", "vzyat": true, "nomer": "zakryt", "lica": false, "chto": "бордовый Solio в цехе, передний номер под углом закрыт по 8 точкам"}
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": 402,
+ "sobral": "novye.py",
+ "slug": "toyota-raum-2010-rear-camera",
+ "marka_slug": "toyota",
+ "marka": "Toyota",
+ "model": "Raum",
+ "god": "2010",
+ "hero": {
+  "foto": "toyota-raum-rear-camera-picture-teyes-cc4.webp",
+  "alt": "Картинка камеры заднего вида с жёлтыми линиями на экране Toyota Raum"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "toyota-raum-rear-camera-picture-teyes-cc4.webp",
+    "alt": "Картинка камеры заднего вида с жёлтыми линиями на экране Toyota Raum",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-raum-rear-camera-chrome-trim.webp",
+    "alt": "Камера заднего вида под хромированной накладкой двери багажника Toyota Raum",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-raum-shifter-reverse.webp",
+    "alt": "Рычаг коробки Toyota Raum в положении R, на экране виден край разметки",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-raum-2010-silver-sliding-doors.webp",
+    "alt": "Серебристый Toyota Raum 2010 года с открытыми дверями в цехе",
+    "podpis": ""
+   }
+  ]
+ }
+}

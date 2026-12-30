@@ -1,0 +1,37 @@
+{
+ "id": 399,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4l-nissan-pathfinder-2008-rear-camera-dashcam",
+ "marka_slug": "nissan",
+ "marka": "Nissan",
+ "model": "Pathfinder",
+ "god": "2008",
+ "hero": {
+  "foto": "nissan-pathfinder-2008-teyes-cc4l-console.webp",
+  "alt": "Teyes CC4L с картой города наверху консоли Nissan Pathfinder 2008 года, ниже климат и кнопки"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "nissan-pathfinder-2008-teyes-cc4l-console.webp",
+    "alt": "Teyes CC4L с картой города наверху консоли Nissan Pathfinder 2008 года, ниже климат и кнопки",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-pathfinder-2008-rear-camera-above-plate.webp",
+    "alt": "Камера заднего вида под накладкой над номером Nissan Pathfinder 2008 года",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-pathfinder-2008-teyes-map-closeup.webp",
+    "alt": "Карта и часы на экране Teyes CC4L в Nissan Pathfinder крупным планом",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-pathfinder-2008-front-grille.webp",
+    "alt": "Решётка и фары Nissan Pathfinder 2008 года в мастерской Teyes Sibir",
+    "podpis": ""
+   }
+  ]
+ }
+}

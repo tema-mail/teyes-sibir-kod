@@ -78,7 +78,7 @@ const ld = [
 
     <section id="choose" class="wrap">
       <h2>Какую магнитолу Teyes выбрать</h2>
-      <p class="srs__lead">Серии идут от доступной к старшей. Цена – за комплект с рамкой под машину, точная зависит от марки и года.</p>
+      <p class="srs__lead">Серии идут от доступной к старшей. Цена – за комплект с рамкой под машину, точная зависит от марки и года. Отдельно – <a href={u('/store/catalog_teyes/teyes-cc3/')}>какие магнитолы Teyes CC3 есть в продаже</a>.</p>
       <ul class="picks">
         {PICKS.map((p) => { const m = card(p.model), l = logo(p.model); return (
           <li id={slug(p.model)}>
@@ -89,7 +89,7 @@ const ld = [
             <a class="picks__go" href={u(m.href)}>О магнитоле Teyes {p.model}</a>
           </li>); })}
       </ul>
-      <div class="srs__cta"><p>Не каждая серия встаёт в каждую машину. Напишите марку, модель и год – покажем, что подходит именно вам.</p><a class="btn btn--accent" href={u('/store/by-car/')}>Подобрать по машине</a></div>
+      <div class="srs__cta"><p>Не каждая серия встаёт в каждую машину. Напишите марку, модель и год – покажем, что подходит именно вам.</p><a class="btn btn--accent" href={u('/contacts/')} data-lead>Подобрать под мою машину</a></div>
     </section>
 
     <section id="pairs" class="wrap">

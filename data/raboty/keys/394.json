@@ -1,0 +1,42 @@
+{
+ "id": 394,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4l-honda-crosstour-2011-front-camera",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Crosstour",
+ "god": "2011",
+ "hero": {
+  "foto": "honda-crosstour-teyes-cc4l-above-factory-radio.webp",
+  "alt": "Teyes CC4L над дефлекторами Honda Crosstour, ниже осталась заводская магнитола с CD-чейнджером"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-crosstour-teyes-cc4l-above-factory-radio.webp",
+    "alt": "Teyes CC4L над дефлекторами Honda Crosstour, ниже осталась заводская магнитола с CD-чейнджером",
+    "podpis": ""
+   },
+   {
+    "file": "honda-crosstour-teyes-cc4l-screen.webp",
+    "alt": "Рабочий стол Teyes CC4L в Honda Crosstour: скорость, плеер, компас и навигация",
+    "podpis": ""
+   },
+   {
+    "file": "honda-crosstour-factory-radio-buttons.webp",
+    "alt": "Кнопки заводской магнитолы и климата Honda Crosstour, на синем дисплее надпись AUX",
+    "podpis": ""
+   },
+   {
+    "file": "honda-crosstour-front-camera-grille.webp",
+    "alt": "Передняя камера под эмблемой Honda в решётке радиатора Crosstour",
+    "podpis": ""
+   },
+   {
+    "file": "honda-crosstour-2011-white-front.webp",
+    "alt": "Белый Honda Crosstour 2011 года спереди в цехе",
+    "podpis": ""
+   }
+  ]
+ }
+}

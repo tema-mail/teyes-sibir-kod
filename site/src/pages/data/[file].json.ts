@@ -4,8 +4,10 @@ import { PRODUCTS, toCard } from '../../lib/catalog';
 import { fitsOf, type CarBrand } from '../../lib/cars';
 import { isGoods, isKit } from '../../lib/sections';
 import cars from '../../data/cars.json';
+import { POISK } from '../../lib/flags';
 
 const BRANDS = cars as unknown as CarBrand[];
+export const getStaticPaths = () => (POISK ? [{ params: { file: 'catalog' } }] : []);
 export const GET = () => {
   const items = PRODUCTS.map((p) => {
     const c = toCard(p);

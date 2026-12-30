@@ -1,0 +1,37 @@
+{
+ "id": 398,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4l-honda-vezel-dashcam",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Vezel",
+ "god": "2020",
+ "hero": {
+  "foto": "honda-vezel-second-generation-teyes-cc4l-screen.webp",
+  "alt": "Экран Teyes CC4L в панели Honda Vezel второго поколения: заставка с внедорожником, аварийка и три ручки климата ниже"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-vezel-second-generation-teyes-cc4l-screen.webp",
+    "alt": "Экран Teyes CC4L в панели Honda Vezel второго поколения: заставка с внедорожником, аварийка и три ручки климата ниже",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-second-generation-dashcam-windshield.webp",
+    "alt": "Видеорегистратор на лобовом стекле Honda Vezel за салонным зеркалом, внизу виден край экрана Teyes",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-second-generation-overhead-console-microphone.webp",
+    "alt": "Потолочная консоль Honda Vezel с решёткой штатного микрофона, кнопкой SOS и плафонами",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-second-generation-front-view.webp",
+    "alt": "Чёрный Honda Vezel второго поколения спереди в цехе Teyes Sibir",
+    "podpis": ""
+   }
+  ]
+ }
+}

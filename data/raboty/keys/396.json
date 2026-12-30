@@ -1,0 +1,42 @@
+{
+ "id": 396,
+ "sobral": "novye.py",
+ "slug": "nissan-x-trail-dashcam",
+ "marka_slug": "nissan",
+ "marka": "Nissan",
+ "model": "X-Trail",
+ "god": "",
+ "hero": {
+  "foto": "nissan-x-trail-dashcam-windshield-view.webp",
+  "alt": "Видеорегистратор за зеркалом на лобовом стекле Nissan X-Trail, вид с места пассажира"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "nissan-x-trail-dashcam-windshield-view.webp",
+    "alt": "Видеорегистратор за зеркалом на лобовом стекле Nissan X-Trail, вид с места пассажира",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-x-trail-dashcam-closeup.webp",
+    "alt": "Чёрный корпус видеорегистратора за зеркалом Nissan X-Trail крупным планом",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-x-trail-dashcam-cable-headliner.webp",
+    "alt": "Провод видеорегистратора уходит вверх под обшивку потолка Nissan X-Trail",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-x-trail-front-closeup.webp",
+    "alt": "Белый Nissan X-Trail с включёнными фарами заезжает в сервис Teyes Sibir",
+    "podpis": ""
+   },
+   {
+    "file": "nissan-x-trail-white-teyes-sibir-workshop.webp",
+    "alt": "Белый Nissan X-Trail в цехе Teyes Sibir в Новосибирске после установки видеорегистратора",
+    "podpis": ""
+   }
+  ]
+ }
+}

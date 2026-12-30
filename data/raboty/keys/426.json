@@ -1,0 +1,62 @@
+{
+ "id": 426,
+ "sobral": "novye.py",
+ "slug": "hyundai-tucson-2005-speakers-soundproofing",
+ "marka_slug": "hyundai",
+ "marka": "Hyundai",
+ "model": "Tucson",
+ "god": "2005",
+ "hero": {
+  "foto": "hyundai-tucson-2005-door-new-speaker.webp",
+  "alt": "Новый динамик в передней двери Hyundai Tucson 2005 поверх шумоизоляции"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "hyundai-tucson-2005-door-new-speaker.webp",
+    "alt": "Новый динамик в передней двери Hyundai Tucson 2005 поверх шумоизоляции",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-door-before-old-speaker.webp",
+    "alt": "Передняя дверь Hyundai Tucson 2005 без обшивки: порванная плёнка и старый динамик",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-door-inner-metal-insulated.webp",
+    "alt": "Слой Шумoff Комфорт на внутренней стороне двери Hyundai Tucson 2005",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-door-outer-layer-foil.webp",
+    "alt": "Передняя дверь Hyundai Tucson 2005, закрытая вторым слоем шумоизоляции",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-second-door-inner-layer.webp",
+    "alt": "Вторая передняя дверь Hyundai Tucson 2005 с шумоизоляцией внутри",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-second-door-sealed.webp",
+    "alt": "Вторая передняя дверь Hyundai Tucson 2005 с закрытыми отверстиями",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-teyes-dashcam-windshield.webp",
+    "alt": "Видеорегистратор Teyes на лобовом стекле Hyundai Tucson 2005",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-dashcam-behind-mirror.webp",
+    "alt": "Видеорегистратор за зеркалом Hyundai Tucson 2005, вид сбоку",
+    "podpis": ""
+   },
+   {
+    "file": "hyundai-tucson-2005-rear-camera-tailgate.webp",
+    "alt": "Камера заднего вида под накладкой багажника Hyundai Tucson 2005",
+    "podpis": ""
+   }
+  ]
+ }
+}

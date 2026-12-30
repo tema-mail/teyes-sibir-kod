@@ -3,21 +3,24 @@
 // ответы на запросы живут в адресе после «?», canonical у всех один. Под спрос по моделям – страницы /services/installation_teyes/.
 // Вид (Артём 30.12.2026, «красивее и ровнее»): тёмный первый экран с поиском, на него наезжает карточка марок,
 // ниже – серии, что мы делаем сами, аксессуары. При запросе всё, кроме ответа, убирается (стили – bycar.css).
-import Base from '../../layouts/Base.astro';
-import ByCar from '../../islands/ByCar';
-import cars from '../../data/cars.json';
-import marks from '../../data/brand-logos.json';
-import logos from '../../data/series-logos.json';
-import products from '../../data/products.json';
-import { MODELS } from '../../data/series-table';
-import { PICKS } from '../../data/series-guide';
-import { priceOf } from '../../lib/series';
-import { ACCESSORY_GROUPS } from '../../lib/accessories';
-import { API_MODE, PROGRAM, lkUrl, pts } from '../../lib/lk/loyalty';
-import { img } from '../../lib/catalog';
-import { u, rub, SITE } from '../../lib/site';
-import '../../styles/shop.css';
-import '../../styles/bycar.css';
+import Base from '../../../layouts/Base.astro';
+import ByCar from '../../../islands/ByCar';
+import cars from '../../../data/cars.json';
+import marks from '../../../data/brand-logos.json';
+import logos from '../../../data/series-logos.json';
+import products from '../../../data/products.json';
+import { MODELS } from '../../../data/series-table';
+import { PICKS } from '../../../data/series-guide';
+import { priceOf } from '../../../lib/series';
+import { ACCESSORY_GROUPS } from '../../../lib/accessories';
+import { POISK } from '../../../lib/flags';
+import { API_MODE, PROGRAM, lkUrl, pts } from '../../../lib/lk/loyalty';
+import { img } from '../../../lib/catalog';
+import { u, rub, SITE } from '../../../lib/site';
+import '../../../styles/shop.css';
+import '../../../styles/bycar.css';
+// страницы нет в сборке без PUBLIC_POISK (lib/flags.ts)
+export const getStaticPaths = () => (POISK ? [{ params: { all: undefined } }] : []);
 const brands = (cars as { name: string; section: string; page: string }[]).filter((b) => b.section && b.page);
 const all = products as any[];
 const logo = (name: string) => (logos as Record<string, { viewBox: string; w: number; h: number; d: string }>)[name];

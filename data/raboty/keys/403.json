@@ -1,0 +1,37 @@
+{
+ "id": 403,
+ "sobral": "novye.py",
+ "slug": "teyes-cc4-toyota-raum-2010-dashcam",
+ "marka_slug": "toyota",
+ "marka": "Toyota",
+ "model": "Raum",
+ "god": "2010",
+ "hero": {
+  "foto": "toyota-raum-teyes-cc4-home-screen.webp",
+  "alt": "Рабочий стол Teyes CC4 в панели Toyota Raum под полукруглым щитком приборов"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "toyota-raum-teyes-cc4-home-screen.webp",
+    "alt": "Рабочий стол Teyes CC4 в панели Toyota Raum под полукруглым щитком приборов",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-raum-japanese-head-unit-before.webp",
+    "alt": "Бежевый салон Toyota Raum с японской магнитолой до замены",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-raum-teyes-cc4-screen-off.webp",
+    "alt": "Выключенный экран Teyes CC4 в Toyota Raum: рамка в цвет панели, ниже климат и вставка под дерево",
+    "podpis": ""
+   },
+   {
+    "file": "toyota-raum-silver-front-crop.webp",
+    "alt": "Серебристый Toyota Raum 2010 года спереди",
+    "podpis": ""
+   }
+  ]
+ }
+}

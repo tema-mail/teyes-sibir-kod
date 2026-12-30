@@ -1,0 +1,32 @@
+{
+ "id": 373,
+ "sobral": "novye.py",
+ "slug": "starline-mazda-cx-5-2025",
+ "marka_slug": "mazda",
+ "marka": "Mazda",
+ "model": "CX-5",
+ "god": "2025",
+ "hero": {
+  "foto": "mazda-cx-5-2025-starline-e97-front.webp",
+  "alt": "Красная Mazda CX-5 2025 года в сервисе, под стеклом коробка StarLine E97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "mazda-cx-5-2025-starline-e97-front.webp",
+    "alt": "Красная Mazda CX-5 2025 года в сервисе, под стеклом коробка StarLine E97",
+    "podpis": ""
+   },
+   {
+    "file": "mazda-cx-5-2025-starline-e97-box.webp",
+    "alt": "Комплект StarLine E97 на капоте красной Mazda CX-5",
+    "podpis": ""
+   },
+   {
+    "file": "mazda-cx-5-2025-driver-door-mirror.webp",
+    "alt": "Водительская дверь и зеркало Mazda CX-5 2025 года",
+    "podpis": ""
+   }
+  ]
+ }
+}

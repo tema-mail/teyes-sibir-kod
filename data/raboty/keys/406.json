@@ -1,0 +1,37 @@
+{
+ "id": 406,
+ "sobral": "novye.py",
+ "slug": "starline-honda-vezel-2017",
+ "marka_slug": "honda",
+ "marka": "Honda",
+ "model": "Vezel",
+ "god": "2017",
+ "hero": {
+  "foto": "honda-vezel-2017-starline-s97-front.webp",
+  "alt": "Чёрный Honda Vezel 2017 года в сервисе, под стеклом коробка StarLine S97"
+ },
+ "foto": {
+  "kadry": [
+   {
+    "file": "honda-vezel-2017-starline-s97-front.webp",
+    "alt": "Чёрный Honda Vezel 2017 года в сервисе, под стеклом коробка StarLine S97",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-2017-starline-s97-windshield.webp",
+    "alt": "Праворульный Honda Vezel с комплектом StarLine S97 у лобового стекла",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-2017-starline-s97-box.webp",
+    "alt": "Коробка StarLine S97 с меткой и приложением на Honda Vezel",
+    "podpis": ""
+   },
+   {
+    "file": "honda-vezel-2017-headlight.webp",
+    "alt": "Фара чёрного Honda Vezel первого поколения",
+    "podpis": ""
+   }
+  ]
+ }
+}

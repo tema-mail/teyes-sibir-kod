@@ -1,0 +1,130 @@
+{
+ "id": 231,
+ "slug": "teyes-lux-one-toyota-rav4",
+ "marka": "Toyota",
+ "marka_slug": "toyota",
+ "model": "RAV4",
+ "kuzov": "XA50",
+ "god": "",
+ "ustroystvo": "Teyes LUX ONE",
+ "usluga": "multimedia",
+ "zapros": "teyes lux one рав 4",
+ "title": "RAV4 XA50 с экраном Teyes LUX ONE – фото, Новосибирск",
+ "description": "Toyota RAV4 пятого поколения (XA50): поставили мультимедиа Teyes LUX ONE. На фото – широкий экран над дефлекторами, климат и кнопки режимов на месте.",
+ "h1": "Toyota RAV4 XA50: широкий экран Teyes LUX ONE над дефлекторами, блок климата и кнопки режимов движения не тронуты",
+ "kroshka": "Teyes LUX ONE на Toyota RAV4 XA50",
+ "hero": {
+  "title": "Teyes LUX ONE на Toyota RAV4 XA50",
+  "text": "Toyota RAV4 пятого поколения, мультимедиа Teyes LUX ONE. Июнь 2026 года.",
+  "foto": "toyota-rav4-xa50-teyes-lux-one-dashboard.webp",
+  "alt": "Салон Toyota RAV4 XA50 с широким экраном Teyes LUX ONE над дефлекторами"
+ },
+ "otvet": "В июне 2026 года мастера TEYES Sibir в Новосибирске установили мультимедиа Teyes LUX ONE на Toyota RAV4 пятого поколения (кузов XA50). Вытянутый экран Teyes LUX ONE стоит наверху центральной консоли, над дефлекторами и кнопкой аварийки. На фото на нём открыт рабочий стол Teyes на русском: компас, высота, скорость и время в пути. Блок климата, кнопки подогрева сидений и переключатели режимов движения Toyota RAV4 под экраном остались штатными.",
+ "knopka": "Подобрать Teyes для RAV4",
+ "fakty": [
+  {"label": "Автомобиль", "value": "Toyota RAV4 XA50", "small": "пятое поколение"},
+  {"label": "Работа выполнена", "value": "июнь 2026 г."},
+  {"label": "Что поставили", "value": "Teyes LUX ONE", "small": "мультимедиа на Android"},
+  {"label": "Фотографии", "value": "3 фото работы"}
+ ],
+ "zadacha": {
+  "h2": "Что заказали для Toyota RAV4 XA50",
+  "text": ["Владелец Toyota RAV4 пятого поколения заказал установку мультимедиа Teyes LUX ONE. Ниже – что сделали мастера TEYES Sibir и как экран выглядит в салоне RAV4."]
+ },
+ "sdelali": {
+  "h2": "Как установили Teyes LUX ONE на Toyota RAV4",
+  "shagi": [
+   {"title": "Поставили Teyes LUX ONE наверху консоли RAV4", "text": "Экран Teyes LUX ONE стоит над центральными дефлекторами и кнопкой аварийки, на месте штатного экрана Toyota RAV4."},
+   {"title": "Запустили систему и проверили рабочий стол", "text": "На фото при включении на экране Teyes LUX ONE сначала стоит заставка Toyota, затем открывается рабочий стол Teyes на русском."}
+  ]
+ },
+ "poluchil": {
+  "h2": "Что теперь есть в Toyota RAV4 с Teyes LUX ONE",
+  "punkty": [
+   {"title": "Широкий экран Teyes LUX ONE", "text": "Вытянутый экран стоит наверху консоли Toyota RAV4, над дефлекторами."},
+   {"title": "Рабочий стол Teyes на русском", "text": "На фото на экране компас, высота, средняя скорость и время в пути, сверху – напряжение бортовой сети, Bluetooth и Wi-Fi."},
+   {"title": "Заставка Toyota при запуске", "text": "При включении на экране Teyes LUX ONE показывается логотип Toyota."},
+   {"title": "Климат и кнопки режимов на своих местах", "text": "На фото блок климата с крутилками AUTO и DUAL, кнопки подогрева сидений и переключатели ECO, NORMAL, SPORT, SNOW, MUD & SAND, ROCK & DIRT остались штатными."}
+  ],
+  "most": "Как экран Teyes LUX ONE выглядит в салоне RAV4 – на фото."
+ },
+ "foto": {
+  "h2": "Фото Teyes LUX ONE в Toyota RAV4 XA50",
+  "kadry": [
+   {"file": "toyota-rav4-xa50-teyes-lux-one-dashboard.webp", "alt": "Teyes LUX ONE с рабочим столом Android на торпедо Toyota RAV4 XA50, вид с места водителя", "podpis": "Вид с места водителя: экран Teyes LUX ONE над дефлекторами, на нём рабочий стол Teyes с компасом и скоростью.", "wide": true},
+   {"file": "toyota-rav4-xa50-teyes-lux-one-center-console.webp", "alt": "Центральная консоль Toyota RAV4 XA50: экран Teyes LUX ONE, блок климата и кнопки режимов движения", "podpis": "Консоль целиком: сверху экран Teyes LUX ONE, ниже штатный блок климата, подогрев сидений и кнопки режимов движения.", "tall": true},
+   {"file": "toyota-rav4-xa50-teyes-lux-one-boot-logo.webp", "alt": "Заставка Toyota при включении на экране Teyes LUX ONE в Toyota RAV4 XA50", "podpis": "Первое включение: на экране заставка Toyota и надпись о заводской защитной плёнке."}
+  ],
+  "most": "Перед заказом Teyes LUX ONE на свой RAV4 полезно знать про поколение и рамку."
+ },
+ "vazhno": {
+  "h2": "Что знать про Teyes LUX ONE на Toyota RAV4 перед заказом",
+  "toc": "Поколение RAV4",
+  "text": [
+   "Комплект Teyes для Toyota RAV4 подбирают по поколению: у RAV4 XA50 и у старых RAV4 разная консоль и разная рамка под экран. RAV4 пятого поколения узнаётся по консоли на фото: высокий экран над дефлекторами, под ним блок климата с двумя крутилками и кнопки режимов движения у селектора.",
+   "Для подбора Teyes LUX ONE на Toyota RAV4 пришлите год выпуска и фото центральной консоли целиком, как на втором фото выше. По нему мастер увидит поколение и штатный экран. Комплекты Teyes для Toyota – в [каталоге](https://teyes-sibir.ru/store/catalog/toyota), подбор по RAV4 – на [странице модели](https://teyes-sibir.ru/multimedia_teyes/toyota/rav4).",
+   "Teyes LUX ONE на RAV4 мастера TEYES Sibir ставили и раньше – например, [вместе с русификацией панели](https://teyes-sibir.ru/work/toyota/ustanovka-teyes-lux-one-rusifikaciya-toyota-rav4-novosibirsk)."
+  ]
+ },
+ "faq": {
+  "h2": "Вопросы о Teyes LUX ONE на Toyota RAV4",
+  "voprosy": [
+   {"q": "Можно ли поставить Teyes LUX ONE на Toyota RAV4 XA50?", "a": "Да. В июне 2026 года мастера TEYES Sibir в Новосибирске поставили Teyes LUX ONE на Toyota RAV4 пятого поколения: экран стоит наверху консоли, над дефлекторами."},
+   {"q": "Остаётся ли штатный климат на Toyota RAV4 после установки Teyes LUX ONE?", "a": "На этом RAV4 XA50 – да. На фото блок климата с крутилками AUTO и DUAL, кнопки подогрева сидений и переключатели режимов движения под экраном Teyes LUX ONE остались штатными."},
+   {"q": "Что прислать для подбора Teyes на Toyota RAV4?", "a": "Год выпуска и фото центральной консоли Toyota RAV4 целиком. По ним мастер определит поколение, назовёт комплект Teyes и рамку."},
+   {"q": "Сколько стоит установка Teyes LUX ONE на Toyota RAV4?", "a": "Установка головного устройства в TEYES Sibir стоит [от 4 500 ₽](https://teyes-sibir.ru/services/installation_teyes). Цену комплекта Teyes LUX ONE для RAV4 назовёт менеджер. Цена на 17.11.2026."}
+  ]
+ },
+ "final": {
+  "h3": "Подберём Teyes LUX ONE для вашего Toyota RAV4",
+  "text": "Пришлите год выпуска и фото центральной консоли. Мастер определит поколение RAV4, назовёт комплект Teyes и цену установки.",
+  "knopka": "Узнать цену для своего RAV4"
+ },
+ "rail": {
+  "h3": "Подберём Teyes для Toyota RAV4",
+  "text": "Пришлите год выпуска и фото центральной консоли.",
+  "checks": ["Определим поколение", "Назовём комплект", "Назовём цену установки"]
+ },
+ "ssylki_h2": "Каталог и работы по Toyota RAV4",
+ "ssylki": [
+  {"href": "https://teyes-sibir.ru/services/installation_teyes", "text": "Установка Teyes в Новосибирске", "tip": "usluga"},
+  {"href": "https://teyes-sibir.ru/store/catalog/toyota", "text": "Магнитолы Teyes для Toyota", "tip": "katalog"},
+  {"href": "https://teyes-sibir.ru/multimedia_teyes/toyota/rav4", "text": "Замена мультимедиа Toyota RAV4", "tip": "model"},
+  {"href": "https://teyes-sibir.ru/work/toyota/ustanovka-teyes-lux-one-rusifikaciya-toyota-rav4-novosibirsk", "text": "Работа: Teyes LUX ONE и русификация панели Toyota RAV4", "tip": "keys"},
+  {"href": "https://teyes-sibir.ru/work/toyota/teyes-lux-one-toyota-rav4-oem-camera", "text": "Работа: Teyes LUX ONE на RAV4 со штатной камерой", "tip": "sosed", "keys": 257},
+  {"href": "https://teyes-sibir.ru/work/toyota/teyes-lux-one-toyota-rav4-oem-navigation-replacement", "text": "Работа: Teyes LUX ONE вместо штатной навигации RAV4", "tip": "sosed", "keys": 250},
+  {"href": "https://teyes-sibir.ru/work/toyota", "text": "Все работы по Toyota", "tip": "marka"}
+ ],
+ "cta": {
+  "tema": "teyes",
+  "nachalo": "01",
+  "seredina": "02",
+  "konec": "06",
+  "model_vin": "ваш RAV4",
+  "model_pred": "вашем RAV4",
+  "short": "RAV4",
+  "model_page": {"href": "https://teyes-sibir.ru/multimedia_teyes/toyota", "text": "замена мультимедиа Toyota"}
+ },
+ "ld": {
+  "service_name": "Установка мультимедиа Teyes LUX ONE на Toyota RAV4",
+  "service_type": "Установка мультимедиа Teyes",
+  "service_url": "https://teyes-sibir.ru/services/installation_teyes",
+  "price": "4500",
+  "price_descr": "Установка головного устройства, цена от"
+ },
+ "ceny": [
+  {"chto": "Установка головного устройства", "cena": "от 4 500 ₽", "istochnik": "https://teyes-sibir.ru/services/installation_teyes", "data": "17.11.2026"}
+ ],
+ "proverit": [
+  "Год/кузов определён по фото: консоль RAV4 XA50 (пятое поколение) – высокий экран над дефлекторами, крутилки климата AUTO/DUAL, кнопки ECO/NORMAL/SPORT и SNOW, MUD & SAND, ROCK & DIRT у селектора. Точного года в записи нет.",
+  "Кадр с заставкой Toyota и надписью о защитной плёнке принят за первое включение Teyes LUX ONE (рамка экрана та же, что на остальных кадрах). Если это штатный экран до установки – поправить подпись и пункт «Заставка Toyota».",
+  "Дата на экране магнитолы – «ВТ 09.06», в записи только «06.26». В тексте указан месяц – июнь 2026; подтвердить или дать полную дату.",
+  "Камера заднего вида, кнопки руля, штатный звук и микрофон ни в записи, ни на фото не видны – в тексте о них нет. Подключали ли что-то из этого?",
+  "Работа в июне 2026, фото из выгрузки Telegram от 19.07.2026 – подтвердить, что кадры этой работы (папка «220_Toyota Rav 4»)."
+ ],
+ "foto_otchet": [
+  {"src": "photo_2026-07-19_16.19.21.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "салон RAV4, экран с заставкой Toyota и надписью о защитной плёнке; руль под белым чехлом TEYES SIBIR"},
+  {"src": "photo_2026-07-19_16.19.27.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "вид с места водителя, Teyes LUX ONE с рабочим столом; рамка детектора – экран магнитолы, номера нет (--ne-nomer); для первого экрана"},
+  {"src": "photo_2026-07-19_16.19.37.jpg", "vzyat": true, "nomer": "net", "lica": false, "chto": "центральная консоль целиком, экран крупно; слева в кадре рука мастера в светлой одежде, лица нет"}
+ ]
+}

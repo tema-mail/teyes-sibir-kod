@@ -2,6 +2,7 @@
 // плюс всплывающее «Добавлено». Экземпляров два (телефон и компьютер); шторку и тост рисует только drawer.
 import { createPortal } from 'preact/compat';
 import { useEffect, useRef, useState } from 'preact/hooks';
+import { POISK } from '../lib/flags';
 import { API_MODE, earnFor, lkUrl, pts, snap } from '../lib/lk/loyalty';
 import { compared, cart, cartCount, cartTotal, sheet, toast, setQty, removeFromCart } from '../lib/store';
 
@@ -33,7 +34,7 @@ export default function Cart({ drawer = false, orderHref, favHref, compareHref }
   }, [drawer, sheet.value]);
 
   const count = mounted ? cartCount.value : 0;
-  const cmp = mounted ? compared.value.length : 0;
+  const cmp = POISK && mounted ? compared.value.length : 0;
   const user = mounted ? snap.value : null;
   const buttons = (
     <div class="cartbtns">
@@ -71,7 +72,7 @@ export default function Cart({ drawer = false, orderHref, favHref, compareHref }
               <p class="drawer__title">Корзина</p>
               <button type="button" class="drawer__close" aria-label="Закрыть" onClick={() => (sheet.value = null)}>×</button>
             </div>
-            <p class="drawer__links"><a href={favHref}>Избранное</a><a href={compareHref}>Сравнение{cmp > 0 && ` (${cmp})`}</a>{API_MODE && <a href={lkUrl('account')}>{user?.email ? pts(user.available) : 'Кабинет'}</a>}</p>
+            <p class="drawer__links"><a href={favHref}>Избранное</a>{POISK && <a href={compareHref}>Сравнение{cmp > 0 && ` (${cmp})`}</a>}{API_MODE && <a href={lkUrl('account')}>{user?.email ? pts(user.available) : 'Кабинет'}</a>}</p>
             {items.length === 0 ? (
               <p class="drawer__empty">Корзина пуста. Добавьте магнитолу или комплект из каталога.</p>
             ) : (
