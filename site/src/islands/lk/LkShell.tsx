@@ -270,7 +270,8 @@ export function LkShell({ active, children }: { active: LkTab; children: (a: Acc
     <div class="lk">
       <nav class="lk-nav" aria-label="Разделы кабинета">
         {TABS.map(([id, path, label]) => (
-          <a href={lkUrl(path)} class={`chip${id === active ? ' is-on' : ''}`} aria-current={id === active ? 'page' : undefined}>{label}</a>
+          <a href={lkUrl(path)} class={`chip${id === active ? ' is-on' : ''}`} aria-current={id === active ? 'page' : undefined}
+            ref={(el) => { if (el && id === active && el.parentElement) el.parentElement.scrollLeft = el.offsetLeft - 16; }}>{label}</a>
         ))}
         <button type="button" class="lk-nav__out" onClick={() => void shop.logout()}>Выйти</button>
       </nav>

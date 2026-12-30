@@ -54,6 +54,8 @@ function OrderCard({ o, shop }: { o: OrderView; shop: ShopApi }) {
       setBusy(false);
     }
   };
+  /* промокод, код друга или скидка за сумму: сервер отдаёт товары по цене и итог – разница и есть скидка */
+  const off = Math.round((o.lines.reduce((n, l) => n + l.amountRub, 0) - o.pointsSpent - o.totalRub) * 100) / 100;
   return (
     <article class="lk-card lk-order">
       <div class="lk-card__head">
@@ -65,6 +67,7 @@ function OrderCard({ o, shop }: { o: OrderView; shop: ShopApi }) {
         {o.lines.map((l) => <li><span>{l.title} × {l.qty}</span><b>{rub(l.amountRub)}</b></li>)}
       </ul>
       <dl class="lk-order__sum">
+        {off > 0 && <div><dt>Скидка</dt><dd>−{rub(off)}</dd></div>}
         {o.pointsSpent > 0 && <div><dt>Баллами</dt><dd>−{pts(o.pointsSpent)}</dd></div>}
         <div><dt>К оплате</dt><dd>{rub(o.totalRub)}</dd></div>
         {o.pointsEarn > 0 && o.status !== 'cancelled' && <div><dt>Баллы за заказ</dt><dd>+{pts(o.pointsEarn)}{o.status === 'settled' ? '' : o.status === 'delivered' ? ` – через ${days(PROGRAM.returnDays)} после получения` : ' – после получения'}</dd></div>}
